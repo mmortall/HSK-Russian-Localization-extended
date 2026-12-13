@@ -12,9 +12,9 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 
 ### Скачать и установить
 
-1. Откройте [последние CI-сборки](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml) и выберите успешный запуск ветки `main`.
-2. Скачайте `HSK-Russian-Addon-<commit>` из раздела **Artifacts**. Для скачивания GitHub требует вход в аккаунт. Артефакты хранятся 30 дней.
-3. Распакуйте скачанный артефакт. Внутри находятся ZIP аддона и файл SHA-256. Распакуйте внутренний ZIP в `RimWorld/Mods`.
+1. Откройте [последний готовый релиз](https://github.com/mmortall/HSK-Russian-Localization-extended/releases/latest).
+2. В **Assets** скачайте `HSK-Russian-Addon-<commit>.zip`. Рядом доступен файл SHA-256. Выбирайте архив аддона, а не автоматически добавленный GitHub архив исходников.
+3. Распакуйте ZIP в `RimWorld/Mods`. Папка `Local-HSK-Russian-Supplement` должна находиться непосредственно внутри `Mods`.
 4. Включите **HSK Russian Localization Extended** после переводимых модов. Требуется Harmony. Выберите русский язык и перезапустите игру.
 
 Готовый ZIP содержит DLL; компилировать её для установки не нужно. Package ID остаётся `local.hsk.russian.supplement`: при переходе со старого аддона замените его папку и не включайте обе копии одновременно.
@@ -35,7 +35,7 @@ This standalone addon fills missing Russian translations and fixes translation e
 
 ### Download and install
 
-Open [CI builds](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml), select a successful `main` run and download `HSK-Russian-Addon-<commit>` from **Artifacts**. GitHub requires sign-in; artifacts expire after 30 days. Unpack the artifact, then extract the enclosed addon ZIP into `RimWorld/Mods`. The checksum file is alongside the ZIP.
+Open the [latest ready-to-install release](https://github.com/mmortall/HSK-Russian-Localization-extended/releases/latest). Download `HSK-Russian-Addon-<commit>.zip` from **Assets**, not the GitHub-generated source archive. Extract it directly into `RimWorld/Mods`. The SHA-256 file is alongside the ZIP. CI artifacts remain available for 30 days as an alternative.
 
 Enable **HSK Russian Localization Extended** after the mods it translates, keep Harmony enabled, select Russian and restart. The ZIP includes the compiled DLL. The package ID remains `local.hsk.russian.supplement`; replace the old addon directory and keep only one copy enabled.
 
@@ -61,7 +61,7 @@ A dirty source tree produces a `-working` ZIP and is rejected by clean-revision 
 
 ## Continuous integration
 
-Every push to `main` or `master`, every pull request and manual **Run workflow** compiles the addon, verifies the ZIP and uploads ZIP plus SHA-256 as an artifact. CI does not publish releases or modify branches. The repository is independent of the full HSK checkout.
+Every push to `main` or `master`, every pull request and manual **Run workflow** compiles the addon, verifies the ZIP and uploads ZIP plus SHA-256 as an artifact. After successful builds of `main` or `master`, a separate job publishes the verified ZIP and SHA-256 in GitHub Releases. Each source commit gets its own `build-<commit>` tag; reruns update the same assets. Pull requests only build and validate. CI does not modify branches. The repository is independent of the full HSK checkout.
 
 ## Credits and provenance
 
