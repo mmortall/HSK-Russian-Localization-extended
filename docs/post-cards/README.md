@@ -14,6 +14,7 @@
 - [Правила для отсутствующих определений — 3 989](#inactive)
 - [Устаревшие поля — 255](#obsolete)
 - [Дублирующиеся привязки — 27](#duplicates)
+- [136 исправлений привязок наследуемых типов](#inherited-types)
 - [Механизм загрузки и проверки](#loading)
 - [Карточки высокого разрешения](#cards)
 
@@ -7850,6 +7851,150 @@
 | № | Путь перевода | Def / условие | Нормализованное поле |
 | --- | --- | --- | --- |
 | D0012 | SynchronisityAddiction.stages.1.label | SynchronisityAddiction.stages.withdrawal.label | SynchronisityAddiction.stages.1.label |
+
+<a id="inherited-types"></a>
+## 136 исправлений привязок наследуемых типов
+
+Проверка основного профиля выявила 128 полей семян и 8 полей рас, которые заменялись старыми переводами дочерних типов. Записи перенесены из `ThingDef` в точные типы определений. Формулировки сохранены. Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 271 правило JSON выше.
+
+| Ключ | Было: тип | Стало: тип |
+| --- | --- | --- |
+| Alien_Asari.description | ThingDef | AlienRace.ThingDef_AlienRace |
+| Alien_Asari.label | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjAndroid.description | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjAndroid.label | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjBattleDroid.description | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjBattleDroid.label | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjDroid.description | ThingDef | AlienRace.ThingDef_AlienRace |
+| ChjDroid.label | ThingDef | AlienRace.ThingDef_AlienRace |
+| SeedAloe.description | ThingDef | SeedsPlease.SeedDef |
+| SeedAloe.label | ThingDef | SeedsPlease.SeedDef |
+| SeedAppletree.description | ThingDef | SeedsPlease.SeedDef |
+| SeedAppletree.label | ThingDef | SeedsPlease.SeedDef |
+| SeedBananaTree.description | ThingDef | SeedsPlease.SeedDef |
+| SeedBananaTree.label | ThingDef | SeedsPlease.SeedDef |
+| SeedCarrot.description | ThingDef | SeedsPlease.SeedDef |
+| SeedCarrot.label | ThingDef | SeedsPlease.SeedDef |
+| SeedCoffee.description | ThingDef | SeedsPlease.SeedDef |
+| SeedCoffee.label | ThingDef | SeedsPlease.SeedDef |
+| SeedFlax.description | ThingDef | SeedsPlease.SeedDef |
+| SeedFlax.label | ThingDef | SeedsPlease.SeedDef |
+| SeedHeveaTree.description | ThingDef | SeedsPlease.SeedDef |
+| SeedHeveaTree.label | ThingDef | SeedsPlease.SeedDef |
+| SeedHypericum.description | ThingDef | SeedsPlease.SeedDef |
+| SeedHypericum.label | ThingDef | SeedsPlease.SeedDef |
+| SeedMangrove.description | ThingDef | SeedsPlease.SeedDef |
+| SeedMangrove.label | ThingDef | SeedsPlease.SeedDef |
+| SeedMint.description | ThingDef | SeedsPlease.SeedDef |
+| SeedMint.label | ThingDef | SeedsPlease.SeedDef |
+| SeedNeutroFlower.description | ThingDef | SeedsPlease.SeedDef |
+| SeedNeutroFlower.label | ThingDef | SeedsPlease.SeedDef |
+| SeedPeachTree.description | ThingDef | SeedsPlease.SeedDef |
+| SeedPeachTree.label | ThingDef | SeedsPlease.SeedDef |
+| SeedRhododendron.description | ThingDef | SeedsPlease.SeedDef |
+| SeedRhododendron.label | ThingDef | SeedsPlease.SeedDef |
+| SeedTea.description | ThingDef | SeedsPlease.SeedDef |
+| SeedTea.label | ThingDef | SeedsPlease.SeedDef |
+| SeedTobacco.description | ThingDef | SeedsPlease.SeedDef |
+| SeedTobacco.label | ThingDef | SeedsPlease.SeedDef |
+| SeedTomato.description | ThingDef | SeedsPlease.SeedDef |
+| SeedTomato.label | ThingDef | SeedsPlease.SeedDef |
+| SeedWildRose.description | ThingDef | SeedsPlease.SeedDef |
+| SeedWildRose.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Agarilux.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Agarilux.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Bush.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Bush.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_CEBlazebulb.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_CEBlazebulb.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Corn.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Corn.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Cotton.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Cotton.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Devilstrand.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Devilstrand.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Fibercorn.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Fibercorn.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_GrayPine.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_GrayPine.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Haygrass.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Haygrass.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Healroot.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Healroot.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Hops.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Hops.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Nutrifungus.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Nutrifungus.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_PebbleCactus.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_PebbleCactus.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Potato.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Potato.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Psychoid.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Psychoid.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_RatPalm.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_RatPalm.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Redwood.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Redwood.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Rice.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Rice.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_SaguaroCactus.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_SaguaroCactus.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Smokeleaf.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Smokeleaf.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Strawberry.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Strawberry.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Timbershroom.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Timbershroom.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Tinctoria.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Tinctoria.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Toxipotato.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Toxipotato.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeBamboo.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeBamboo.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeBirch.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeBirch.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeCecropia.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeCecropia.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeCypress.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeCypress.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeDrago.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeDrago.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeMaple.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeMaple.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeOak.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeOak.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePalm.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePalm.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePine.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePine.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePoplar.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreePoplar.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeTeak.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeTeak.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeWillow.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_TreeWillow.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_Witchwood.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_Witchwood.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_glowbulb.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_glowbulb.label | ThingDef | SeedsPlease.SeedDef |
+| Seed_shimmershroom.description | ThingDef | SeedsPlease.SeedDef |
+| Seed_shimmershroom.label | ThingDef | SeedsPlease.SeedDef |
+| Seedbean.description | ThingDef | SeedsPlease.SeedDef |
+| Seedbean.label | ThingDef | SeedsPlease.SeedDef |
+| Seedcocoa.description | ThingDef | SeedsPlease.SeedDef |
+| Seedcocoa.label | ThingDef | SeedsPlease.SeedDef |
+| Seedgrape.description | ThingDef | SeedsPlease.SeedDef |
+| Seedgrape.label | ThingDef | SeedsPlease.SeedDef |
+| Seedmushroom.description | ThingDef | SeedsPlease.SeedDef |
+| Seedmushroom.label | ThingDef | SeedsPlease.SeedDef |
+| Seedonion.description | ThingDef | SeedsPlease.SeedDef |
+| Seedonion.label | ThingDef | SeedsPlease.SeedDef |
+| SeedorangeTree.description | ThingDef | SeedsPlease.SeedDef |
+| SeedorangeTree.label | ThingDef | SeedsPlease.SeedDef |
+| Seedsugarcane.description | ThingDef | SeedsPlease.SeedDef |
+| Seedsugarcane.label | ThingDef | SeedsPlease.SeedDef |
+| Seedwheat.description | ThingDef | SeedsPlease.SeedDef |
+| Seedwheat.label | ThingDef | SeedsPlease.SeedDef |
 
 <a id="loading"></a>
 ## Механизм загрузки и проверки

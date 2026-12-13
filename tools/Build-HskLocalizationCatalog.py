@@ -91,6 +91,7 @@ header='''# Все исправления локализации HSK Russian Loc
 - [Правила для отсутствующих определений — 3 989](#inactive)
 - [Устаревшие поля — 255](#obsolete)
 - [Дублирующиеся привязки — 27](#duplicates)
+- [136 исправлений привязок наследуемых типов](#inherited-types)
 - [Механизм загрузки и проверки](#loading)
 - [Карточки высокого разрешения](#cards)
 
@@ -120,6 +121,16 @@ for anchor,kind,title,desc,extra in sections:
         parts.append(f'### {typ} / {filename}\n\n')
         headers=['№','Путь перевода']+(['Def / условие'] if extra else [])+(['Нормализованное поле'] if kind=='Duplicates' else [])
         parts.append(table(headers,[(f'{kind[0]}{i:04}',e['Path'])+((e[extra],) if extra else ())+((e['FieldPath'],) if kind=='Duplicates' else ()) for i,e in rows]))
+typed = [e for e in xml if e['file'] in {
+    'Languages/Russian/DefInjected/AlienRace.ThingDef_AlienRace/LocalFullRussian.xml',
+    'Languages/Russian/DefInjected/SeedsPlease.SeedDef/LocalFullRussian.xml'}]
+assert len(typed) == 136
+parts.append('<a id="inherited-types"></a>\n## 136 исправлений привязок наследуемых типов\n\n'
+             'Проверка основного профиля выявила 128 полей семян и 8 полей рас, которые заменялись старыми переводами дочерних типов. '
+             'Записи перенесены из `ThingDef` в точные типы определений. Формулировки сохранены. '
+             'Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 271 правило JSON выше.\n\n')
+parts.append(table(['Ключ', 'Было: тип', 'Стало: тип'],
+                   [(e['key'], 'ThingDef', e['type']) for e in typed]))
 parts.append('''<a id="loading"></a>
 ## Механизм загрузки и проверки
 

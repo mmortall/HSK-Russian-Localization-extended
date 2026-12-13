@@ -5,8 +5,6 @@
   <Airdrop.label>Сброс с воздуха</Airdrop.label>
   <AirdropPackage.label>Сброс с воздуха</AirdropPackage.label>
   <AirdropParatrooper.label>Парашютист</AirdropParatrooper.label>
-  <Alien_Asari.description>Асари похожи на женщин той расы, к которой принадлежит наблюдатель. Их отличают кожа от голубого до фиолетового оттенка и похожие на щупальца гребни, которые обрамляют лицо и сходятся пучком на затылке. У асари только один пол, хотя по меркам других видов все они женщины. При этом размножение у них половое.</Alien_Asari.description>
-  <Alien_Asari.label>Асари</Alien_Asari.label>
   <Allalloy.description>Высокая прочность, упругость, лёгкость, защита от пуль и ударов, простота строительства и обработки, доступность, бактерицидные и изоляционные свойства, сплошь положительные отзывы покупателей. У этого сплава нет ни одного из этих достоинств.\n\nP. S. Зато он красивый.</Allalloy.description>
   <Allalloy.label>универсальный сплав</Allalloy.label>
   <Alligator.tools.bite.label>укус</Alligator.tools.bite.label>
@@ -375,12 +373,6 @@
   <Caribou.tools.antlers.label>ветвистые рога</Caribou.tools.antlers.label>
   <CastIronium.description>Чугуний — группа сплавов железа и углерода с содержанием углерода свыше 9000%.</CastIronium.description>
   <CastIronium.label>чугуний</CastIronium.label>
-  <ChjAndroid.description>Раса человекоподобных роботов. Большинство моделей имеют женский облик.\n\nОб их происхождении мало что известно. По одной версии, они сбежали из цивилизации, где их использовали как рабочую силу. По другой, это устаревшие роботы для утех, выброшенные с пролетавшего мимо космического грузовоза.\n\nПрежние хозяева намеренно сделали их физически слабыми, но исключительная стойкость компенсирует этот недостаток. Берегитесь — при гибели от перегрева их биореакторы и конденсаторы взрываются с огромной силой.</ChjAndroid.description>
-  <ChjAndroid.label>Человек-андроид</ChjAndroid.label>
-  <ChjBattleDroid.description>Раса простых человекоподобных боевых роботов.\n\nОбычно охраняют дома богачей и офисы мегакорпораций. Беспощадны к тем, кто не сумел подтвердить свою личность. Их обычное вооружение — миниганы и пусковые установки для ядер.</ChjBattleDroid.description>
-  <ChjBattleDroid.label>Боевой дроид</ChjBattleDroid.label>
-  <ChjDroid.description>Раса простых человекоподобных роботов-рабочих.\n\nНа окраинных мирах они часто трудятся в поселениях, где есть свой умелец.\n\nОни лишены разума, но обходятся сравнительно дёшево и могут работать круглые сутки, что делает их ценными работниками.</ChjDroid.description>
-  <ChjDroid.label>Дроид</ChjDroid.label>
   <CoffeeBeans.label>кофейные зерна</CoffeeBeans.label>
   <ColossusToad.tools.bite.label>укус</ColossusToad.tools.bite.label>
   <CombatExtended_MechAmmoBeacon.description>При активации этого маяка рядом приземляются капсулы с боеприпасами для механоидов.</CombatExtended_MechAmmoBeacon.description>
@@ -1126,136 +1118,8 @@
   <SarcasmiumGenerator.description>Усовершенствованный парогенератор для выработки электричества. Работает только на сарказмии.
 Мощность около 5000 Вт.</SarcasmiumGenerator.description>
   <SarcasmiumGenerator.label>генератор на сарказмии</SarcasmiumGenerator.label>
-  <SeedAloe.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedAloe.description>
-  <SeedAloe.label>семена алоэ</SeedAloe.label>
-  <SeedAppletree.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedAppletree.description>
-  <SeedAppletree.label>семена яблони</SeedAppletree.label>
-  <SeedBananaTree.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedBananaTree.description>
-  <SeedBananaTree.label>банановые семена</SeedBananaTree.label>
-  <SeedCarrot.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedCarrot.description>
-  <SeedCarrot.label>семена моркови</SeedCarrot.label>
-  <SeedCoffee.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedCoffee.description>
-  <SeedCoffee.label>кофейные семена</SeedCoffee.label>
-  <SeedFlax.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedFlax.description>
-  <SeedFlax.label>семена льна</SeedFlax.label>
-  <SeedHeveaTree.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedHeveaTree.description>
-  <SeedHeveaTree.label>семена гевеи</SeedHeveaTree.label>
-  <SeedHypericum.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedHypericum.description>
-  <SeedHypericum.label>семена зверобоя</SeedHypericum.label>
-  <SeedMangrove.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedMangrove.description>
-  <SeedMangrove.label>семена мангровых деревьев</SeedMangrove.label>
-  <SeedMint.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedMint.description>
-  <SeedMint.label>семена мяты</SeedMint.label>
-  <SeedNeutroFlower.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedNeutroFlower.description>
-  <SeedNeutroFlower.label>семена нейтрофлоров</SeedNeutroFlower.label>
-  <SeedPeachTree.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedPeachTree.description>
-  <SeedPeachTree.label>семена персика</SeedPeachTree.label>
-  <SeedRhododendron.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedRhododendron.description>
-  <SeedRhododendron.label>семена рододендрона</SeedRhododendron.label>
-  <SeedTea.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedTea.description>
-  <SeedTea.label>чайные семена</SeedTea.label>
-  <SeedTobacco.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedTobacco.description>
-  <SeedTobacco.label>табачные семена</SeedTobacco.label>
-  <SeedTomato.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedTomato.description>
-  <SeedTomato.label>семена томатов</SeedTomato.label>
-  <SeedWildRose.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedWildRose.description>
-  <SeedWildRose.label>семена шиповника</SeedWildRose.label>
-  <Seed_Agarilux.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Agarilux.description>
-  <Seed_Agarilux.label>семена светошляпника</Seed_Agarilux.label>
-  <Seed_Bush.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Bush.description>
-  <Seed_Bush.label>семена кустарника</Seed_Bush.label>
-  <Seed_CEBlazebulb.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_CEBlazebulb.description>
-  <Seed_CEBlazebulb.label>Семена огнелуковицы</Seed_CEBlazebulb.label>
-  <Seed_Corn.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Corn.description>
-  <Seed_Corn.label>семена кукурузы</Seed_Corn.label>
-  <Seed_Cotton.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Cotton.description>
-  <Seed_Cotton.label>семена хлопка</Seed_Cotton.label>
-  <Seed_Devilstrand.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Devilstrand.description>
-  <Seed_Devilstrand.label>семена дьявлонитника</Seed_Devilstrand.label>
-  <Seed_Fibercorn.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Fibercorn.description>
-  <Seed_Fibercorn.label>семена волокноцвета</Seed_Fibercorn.label>
-  <Seed_GrayPine.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_GrayPine.description>
-  <Seed_GrayPine.label>семена серой сосны</Seed_GrayPine.label>
-  <Seed_Haygrass.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Haygrass.description>
-  <Seed_Haygrass.label>семена сенной травы</Seed_Haygrass.label>
-  <Seed_Healroot.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Healroot.description>
-  <Seed_Healroot.label>семена лечебного корня</Seed_Healroot.label>
-  <Seed_Hops.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Hops.description>
-  <Seed_Hops.label>семена хмеля</Seed_Hops.label>
-  <Seed_Nutrifungus.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Nutrifungus.description>
-  <Seed_Nutrifungus.label>споры нутригриба</Seed_Nutrifungus.label>
-  <Seed_PebbleCactus.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_PebbleCactus.description>
-  <Seed_PebbleCactus.label>семена галечного кактуса</Seed_PebbleCactus.label>
-  <Seed_Potato.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Potato.description>
-  <Seed_Potato.label>семена картофеля</Seed_Potato.label>
-  <Seed_Psychoid.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Psychoid.description>
-  <Seed_Psychoid.label>семена психолиста</Seed_Psychoid.label>
-  <Seed_RatPalm.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_RatPalm.description>
-  <Seed_RatPalm.label>семена крысиной пальмы</Seed_RatPalm.label>
-  <Seed_Redwood.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Redwood.description>
-  <Seed_Redwood.label>семена секвойи</Seed_Redwood.label>
-  <Seed_Rice.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Rice.description>
-  <Seed_Rice.label>рисовые семена</Seed_Rice.label>
-  <Seed_SaguaroCactus.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_SaguaroCactus.description>
-  <Seed_SaguaroCactus.label>семена кактуса Карнегия</Seed_SaguaroCactus.label>
-  <Seed_Smokeleaf.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Smokeleaf.description>
-  <Seed_Smokeleaf.label>семена дымолиста</Seed_Smokeleaf.label>
   <Seed_Snagroot.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Snagroot.description>
   <Seed_Snagroot.label>семена корня-коряги</Seed_Snagroot.label>
-  <Seed_Strawberry.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Strawberry.description>
-  <Seed_Strawberry.label>семена клубники</Seed_Strawberry.label>
-  <Seed_Timbershroom.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Timbershroom.description>
-  <Seed_Timbershroom.label>споры древогриба</Seed_Timbershroom.label>
-  <Seed_Tinctoria.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Tinctoria.description>
-  <Seed_Tinctoria.label>семена нео-индигоферы</Seed_Tinctoria.label>
-  <Seed_Toxipotato.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Toxipotato.description>
-  <Seed_Toxipotato.label>семена токситофеля</Seed_Toxipotato.label>
-  <Seed_TreeBamboo.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeBamboo.description>
-  <Seed_TreeBamboo.label>семена бамбука</Seed_TreeBamboo.label>
-  <Seed_TreeBirch.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeBirch.description>
-  <Seed_TreeBirch.label>семена березы</Seed_TreeBirch.label>
-  <Seed_TreeCecropia.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeCecropia.description>
-  <Seed_TreeCecropia.label>семена цекропии</Seed_TreeCecropia.label>
-  <Seed_TreeCypress.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeCypress.description>
-  <Seed_TreeCypress.label>семена кипариса</Seed_TreeCypress.label>
-  <Seed_TreeDrago.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeDrago.description>
-  <Seed_TreeDrago.label>семена драго</Seed_TreeDrago.label>
-  <Seed_TreeMaple.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeMaple.description>
-  <Seed_TreeMaple.label>семена клёна</Seed_TreeMaple.label>
-  <Seed_TreeOak.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeOak.description>
-  <Seed_TreeOak.label>семена дуба</Seed_TreeOak.label>
-  <Seed_TreePalm.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreePalm.description>
-  <Seed_TreePalm.label>пальмовые семена</Seed_TreePalm.label>
-  <Seed_TreePine.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreePine.description>
-  <Seed_TreePine.label>сосновые семена</Seed_TreePine.label>
-  <Seed_TreePoplar.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreePoplar.description>
-  <Seed_TreePoplar.label>семена тополя</Seed_TreePoplar.label>
-  <Seed_TreeTeak.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeTeak.description>
-  <Seed_TreeTeak.label>семена тикового дерева</Seed_TreeTeak.label>
-  <Seed_TreeWillow.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_TreeWillow.description>
-  <Seed_TreeWillow.label>семена ивы</Seed_TreeWillow.label>
-  <Seed_Witchwood.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_Witchwood.description>
-  <Seed_Witchwood.label>семена ведьминого дерева</Seed_Witchwood.label>
-  <Seed_glowbulb.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_glowbulb.description>
-  <Seed_glowbulb.label>семена светолуковицы</Seed_glowbulb.label>
-  <Seed_shimmershroom.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seed_shimmershroom.description>
-  <Seed_shimmershroom.label>семена мерцающего гриба</Seed_shimmershroom.label>
-  <Seedbean.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedbean.description>
-  <Seedbean.label>семена бобов</Seedbean.label>
-  <Seedcocoa.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedcocoa.description>
-  <Seedcocoa.label>семена какао</Seedcocoa.label>
-  <Seedgrape.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedgrape.description>
-  <Seedgrape.label>виноградные косточки</Seedgrape.label>
-  <Seedmushroom.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedmushroom.description>
-  <Seedmushroom.label>семена шампиньонов</Seedmushroom.label>
-  <Seedonion.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedonion.description>
-  <Seedonion.label>семена лука</Seedonion.label>
-  <SeedorangeTree.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</SeedorangeTree.description>
-  <SeedorangeTree.label>апельсиновые семена</SeedorangeTree.label>
-  <Seedsugarcane.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedsugarcane.description>
-  <Seedsugarcane.label>семена сахарного тростника</Seedsugarcane.label>
-  <Seedwheat.description>Генетически модифицированные семена. Вырастающие из них растения способны из поколения в поколение процветать в самых разных условиях на чужих планетах.</Seedwheat.description>
-  <Seedwheat.label>семена пшеницы</Seedwheat.label>
   <SewageDumpPort.description>Герметичный порт для сброса отходов с космического корабля. При подключении к вакуумному туалету безопасно выводит отходы в открытый космос.\nУстанавливается только на внешней стене корабля.</SewageDumpPort.description>
   <SewageDumpPort.label>порт сброса сточных вод</SewageDumpPort.label>
   <Shell_120mmMortar_EMP.description>Миномётный снаряд с низкой начальной скоростью.</Shell_120mmMortar_EMP.description>
