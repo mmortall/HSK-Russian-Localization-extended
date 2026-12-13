@@ -1,0 +1,18 @@
+{
+  "observedRevision": "52d18e75925fe147d9eba5e585441290bad12227",
+  "correctionsPage": {
+    "githubMarkdownApiRendered": true,
+    "tableRows": 5082,
+    "lastRuleIdsVerified": [
+      "I3989",
+      "O0255",
+      "D0027"
+    ]
+  },
+  "translationsPage": {
+    "authenticatedChromePreviewRendered": true,
+    "renderedRows": 9746,
+    "lastCell": "Любые боеприпасы ({0})"
+  },
+  "note": "Live GitHub previews verified before final whitespace normalization and package-attribution label correction. No rows were removed."
+}

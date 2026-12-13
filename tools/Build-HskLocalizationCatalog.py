@@ -11,7 +11,7 @@ ru_re=re.compile('[А-Яа-яЁё]')
 def cell(value):
     if value is None: return 'Исходник не найден в английском реестре'
     return html.escape(str(value).replace('\\n','\n'),quote=False).replace('|','&#124;').replace('`','&#96;').replace('\r','').replace('\n','<br>')
-def write(path,text):path.write_text(text,encoding='utf-8',newline='\n')
+def write(path,text):path.write_text(text.rstrip()+'\n',encoding='utf-8',newline='\n')
 def table(headers,rows):
     return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(cell(v) for v in row)+' |' for row in rows])+'\n\n'
 
@@ -191,7 +191,7 @@ for category in ['translation','nonCyrillic','missing']:
         items=[]
         for e in rows:
             key=e['key']+(f' [li {e["index"]}]' if e['index'] is not None else '')
-            owner=package_names.get(e['owner']) or (e['owner'] if e['owner'] and '.' in e['owner'] and e['owner']!='current.game.defs' else 'Пакет не определён')
+            owner=package_names.get(e['owner']) or (e['owner'] if e['owner'] and '.' in e['owner'] and e['owner'] not in {e['type'],'current.game.defs'} else 'Пакет не определён')
             items.append((key,owner,e['before'],e['after']))
         parts.append(table(['Ключ / элемент списка','Пакет','Было','Стало'],items))
     if category=='translation':

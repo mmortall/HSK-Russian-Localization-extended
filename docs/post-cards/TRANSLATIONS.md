@@ -2842,7 +2842,7 @@
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| OldMan.questNameRules.rulesStrings [li 0] | RimWorld.QuestScriptDef | questName-&gt;Old man join | questName-&gt;Старик просится в колонию |
+| OldMan.questNameRules.rulesStrings [li 0] | Пакет не определён | questName-&gt;Old man join | questName-&gt;Старик просится в колонию |
 
 ### Languages/Russian/DefInjected/Rimatomics.DubsModOptions/LocalFullRussian.xml
 
@@ -10453,28 +10453,28 @@
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| colCategoryDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает основную категорию товара. |
-| colCategoryDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | категория |
-| colDurabilityDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает оставшуюся прочность в процентах, если она есть. |
-| colPricePerWeightDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает цену за единицу массы. |
-| colPricePerWeightDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | за кг |
-| colTradeButtonsDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Кнопки увеличивают или уменьшают количество предметов в сделке. Первое нажатие двойной стрелки выбирает максимум в пределах средств покупателя, второе — всё доступное количество. Удерживайте Shift, чтобы пропустить первый шаг. |
-| colTradeButtonsDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | кнопки |
-| colTradeCaptionDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает название товара. |
-| colTradeCaptionDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | название |
-| colTradeCounterDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает число покупаемых или продаваемых предметов. Значение можно ввести вручную. |
-| colTradeCounterDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | количество в сделке |
-| colTradeCounterLabelDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Быстро показывает число покупаемых или продаваемых предметов, без ручного ввода. |
-| colTradeCounterLabelDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | количество в сделке |
-| colTradeExtraIconsDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Дополнительные значки, которые появляются в разных ситуациях. |
-| colTradeExtraIconsDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | дополнительные значки |
-| colTradeIconDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Небольшое изображение товара. |
-| colTradeIconDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | значок |
-| colTradeInfoDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Открывает сведения о товаре. |
-| colTradePriceDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Показывает цену. |
-| colTradePriceDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | цена |
-| colTradeQuantityDef.description | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | Количество, доступное для покупки или продажи. |
-| colTradeQuantityDef.label | DynamicTradeInterface.Defs.TradeColumnDef | Исходник не найден в английском реестре | в наличии |
+| colCategoryDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает основную категорию товара. |
+| colCategoryDef.label | Пакет не определён | Исходник не найден в английском реестре | категория |
+| colDurabilityDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает оставшуюся прочность в процентах, если она есть. |
+| colPricePerWeightDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает цену за единицу массы. |
+| colPricePerWeightDef.label | Пакет не определён | Исходник не найден в английском реестре | за кг |
+| colTradeButtonsDef.description | Пакет не определён | Исходник не найден в английском реестре | Кнопки увеличивают или уменьшают количество предметов в сделке. Первое нажатие двойной стрелки выбирает максимум в пределах средств покупателя, второе — всё доступное количество. Удерживайте Shift, чтобы пропустить первый шаг. |
+| colTradeButtonsDef.label | Пакет не определён | Исходник не найден в английском реестре | кнопки |
+| colTradeCaptionDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает название товара. |
+| colTradeCaptionDef.label | Пакет не определён | Исходник не найден в английском реестре | название |
+| colTradeCounterDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает число покупаемых или продаваемых предметов. Значение можно ввести вручную. |
+| colTradeCounterDef.label | Пакет не определён | Исходник не найден в английском реестре | количество в сделке |
+| colTradeCounterLabelDef.description | Пакет не определён | Исходник не найден в английском реестре | Быстро показывает число покупаемых или продаваемых предметов, без ручного ввода. |
+| colTradeCounterLabelDef.label | Пакет не определён | Исходник не найден в английском реестре | количество в сделке |
+| colTradeExtraIconsDef.description | Пакет не определён | Исходник не найден в английском реестре | Дополнительные значки, которые появляются в разных ситуациях. |
+| colTradeExtraIconsDef.label | Пакет не определён | Исходник не найден в английском реестре | дополнительные значки |
+| colTradeIconDef.description | Пакет не определён | Исходник не найден в английском реестре | Небольшое изображение товара. |
+| colTradeIconDef.label | Пакет не определён | Исходник не найден в английском реестре | значок |
+| colTradeInfoDef.description | Пакет не определён | Исходник не найден в английском реестре | Открывает сведения о товаре. |
+| colTradePriceDef.description | Пакет не определён | Исходник не найден в английском реестре | Показывает цену. |
+| colTradePriceDef.label | Пакет не определён | Исходник не найден в английском реестре | цена |
+| colTradeQuantityDef.description | Пакет не определён | Исходник не найден в английском реестре | Количество, доступное для покупки или продажи. |
+| colTradeQuantityDef.label | Пакет не определён | Исходник не найден в английском реестре | в наличии |
 
 ### Languages/Russian/DefInjected/IncidentDef/LocalHSKSupplement.xml
 
@@ -10494,53 +10494,53 @@
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| EnergyShields1.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Опытный исследователь должен изучить, как работают энергетические щиты Риматомики. |
-| EnergyShields1.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследование энергетических щитов |
-| EnergyShields2.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Энергетические щиты Rimatomics нельзя просто подключить и сразу использовать — технологию нужно изучить и испытать.<br>Некоторые эксперименты могут быть опасны. |
-| EnergyShields2.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Эксперименты с энергетическими щитами |
-| RimatomicsPlusPlus_ABOS1.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа. |
-| RimatomicsPlusPlus_ABOS1.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследовать гидравлические приводы |
-| RimatomicsPlusPlus_ABOS2.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Используйте каратель на любой цели для сбора данных. |
-| RimatomicsPlusPlus_ABOS2.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Соберите данные об оружии |
-| RimatomicsPlusPlus_ABOS3.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте дизайн модуля ABOS. |
-| RimatomicsPlusPlus_ABOS3.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Завершить проектирование цилиндра |
-| RimatomicsPlusPlus_Afterburners1.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Опытному исследователю предстоит спланировать серию испытаний корпусов ракет для сбора и последующего анализа данных. |
-| RimatomicsPlusPlus_Afterburners1.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследовать методы строительства |
-| RimatomicsPlusPlus_Afterburners2.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Запуск стратегической ракеты по любой цели для сбора данных. |
-| RimatomicsPlusPlus_Afterburners2.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Соберите данные об оружии |
-| RimatomicsPlusPlus_Afterburners3.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте конструкции новых фюзеляжей ракет. |
-| RimatomicsPlusPlus_Afterburners3.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Завершить проектирование форсажной камеры |
-| RimatomicsPlusPlus_EEPA1.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа. |
-| RimatomicsPlusPlus_EEPA1.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследования методов электромагнитного ускорения |
-| RimatomicsPlusPlus_EEPA2.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Используйте каратель на любой цели для сбора данных. |
-| RimatomicsPlusPlus_EEPA2.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Соберите данные об оружии |
-| RimatomicsPlusPlus_EEPA3.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте проекты модуля EEPA. |
-| RimatomicsPlusPlus_EEPA3.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Оценка модификаций ствола |
-| RimatomicsPlusPlus_PPHC1.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Специалист должен изучить, как можно более эффективно хранить энергию. |
-| RimatomicsPlusPlus_PPHC1.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследования в области хранения энергии |
-| RimatomicsPlusPlus_PPHC2.description | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Гиперконденсаторы Rimatomics небезопасны без всесторонней проверки. Сами эксперименты тоже могут быть опасны. |
-| RimatomicsPlusPlus_PPHC2.label | Rimatomics.ResearchStepDef | Исходник не найден в английском реестре | Эксперимент с накопителями энергии |
+| EnergyShields1.description | Пакет не определён | Исходник не найден в английском реестре | Опытный исследователь должен изучить, как работают энергетические щиты Риматомики. |
+| EnergyShields1.label | Пакет не определён | Исходник не найден в английском реестре | Исследование энергетических щитов |
+| EnergyShields2.description | Пакет не определён | Исходник не найден в английском реестре | Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Энергетические щиты Rimatomics нельзя просто подключить и сразу использовать — технологию нужно изучить и испытать.<br>Некоторые эксперименты могут быть опасны. |
+| EnergyShields2.label | Пакет не определён | Исходник не найден в английском реестре | Эксперименты с энергетическими щитами |
+| RimatomicsPlusPlus_ABOS1.description | Пакет не определён | Исходник не найден в английском реестре | Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа. |
+| RimatomicsPlusPlus_ABOS1.label | Пакет не определён | Исходник не найден в английском реестре | Исследовать гидравлические приводы |
+| RimatomicsPlusPlus_ABOS2.description | Пакет не определён | Исходник не найден в английском реестре | Используйте каратель на любой цели для сбора данных. |
+| RimatomicsPlusPlus_ABOS2.label | Пакет не определён | Исходник не найден в английском реестре | Соберите данные об оружии |
+| RimatomicsPlusPlus_ABOS3.description | Пакет не определён | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте дизайн модуля ABOS. |
+| RimatomicsPlusPlus_ABOS3.label | Пакет не определён | Исходник не найден в английском реестре | Завершить проектирование цилиндра |
+| RimatomicsPlusPlus_Afterburners1.description | Пакет не определён | Исходник не найден в английском реестре | Опытному исследователю предстоит спланировать серию испытаний корпусов ракет для сбора и последующего анализа данных. |
+| RimatomicsPlusPlus_Afterburners1.label | Пакет не определён | Исходник не найден в английском реестре | Исследовать методы строительства |
+| RimatomicsPlusPlus_Afterburners2.description | Пакет не определён | Исходник не найден в английском реестре | Запуск стратегической ракеты по любой цели для сбора данных. |
+| RimatomicsPlusPlus_Afterburners2.label | Пакет не определён | Исходник не найден в английском реестре | Соберите данные об оружии |
+| RimatomicsPlusPlus_Afterburners3.description | Пакет не определён | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте конструкции новых фюзеляжей ракет. |
+| RimatomicsPlusPlus_Afterburners3.label | Пакет не определён | Исходник не найден в английском реестре | Завершить проектирование форсажной камеры |
+| RimatomicsPlusPlus_EEPA1.description | Пакет не определён | Исходник не найден в английском реестре | Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа. |
+| RimatomicsPlusPlus_EEPA1.label | Пакет не определён | Исходник не найден в английском реестре | Исследования методов электромагнитного ускорения |
+| RimatomicsPlusPlus_EEPA2.description | Пакет не определён | Исходник не найден в английском реестре | Используйте каратель на любой цели для сбора данных. |
+| RimatomicsPlusPlus_EEPA2.label | Пакет не определён | Исходник не найден в английском реестре | Соберите данные об оружии |
+| RimatomicsPlusPlus_EEPA3.description | Пакет не определён | Исходник не найден в английском реестре | Проанализируйте собранные данные и доработайте проекты модуля EEPA. |
+| RimatomicsPlusPlus_EEPA3.label | Пакет не определён | Исходник не найден в английском реестре | Оценка модификаций ствола |
+| RimatomicsPlusPlus_PPHC1.description | Пакет не определён | Исходник не найден в английском реестре | Специалист должен изучить, как можно более эффективно хранить энергию. |
+| RimatomicsPlusPlus_PPHC1.label | Пакет не определён | Исходник не найден в английском реестре | Исследования в области хранения энергии |
+| RimatomicsPlusPlus_PPHC2.description | Пакет не определён | Исходник не найден в английском реестре | Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Гиперконденсаторы Rimatomics небезопасны без всесторонней проверки. Сами эксперименты тоже могут быть опасны. |
+| RimatomicsPlusPlus_PPHC2.label | Пакет не определён | Исходник не найден в английском реестре | Эксперимент с накопителями энергии |
 
 ### Languages/Russian/DefInjected/Rimatomics.RimatomicResearchDef/LocalListRussian.xml
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| ResearchALC.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Время перезарядки −15% |
-| ResearchERS.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Энергия импульса −15% |
-| ResearchSCAD.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Добавляет защитный экран |
-| ResearchDriveActuator.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Скорость поворота турели 200% |
-| ResearchRailgun_TargetingChip.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Разброс при обстреле −50% |
-| ResearchRailgun_TargetingChip.stats.1 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Дальность +10 клеток |
-| ResearchObelisk_LenseModule.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Дальность +10 |
-| ResearchObelisk_LenseModule.stats.1 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Минимальная дальность +10 |
-| ResearchObelisk_BeamSplitter.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Пробивает щиты и распределяет урон |
-| RimatomicsPlusPlus_ABOS.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Позволяет стрелять без прямой видимости |
-| RimatomicsPlusPlus_ABOS.stats.1 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Энергия импульса +20% |
-| RimatomicsPlusPlus_Afterburners.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Скорость перемещения по миру ×5 |
-| RimatomicsPlusPlus_EEPA.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Скорость перемещения по миру ×5 |
-| RimatomicsPlusPlus_EEPA.stats.1 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Снимает ограничение дальности |
-| RimatomicsPlusPlus_EEPA.stats.2 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Энергия импульса при обстреле +30% |
-| RimatomicsPlusPlus_PPHC.stats.0 | Rimatomics.RimatomicResearchDef | Исходник не найден в английском реестре | Ёмкость 60 000 Вт·д |
+| ResearchALC.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Время перезарядки −15% |
+| ResearchERS.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Энергия импульса −15% |
+| ResearchSCAD.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Добавляет защитный экран |
+| ResearchDriveActuator.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Скорость поворота турели 200% |
+| ResearchRailgun_TargetingChip.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Разброс при обстреле −50% |
+| ResearchRailgun_TargetingChip.stats.1 | Пакет не определён | Исходник не найден в английском реестре | Дальность +10 клеток |
+| ResearchObelisk_LenseModule.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Дальность +10 |
+| ResearchObelisk_LenseModule.stats.1 | Пакет не определён | Исходник не найден в английском реестре | Минимальная дальность +10 |
+| ResearchObelisk_BeamSplitter.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Пробивает щиты и распределяет урон |
+| RimatomicsPlusPlus_ABOS.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Позволяет стрелять без прямой видимости |
+| RimatomicsPlusPlus_ABOS.stats.1 | Пакет не определён | Исходник не найден в английском реестре | Энергия импульса +20% |
+| RimatomicsPlusPlus_Afterburners.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Скорость перемещения по миру ×5 |
+| RimatomicsPlusPlus_EEPA.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Скорость перемещения по миру ×5 |
+| RimatomicsPlusPlus_EEPA.stats.1 | Пакет не определён | Исходник не найден в английском реестре | Снимает ограничение дальности |
+| RimatomicsPlusPlus_EEPA.stats.2 | Пакет не определён | Исходник не найден в английском реестре | Энергия импульса при обстреле +30% |
+| RimatomicsPlusPlus_PPHC.stats.0 | Пакет не определён | Исходник не найден в английском реестре | Ёмкость 60 000 Вт·д |
 
 ### Languages/Russian/DefInjected/RulePackDef/LocalDamageLogRussian.xml
 
@@ -10584,4 +10584,3 @@
 | LocalHsk.GeneratedArchitectKeyBindings | Пакет не определён | Исходник не найден в английском реестре | Клавиши раздела «{0}» в меню «Проекты» |
 | LocalHsk.GeneratedAmmoDescription | Пакет не определён | Исходник не найден в английском реестре | Универсальный набор боеприпасов ({0}). |
 | LocalHsk.GeneratedAmmoLabel | Пакет не определён | Исходник не найден в английском реестре | Любые боеприпасы ({0}) |
-
