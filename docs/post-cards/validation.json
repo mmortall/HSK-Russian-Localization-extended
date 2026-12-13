@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "addonSourceRevision": "99a28aa86b2e88bd5a8dbc296525049c6d156408",
+  "pdfSha256": "5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f",
+  "pdfUnchanged": true,
+  "translationLeafEntries": 9520,
+  "russianCorrectionRecords": 112,
+  "compatibilityRecords": 4271,
+  "allTenCardsReviewedAtFullSize": true,
+  "archiveSha256": "2361de2a89f2c72ea8a9ed9e282ef9cd07fe2f8fc577605fa0580092fe84f1aa",
+  "cards": [
+    {
+      "path": "png/01-overview.png",
+      "sha256": "d0da602d4ef293da7fa5be5ea735dc328b4c404630faf39a85738107cd57feee",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/02-translation-counts.png",
+      "sha256": "04fcfe70c6c582d4fbea8009533aca6e8aef9afc926c9ad79ef6aae6cb33769f",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/03-correction-counts.png",
+      "sha256": "47b2c457d8fd6b64a762875ebe07f02a8caedae592a47b3ee9067cd8e0286f81",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/04-english-before-after.png",
+      "sha256": "6795768dbef40360ffa1fca27ef76a29aeaeb6eeb43204dba58db7798f3e7df4",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/05-parameters-before-after.png",
+      "sha256": "0c5d6069567b496becb91a454140974aa2853da9b57eec11e1e1c307b214604b",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/06-reactor-before-after.png",
+      "sha256": "da874ec64830db3ed1c1ba962c2d5b71e4f6908eedf3a5f7476a844dd3dc4c40",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/07-affected-packages.png",
+      "sha256": "1ae04d4568a5003b577c9ddad573c199debcd7ef42f2f2ec91015c96a86cf511",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/08-compatibility.png",
+      "sha256": "0194e589d0800c0294ea9872a7c742c00c08e090671b857981935ea72fa52254",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/09-validation.png",
+      "sha256": "59af377f80eed18719348f3d01352400417058cd7e3a2d665faff4457a6ebe8b",
+      "width": 1080,
+      "height": 1350
+    },
+    {
+      "path": "png/10-install.png",
+      "sha256": "95546d685a2322f5f815f1b0e906e33b4b964bc1049a7fb33ee39ed0a8ea7aa6",
+      "width": 1080,
+      "height": 1350
+    }
+  ]
+}

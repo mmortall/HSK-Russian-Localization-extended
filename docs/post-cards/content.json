@@ -1,0 +1,120 @@
+{
+  "baseline": "HSK Alpha d3e6faa251c49eb01b1899fa4203d7c437e8980e",
+  "translationTotal": 9346,
+  "xmlTranslationPairs": 9324,
+  "keyedTranslationPairs": 2922,
+  "definitionAndListPairs": 6384,
+  "woodenRecipePairs": 18,
+  "lateTranslationPairs": 17,
+  "generationRules": 5,
+  "uniqueEnglishSources": 7081,
+  "russianCorrections": 112,
+  "modParameterTemplates": 34,
+  "restoredNumberedArguments": 38,
+  "otherModCorrections": 39,
+  "guardedGameCorrections": 39,
+  "guardedKeyedCorrections": 84,
+  "guardedDefinitionCorrections": 28,
+  "compatibility": {
+    "inactiveDefinitions": 3989,
+    "obsoleteFields": 255,
+    "duplicates": 27
+  },
+  "packageAttributions": 105,
+  "attributedEntries": 8090,
+  "ambiguousAttributionEntries": 1216,
+  "runtime": {
+    "gameVersion": "1.7.5028",
+    "profileMods": 183,
+    "checkedValues": 685,
+    "generalLoadErrors": 0,
+    "defInjectedErrors": 0,
+    "missingKeyedTranslations": 0,
+    "argumentCountWarnings": 406,
+    "englishIdenticalKeyed": 89
+  },
+  "sources": [
+    "../localization/1.7-ru/REVIEW.md",
+    "../localization/1.7-ru/RATIONALE.ru.md",
+    "../localization/1.7-ru/ADDON-VALIDATION.md",
+    "../localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf"
+  ],
+  "countingNote": "Entries include individual list elements, repeated source text, names, units and generation rules; not unique sentences. Compatibility records are configured cases, not observed runtime errors. In-game results refer to the prior isolated test; no fresh gameplay test is implied.",
+  "examples": [
+    {
+      "key": "CE_GiveAmmoToThing",
+      "before": "Дать патроны",
+      "after": "Передать боеприпасы персонажу {0}",
+      "why": "Пропущен получатель {0}."
+    },
+    {
+      "key": "LWM.ContentsHeaderMaxSize",
+      "before": "(Не может содержать предметов весом более {1} кг)",
+      "after": "(Нельзя хранить предметы, если {0} превышает {1} кг)",
+      "why": "Шаблон принимает название ограничения и число. Старая строка теряла {0} и всегда говорила о весе."
+    },
+    {
+      "key": "ConnectedCoolingCapacity",
+      "before": "Предоставляемое охлаждение: {0} U ({1})",
+      "after": "Нагрузка / мощность системы охлаждения: {0} / {1} ед. ({2})",
+      "why": "В исходном тексте не хватало параметра состояния {2}."
+    },
+    {
+      "key": "ControlRodActuators2.label",
+      "before": "Выполните остановку двух реакторов",
+      "after": "Выполните 2 аварийные остановки реактора",
+      "why": "Искажён смысл: нужно выполнить 2 аварийные остановки реактора, а не остановить два реактора."
+    }
+  ],
+  "topPackages": [
+    [
+      "Core SK",
+      1262
+    ],
+    [
+      "HSK more content",
+      1114
+    ],
+    [
+      "Vanilla Expanded Framework",
+      887
+    ],
+    [
+      "Vanilla Vehicles Expanded",
+      760
+    ],
+    [
+      "Vehicle Framework",
+      693
+    ],
+    [
+      "Combat Extended",
+      642
+    ],
+    [
+      "VVE — Tier 3",
+      464
+    ],
+    [
+      "Prepare Landing",
+      291
+    ]
+  ],
+  "englishExamples": [
+    [
+      "Adaptive Storage Framework",
+      "Hide labels until mouseover",
+      "Показывать подписи только при наведении"
+    ],
+    [
+      "Vehicle Framework",
+      "Disassemble Vehicle",
+      "Разобрать транспорт"
+    ],
+    [
+      "TD Find Lib",
+      "Dev/Cheat options",
+      "Параметры разработчика и читы"
+    ]
+  ]
+}
