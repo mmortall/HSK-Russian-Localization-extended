@@ -31,6 +31,18 @@ for p in (ROOT/'Languages').rglob('*.xml'):
 assert len(actual)==9520 and top==9006
 assert {(e['file'],e['key'],e['index']):e['after'] for e in catalog['xml']}==actual
 assert len(catalog['xml'])==len(actual)
+assert all(e['type']==Path(e['file']).parent.name for e in catalog['xml'])
+typed = [e for e in catalog['xml'] if e['file'] in {
+    'Languages/Russian/DefInjected/SeedsPlease.SeedDef/LocalFullRussian.xml',
+    'Languages/Russian/DefInjected/AlienRace.ThingDef_AlienRace/LocalFullRussian.xml'}]
+assert Counter(e['type'] for e in typed)=={'SeedsPlease.SeedDef':128,'AlienRace.ThingDef_AlienRace':8}
+parent_keys={e['key'] for e in catalog['xml'] if e['type']=='ThingDef'}
+for e in typed:
+    assert e['key'] not in parent_keys,e['key']
+    assert mainrows[row((e['key'],'ThingDef',e['type']))]==1,e['key']
+section=main.split('<a id="inherited-types"></a>',1)[1].split('<a id="loading"></a>',1)[0]
+actual_binding_rows=[line for line in section.splitlines() if line.startswith('| ')][2:]
+assert Counter(actual_binding_rows)==Counter(row((e['key'],'ThingDef',e['type'])) for e in typed)
 assert Counter(e['category'] for e in catalog['xml'])=={'translation':9324,'nonCyrillic':105,'missing':91}
 sources=load(OUT/'english-sources.json')['entries']
 assert {(e['file'],e['key'],e['index']):e['english'] for e in sources}=={(e['file'],e['key'],e['index']):e['before'] for e in catalog['xml']}

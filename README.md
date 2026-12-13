@@ -40,7 +40,7 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 
 ### Проверка
 
-В основном профиле с 183 модами проверены 9650 значений: 9615 совпали после нормализации переносов строк, 35 описаний рецептов получили ожидаемый список продуктов. Исправлены 136 привязок перевода; новых сообщений ERROR относительно проверки без аддона не обнаружено. [Результаты, известные ошибки сборки и ограничения](docs/localization/1.7-ru/MAIN-PROFILE-2026-12-13.md).
+В основном профиле с 183 модами проверены 9650 значений: 9615 совпали после нормализации переносов строк, 35 описаний рецептов получили ожидаемый список продуктов. Исправлены 136 привязок перевода; новых сообщений ERROR относительно проверки без аддона не обнаружено. [Результаты, известные ошибки сборки и ограничения](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/localization/1.7-ru/MAIN-PROFILE-2026-12-13.md). [Кросс-ревью Astra 6.3](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/localization/1.7-ru/ASTRA-CROSS-REVIEW-2026-12-13.md).
 
 В исходном изолированном профиле RimWorld 1.7.5028 с 183 модами прошли 685 проверок текстов. Отчёт не содержит общих ошибок загрузки, DefInjected и отсутствующих keyed-переводов; в нём остаются 406 предупреждений о числе аргументов и 89 keyed-значений, совпадающих с английскими. [Полный отчёт и ограничения](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/localization/1.7-ru/ADDON-VALIDATION.md).
 
@@ -73,7 +73,7 @@ Place **HSK Russian Localization Extended** last in the load order, after other 
 
 The linked Russian PDF compares localization against the original HSK Alpha. It is unchanged from the source fork and does not describe this repository migration or CI. The earlier isolated game run checked 685 values in a 183-mod profile; remaining warnings and scope limits are documented in the validation report. The DLL targets .NET 10. CI validates compilation and packaging, not gameplay or every optional mod combination.
 
-The main default 183-mod profile was also tested: 9,650 effective text checks, 136 corrected subtype bindings and no additional ERROR messages compared with the addon-disabled startup baseline. [Results and limits](docs/localization/1.7-ru/MAIN-PROFILE-2026-12-13.md).
+The main default 183-mod profile was also tested: 9,650 effective text checks, 136 corrected subtype bindings and no additional ERROR messages compared with the addon-disabled startup baseline. [Results and limits](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/localization/1.7-ru/MAIN-PROFILE-2026-12-13.md). [Astra 6.3 cross-review](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/localization/1.7-ru/ASTRA-CROSS-REVIEW-2026-12-13.md).
 
 ## Build
 

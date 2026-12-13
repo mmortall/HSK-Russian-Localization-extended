@@ -42,6 +42,28 @@ try {
     if ($entries.Count -ne ($listed.Count + 1)) { throw 'Package contains files absent from manifest' }
     $dlls = @($entries.Keys | Where-Object { $_ -like '*.dll' })
     if ($dlls.Count -ne 1 -or $dlls[0] -cne 'Assemblies/LocalHskRussian.dll') { throw 'Package must contain only addon DLL' }
+    $readme = Read-EntryText $entries['README.md']
+    if ($readme -match '\]\(docs/localization/1\.7-ru/MAIN-PROFILE-2026-12-13\.md\)') { throw 'Packaged README report links must use repository URLs' }
+    $seedPath = 'Languages/Russian/DefInjected/SeedsPlease.SeedDef/LocalFullRussian.xml'
+    $racePath = 'Languages/Russian/DefInjected/AlienRace.ThingDef_AlienRace/LocalFullRussian.xml'
+    foreach ($path in $seedPath, $racePath) {
+        if (!$entries.ContainsKey($path)) { throw "Missing subtype translations: $path" }
+    }
+    $seeds = [xml](Read-EntryText $entries[$seedPath])
+    $seedKeys = @($seeds.DocumentElement.ChildNodes | Where-Object NodeType -eq 'Element' | ForEach-Object Name)
+    if ($seedKeys.Count -ne 128 -or @($seedKeys | Select-Object -Unique).Count -ne 128 -or @($seedKeys | Where-Object { $_ -cnotmatch '^Seed[^.]+\.(label|description)$' }).Count -ne 0) {
+        throw 'Expected 128 unique seed label/description bindings in SeedsPlease.SeedDef'
+    }
+    $seedNames = @($seedKeys | ForEach-Object { $_ -creplace '\.(label|description)$', '' } | Select-Object -Unique)
+    if ($seedNames.Count -ne 64) { throw 'Expected paired labels and descriptions for 64 seeds' }
+    $races = [xml](Read-EntryText $entries[$racePath])
+    $raceKeys = @($races.DocumentElement.ChildNodes | Where-Object NodeType -eq 'Element' | ForEach-Object Name)
+    $expectedRaceKeys = @('Alien_Asari', 'ChjAndroid', 'ChjBattleDroid', 'ChjDroid') | ForEach-Object { "$_.label"; "$_.description" }
+    if ($raceKeys.Count -ne 8 -or @(Compare-Object $expectedRaceKeys $raceKeys -CaseSensitive).Count -ne 0) { throw 'Incorrect alien race subtype bindings' }
+    $parent = [xml](Read-EntryText $entries['Languages/Russian/DefInjected/ThingDef/LocalFullRussian.xml'])
+    if (@($parent.DocumentElement.ChildNodes | Where-Object { $_.Name -in $seedKeys -or $_.Name -in $raceKeys }).Count -ne 0) {
+        throw 'Subtype translations must not also be injected through parent ThingDef'
+    }
     $translations = 0
     foreach ($name in $entries.Keys) {
         if ($name -like '*.xml') {
