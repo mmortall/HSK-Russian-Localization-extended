@@ -1,0 +1,232 @@
+{
+  "english": [
+    {
+      "key": "ASF_HideLabelsMouseOverSetting",
+      "mod": "Adaptive Storage Framework",
+      "before": "Hide labels until mouseover",
+      "after": "Показывать подписи только при наведении",
+      "why": "",
+      "file": "Languages/Russian/Keyed/LocalFullRussian.xml"
+    },
+    {
+      "key": "DisassembleVehicle.label",
+      "mod": "Vehicle Framework",
+      "before": "disassemble vehicle",
+      "after": "разобрать транспорт",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/WorkGiverDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "Category_devmode.label",
+      "mod": "TD Find Lib",
+      "before": "Dev/Cheat options",
+      "after": "Параметры разработчика и читы",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "Query_CanDesignate.label",
+      "mod": "TD Find Lib",
+      "before": "can designate",
+      "after": "можно отдать приказ",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/TD_Find_Lib.ThingQueryDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "VEF_ControlledBlinking.label",
+      "mod": "Vanilla Expanded Framework",
+      "before": "controlled blinking",
+      "after": "управляемая телепортация",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/TrainableDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "HerbalTea.ingestible.ingestCommandString",
+      "mod": "Core SK",
+      "before": "Take {0}",
+      "after": "Принять {0}",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/ThingDef/LocalCuratedRussian.xml"
+    },
+    {
+      "key": "BladderRateD.tip",
+      "mod": "Dubs Bad Hygiene",
+      "before": "How fast bladder need decreases",
+      "after": "Как быстро наполняется мочевой пузырь",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/DubsBadHygiene.DubsModOptions/LocalFullRussian.xml"
+    },
+    {
+      "key": "VVE_Acceleration.label",
+      "mod": "Vanilla Vehicles Expanded",
+      "before": "acceleration",
+      "after": "ускорение",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/IssueDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "VVE_Nauticals.symbolPacks.0.adjective",
+      "mod": "Vanilla Vehicles Expanded",
+      "before": "nautical",
+      "after": "морской",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/MemeDef/LocalCuratedRussian.xml"
+    },
+    {
+      "key": "SK_AlcoholHigh_BadQuality.labelNoun",
+      "mod": "Core SK",
+      "before": "drunkenness",
+      "after": "опьянение",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/HediffDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "PrepareLandingShortcuts.description",
+      "mod": "Prepare Landing",
+      "before": "Shortcuts for the PrepareLanding Mod.",
+      "after": "Горячие клавиши мода PrepareLanding.",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/KeyBindingCategoryDef/LocalFullRussian.xml"
+    },
+    {
+      "key": "MalariaBite.deathMessage",
+      "mod": "HSK",
+      "before": "{0} has been bitten to death.",
+      "after": "{0} был искусан до смерти.",
+      "why": "",
+      "file": "Languages/Russian/DefInjected/DamageDef/LocalFullRussian.xml"
+    }
+  ],
+  "meaning": [
+    {
+      "key": "ControlRodActuators2.label",
+      "mod": "Rimatomics",
+      "before": "Выполните остановку двух реакторов",
+      "after": "Выполните 2 аварийные остановки реактора",
+      "why": "Искажён смысл: нужно выполнить 2 аварийные остановки реактора, а не остановить два реактора.",
+      "file": "Rimatomics_CUpgrades.xml"
+    },
+    {
+      "key": "ThreatDetection2.label",
+      "mod": "Rimatomics",
+      "before": "Собрать данные",
+      "after": "Собрать данные о рейдах",
+      "why": "Потеряно уточнение «о рейдах»: в оригинале собирают данные именно о рейдах.",
+      "file": "Rimatomics_CUpgrades.xml"
+    },
+    {
+      "key": "DriveActuator2.label",
+      "mod": "Rimatomics",
+      "before": "Оценка компонентов",
+      "after": "Исследовать приводы управления",
+      "why": "«Оценка компонентов» не соответствует оригиналу: речь об исследовании приводов управления (Drive Actuators).",
+      "file": "Rimatomics_CUpgrades.xml"
+    },
+    {
+      "key": "Railgun_TargetingChip1.label",
+      "mod": "Rimatomics",
+      "before": "Исследовать чипа наведения",
+      "after": "Исследовать чипы наведения",
+      "why": "Ошибка согласования: «Исследовать чипа наведения» вместо «чипы наведения».",
+      "file": "Rimatomics_CUpgrades.xml"
+    },
+    {
+      "key": "Marauder1.description",
+      "mod": "Rimatomics",
+      "before": "Квалифицированный исследователь должен изучить проекты и узнать, как работает рельсотрон, прежде чем мы сможем построить свой собственный.",
+      "after": "Квалифицированный исследователь должен изучить проекты и узнать, как работает мародёр, прежде чем мы сможем построить свой собственный.",
+      "why": "Marauder ошибочно назван рельсотроном; это другое оружие (рельсотрон — Punisher).",
+      "file": "Rimatomics_BWeapons.xml"
+    },
+    {
+      "key": "NBO.Need_Chemical_Any.OverfPerc",
+      "mod": "Need Bar Overflow",
+      "before": "Множитель Переполнения Уровня Химии (Особенности): {0}",
+      "after": "Множитель потребности в психоактивных веществах: {0}",
+      "why": "«Уровень химии» не объясняет, что речь идёт о потребности персонажа в веществах.",
+      "file": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+    },
+    {
+      "key": "ForceTargetToEquipApparel",
+      "mod": "Core",
+      "before": "Вооружить {lookup: {1_label}; Case; 4}...",
+      "after": "Экипировать {lookup: {1_labelShort}; Case; 4}...",
+      "why": "Команда относится к экипировке одежды, а не вооружению; используется короткая метка.",
+      "file": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+    },
+    {
+      "key": "RoyalFavorOn",
+      "mod": "Core",
+      "before": "Вы предпочли выбрать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+      "after": "Вы согласились получать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+      "why": "Исправлен смысл выбора награды: персонаж соглашается получать благосклонность.",
+      "file": "Core\\Languages\\Russian (Русский).tar/Keyed/MainTabs.xml"
+    }
+  ],
+  "parameters": [
+    {
+      "key": "CE_GiveAmmoToThing",
+      "mod": "CombatExtended",
+      "before": " Дать патроны",
+      "after": "Передать боеприпасы персонажу {0}",
+      "why": "Пропущен получатель {0}.",
+      "file": "CombatExtended\\Languages\\Russian\\Keyed\\Misc_Gameplay.xml"
+    },
+    {
+      "key": "LWM.ContentsHeaderMaxSize",
+      "mod": "Core_SK",
+      "before": "    (Не может содержать предметов весом более {1} кг)",
+      "after": "    (Нельзя хранить предметы, если {0} превышает {1} кг)",
+      "why": "Шаблон принимает название ограничения и число. Старая строка теряла {0} и всегда говорила о весе.",
+      "file": "Core_SK\\Languages\\Russian\\Keyed\\LWM.DeepStorage.Keys.xml"
+    },
+    {
+      "key": "ConnectedCoolingCapacity",
+      "mod": "Dubs-Bad-Hygiene",
+      "before": "Предоставляемое охлаждение: {0} U ({1})",
+      "after": "Нагрузка / мощность системы охлаждения: {0} / {1} ед. ({2})",
+      "why": "В исходном тексте не хватало параметра состояния {2}.",
+      "file": "Dubs-Bad-Hygiene\\Languages\\Russian\\Keyed\\DubsHygiene.xml"
+    },
+    {
+      "key": "SolarEfficiencyGood",
+      "mod": "Dubs-Bad-Hygiene",
+      "before": "Эффективность: {0}",
+      "after": "Тепловая мощность: {0} ед. ({1} от номинала)",
+      "why": "Пропущено второе значение {1}.",
+      "file": "Dubs-Bad-Hygiene\\Languages\\Russian\\Keyed\\DubsHygiene.xml"
+    },
+    {
+      "key": "NBO.Need_Rest.OverfPerc",
+      "mod": "Need Bar Overflow",
+      "before": "Переполнение Уровня Отдыха:",
+      "after": "Множитель отдыха: {0}",
+      "why": "Отсутствовала подстановка текущего значения {0}. Фиксированный пример не показывает настройку игрока.",
+      "file": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+    },
+    {
+      "key": "LandInExistingMap",
+      "mod": "Core",
+      "before": "Увеличить масштаб и указать место посадки",
+      "after": "Увеличить масштаб и выбрать место посадки ({0})",
+      "why": "Добавлен передаваемый параметр {0} в подсказку выбора места посадки.",
+      "file": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+    },
+    {
+      "key": "PawnsAreTooYoung",
+      "mod": "Biotech",
+      "before": "{PAWN_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+      "after": "{PAWN1_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+      "why": "Первый персонаж передаётся как PAWN1, а не PAWN.",
+      "file": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+    },
+    {
+      "key": "LetterLabelShamblerAnimalsArrived",
+      "mod": "Anomaly",
+      "before": "Шамблеры-{0}",
+      "after": "Шамблеры ({ANIMALKIND_label})",
+      "why": "Вид животного передаётся именованным аргументом ANIMALKIND_label, а не {0}.",
+      "file": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+    }
+  ]
+}

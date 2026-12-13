@@ -1,0 +1,2620 @@
+{
+  "resolution": [
+    3200,
+    2400
+  ],
+  "images": [
+    "01-summary.png",
+    "02-translations.png",
+    "03-meaning.png",
+    "04-parameters.png",
+    "05-validation.png"
+  ],
+  "uniqueExampleKeys": [
+    "ASF_HideLabelsMouseOverSetting",
+    "DisassembleVehicle.label",
+    "Category_devmode.label",
+    "Query_CanDesignate.label",
+    "VEF_ControlledBlinking.label",
+    "HerbalTea.ingestible.ingestCommandString",
+    "BladderRateD.tip",
+    "VVE_Acceleration.label",
+    "VVE_Nauticals.symbolPacks.0.adjective",
+    "SK_AlcoholHigh_BadQuality.labelNoun",
+    "PrepareLandingShortcuts.description",
+    "MalariaBite.deathMessage",
+    "ControlRodActuators2.label",
+    "ThreatDetection2.label",
+    "DriveActuator2.label",
+    "Railgun_TargetingChip1.label",
+    "Marauder1.description",
+    "NBO.Need_Chemical_Any.OverfPerc",
+    "ForceTargetToEquipApparel",
+    "RoyalFavorOn",
+    "CE_GiveAmmoToThing",
+    "LWM.ContentsHeaderMaxSize",
+    "ConnectedCoolingCapacity",
+    "SolarEfficiencyGood",
+    "NBO.Need_Rest.OverfPerc",
+    "LandInExistingMap",
+    "PawnsAreTooYoung",
+    "LetterLabelShamblerAnimalsArrived"
+  ],
+  "minimumExampleBodyFont": 32,
+  "blocks": [
+    {
+      "page": 1,
+      "text": "HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7",
+      "x": 116,
+      "y": 67,
+      "width": 3000,
+      "fontSize": 32,
+      "endY": 105.4
+    },
+    {
+      "page": 1,
+      "text": "Что изменено в русском переводе HSK",
+      "x": 80,
+      "y": 147,
+      "width": 3040,
+      "fontSize": 90,
+      "endY": 255.0
+    },
+    {
+      "page": 1,
+      "text": "Сравнение с официальной HSK Alpha d3e6faa251. Записи считаются отдельно от уникальных фраз.",
+      "x": 84,
+      "y": 274,
+      "width": 3032,
+      "fontSize": 34,
+      "endY": 314.8
+    },
+    {
+      "page": 1,
+      "text": "github.com/mmortall/HSK-Russian-Localization-extended",
+      "x": 82,
+      "y": 2338,
+      "width": 3000,
+      "fontSize": 27,
+      "endY": 2370.4
+    },
+    {
+      "page": 1,
+      "text": "01 / 05",
+      "x": 2950,
+      "y": 2329,
+      "width": 170,
+      "fontSize": 34,
+      "endY": 2369.8
+    },
+    {
+      "page": 1,
+      "text": "9 346",
+      "x": 110,
+      "y": 394,
+      "width": 675,
+      "fontSize": 127,
+      "endY": 546.4
+    },
+    {
+      "page": 1,
+      "text": "переводов с английского",
+      "x": 112,
+      "y": 568,
+      "width": 665,
+      "fontSize": 39,
+      "endY": 614.8
+    },
+    {
+      "page": 1,
+      "text": "112",
+      "x": 880,
+      "y": 394,
+      "width": 675,
+      "fontSize": 127,
+      "endY": 546.4
+    },
+    {
+      "page": 1,
+      "text": "исправлений русского текста",
+      "x": 882,
+      "y": 568,
+      "width": 665,
+      "fontSize": 39,
+      "endY": 614.8
+    },
+    {
+      "page": 1,
+      "text": "38",
+      "x": 1650,
+      "y": 394,
+      "width": 675,
+      "fontSize": 127,
+      "endY": 546.4
+    },
+    {
+      "page": 1,
+      "text": "возвращённых подстановок",
+      "x": 1652,
+      "y": 568,
+      "width": 665,
+      "fontSize": 39,
+      "endY": 614.8
+    },
+    {
+      "page": 1,
+      "text": "105",
+      "x": 2420,
+      "y": 394,
+      "width": 675,
+      "fontSize": 127,
+      "endY": 546.4
+    },
+    {
+      "page": 1,
+      "text": "пакетов с атрибуцией строк",
+      "x": 2422,
+      "y": 568,
+      "width": 665,
+      "fontSize": 39,
+      "endY": 614.8
+    },
+    {
+      "page": 1,
+      "text": "Состав новых переводов",
+      "x": 116,
+      "y": 772,
+      "width": 1410,
+      "fontSize": 53,
+      "endY": 835.6
+    },
+    {
+      "page": 1,
+      "text": "2 922",
+      "x": 118,
+      "y": 883,
+      "width": 235,
+      "fontSize": 59,
+      "endY": 953.8
+    },
+    {
+      "page": 1,
+      "text": "строки интерфейса",
+      "x": 390,
+      "y": 891,
+      "width": 1110,
+      "fontSize": 37,
+      "endY": 935.4
+    },
+    {
+      "page": 1,
+      "text": "6 384",
+      "x": 118,
+      "y": 1002,
+      "width": 235,
+      "fontSize": 59,
+      "endY": 1072.8
+    },
+    {
+      "page": 1,
+      "text": "поля определений и элементы списков",
+      "x": 390,
+      "y": 1010,
+      "width": 1110,
+      "fontSize": 37,
+      "endY": 1054.4
+    },
+    {
+      "page": 1,
+      "text": "18",
+      "x": 118,
+      "y": 1121,
+      "width": 235,
+      "fontSize": 59,
+      "endY": 1191.8
+    },
+    {
+      "page": 1,
+      "text": "рецепты Wooden Weapon Recycling",
+      "x": 390,
+      "y": 1129,
+      "width": 1110,
+      "fontSize": 37,
+      "endY": 1173.4
+    },
+    {
+      "page": 1,
+      "text": "17",
+      "x": 118,
+      "y": 1240,
+      "width": 235,
+      "fontSize": 59,
+      "endY": 1310.8
+    },
+    {
+      "page": 1,
+      "text": "поля, создаваемые поздно",
+      "x": 390,
+      "y": 1248,
+      "width": 1110,
+      "fontSize": 37,
+      "endY": 1292.4
+    },
+    {
+      "page": 1,
+      "text": "5",
+      "x": 118,
+      "y": 1359,
+      "width": 235,
+      "fontSize": 59,
+      "endY": 1429.8
+    },
+    {
+      "page": 1,
+      "text": "правила генерации фраз",
+      "x": 390,
+      "y": 1367,
+      "width": 1110,
+      "fontSize": 37,
+      "endY": 1411.4
+    },
+    {
+      "page": 1,
+      "text": "7 081 уникальная английская строка.\nОдна фраза может использоваться в разных ключах.",
+      "x": 118,
+      "y": 1491,
+      "width": 1380,
+      "fontSize": 35,
+      "endY": 1575.0
+    },
+    {
+      "page": 1,
+      "text": "Группы исправлений русского",
+      "x": 118,
+      "y": 1654,
+      "width": 1370,
+      "fontSize": 48,
+      "endY": 1711.6
+    },
+    {
+      "page": 1,
+      "text": "34",
+      "x": 120,
+      "y": 1764,
+      "width": 190,
+      "fontSize": 60,
+      "endY": 1836.0
+    },
+    {
+      "page": 1,
+      "text": "шаблона с пропущенными параметрами",
+      "x": 325,
+      "y": 1775,
+      "width": 1190,
+      "fontSize": 38,
+      "endY": 1820.6
+    },
+    {
+      "page": 1,
+      "text": "39",
+      "x": 120,
+      "y": 1884,
+      "width": 190,
+      "fontSize": 60,
+      "endY": 1956.0
+    },
+    {
+      "page": 1,
+      "text": "других строк модов",
+      "x": 325,
+      "y": 1895,
+      "width": 1190,
+      "fontSize": 38,
+      "endY": 1940.6
+    },
+    {
+      "page": 1,
+      "text": "39",
+      "x": 120,
+      "y": 2004,
+      "width": 190,
+      "fontSize": 60,
+      "endY": 2076.0
+    },
+    {
+      "page": 1,
+      "text": "строк игры и дополнений",
+      "x": 325,
+      "y": 2015,
+      "width": 1190,
+      "fontSize": 38,
+      "endY": 2060.6
+    },
+    {
+      "page": 1,
+      "text": "Число подстановок входит в группу шаблонов;\nего не следует прибавлять к числу исправленных строк.",
+      "x": 120,
+      "y": 2130,
+      "width": 1380,
+      "fontSize": 29,
+      "endY": 2199.6000000000004
+    },
+    {
+      "page": 1,
+      "text": "Крупнейшие группы переводов",
+      "x": 1644,
+      "y": 772,
+      "width": 1425,
+      "fontSize": 49,
+      "endY": 830.8
+    },
+    {
+      "page": 1,
+      "text": "Core SK",
+      "x": 1648,
+      "y": 885,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 928.2
+    },
+    {
+      "page": 1,
+      "text": "1262",
+      "x": 2910,
+      "y": 884,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 930.8
+    },
+    {
+      "page": 1,
+      "text": "HSK more content",
+      "x": 1648,
+      "y": 1022,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1065.2
+    },
+    {
+      "page": 1,
+      "text": "1114",
+      "x": 2910,
+      "y": 1021,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1067.8
+    },
+    {
+      "page": 1,
+      "text": "Vanilla Expanded Framework",
+      "x": 1648,
+      "y": 1159,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1202.2
+    },
+    {
+      "page": 1,
+      "text": "887",
+      "x": 2910,
+      "y": 1158,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1204.8
+    },
+    {
+      "page": 1,
+      "text": "Vanilla Vehicles Expanded",
+      "x": 1648,
+      "y": 1296,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1339.2
+    },
+    {
+      "page": 1,
+      "text": "760",
+      "x": 2910,
+      "y": 1295,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1341.8
+    },
+    {
+      "page": 1,
+      "text": "Vehicle Framework",
+      "x": 1648,
+      "y": 1433,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1476.2
+    },
+    {
+      "page": 1,
+      "text": "693",
+      "x": 2910,
+      "y": 1432,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1478.8
+    },
+    {
+      "page": 1,
+      "text": "Combat Extended",
+      "x": 1648,
+      "y": 1570,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1613.2
+    },
+    {
+      "page": 1,
+      "text": "642",
+      "x": 2910,
+      "y": 1569,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1615.8
+    },
+    {
+      "page": 1,
+      "text": "VVE — Tier 3",
+      "x": 1648,
+      "y": 1707,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1750.2
+    },
+    {
+      "page": 1,
+      "text": "464",
+      "x": 2910,
+      "y": 1706,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1752.8
+    },
+    {
+      "page": 1,
+      "text": "Prepare Landing",
+      "x": 1648,
+      "y": 1844,
+      "width": 1190,
+      "fontSize": 36,
+      "endY": 1887.2
+    },
+    {
+      "page": 1,
+      "text": "291",
+      "x": 2910,
+      "y": 1843,
+      "width": 165,
+      "fontSize": 39,
+      "endY": 1889.8
+    },
+    {
+      "page": 1,
+      "text": "Это пакеты игры, DLC и модов с подтверждённой\nпривязкой части строк. Не все записи атрибутированы.",
+      "x": 1648,
+      "y": 2057,
+      "width": 1400,
+      "fontSize": 34,
+      "endY": 2138.6000000000004
+    },
+    {
+      "page": 1,
+      "text": "Полный перечень правок: docs/post-cards/README.md  ·  Все переводы: TRANSLATIONS.md",
+      "x": 84,
+      "y": 2253,
+      "width": 3020,
+      "fontSize": 27,
+      "endY": 2285.4
+    },
+    {
+      "page": 2,
+      "text": "HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7",
+      "x": 116,
+      "y": 67,
+      "width": 3000,
+      "fontSize": 32,
+      "endY": 105.4
+    },
+    {
+      "page": 2,
+      "text": "Новые переводы: английский → русский",
+      "x": 80,
+      "y": 147,
+      "width": 3040,
+      "fontSize": 90,
+      "endY": 255.0
+    },
+    {
+      "page": 2,
+      "text": "Двенадцать разных записей из действующих языковых файлов. Значения и параметры сохранены.",
+      "x": 84,
+      "y": 274,
+      "width": 3032,
+      "fontSize": 34,
+      "endY": 314.8
+    },
+    {
+      "page": 2,
+      "text": "github.com/mmortall/HSK-Russian-Localization-extended",
+      "x": 82,
+      "y": 2338,
+      "width": 3000,
+      "fontSize": 27,
+      "endY": 2370.4
+    },
+    {
+      "page": 2,
+      "text": "02 / 05",
+      "x": 2950,
+      "y": 2329,
+      "width": 170,
+      "fontSize": 34,
+      "endY": 2369.8
+    },
+    {
+      "page": 2,
+      "text": "Adaptive Storage Framework",
+      "x": 110,
+      "y": 378,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 2,
+      "text": "ASF_HideLabelsMouseOverSetting",
+      "x": 110,
+      "y": 426,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 604.5,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "Hide labels until mouseover",
+      "x": 110,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 622.24
+    },
+    {
+      "page": 2,
+      "text": "Показывать подписи только при наведении",
+      "x": 604.5,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 622.24
+    },
+    {
+      "page": 2,
+      "text": "Vehicle Framework",
+      "x": 1135,
+      "y": 378,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 2,
+      "text": "DisassembleVehicle.label",
+      "x": 1135,
+      "y": 426,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 1135,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 1629.5,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "disassemble vehicle",
+      "x": 1135,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 580.12
+    },
+    {
+      "page": 2,
+      "text": "разобрать транспорт",
+      "x": 1629.5,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 580.12
+    },
+    {
+      "page": 2,
+      "text": "TD Find Lib",
+      "x": 2160,
+      "y": 378,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 2,
+      "text": "Category_devmode.label",
+      "x": 2160,
+      "y": 426,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 2160,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 2654.5,
+      "y": 489,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 2,
+      "text": "Dev/Cheat options",
+      "x": 2160,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 580.12
+    },
+    {
+      "page": 2,
+      "text": "Параметры разработчика и читы",
+      "x": 2654.5,
+      "y": 538,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 622.24
+    },
+    {
+      "page": 2,
+      "text": "TD Find Lib",
+      "x": 110,
+      "y": 856,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 2,
+      "text": "Query_CanDesignate.label",
+      "x": 110,
+      "y": 904,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 604.5,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "can designate",
+      "x": 110,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1058.12
+    },
+    {
+      "page": 2,
+      "text": "можно отдать приказ",
+      "x": 604.5,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1058.12
+    },
+    {
+      "page": 2,
+      "text": "Vanilla Expanded Framework",
+      "x": 1135,
+      "y": 856,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 2,
+      "text": "VEF_ControlledBlinking.label",
+      "x": 1135,
+      "y": 904,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 1135,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 1629.5,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "controlled blinking",
+      "x": 1135,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1058.12
+    },
+    {
+      "page": 2,
+      "text": "управляемая телепортация",
+      "x": 1629.5,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1100.2399999999998
+    },
+    {
+      "page": 2,
+      "text": "Core SK",
+      "x": 2160,
+      "y": 856,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 2,
+      "text": "HerbalTea.ingestible.ingestCommandString",
+      "x": 2160,
+      "y": 904,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 2160,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 2654.5,
+      "y": 967,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 2,
+      "text": "Take {0}",
+      "x": 2160,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1058.12
+    },
+    {
+      "page": 2,
+      "text": "Принять {0}",
+      "x": 2654.5,
+      "y": 1016,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1058.12
+    },
+    {
+      "page": 2,
+      "text": "Dubs Bad Hygiene",
+      "x": 110,
+      "y": 1334,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 2,
+      "text": "BladderRateD.tip",
+      "x": 110,
+      "y": 1382,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 604.5,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "How fast bladder need decreases",
+      "x": 110,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1578.2399999999998
+    },
+    {
+      "page": 2,
+      "text": "Как быстро наполняется мочевой пузырь",
+      "x": 604.5,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1578.2399999999998
+    },
+    {
+      "page": 2,
+      "text": "Vanilla Vehicles Expanded",
+      "x": 1135,
+      "y": 1334,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 2,
+      "text": "VVE_Acceleration.label",
+      "x": 1135,
+      "y": 1382,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 1135,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 1629.5,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "acceleration",
+      "x": 1135,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1536.12
+    },
+    {
+      "page": 2,
+      "text": "ускорение",
+      "x": 1629.5,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1536.12
+    },
+    {
+      "page": 2,
+      "text": "Vanilla Vehicles Expanded",
+      "x": 2160,
+      "y": 1334,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 2,
+      "text": "VVE_Nauticals.symbolPacks.0.adjective",
+      "x": 2160,
+      "y": 1382,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 2160,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 2654.5,
+      "y": 1445,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 2,
+      "text": "nautical",
+      "x": 2160,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1536.12
+    },
+    {
+      "page": 2,
+      "text": "морской",
+      "x": 2654.5,
+      "y": 1494,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 1536.12
+    },
+    {
+      "page": 2,
+      "text": "Core SK",
+      "x": 110,
+      "y": 1812,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 2,
+      "text": "SK_AlcoholHigh_BadQuality.labelNoun",
+      "x": 110,
+      "y": 1860,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 604.5,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "drunkenness",
+      "x": 110,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2014.12
+    },
+    {
+      "page": 2,
+      "text": "опьянение",
+      "x": 604.5,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2014.12
+    },
+    {
+      "page": 2,
+      "text": "Prepare Landing",
+      "x": 1135,
+      "y": 1812,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 2,
+      "text": "PrepareLandingShortcuts.description",
+      "x": 1135,
+      "y": 1860,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 1135,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 1629.5,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "Shortcuts for the PrepareLanding Mod.",
+      "x": 1135,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2056.24
+    },
+    {
+      "page": 2,
+      "text": "Горячие клавиши мода PrepareLanding.",
+      "x": 1629.5,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2056.24
+    },
+    {
+      "page": 2,
+      "text": "HSK",
+      "x": 2160,
+      "y": 1812,
+      "width": 929,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 2,
+      "text": "MalariaBite.deathMessage",
+      "x": 2160,
+      "y": 1860,
+      "width": 929,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 2,
+      "text": "БЫЛО",
+      "x": 2160,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "СТАЛО",
+      "x": 2654.5,
+      "y": 1923,
+      "width": 434.5,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 2,
+      "text": "{0} has been bitten to death.",
+      "x": 2160,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2056.24
+    },
+    {
+      "page": 2,
+      "text": "{0} был искусан до смерти.",
+      "x": 2654.5,
+      "y": 1972,
+      "width": 434.5,
+      "fontSize": 36,
+      "endY": 2056.24
+    },
+    {
+      "page": 2,
+      "text": "Полный список «было → стало» с местом изменения: docs/post-cards/TRANSLATIONS.md",
+      "x": 84,
+      "y": 2253,
+      "width": 3020,
+      "fontSize": 27,
+      "endY": 2285.4
+    },
+    {
+      "page": 3,
+      "text": "HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7",
+      "x": 116,
+      "y": 67,
+      "width": 3000,
+      "fontSize": 32,
+      "endY": 105.4
+    },
+    {
+      "page": 3,
+      "text": "Исправления смысла, названий и грамматики",
+      "x": 80,
+      "y": 147,
+      "width": 3040,
+      "fontSize": 90,
+      "endY": 255.0
+    },
+    {
+      "page": 3,
+      "text": "Условие задания, название оружия, предмет исследования, согласование и смысл команды.",
+      "x": 84,
+      "y": 274,
+      "width": 3032,
+      "fontSize": 34,
+      "endY": 314.8
+    },
+    {
+      "page": 3,
+      "text": "github.com/mmortall/HSK-Russian-Localization-extended",
+      "x": 82,
+      "y": 2338,
+      "width": 3000,
+      "fontSize": 27,
+      "endY": 2370.4
+    },
+    {
+      "page": 3,
+      "text": "03 / 05",
+      "x": 2950,
+      "y": 2329,
+      "width": 170,
+      "fontSize": 34,
+      "endY": 2369.8
+    },
+    {
+      "page": 3,
+      "text": "Rimatomics",
+      "x": 110,
+      "y": 378,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 3,
+      "text": "ControlRodActuators2.label",
+      "x": 110,
+      "y": 426,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 3,
+      "text": "Выполните остановку двух реакторов",
+      "x": 110,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 631.5999999999999
+    },
+    {
+      "page": 3,
+      "text": "Выполните 2 аварийные остановки реактора",
+      "x": 861.0,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 631.5999999999999
+    },
+    {
+      "page": 3,
+      "text": "Искажён смысл: нужно выполнить 2 аварийные остановки реактора, а не остановить два реактора.",
+      "x": 110,
+      "y": 730,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 759.7
+    },
+    {
+      "page": 3,
+      "text": "Rimatomics",
+      "x": 1648,
+      "y": 378,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 3,
+      "text": "ThreatDetection2.label",
+      "x": 1648,
+      "y": 426,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 3,
+      "text": "Собрать данные",
+      "x": 1648,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 584.8
+    },
+    {
+      "page": 3,
+      "text": "Собрать данные о рейдах",
+      "x": 2399.0,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 584.8
+    },
+    {
+      "page": 3,
+      "text": "Потеряно уточнение «о рейдах»: в оригинале собирают данные именно о рейдах.",
+      "x": 1648,
+      "y": 730,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 759.7
+    },
+    {
+      "page": 3,
+      "text": "Rimatomics",
+      "x": 110,
+      "y": 856,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 3,
+      "text": "DriveActuator2.label",
+      "x": 110,
+      "y": 904,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 3,
+      "text": "Оценка компонентов",
+      "x": 110,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1062.8
+    },
+    {
+      "page": 3,
+      "text": "Исследовать приводы управления",
+      "x": 861.0,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1062.8
+    },
+    {
+      "page": 3,
+      "text": "«Оценка компонентов» не соответствует оригиналу: речь об исследовании приводов управления (Drive Actuators).",
+      "x": 110,
+      "y": 1208,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1237.7
+    },
+    {
+      "page": 3,
+      "text": "Rimatomics",
+      "x": 1648,
+      "y": 856,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 3,
+      "text": "Railgun_TargetingChip1.label",
+      "x": 1648,
+      "y": 904,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 3,
+      "text": "Исследовать чипа наведения",
+      "x": 1648,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1062.8
+    },
+    {
+      "page": 3,
+      "text": "Исследовать чипы наведения",
+      "x": 2399.0,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1062.8
+    },
+    {
+      "page": 3,
+      "text": "Ошибка согласования: «Исследовать чипа наведения» вместо «чипы наведения».",
+      "x": 1648,
+      "y": 1208,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1237.7
+    },
+    {
+      "page": 3,
+      "text": "Rimatomics",
+      "x": 110,
+      "y": 1334,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 3,
+      "text": "Marauder1.description",
+      "x": 110,
+      "y": 1382,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 3,
+      "text": "Квалифицированный исследователь должен изучить проекты и узнать, как работает рельсотрон, прежде чем мы сможем построить свой собственный.",
+      "x": 110,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 33,
+      "endY": 1648.4399999999996
+    },
+    {
+      "page": 3,
+      "text": "Квалифицированный исследователь должен изучить проекты и узнать, как работает мародёр, прежде чем мы сможем построить свой собственный.",
+      "x": 861.0,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 33,
+      "endY": 1648.4399999999996
+    },
+    {
+      "page": 3,
+      "text": "Marauder ошибочно назван рельсотроном; это другое оружие (рельсотрон — Punisher).",
+      "x": 110,
+      "y": 1686,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1715.7
+    },
+    {
+      "page": 3,
+      "text": "Need Bar Overflow",
+      "x": 1648,
+      "y": 1334,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 3,
+      "text": "NBO.Need_Chemical_Any.OverfPerc",
+      "x": 1648,
+      "y": 1382,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 3,
+      "text": "Множитель Переполнения Уровня Химии (Особенности): {0}",
+      "x": 1648,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1587.6
+    },
+    {
+      "page": 3,
+      "text": "Множитель потребности в психоактивных веществах: {0}",
+      "x": 2399.0,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1587.6
+    },
+    {
+      "page": 3,
+      "text": "«Уровень химии» не объясняет, что речь идёт о потребности персонажа в веществах.",
+      "x": 1648,
+      "y": 1686,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1715.7
+    },
+    {
+      "page": 3,
+      "text": "Core",
+      "x": 110,
+      "y": 1812,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 3,
+      "text": "ForceTargetToEquipApparel",
+      "x": 110,
+      "y": 1860,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 3,
+      "text": "Вооружить {lookup: {1_label}; Case; 4}...",
+      "x": 110,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2065.6
+    },
+    {
+      "page": 3,
+      "text": "Экипировать {lookup: {1_labelShort}; Case; 4}...",
+      "x": 861.0,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2065.6
+    },
+    {
+      "page": 3,
+      "text": "Команда относится к экипировке одежды, а не вооружению; используется короткая метка.",
+      "x": 110,
+      "y": 2164,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 2193.7
+    },
+    {
+      "page": 3,
+      "text": "Core",
+      "x": 1648,
+      "y": 1812,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 3,
+      "text": "RoyalFavorOn",
+      "x": 1648,
+      "y": 1860,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 3,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 3,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 3,
+      "text": "Вы предпочли выбрать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+      "x": 1648,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2065.6
+    },
+    {
+      "page": 3,
+      "text": "Вы согласились получать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+      "x": 2399.0,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2065.6
+    },
+    {
+      "page": 3,
+      "text": "Исправлен смысл выбора награды: персонаж соглашается получать благосклонность.",
+      "x": 1648,
+      "y": 2164,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 2193.7
+    },
+    {
+      "page": 3,
+      "text": "Полный список «было → стало» с местом изменения: docs/post-cards/README.md",
+      "x": 84,
+      "y": 2253,
+      "width": 3020,
+      "fontSize": 27,
+      "endY": 2285.4
+    },
+    {
+      "page": 4,
+      "text": "HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7",
+      "x": 116,
+      "y": 67,
+      "width": 3000,
+      "fontSize": 32,
+      "endY": 105.4
+    },
+    {
+      "page": 4,
+      "text": "Исправления пропущенных и неверных параметров",
+      "x": 80,
+      "y": 147,
+      "width": 3040,
+      "fontSize": 90,
+      "endY": 255.0
+    },
+    {
+      "page": 4,
+      "text": "Ещё восемь примеров: получатель, показатель, мощность, состояние системы, персонаж и вид животного.",
+      "x": 84,
+      "y": 274,
+      "width": 3032,
+      "fontSize": 34,
+      "endY": 314.8
+    },
+    {
+      "page": 4,
+      "text": "github.com/mmortall/HSK-Russian-Localization-extended",
+      "x": 82,
+      "y": 2338,
+      "width": 3000,
+      "fontSize": 27,
+      "endY": 2370.4
+    },
+    {
+      "page": 4,
+      "text": "04 / 05",
+      "x": 2950,
+      "y": 2329,
+      "width": 170,
+      "fontSize": 34,
+      "endY": 2369.8
+    },
+    {
+      "page": 4,
+      "text": "CombatExtended",
+      "x": 110,
+      "y": 378,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 4,
+      "text": "CE_GiveAmmoToThing",
+      "x": 110,
+      "y": 426,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 4,
+      "text": "Дать патроны",
+      "x": 110,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 584.8
+    },
+    {
+      "page": 4,
+      "text": "Передать боеприпасы персонажу {0}",
+      "x": 861.0,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 584.8
+    },
+    {
+      "page": 4,
+      "text": "Пропущен получатель {0}.",
+      "x": 110,
+      "y": 730,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 759.7
+    },
+    {
+      "page": 4,
+      "text": "Core_SK",
+      "x": 1648,
+      "y": 378,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 415.2
+    },
+    {
+      "page": 4,
+      "text": "LWM.ContentsHeaderMaxSize",
+      "x": 1648,
+      "y": 426,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 457.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 489,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 519.0
+    },
+    {
+      "page": 4,
+      "text": "(Не может содержать предметов весом более {1} кг)",
+      "x": 1648,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 631.5999999999999
+    },
+    {
+      "page": 4,
+      "text": "(Нельзя хранить предметы, если {0} превышает {1} кг)",
+      "x": 2399.0,
+      "y": 538,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 631.5999999999999
+    },
+    {
+      "page": 4,
+      "text": "Шаблон принимает название ограничения и число. Старая строка теряла {0} и всегда говорила о весе.",
+      "x": 1648,
+      "y": 730,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 759.7
+    },
+    {
+      "page": 4,
+      "text": "Dubs-Bad-Hygiene",
+      "x": 110,
+      "y": 856,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 4,
+      "text": "ConnectedCoolingCapacity",
+      "x": 110,
+      "y": 904,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 4,
+      "text": "Предоставляемое охлаждение: {0} U ({1})",
+      "x": 110,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1109.6
+    },
+    {
+      "page": 4,
+      "text": "Нагрузка / мощность системы охлаждения: {0} / {1} ед. ({2})",
+      "x": 861.0,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1109.6
+    },
+    {
+      "page": 4,
+      "text": "В исходном тексте не хватало параметра состояния {2}.",
+      "x": 110,
+      "y": 1208,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1237.7
+    },
+    {
+      "page": 4,
+      "text": "Dubs-Bad-Hygiene",
+      "x": 1648,
+      "y": 856,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 893.2
+    },
+    {
+      "page": 4,
+      "text": "SolarEfficiencyGood",
+      "x": 1648,
+      "y": 904,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 935.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 967,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 997.0
+    },
+    {
+      "page": 4,
+      "text": "Эффективность: {0}",
+      "x": 1648,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1062.8
+    },
+    {
+      "page": 4,
+      "text": "Тепловая мощность: {0} ед. ({1} от номинала)",
+      "x": 2399.0,
+      "y": 1016,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1109.6
+    },
+    {
+      "page": 4,
+      "text": "Пропущено второе значение {1}.",
+      "x": 1648,
+      "y": 1208,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1237.7
+    },
+    {
+      "page": 4,
+      "text": "Need Bar Overflow",
+      "x": 110,
+      "y": 1334,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 4,
+      "text": "NBO.Need_Rest.OverfPerc",
+      "x": 110,
+      "y": 1382,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 4,
+      "text": "Переполнение Уровня Отдыха:",
+      "x": 110,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1540.8
+    },
+    {
+      "page": 4,
+      "text": "Множитель отдыха: {0}",
+      "x": 861.0,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1540.8
+    },
+    {
+      "page": 4,
+      "text": "Отсутствовала подстановка текущего значения {0}. Фиксированный пример не показывает настройку игрока.",
+      "x": 110,
+      "y": 1686,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1715.7
+    },
+    {
+      "page": 4,
+      "text": "Core",
+      "x": 1648,
+      "y": 1334,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1371.2
+    },
+    {
+      "page": 4,
+      "text": "LandInExistingMap",
+      "x": 1648,
+      "y": 1382,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1413.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 1445,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1475.0
+    },
+    {
+      "page": 4,
+      "text": "Увеличить масштаб и указать место посадки",
+      "x": 1648,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1587.6
+    },
+    {
+      "page": 4,
+      "text": "Увеличить масштаб и выбрать место посадки ({0})",
+      "x": 2399.0,
+      "y": 1494,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 1587.6
+    },
+    {
+      "page": 4,
+      "text": "Добавлен передаваемый параметр {0} в подсказку выбора места посадки.",
+      "x": 1648,
+      "y": 1686,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 1715.7
+    },
+    {
+      "page": 4,
+      "text": "Biotech",
+      "x": 110,
+      "y": 1812,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 4,
+      "text": "PawnsAreTooYoung",
+      "x": 110,
+      "y": 1860,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 110,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 861.0,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 4,
+      "text": "{PAWN_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+      "x": 110,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2112.4
+    },
+    {
+      "page": 4,
+      "text": "{PAWN1_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+      "x": 861.0,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2112.4
+    },
+    {
+      "page": 4,
+      "text": "Первый персонаж передаётся как PAWN1, а не PAWN.",
+      "x": 110,
+      "y": 2164,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 2193.7
+    },
+    {
+      "page": 4,
+      "text": "Anomaly",
+      "x": 1648,
+      "y": 1812,
+      "width": 1442,
+      "fontSize": 31,
+      "endY": 1849.2
+    },
+    {
+      "page": 4,
+      "text": "LetterLabelShamblerAnimalsArrived",
+      "x": 1648,
+      "y": 1860,
+      "width": 1442,
+      "fontSize": 26,
+      "endY": 1891.2
+    },
+    {
+      "page": 4,
+      "text": "БЫЛО",
+      "x": 1648,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 4,
+      "text": "СТАЛО",
+      "x": 2399.0,
+      "y": 1923,
+      "width": 691.0,
+      "fontSize": 25,
+      "endY": 1953.0
+    },
+    {
+      "page": 4,
+      "text": "Шамблеры-{0}",
+      "x": 1648,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2018.8
+    },
+    {
+      "page": 4,
+      "text": "Шамблеры ({ANIMALKIND_label})",
+      "x": 2399.0,
+      "y": 1972,
+      "width": 691.0,
+      "fontSize": 40,
+      "endY": 2018.8
+    },
+    {
+      "page": 4,
+      "text": "Вид животного передаётся именованным аргументом ANIMALKIND_label, а не {0}.",
+      "x": 1648,
+      "y": 2164,
+      "width": 1442,
+      "fontSize": 27,
+      "endY": 2193.7
+    },
+    {
+      "page": 4,
+      "text": "Полный список «было → стало» с местом изменения: docs/post-cards/README.md",
+      "x": 84,
+      "y": 2253,
+      "width": 3020,
+      "fontSize": 27,
+      "endY": 2285.4
+    },
+    {
+      "page": 5,
+      "text": "HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7",
+      "x": 116,
+      "y": 67,
+      "width": 3000,
+      "fontSize": 32,
+      "endY": 105.4
+    },
+    {
+      "page": 5,
+      "text": "Совместимость, проверка и установка",
+      "x": 80,
+      "y": 147,
+      "width": 3040,
+      "fontSize": 90,
+      "endY": 255.0
+    },
+    {
+      "page": 5,
+      "text": "Правила ниже — настроенные случаи обработки перевода. Их число не равно числу ошибок в одном запуске.",
+      "x": 84,
+      "y": 274,
+      "width": 3032,
+      "fontSize": 34,
+      "endY": 314.8
+    },
+    {
+      "page": 5,
+      "text": "github.com/mmortall/HSK-Russian-Localization-extended",
+      "x": 82,
+      "y": 2338,
+      "width": 3000,
+      "fontSize": 27,
+      "endY": 2370.4
+    },
+    {
+      "page": 5,
+      "text": "05 / 05",
+      "x": 2950,
+      "y": 2329,
+      "width": 170,
+      "fontSize": 34,
+      "endY": 2369.8
+    },
+    {
+      "page": 5,
+      "text": "4 271 правило совместимости",
+      "x": 118,
+      "y": 402,
+      "width": 1390,
+      "fontSize": 60,
+      "endY": 474.0
+    },
+    {
+      "page": 5,
+      "text": "3 989",
+      "x": 120,
+      "y": 535,
+      "width": 305,
+      "fontSize": 85,
+      "endY": 637.0
+    },
+    {
+      "page": 5,
+      "text": "записей для отсутствующих определений",
+      "x": 470,
+      "y": 539,
+      "width": 1030,
+      "fontSize": 39,
+      "endY": 585.8
+    },
+    {
+      "page": 5,
+      "text": "Перевод пропускается, только если нужного Def действительно нет.",
+      "x": 470,
+      "y": 650,
+      "width": 1015,
+      "fontSize": 35,
+      "endY": 734.0
+    },
+    {
+      "page": 5,
+      "text": "255",
+      "x": 120,
+      "y": 860,
+      "width": 305,
+      "fontSize": 85,
+      "endY": 962.0
+    },
+    {
+      "page": 5,
+      "text": "устаревших полей",
+      "x": 470,
+      "y": 864,
+      "width": 1030,
+      "fontSize": 39,
+      "endY": 910.8
+    },
+    {
+      "page": 5,
+      "text": "Пропускается путь, который больше не ведёт к переводимому полю.",
+      "x": 470,
+      "y": 975,
+      "width": 1015,
+      "fontSize": 35,
+      "endY": 1059.0
+    },
+    {
+      "page": 5,
+      "text": "27",
+      "x": 120,
+      "y": 1185,
+      "width": 305,
+      "fontSize": 85,
+      "endY": 1287.0
+    },
+    {
+      "page": 5,
+      "text": "дублирующихся привязок",
+      "x": 470,
+      "y": 1189,
+      "width": 1030,
+      "fontSize": 39,
+      "endY": 1235.8
+    },
+    {
+      "page": 5,
+      "text": "Удаляется повтор с уже применённым алиасом того же поля.",
+      "x": 470,
+      "y": 1300,
+      "width": 1015,
+      "fontSize": 35,
+      "endY": 1342.0
+    },
+    {
+      "page": 5,
+      "text": "Как защищены чужие переводы",
+      "x": 120,
+      "y": 1606,
+      "width": 1360,
+      "fontSize": 48,
+      "endY": 1663.6
+    },
+    {
+      "page": 5,
+      "text": "Перед заменой проверяются ключ, файл и прежний текст.\nЕсли версия или строка уже отличаются, замена пропускается.\nОригинальные файлы модов остаются на месте.",
+      "x": 120,
+      "y": 1698,
+      "width": 1360,
+      "fontSize": 38,
+      "endY": 1834.7999999999997
+    },
+    {
+      "page": 5,
+      "text": "Полный реестр всех путей и условий:\ndocs/post-cards/README.md",
+      "x": 120,
+      "y": 2020,
+      "width": 1360,
+      "fontSize": 34,
+      "endY": 2101.6000000000004
+    },
+    {
+      "page": 5,
+      "text": "Результат изолированного игрового теста",
+      "x": 1648,
+      "y": 402,
+      "width": 1408,
+      "fontSize": 46,
+      "endY": 457.2
+    },
+    {
+      "page": 5,
+      "text": "685",
+      "x": 1648,
+      "y": 500,
+      "width": 400,
+      "fontSize": 104,
+      "endY": 624.8
+    },
+    {
+      "page": 5,
+      "text": "проверенных значений",
+      "x": 2047,
+      "y": 532,
+      "width": 1010,
+      "fontSize": 39,
+      "endY": 578.8
+    },
+    {
+      "page": 5,
+      "text": "183",
+      "x": 1648,
+      "y": 651,
+      "width": 400,
+      "fontSize": 104,
+      "endY": 775.8
+    },
+    {
+      "page": 5,
+      "text": "мода в тестовом профиле",
+      "x": 2047,
+      "y": 683,
+      "width": 1010,
+      "fontSize": 39,
+      "endY": 729.8
+    },
+    {
+      "page": 5,
+      "text": "RimWorld 1.7.5028 · отдельная копия профиля",
+      "x": 1650,
+      "y": 807,
+      "width": 1390,
+      "fontSize": 35,
+      "endY": 849.0
+    },
+    {
+      "page": 5,
+      "text": "0",
+      "x": 1678,
+      "y": 944,
+      "width": 170,
+      "fontSize": 98,
+      "endY": 1061.6
+    },
+    {
+      "page": 5,
+      "text": "общих ошибок загрузки, ошибок DefInjected\nи отсутствующих keyed-переводов",
+      "x": 1861,
+      "y": 964,
+      "width": 1165,
+      "fontSize": 37,
+      "endY": 1052.8
+    },
+    {
+      "page": 5,
+      "text": "Оставшиеся предупреждения в отчёте",
+      "x": 1680,
+      "y": 1221,
+      "width": 1340,
+      "fontSize": 37,
+      "endY": 1265.4
+    },
+    {
+      "page": 5,
+      "text": "406 — о числе аргументов\n89 — keyed-значения, совпадающие с английским",
+      "x": 1680,
+      "y": 1302,
+      "width": 1335,
+      "fontSize": 35,
+      "endY": 1386.0
+    },
+    {
+      "page": 5,
+      "text": "Установить готовый ZIP",
+      "x": 1648,
+      "y": 1515,
+      "width": 1390,
+      "fontSize": 46,
+      "endY": 1570.2
+    },
+    {
+      "page": 5,
+      "text": "1. Распаковать папку аддона в RimWorld/Mods.\n2. Включить после переводимых модов; требуется Harmony.\n3. Выбрать русский язык и перезапустить игру.",
+      "x": 1650,
+      "y": 1610,
+      "width": 1390,
+      "fontSize": 38,
+      "endY": 1746.7999999999997
+    },
+    {
+      "page": 5,
+      "text": "DLL уже внутри архива. CI собирает и проверяет ZIP,\nно не запускает игру. Приведены результаты прежнего\nтеста; все сочетания дополнительных модов не проверены.",
+      "x": 1650,
+      "y": 1985,
+      "width": 1390,
+      "fontSize": 34,
+      "endY": 2107.4
+    },
+    {
+      "page": 5,
+      "text": "Источники: Compatibility/*.json  ·  ADDON-VALIDATION.md  ·  README.md",
+      "x": 84,
+      "y": 2253,
+      "width": 3020,
+      "fontSize": 27,
+      "endY": 2285.4
+    }
+  ]
+}

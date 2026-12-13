@@ -1,185 +1,173 @@
-"""Render evidence-based social cards. Requires Pillow and Cyrillic-capable fonts."""
+"""Render five dense, native-resolution post images from audited localization catalogs."""
 from pathlib import Path
-import argparse, json, math, zipfile
+import json, zipfile
 from PIL import Image, ImageDraw, ImageFont, PngImagePlugin
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = json.loads((ROOT / 'docs/post-cards/content.json').read_text(encoding='utf-8'))
-W, H, S = 1080, 1350, 2
-BG, PANEL, INK, MUTED = '#0c141e', '#142330', '#f0f3f5', '#a8b8c5'
-TEAL, AMBER, BLUE, ROSE = '#7ce5c0', '#f8ce81', '#a8bbff', '#efa7a1'
-OUT = ROOT / 'docs/post-cards/png'
-OUT.mkdir(parents=True, exist_ok=True)
-font_roots = [Path('C:/Windows/Fonts'), Path('/usr/share/fonts/truetype/dejavu')]
-def font_path(bold=False):
-    for folder in font_roots:
-        for name in (['segoeuib.ttf','DejaVuSans-Bold.ttf'] if bold else ['segoeui.ttf','DejaVuSans.ttf']):
-            if (folder/name).exists(): return folder/name
-    raise RuntimeError('Install Segoe UI or DejaVu Sans with Cyrillic glyphs')
-FONTS = {}
-def font(size, bold=False):
-    key=(size,bold)
-    if key not in FONTS: FONTS[key]=ImageFont.truetype(str(font_path(bold)), round(size*S))
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'docs/post-cards'; PNG=OUT/'png'; PNG.mkdir(exist_ok=True)
+DATA=json.loads((OUT/'content.json').read_text(encoding='utf-8'))
+EXAMPLES=json.loads((OUT/'examples.json').read_text(encoding='utf-8'))
+W,H=3200,2400
+BG,PANEL,INK,MUTED='#0c141e','#142330','#f0f3f5','#afbfcb'
+TEAL,AMBER,BLUE,ROSE='#7ce5c0','#f8ce81','#a8bbff','#efa7a1'
+FONTS={}; BLOCKS=[]
+def font(size,bold=False):
+    key=size,bold
+    if key not in FONTS:
+        names=['segoeuib.ttf','DejaVuSans-Bold.ttf'] if bold else ['segoeui.ttf','DejaVuSans.ttf']
+        paths=[Path(root)/n for root in ['C:/Windows/Fonts','/usr/share/fonts/truetype/dejavu'] for n in names]
+        path=next((p for p in paths if p.exists()),None)
+        if path is None:raise RuntimeError('Install Segoe UI or DejaVu Sans with Cyrillic glyphs')
+        FONTS[key]=ImageFont.truetype(str(path),size)
     return FONTS[key]
-class Card:
-    def __init__(self,index,section,title,accent=TEAL,title_size=64):
-        self.index,self.title,self.accent=index,title,accent
-        self.im=Image.new('RGB',(W*S,H*S),BG)
-        self.d=ImageDraw.Draw(self.im)
-        # Quiet grid and accent corner keep text primary.
-        for y in range(0,H*S,80*S): self.d.line([(0,y),(W*S,y)],fill='#0e1a26',width=1)
-        self.rect((56,56,66,91),accent,r=3)
-        self.text('HSK / RIMWORLD 1.7',84,54,23,bold=True,color=INK)
-        self.text(section.upper(),58,111,20,color=accent,bold=True)
-        self.text(title,56,164,title_size,bold=True,width=970,limit=360)
-        self.d.line([(56*S,1240*S),(1024*S,1240*S)],fill='#2b3c4b',width=2)
-        self.text('HSK RUSSIAN LOCALIZATION EXTENDED',56,1266,18,color=MUTED,limit=1330)
-        self.text(f'{index:02d} / 10',933,1260,24,color=accent,bold=True,limit=1330)
-        self.blocks=[]
-    def rect(self,box,color=PANEL,r=22,outline=None):
-        self.d.rounded_rectangle(tuple(round(v*S) for v in box),radius=r*S,fill=color,outline=outline,width=S)
-    def width(self,text,size,bold=False): return self.d.textlength(text,font=font(size,bold))/S
-    def lines(self,text,size,width,bold=False):
-        result=[]
-        for para in text.split('\n'):
-            if not para: result.append(''); continue
+class Page:
+    def __init__(self,index,title,subtitle,color=TEAL):
+        self.index,self.color,self.title=index,color,title
+        self.im=Image.new('RGB',(W,H),BG); self.d=ImageDraw.Draw(self.im)
+        for y in range(0,H,120):self.d.line((0,y,W,y),fill='#0f1b27',width=1)
+        self.rect((80,67,92,112),color,4)
+        self.text('HSK RUSSIAN LOCALIZATION EXTENDED  /  RIMWORLD 1.7',116,67,32,bold=True)
+        self.text(title,80,147,90,bold=True,width=3040,limit=267)
+        self.text(subtitle,84,274,34,color=MUTED,width=3032,limit=330)
+        self.d.line((80,2304,3120,2304),fill='#304150',width=2)
+        self.text('github.com/mmortall/HSK-Russian-Localization-extended',82,2338,27,color=MUTED,limit=2384)
+        self.text(f'{index:02} / 05',2950,2329,34,bold=True,color=color,width=170,limit=2384)
+    def rect(self,box,color=PANEL,r=24):self.d.rounded_rectangle(box,radius=r,fill=color)
+    def line(self,box,color='#304150',width=2):self.d.line(box,fill=color,width=width)
+    def wrap(self,text,size,width,bold=False):
+        lines=[]
+        for para in str(text).replace('\\n','\n').split('\n'):
+            if not para:lines.append('');continue
             line=''
             for word in para.split():
-                probe=(line+' '+word).strip()
-                if self.width(probe,size,bold)>width and line:
-                    result.append(line); line=word
-                else: line=probe
-                if self.width(line,size,bold)>width+1: raise ValueError(f'Unbreakable text: {line}')
-            result.append(line)
-        return result
-    def text(self,text,x,y,size=32,color=INK,bold=False,width=968,limit=1230,leading=1.27):
-        lines=self.lines(text,size,width,bold)
+                candidate=(line+' '+word).strip()
+                if self.d.textlength(candidate,font=font(size,bold))>width and line:lines.append(line);line=word
+                else:line=candidate
+                # Long technical identifiers can break at punctuation in metadata only.
+                if self.d.textlength(line,font=font(size,bold))>width:
+                    if size>30:raise ValueError(f'Unbreakable text on page {self.index}: {line}')
+                    segment=''
+                    for char in line:
+                        if self.d.textlength(segment+char,font=font(size,bold))>width:lines.append(segment);segment=''
+                        segment+=char
+                    line=segment
+            lines.append(line)
+        return lines
+    def text(self,text,x,y,size=38,color=INK,bold=False,width=3000,limit=2285,leading=1.2):
+        start=y;lines=self.wrap(text,size,width,bold)
         for line in lines:
-            self.d.text((round(x*S),round(y*S)),line,font=font(size,bold),fill=color,anchor='lt')
-            y+=size*leading
-        if y>limit+1: raise ValueError(f'Card {self.index} text exceeds {limit}: {text[:80]} -> {y}')
+            self.d.text((x,y),line,font=font(size,bold),fill=color,anchor='lt');y+=size*leading
+        if y>limit:raise ValueError(f'Page {self.index} block exceeds {limit}: {str(text)[:75]} ({y})')
+        BLOCKS.append({'page':self.index,'text':str(text),'x':x,'y':start,'width':width,'fontSize':size,'endY':y})
         return y
-    def note(self,text,y=1158): self.text(text,58,y,24,color=MUTED,width=960,limit=1225)
-    def number(self,n,x,y,size=110,color=None): return self.text(str(n),x,y,size,color=color or self.accent,bold=True)
-    def source(self,name): self.text('Источник: '+name,58,1203,18,color=MUTED,limit=1235)
-    def save(self,slug):
-        path=OUT/f'{self.index:02d}-{slug}.png'
-        self.im=self.im.resize((W,H),Image.Resampling.LANCZOS)
-        meta=PngImagePlugin.PngInfo(); meta.add_text('Title',self.title.replace('\n',' ')); meta.add_text('Source','HSK Alpha comparison; docs/post-cards/content.json')
-        self.im.save(path,pnginfo=meta,optimize=True)
-        return path
+    def save(self,name):
+        path=PNG/name;meta=PngImagePlugin.PngInfo();meta.add_text('Title',self.title);meta.add_text('Source','Full catalogs: docs/post-cards/README.md and TRANSLATIONS.md')
+        self.im.save(path,optimize=True,pnginfo=meta);return path
 
-def label(c,text,x,y,color=MUTED): c.text(text.upper(),x,y,20,color=color,bold=True)
-def compare(c,example,y,height,small=False):
-    c.rect((56,y,1024,y+height))
-    label(c,example.get('mod',example.get('key','')),80,y+22,c.accent)
-    cursor=y+61
-    label(c,'Было',80,cursor,ROSE)
-    cursor=c.text(example['before'],80,cursor+32,29 if small else 32,width=920,limit=y+height-12)
-    cursor+=15
-    label(c,'Стало',80,cursor,TEAL)
-    c.text(example['after'],80,cursor+32,29 if small else 32,width=920,limit=y+height-12)
+def compare(p,e,x,y,w,h,body=38):
+    p.rect((x,y,x+w,y+h));pad=30
+    p.text(e['mod'],x+pad,y+24,31,color=p.color,bold=True,width=w-2*pad,limit=y+70)
+    p.text(e['key'],x+pad,y+72,26,color=MUTED,width=w-2*pad,limit=y+135)
+    mid=x+w/2;col=w/2-2*pad
+    p.text('БЫЛО',x+pad,y+135,25,color=ROSE,bold=True,width=col,limit=y+174)
+    p.text('СТАЛО',mid+pad,y+135,25,color=TEAL,bold=True,width=col,limit=y+174)
+    p.line((mid,y+135,mid,y+h-104))
+    limit=y+h-105 if e['why'] else y+h-28
+    size=body
+    while True:
+        before=p.wrap(e['before'].strip(),size,col)
+        after=p.wrap(e['after'].strip(),size,col)
+        if y+184+max(len(before),len(after))*size*1.17<=limit:break
+        size-=1
+        if size<32:raise ValueError(f'Example too long: {e["key"]}')
+    p.text(e['before'].strip(),x+pad,y+184,size,width=col,limit=limit,leading=1.17)
+    p.text(e['after'].strip(),mid+pad,y+184,size,width=col,limit=limit,leading=1.17)
+    if e['why']:
+        p.line((x+pad,y+h-91,x+w-pad,y+h-91))
+        p.text(e['why'],x+pad,y+h-72,27,color=MUTED,width=w-2*pad,limit=y+h-8,leading=1.1)
+
+def sample_page(index,title,subtitle,group,columns,color):
+    p=Page(index,title,subtitle,color)
+    gap=36;w=(3040-(columns-1)*gap)//columns;h=448
+    for i,e in enumerate(EXAMPLES[group]):
+        compare(p,e,80+(i%columns)*(w+gap),354+(i//columns)*478,w,h,body=36 if columns==3 else 40)
+    destination='TRANSLATIONS.md' if group=='english' else 'README.md'
+    p.text('Полный список «было → стало» с местом изменения: docs/post-cards/'+destination,84,2253,27,color=MUTED,width=3020,limit=2290)
+    return p
 
 paths=[]
-c=Card(1,'Перевод и исправления','HSK говорит\nпо-русски',title_size=76)
-c.text('Отдельный аддон для HSK Alpha',58,365,31,color=MUTED)
-c.rect((56,438,1024,728)); c.number('9 346',80,465,148)
-c.text('записей переведено с английского',84,650,34)
-for x,n,desc,col in [(56,'112','исправлений\nрусского текста',AMBER),(552,'4 271','правило\nсовместимости',BLUE)]:
- c.rect((x,760,x+472,1038)); c.number(n,x+27,789,82,col); c.text(desc,x+29,912,30,width=410)
-c.note('Сравнение с официальной HSK Alpha d3e6faa251.\nЧисло правил не равно числу ошибок в запуске.',1100)
-c.source('PDF, разделы 1–2'); paths.append(c.save('overview'))
-
-c=Card(2,'Объём работы','Что именно\nпереведено')
-c.rect((56,353,1024,560)); c.number('9 324',82,374,100); c.text('перевода в XML-файлах',440,399,34,width=540)
-y=603
-for n,desc in [('2 922','строки интерфейса'),('6 384','поля определений и элементы списков'),('18','строк рецептов Wooden Weapon Recycling')]:
- c.text(n,76,y,43,bold=True,color=TEAL,width=210); c.text(desc,298,y+5,29,width=695); y+=100
-c.rect((56,938,1024,1070)); c.text('+ 17 поздних полей  +  5 правил фраз',80,965,32,bold=True,width=910)
-c.note('Итого 9 346 записей; 7 081 уникальный исходный текст.\nОдинаковая фраза может встречаться в разных ключах.',1110)
-c.source('REVIEW.md: What changed against Alpha'); paths.append(c.save('translation-counts'))
-
-c=Card(3,'Исправления русского','112 исправлений.\nТри группы.',AMBER)
-y=357
-for n,title,desc in [('34','шаблона с параметрами','В них восстановлено 38 пропущенных подстановок.'),('39','других строк модов','28 — Rimatomics, 8 — Need Bar Overflow, 3 — шаблоны с названиями.'),('39','строк игры и дополнений','Замена применяется при совпадении ожидаемого исходного текста.')]:
- c.rect((56,y,1024,y+219)); c.number(n,80,y+32,88,AMBER)
- c.text(title,270,y+32,33,bold=True,width=715)
- c.text(desc,272,y+91,27,width=695,limit=y+210); y+=247
-c.note('38 подстановок входят в 34 шаблона.\nЭто не дополнительные 38 исправленных строк.',1120)
-c.source('PDF, разделы 1, 5 и 9'); paths.append(c.save('correction-counts'))
-
-c=Card(4,'Было / стало','Английские строки —\nтеперь по-русски',title_size=60)
-for y,e in zip([354,611,868],DATA['englishExamples']):
- compare(c,{'mod':e[0],'before':e[1],'after':e[2]},y,238,small=True)
-c.note('Примеры реального текста из языковых файлов.',1144)
-c.source('REVIEW.md; Languages/Russian'); paths.append(c.save('english-before-after'))
-
-c=Card(5,'Было / стало','В подсказки\nвернулись значения',BLUE,title_size=62)
-a=DATA['examples'][0]; b=DATA['examples'][1]
-compare(c,{'mod':'Combat Extended · передача боеприпасов',**a},350,270)
-c.text('Получатель {0} снова виден в команде.',80,641,27,color=MUTED,width=920)
-compare(c,{'mod':'Core SK / Deep Storage · ограничение предмета',**b},702,340,small=True)
-c.note('Возвращены имя получателя и название показателя.\nСмысл ограничения сохранён.',1107)
-c.source('RATIONALE.ru.md: CE_GiveAmmoToThing; MaxSize'); paths.append(c.save('parameters-before-after'))
-
-c=Card(6,'Было / стало','Считаются остановки,\nа не реакторы',AMBER,title_size=60)
-e=DATA['examples'][3]
-compare(c,{'mod':'Rimatomics · этап исследования',**e},368,430)
-c.rect((56,837,1024,1078),color='#28283a')
-c.text('Почему это важно',80,868,33,bold=True,color=AMBER)
-c.text('Задание требует двух аварийных остановок.\nПрежняя формулировка меняла условие на остановку двух реакторов.',80,928,32,width=909,limit=1060)
-c.note('Это исправление смысла, а не стилистическая правка.',1128)
-c.source('RATIONALE.ru.md: ControlRodActuators2.label'); paths.append(c.save('reactor-before-after'))
-
-c=Card(7,'Затронутые пакеты','Где добавлены\nпереводы',BLUE)
-c.number('105',58,342,112,BLUE); c.text('пакетов с подтверждённой\nпривязкой строк',345,365,33,width=660)
-y=555
+p=Page(1,'Что изменено в русском переводе HSK','Сравнение с официальной HSK Alpha d3e6faa251. Записи считаются отдельно от уникальных фраз.')
+metrics=[('9 346','переводов с английского',TEAL),('112','исправлений русского текста',AMBER),('38','возвращённых подстановок',BLUE),('105','пакетов с атрибуцией строк',BLUE)]
+for i,(number,title,col) in enumerate(metrics):
+    x=80+i*770;p.rect((x,366,x+730,676));p.text(number,x+30,394,127,color=col,bold=True,width=675,limit=560)
+    p.text(title,x+32,568,39,width=665,limit=663)
+p.rect((80,730,1570,2223));p.rect((1606,730,3120,2223))
+p.text('Состав новых переводов',116,772,53,bold=True,width=1410)
+y=883
+for n,desc in [('2 922','строки интерфейса'),('6 384','поля определений и элементы списков'),('18','рецепты Wooden Weapon Recycling'),('17','поля, создаваемые поздно'),('5','правила генерации фраз')]:
+    p.text(n,118,y,59,color=TEAL,bold=True,width=235);p.text(desc,390,y+8,37,width=1110,limit=y+106);y+=119
+p.text('7 081 уникальная английская строка.\nОдна фраза может использоваться в разных ключах.',118,1491,35,color=MUTED,width=1380)
+p.line((116,1610,1530,1610))
+p.text('Группы исправлений русского',118,1654,48,bold=True,width=1370)
+for y,n,desc in [(1764,'34','шаблона с пропущенными параметрами'),(1884,'39','других строк модов'),(2004,'39','строк игры и дополнений')]:
+    p.text(n,120,y,60,color=AMBER,bold=True,width=190);p.text(desc,325,y+11,38,width=1190,limit=y+106)
+p.text('Число подстановок входит в группу шаблонов;\nего не следует прибавлять к числу исправленных строк.',120,2130,29,color=MUTED,width=1380,limit=2215)
+p.text('Крупнейшие группы переводов',1644,772,49,bold=True,width=1425)
+y=885
 for name,n in DATA['topPackages']:
- c.text(name,58,y,25,width=780); c.text(f'{n:,}'.replace(',',' '),905,y,28,bold=True,color=BLUE,width=119)
- c.rect((58,y+37,1022,y+42),color='#26394a',r=2)
- c.rect((58,y+37,58+964*n/1262,y+42),color=BLUE,r=2); y+=66
-c.note('Показаны 8 крупнейших групп. Полный каталог — в PDF.\nЧасть записей не имеет однозначной привязки к пакету.',1114)
-c.source('REVIEW.md: Package breakdown'); paths.append(c.save('affected-packages'))
+    p.text(name,1648,y,36,width=1190);p.text(str(n),2910,y-1,39,color=BLUE,bold=True,width=165)
+    p.rect((1648,y+62,3077,y+72),'#2d4051',4);p.rect((1648,y+62,1648+1429*n/1262,y+72),BLUE,4);y+=137
+p.text('Это пакеты игры, DLC и модов с подтверждённой\nпривязкой части строк. Не все записи атрибутированы.',1648,2057,34,color=MUTED,width=1400,limit=2200)
+p.text('Полный перечень правок: docs/post-cards/README.md  ·  Все переводы: TRANSLATIONS.md',84,2253,27,color=MUTED,width=3020,limit=2290)
+paths.append(p.save('01-summary.png'))
 
-c=Card(8,'Совместимость','4 271 правило\nдля загрузки перевода',BLUE,title_size=61)
-y=365
-for n,title,desc in [('3 989','записей для отсутствующих Def','Не применять перевод к отсутствующему контенту.'),('255','устаревших полей','Пропустить поля, которых больше нет в определении.'),('27','дублирующихся записей','Обработать повторные привязки перевода.')]:
- c.rect((56,y,1024,y+216)); c.number(n,78,y+24,75,BLUE)
- c.text(title,367,y+33,30,bold=True,width=625)
- c.text(desc,369,y+119,25,width=615,limit=y+210); y+=245
-c.note('Это настроенные случаи совместимости.\nЧисло срабатываний зависит от состава модов.',1120)
-c.source('Compatibility/DefInjectionRepairs.json'); paths.append(c.save('compatibility'))
+p=sample_page(2,'Новые переводы: английский → русский','Двенадцать разных записей из действующих языковых файлов. Значения и параметры сохранены.','english',3,TEAL)
+paths.append(p.save('02-translations.png'))
+p=sample_page(3,'Исправления смысла, названий и грамматики','Условие задания, название оружия, предмет исследования, согласование и смысл команды.','meaning',2,AMBER)
+paths.append(p.save('03-meaning.png'))
+p=sample_page(4,'Исправления пропущенных и неверных параметров','Ещё восемь примеров: получатель, показатель, мощность, состояние системы, персонаж и вид животного.','parameters',2,BLUE)
+paths.append(p.save('04-parameters.png'))
 
-c=Card(9,'Проверка в игре','Что проверено\nи что осталось',TEAL)
-c.rect((56,356,1024,577)); c.number('685',80,381,108)
-c.text('значений проверено\nв профиле со 183 модами',381,395,34,width=610)
-c.text('RimWorld 1.7.5028 · отдельная копия профиля',58,607,28,color=MUTED)
-c.rect((56,675,1024,858)); c.number('0',80,693,99)
-c.text('общих ошибок загрузки, ошибок\nDefInjected и пропущенных keyed-строк',243,709,31,width=740)
-c.rect((56,894,1024,1096),color='#2a2630')
-c.text('В отчёте остаются',80,922,29,bold=True,color=AMBER)
-c.text('406 предупреждений о числе аргументов\n89 keyed-значений, совпадающих с английским',80,975,29,width=910)
-c.note('Результаты прежнего игрового теста.\nCI проверяет сборку и архив; игра в CI не запускается.',1120)
-c.source('ADDON-VALIDATION.md'); paths.append(c.save('validation'))
+p=Page(5,'Совместимость, проверка и установка','Правила ниже — настроенные случаи обработки перевода. Их число не равно числу ошибок в одном запуске.',BLUE)
+p.rect((80,354,1570,2223));p.rect((1606,354,3120,2223))
+p.text('4 271 правило совместимости',118,402,60,bold=True,color=BLUE,width=1390)
+y=535
+for n,title,desc in [('3 989','записей для отсутствующих определений','Перевод пропускается, только если нужного Def действительно нет.'),('255','устаревших полей','Пропускается путь, который больше не ведёт к переводимому полю.'),('27','дублирующихся привязок','Удаляется повтор с уже применённым алиасом того же поля.')]:
+    p.text(n,120,y,85,color=BLUE,bold=True,width=305)
+    p.text(title,470,y+4,39,bold=True,width=1030,limit=y+113)
+    p.text(desc,470,y+115,35,color=MUTED,width=1015,limit=y+260);y+=325
+p.line((118,1556,1527,1556))
+p.text('Как защищены чужие переводы',120,1606,48,bold=True,width=1360)
+p.text('Перед заменой проверяются ключ, файл и прежний текст.\nЕсли версия или строка уже отличаются, замена пропускается.\nОригинальные файлы модов остаются на месте.',120,1698,38,width=1360,limit=1940)
+p.text('Полный реестр всех путей и условий:\ndocs/post-cards/README.md',120,2020,34,color=TEAL,width=1360,limit=2180)
+p.text('Результат изолированного игрового теста',1648,402,46,bold=True,width=1408)
+p.text('685',1648,500,104,bold=True,color=TEAL,width=400)
+p.text('проверенных значений',2047,532,39,width=1010)
+p.text('183',1648,651,104,bold=True,color=TEAL,width=400)
+p.text('мода в тестовом профиле',2047,683,39,width=1010)
+p.text('RimWorld 1.7.5028 · отдельная копия профиля',1650,807,35,color=MUTED,width=1390)
+p.rect((1648,912,3077,1145),'#183330')
+p.text('0',1678,944,98,bold=True,color=TEAL,width=170)
+p.text('общих ошибок загрузки, ошибок DefInjected\nи отсутствующих keyed-переводов',1861,964,37,width=1165,limit=1126)
+p.rect((1648,1190,3077,1450),'#2a2630')
+p.text('Оставшиеся предупреждения в отчёте',1680,1221,37,bold=True,color=AMBER,width=1340)
+p.text('406 — о числе аргументов\n89 — keyed-значения, совпадающие с английским',1680,1302,35,width=1335,limit=1433)
+p.text('Установить готовый ZIP',1648,1515,46,bold=True,width=1390)
+p.text('1. Распаковать папку аддона в RimWorld/Mods.\n2. Включить после переводимых модов; требуется Harmony.\n3. Выбрать русский язык и перезапустить игру.',1650,1610,38,width=1390,limit=1900)
+p.text('DLL уже внутри архива. CI собирает и проверяет ZIP,\nно не запускает игру. Приведены результаты прежнего\nтеста; все сочетания дополнительных модов не проверены.',1650,1985,34,color=MUTED,width=1390,limit=2200)
+p.text('Источники: Compatibility/*.json  ·  ADDON-VALIDATION.md  ·  README.md',84,2253,27,color=MUTED,width=3020,limit=2290)
+paths.append(p.save('05-validation.png'))
 
-c=Card(10,'Установка','Один аддон.\nГотовая DLL.',TEAL)
-y=356
-for n,title,desc in [('01','Распаковать ZIP','Папку аддона поместить в RimWorld/Mods.'),('02','Включить после переводимых модов','Требуется Harmony. Оставить одну копию аддона.'),('03','Выбрать русский и перезапустить','Файлы других модов остаются прежними.')]:
- c.text(n,58,y,54,bold=True,color=TEAL,width=115)
- c.text(title,190,y+3,32,bold=True,width=810)
- c.text(desc,190,y+57,28,width=790,limit=y+160); y+=181
-c.rect((56,934,1024,1135)); c.text('Исходники, PDF и CI-сборки',80,961,31,bold=True)
-c.text('github.com/mmortall/\nHSK-Russian-Localization-extended',80,1019,29,color=TEAL,width=905)
-c.source('README.md; workflow hsk-russian-addon.yml'); paths.append(c.save('install'))
-
-# Overview is a navigation/contact sheet, not a substitute for full-size review.
-thumb_w,thumb_h=270,338
-sheet=Image.new('RGB',(thumb_w*5,thumb_h*2),BG)
-for i,path in enumerate(paths):
- thumb=Image.open(path).resize((thumb_w,thumb_h),Image.Resampling.LANCZOS)
- sheet.paste(thumb,((i%5)*thumb_w,(i//5)*thumb_h))
-sheet.save(ROOT/'docs/post-cards/contact-sheet.jpg',quality=95,subsampling=0)
-archive=ROOT/'docs/post-cards/HSK-Russian-Localization-extended-post-cards.zip'
+allkeys=[e['key'] for group in EXAMPLES.values() for e in group]
+assert len(allkeys)==len(set(allkeys))==28
+# Small overview is explicitly not a publishing asset.
+thumb_w,thumb_h=640,480
+sheet=Image.new('RGB',(thumb_w*3,thumb_h*2),BG)
+for i,path in enumerate(paths):sheet.paste(Image.open(path).resize((thumb_w,thumb_h),Image.Resampling.LANCZOS),((i%3)*thumb_w,(i//3)*thumb_h))
+ImageDraw.Draw(sheet).text((1320,560),'PREVIEW ONLY\nUse separate 3200 x 2400 PNGs',font=font(24,True),fill=MUTED)
+sheet.save(OUT/'contact-sheet.jpg',quality=95,subsampling=0)
+archive=OUT/'HSK-Russian-Localization-extended-post-cards.zip'
 with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
- for path in paths: z.write(path,path.name)
-print(f'Rendered {len(paths)} cards at {W}x{H}; {archive}')
+    for path in paths:z.write(path,path.name)
+(OUT/'layout-check.json').write_text(json.dumps({'resolution':[W,H],'images':[p.name for p in paths],'uniqueExampleKeys':allkeys,'minimumExampleBodyFont':32,'blocks':BLOCKS},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print('Rendered five native 3200x2400 images; 28 unique examples; ZIP ready')

@@ -17,3 +17,5 @@
 В прежнем изолированном тесте RimWorld 1.7.5028 с 183 модами прошли 685 проверок текстов. Отчёт не содержит общих ошибок загрузки, DefInjected и отсутствующих keyed-переводов. При этом остаются 406 предупреждений о числе аргументов и 89 keyed-значений, совпадающих с английскими. Совместимость со всеми сочетаниями дополнительных модов не заявляется.
 
 Исходники, PDF с подробным сравнением и автоматические сборки: [HSK-Russian-Localization-extended](https://github.com/mmortall/HSK-Russian-Localization-extended).
+
+Все записи доступны прямо на страницах: [исправления русского текста и совместимости](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/post-cards/README.md) и [полный список переводов «было → стало»](https://github.com/mmortall/HSK-Russian-Localization-extended/blob/main/docs/post-cards/TRANSLATIONS.md). Для поста подготовлены пять отдельных PNG 3200 × 2400 с 28 разными примерами.

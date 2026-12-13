@@ -4,7 +4,7 @@
 
 Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русский перевод и исправления локализации для HSK Alpha / RimWorld 1.7.
 
-[Карточки для поста: PNG, ZIP и готовый текст](docs/post-cards/README.md)
+[Полный список исправлений и карточки для поста](docs/post-cards/README.md) · [Все переводы: было → стало](docs/post-cards/TRANSLATIONS.md)
 
 ## Русский
 

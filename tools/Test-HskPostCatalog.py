@@ -1,0 +1,88 @@
+"""Verify post catalogs against addon sources, rendered cards and archive."""
+from pathlib import Path
+from collections import Counter
+import ast, hashlib, html, json, re, zipfile
+import xml.etree.ElementTree as ET
+from PIL import Image
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'docs/post-cards'
+def read(p): return p.read_text(encoding='utf-8-sig')
+def load(p): return json.loads(read(p))
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def cell(v):
+    if v is None: return 'Исходник не найден в английском реестре'
+    return html.escape(str(v).replace('\\n','\n'),quote=False).replace('|','&#124;').replace('`','&#96;').replace('\r','').replace('\n','<br>')
+def row(values): return '| '+' | '.join(cell(v) for v in values)+' |'
+main=read(OUT/'README.md'); translated=read(OUT/'TRANSLATIONS.md')
+mainrows=Counter(main.splitlines()); transrows=Counter(translated.splitlines())
+transindex={}
+for line in transrows:
+    if line.startswith('| '):transindex.setdefault(line.split(' | ',1)[0]+' | ',[]).append(line)
+catalog=load(OUT/'catalog.json')
+actual={}; top=0
+for p in (ROOT/'Languages').rglob('*.xml'):
+    for node in ET.parse(p).getroot():
+        top+=1
+        for index,value in ([(i,n.text or '') for i,n in enumerate(node)] if len(node) else [(None,node.text or '')]):
+            identity=(p.relative_to(ROOT).as_posix(),node.tag,index)
+            assert identity not in actual,identity
+            actual[identity]=value
+assert len(actual)==9520 and top==9006
+assert {(e['file'],e['key'],e['index']):e['after'] for e in catalog['xml']}==actual
+assert len(catalog['xml'])==len(actual)
+assert Counter(e['category'] for e in catalog['xml'])=={'translation':9324,'nonCyrillic':105,'missing':91}
+sources=load(OUT/'english-sources.json')['entries']
+assert {(e['file'],e['key'],e['index']):e['english'] for e in sources}=={(e['file'],e['key'],e['index']):e['before'] for e in catalog['xml']}
+for e in catalog['xml']:
+    key=e['key']+(f' [li {e["index"]}]' if e['index'] is not None else '')
+    matches=[line for line in transindex.get('| '+cell(key)+' | ',[]) if line.endswith(' | '+cell(e['before'])+' | '+cell(e['after'])+' |')]
+    assert matches,(e['file'],key)
+    assert '### '+e['file'] in translated
+for name,field,prefix,cat in [('KeyedCorrections.json','Key','K','correctedKeyed'),('DefCorrections.json','Path','D','correctedDefinitions')]:
+    entries=load(ROOT/'Compatibility'/name)
+    assert len(entries)==len(catalog[cat])
+    for i,(entry,saved) in enumerate(zip(entries,catalog[cat]),1):
+        assert all(saved[k]==v for k,v in entry.items())
+        assert mainrows[row((f'{prefix}{i:03}',entry[field],entry['Previous'],entry['Russian'],saved['Reason']))]==1
+repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
+assert {k:len(v) for k,v in repairs.items()}=={'Inactive':3989,'ObsoleteFields':255,'Duplicates':27}
+for kind,entries in repairs.items():
+    for i,e in enumerate(entries,1):
+        values=[f'{kind[0]}{i:04}',e['Path']]
+        if kind=='Inactive':assert e['Path'].split('.')[0]==e['DefName']
+        if kind=='Duplicates':values.extend([e['AppliedAlias'],e['FieldPath']])
+        assert mainrows[row(values)]==1,(kind,i)
+        assert f"### {e['Type']} / {e['File']}" in main
+late=load(ROOT/'Compatibility/LateStrings.json')
+for e in late:
+    if re.search('[А-Яа-яЁё]',e['English']):
+        assert cell(e['Name']+'.'+e['Path']) in main and cell(e['Russian']) in main
+    else:assert transrows[row((e['Type']+' / '+e['Name']+'.'+e['Path'],e['English'],e['Russian']))]==1
+rules=load(ROOT/'Compatibility/ExistingRuleCorrections.json')
+for e in rules:assert transrows[row((e['Type']+' / '+e['File']+' / '+e['Path'],e['Previous'],e['Russian']))]==1
+examples=load(OUT/'examples.json')
+items=[e for group in examples.values() for e in group]
+assert len(items)==28 and len({e['key'] for e in items})==28
+for e in items:
+    candidates=[(v['before'],v['after']) for v in catalog['xml'] if v['key']==e['key']]
+    candidates += [(v['Previous'],v['Russian']) for group,field in [('correctedKeyed','Key'),('correctedDefinitions','Path')] for v in catalog[group] if v[field]==e['key']]
+    assert (e['before'],e['after']) in candidates,e['key']
+files=sorted((OUT/'png').glob('*.png')); assert len(files)==5
+cards=[]
+with zipfile.ZipFile(OUT/'HSK-Russian-Localization-extended-post-cards.zip') as archive:
+    assert archive.testzip() is None
+    assert len(archive.namelist())==5
+    for p in files:
+        with Image.open(p) as im:assert im.size==(3200,2400) and im.mode=='RGB'
+        member=next(n for n in archive.namelist() if Path(n).name==p.name)
+        assert archive.read(member)==p.read_bytes()
+        cards.append({'path':p.relative_to(OUT).as_posix(),'sha256':sha(p),'width':3200,'height':2400})
+assert (OUT/'README.md').stat().st_size<512*1024
+assert (OUT/'TRANSLATIONS.md').stat().st_size<2_000_000
+for name in ['Build-HskLocalizationCatalog.py','Render-HskPostCards.py','Test-HskPostCatalog.py']:ast.parse(read(ROOT/'tools'/name))
+pdf=ROOT/'docs/localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf'
+assert sha(pdf)=='5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f'
+result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9520,'englishToRussianRecords':9346,'xmlTranslationRecords':9324,'russianCorrectionRecords':112,'compatibilityRecords':4271,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':True,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','examples.json','layout-check.json']}}
+(OUT/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+print('PASS: 9520 XML entries; 112 corrections; 4271 compatibility rules; 9346 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')
