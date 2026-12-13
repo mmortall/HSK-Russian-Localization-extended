@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Automatic.description>Если содержимое скрыто, показывать названия предметов и их количество. Если содержимое видно или хранилище принимает предметы только одного вида, показывать лишь количество.</Automatic.description>
+  <Automatic.label>Автоматически</Automatic.label>
+  <Names.description>Показывать названия хранимых предметов, по одному на строку</Names.description>
+  <Names.label>Названия предметов</Names.label>
+  <NamesOrNameCount.description>Показывать до 3 названий предметов, по одному на строку. Если названий больше, показывать число разных наименований</NamesOrNameCount.description>
+  <NamesOrNameCount.label>Названия предметов или число наименований</NamesOrNameCount.label>
+  <NamesOrTotalCount.description>Показывать до 3 названий предметов, по одному на строку. Если названий больше, показывать общее количество предметов</NamesOrTotalCount.description>
+  <NamesOrTotalCount.label>Названия предметов или общее количество</NamesOrTotalCount.label>
+  <NamesWithCount.description>Показывать названия и количество предметов в формате «Предмет × N», по одной записи на строку</NamesWithCount.description>
+  <NamesWithCount.label>Названия предметов и количество</NamesWithCount.label>
+  <NamesWithCountOrTotalCount.description>Показывать до трёх видов предметов в формате «Предмет × количество», каждый на отдельной строке. Если видов больше, показывать только общее количество.</NamesWithCountOrTotalCount.description>
+  <NamesWithCountOrTotalCount.label>Названия с количеством или общее количество</NamesWithCountOrTotalCount.label>
+  <None.description>Скрыть все подписи</None.description>
+  <None.label>Нет</None.label>
+  <TotalCount.description>Показывать общее количество предметов в хранилище в формате [ COUNT ]</TotalCount.description>
+  <TotalCount.label>Всего</TotalCount.label>
+  <Vanilla.description>Показывать количество отдельно на каждом предмете</Vanilla.description>
+  <Vanilla.label>Как в основной игре</Vanilla.label>
+</LanguageData>

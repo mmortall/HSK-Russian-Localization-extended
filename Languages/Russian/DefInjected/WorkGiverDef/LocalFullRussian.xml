@@ -1,0 +1,134 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <DisassembleVehicle.gerund>разборка</DisassembleVehicle.gerund>
+  <DisassembleVehicle.label>разобрать транспорт</DisassembleVehicle.label>
+  <DisassembleVehicle.verb>разбирать</DisassembleVehicle.verb>
+  <FinishOff.gerund>добивание</FinishOff.gerund>
+  <FinishOff.label>добить существо</FinishOff.label>
+  <FinishOff.verb>добить</FinishOff.verb>
+  <HSK_FullReconstruction.gerund>реконструкция</HSK_FullReconstruction.gerund>
+  <HSK_FullReconstruction.label>реконструировать</HSK_FullReconstruction.label>
+  <HSK_FullReconstruction.verb>реконструировать</HSK_FullReconstruction.verb>
+  <HSK_WashApparel.gerund>стирка одежды</HSK_WashApparel.gerund>
+  <HSK_WashApparel.label>стирать одежду</HSK_WashApparel.label>
+  <HSK_WashApparel.verb>стирать</HSK_WashApparel.verb>
+  <HaulExplicitly.verb>перенести</HaulExplicitly.verb>
+  <HaulUrgently.gerund>срочная переноска</HaulUrgently.gerund>
+  <HaulUrgently.label>срочно переносить вещи</HaulUrgently.label>
+  <HaulUrgently.verb>срочно перенести</HaulUrgently.verb>
+  <HelpPackVehicleCaravan.gerund>погрузка</HelpPackVehicleCaravan.gerund>
+  <HelpPackVehicleCaravan.label>загрузить транспорт</HelpPackVehicleCaravan.label>
+  <HelpPackVehicleCaravan.verb>загружать</HelpPackVehicleCaravan.verb>
+  <LoadUpgradeMaterials.gerund>погрузка</LoadUpgradeMaterials.gerund>
+  <LoadUpgradeMaterials.label>загрузить материалы</LoadUpgradeMaterials.label>
+  <LoadUpgradeMaterials.verb>загрузить</LoadUpgradeMaterials.verb>
+  <ModifyWeapons.gerund>установка модификаций на</ModifyWeapons.gerund>
+  <ModifyWeapons.label>модифицировать оружие</ModifyWeapons.label>
+  <ModifyWeapons.verb>установить модули</ModifyWeapons.verb>
+  <OperateBombTimer.gerund>работа с таймером бомбы</OperateBombTimer.gerund>
+  <OperateBombTimer.label>работать с детонатором</OperateBombTimer.label>
+  <OperateBombTimer.verb>работа с таймером бомбы</OperateBombTimer.verb>
+  <PS_BringToProcessor.gerund>доставка ингредиентов в</PS_BringToProcessor.gerund>
+  <PS_BringToProcessor.label>принести ингредиент в переработчик</PS_BringToProcessor.label>
+  <PS_BringToProcessor.verb>доставить ингредиенты в</PS_BringToProcessor.verb>
+  <PS_DrainOutOfStorage.gerund>выкачивание из хранилища</PS_DrainOutOfStorage.gerund>
+  <PS_DrainOutOfStorage.label>выкачивать из хранилища</PS_DrainOutOfStorage.label>
+  <PS_DrainOutOfStorage.verb>выкачивать из хранилища</PS_DrainOutOfStorage.verb>
+  <PS_FillStorage.gerund>заполнение хранилища</PS_FillStorage.gerund>
+  <PS_FillStorage.label>заполнить хранилище</PS_FillStorage.label>
+  <PS_FillStorage.verb>заполнить хранилище</PS_FillStorage.verb>
+  <PS_PickUpProcessor.gerund>получение продукции из</PS_PickUpProcessor.gerund>
+  <PS_PickUpProcessor.label>забрать продукцию из переработчика</PS_PickUpProcessor.label>
+  <PS_PickUpProcessor.verb>забрать продукцию из</PS_PickUpProcessor.verb>
+  <PackVehicle.gerund>погрузка</PackVehicle.gerund>
+  <PackVehicle.label>загрузить транспорт</PackVehicle.label>
+  <PackVehicle.verb>загружать</PackVehicle.verb>
+  <PackVehicleTurret.gerund>погрузка</PackVehicleTurret.gerund>
+  <PackVehicleTurret.label>загрузить транспорт</PackVehicleTurret.label>
+  <PackVehicleTurret.verb>загружать</PackVehicleTurret.verb>
+  <PaintVehicle.gerund>покраска</PaintVehicle.gerund>
+  <PaintVehicle.label>покрасить транспорт</PaintVehicle.label>
+  <PaintVehicle.verb>красить</PaintVehicle.verb>
+  <RefuelVehicle.gerund>дозаправка</RefuelVehicle.gerund>
+  <RefuelVehicle.label>заправить транспорт</RefuelVehicle.label>
+  <RefuelVehicle.verb>заправлять</RefuelVehicle.verb>
+  <ReloadAutoLoader.gerund>перезарядка</ReloadAutoLoader.gerund>
+  <ReloadAutoLoader.label>пополнить контейнер боеприпасов</ReloadAutoLoader.label>
+  <ReloadAutoLoader.verb>перезаряжать</ReloadAutoLoader.verb>
+  <RemoveFuelFromVehicle.gerund>слив топлива</RemoveFuelFromVehicle.gerund>
+  <RemoveFuelFromVehicle.label>слить топливо из транспорта</RemoveFuelFromVehicle.label>
+  <RemoveFuelFromVehicle.verb>сливать топливо</RemoveFuelFromVehicle.verb>
+  <RepairVehicle.gerund>ремонт</RepairVehicle.gerund>
+  <RepairVehicle.label>отремонтировать транспорт</RepairVehicle.label>
+  <RepairVehicle.verb>ремонтировать</RepairVehicle.verb>
+  <SolarWeb-Stratum-BuildCustomRoof.gerund>установка крыши</SolarWeb-Stratum-BuildCustomRoof.gerund>
+  <SolarWeb-Stratum-BuildCustomRoof.verb>установить крышу</SolarWeb-Stratum-BuildCustomRoof.verb>
+  <SolarWeb-Stratum-CleanSkylights.gerund>мытьё окна в крыше</SolarWeb-Stratum-CleanSkylights.gerund>
+  <SolarWeb-Stratum-CleanSkylights.verb>вымыть окно в крыше</SolarWeb-Stratum-CleanSkylights.verb>
+  <SolarWeb-Stratum-DeliverRoofIngredients.gerund>переноска материалов для крыши</SolarWeb-Stratum-DeliverRoofIngredients.gerund>
+  <SolarWeb-Stratum-DeliverRoofIngredients.verb>доставить материалы для крыши</SolarWeb-Stratum-DeliverRoofIngredients.verb>
+  <SolarWeb-Stratum-DeliverRoofIngredientsHaul.gerund>переноска материалов для крыши</SolarWeb-Stratum-DeliverRoofIngredientsHaul.gerund>
+  <SolarWeb-Stratum-DeliverRoofIngredientsHaul.verb>доставить материалы для крыши</SolarWeb-Stratum-DeliverRoofIngredientsHaul.verb>
+  <SolarWeb-Stratum-FightRoofFires.gerund>тушение</SolarWeb-Stratum-FightRoofFires.gerund>
+  <SolarWeb-Stratum-FightRoofFires.verb>тушить</SolarWeb-Stratum-FightRoofFires.verb>
+  <SolarWeb-Stratum-OperateRetractableRoofConsole.gerund>работа за пультом управления крышей</SolarWeb-Stratum-OperateRetractableRoofConsole.gerund>
+  <SolarWeb-Stratum-OperateRetractableRoofConsole.verb>работать за пультом управления крышей</SolarWeb-Stratum-OperateRetractableRoofConsole.verb>
+  <SolarWeb-Stratum-RepairCustomRoof.gerund>ремонт крыши</SolarWeb-Stratum-RepairCustomRoof.gerund>
+  <SolarWeb-Stratum-RepairCustomRoof.verb>отремонтировать крышу</SolarWeb-Stratum-RepairCustomRoof.verb>
+  <SolarWeb-Stratum-SmoothRoof.gerund>сглаживание крыши</SolarWeb-Stratum-SmoothRoof.gerund>
+  <SolarWeb-Stratum-SmoothRoof.verb>выровнять крышу</SolarWeb-Stratum-SmoothRoof.verb>
+  <VEF_AnimalResource.gerund>сбор продукции у</VEF_AnimalResource.gerund>
+  <VEF_AnimalResource.label>собрать продукцию животного</VEF_AnimalResource.label>
+  <VEF_AnimalResource.verb>собрать продукцию у</VEF_AnimalResource.verb>
+  <VEF_Art_ConstructDeliverResourcesToBlueprints.gerund>работа над</VEF_Art_ConstructDeliverResourcesToBlueprints.gerund>
+  <VEF_Art_ConstructDeliverResourcesToBlueprints.label>доставить ресурсы к чертежам</VEF_Art_ConstructDeliverResourcesToBlueprints.label>
+  <VEF_Art_ConstructDeliverResourcesToBlueprints.verb>работать над</VEF_Art_ConstructDeliverResourcesToBlueprints.verb>
+  <VEF_Art_ConstructDeliverResourcesToFrames.gerund>работа над</VEF_Art_ConstructDeliverResourcesToFrames.gerund>
+  <VEF_Art_ConstructDeliverResourcesToFrames.label>доставить ресурсы к каркасам</VEF_Art_ConstructDeliverResourcesToFrames.label>
+  <VEF_Art_ConstructDeliverResourcesToFrames.verb>работать над</VEF_Art_ConstructDeliverResourcesToFrames.verb>
+  <VEF_Art_ConstructFinishFrames.gerund>работа над</VEF_Art_ConstructFinishFrames.gerund>
+  <VEF_Art_ConstructFinishFrames.label>завершить строительство каркасов</VEF_Art_ConstructFinishFrames.label>
+  <VEF_Art_ConstructFinishFrames.verb>работать над</VEF_Art_ConstructFinishFrames.verb>
+  <VEF_DestroyItems.gerund>уничтожение предметов</VEF_DestroyItems.gerund>
+  <VEF_DestroyItems.label>уничтожать предметы</VEF_DestroyItems.label>
+  <VEF_DestroyItems.verb>уничтожать предметы</VEF_DestroyItems.verb>
+  <VEF_ExtractFlower.gerund>извлечение</VEF_ExtractFlower.gerund>
+  <VEF_ExtractFlower.label>извлечь цветок</VEF_ExtractFlower.label>
+  <VEF_ExtractFlower.verb>извлечь</VEF_ExtractFlower.verb>
+  <VEF_FightCustomFire.gerund>тушение</VEF_FightCustomFire.gerund>
+  <VEF_FightCustomFire.label>бороться с пожарами</VEF_FightCustomFire.label>
+  <VEF_FightCustomFire.verb>тушить</VEF_FightCustomFire.verb>
+  <VEF_RefuelSecondary.gerund>пополнение боезапаса</VEF_RefuelSecondary.gerund>
+  <VEF_RefuelSecondary.label>пополнить боезапас</VEF_RefuelSecondary.label>
+  <VEF_RefuelSecondary.verb>пополнить боезапас</VEF_RefuelSecondary.verb>
+  <VEF_RemoveWeeds.gerund>удаление сорняков</VEF_RemoveWeeds.gerund>
+  <VEF_RemoveWeeds.label>удалять сорняки</VEF_RemoveWeeds.label>
+  <VEF_RemoveWeeds.verb>удалять сорняки</VEF_RemoveWeeds.verb>
+  <VFE_Loot.gerund>сбор добычи</VFE_Loot.gerund>
+  <VFE_Loot.label>собрать добычу</VFE_Loot.label>
+  <VFE_Loot.verb>собрать добычу</VFE_Loot.verb>
+  <VFE_StudyBuilding.gerund>изучение</VFE_StudyBuilding.gerund>
+  <VFE_StudyBuilding.label>изучить постройку</VFE_StudyBuilding.label>
+  <VFE_StudyBuilding.verb>изучить</VFE_StudyBuilding.verb>
+  <VQEMH_HunterHuntMonster.gerund>охота на</VQEMH_HunterHuntMonster.gerund>
+  <VQEMH_HunterHuntMonster.label>охотиться на монстров</VQEMH_HunterHuntMonster.label>
+  <VQEMH_HunterHuntMonster.verb>охотиться на</VQEMH_HunterHuntMonster.verb>
+  <VVE_CloseGarages.gerund>закрытие гаражных ворот</VVE_CloseGarages.gerund>
+  <VVE_CloseGarages.label>закрыть гаражные ворота</VVE_CloseGarages.label>
+  <VVE_CloseGarages.verb>закрыть гаражные ворота</VVE_CloseGarages.verb>
+  <VVE_DoBillsGarageBench.gerund>работа за</VVE_DoBillsGarageBench.gerund>
+  <VVE_DoBillsGarageBench.label>изготавливать предметы на гаражном верстаке</VVE_DoBillsGarageBench.label>
+  <VVE_DoBillsGarageBench.verb>работа</VVE_DoBillsGarageBench.verb>
+  <VVE_OpenGarages.gerund>открытие гаражных ворот</VVE_OpenGarages.gerund>
+  <VVE_OpenGarages.label>открыть гаражные ворота</VVE_OpenGarages.label>
+  <VVE_OpenGarages.verb>открыть гаражные ворота</VVE_OpenGarages.verb>
+  <VVE_RestoreWreck.gerund>восстановление</VVE_RestoreWreck.gerund>
+  <VVE_RestoreWreck.label>восстанавливать разбитый транспорт</VVE_RestoreWreck.label>
+  <VVE_RestoreWreck.verb>восстанавливать</VVE_RestoreWreck.verb>
+  <WorkOnUpgrade.gerund>модернизация</WorkOnUpgrade.gerund>
+  <WorkOnUpgrade.label>модернизировать транспорт</WorkOnUpgrade.label>
+  <WorkOnUpgrade.verb>модернизировать</WorkOnUpgrade.verb>
+  <washChild.gerund>мытьё</washChild.gerund>
+  <washChild.label>мыть ребенка</washChild.label>
+  <washChild.verb>мыть</washChild.verb>
+</LanguageData>

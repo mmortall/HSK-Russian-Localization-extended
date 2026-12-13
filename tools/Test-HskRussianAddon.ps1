@@ -1,0 +1,59 @@
+[CmdletBinding()]
+param(
+    [Parameter(Mandatory)][string]$Archive,
+    [Parameter(Mandatory)][string]$ExpectedRevision
+)
+$ErrorActionPreference = 'Stop'
+$checksumFile = "$Archive.sha256"
+$actualChecksum = (Get-FileHash -LiteralPath $Archive -Algorithm SHA256).Hash.ToLowerInvariant()
+$expectedChecksum = (Get-Content -LiteralPath $checksumFile -Raw).Trim()
+if ($expectedChecksum -cne "$actualChecksum  $([IO.Path]::GetFileName($Archive))") { throw 'Archive checksum mismatch' }
+$zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path -LiteralPath $Archive).Path)
+try {
+    $root = 'Local-HSK-Russian-Supplement/'
+    $entries = @{}
+    foreach ($entry in $zip.Entries) {
+        $name = $entry.FullName.Replace('\','/')
+        if (!$name.StartsWith($root, [StringComparison]::Ordinal) -or $name.Contains('../')) { throw "Unexpected archive path: $name" }
+        if ($name.EndsWith('/')) { continue }
+        $relative = $name.Substring($root.Length)
+        if ($entries.ContainsKey($relative)) { throw "Duplicate archive entry: $relative" }
+        $entries[$relative] = $entry
+    }
+    function Read-EntryText($entry) {
+        $reader = [IO.StreamReader]::new($entry.Open())
+        try { $reader.ReadToEnd() } finally { $reader.Dispose() }
+    }
+    foreach ($required in 'build-manifest.json','Assemblies/LocalHskRussian.dll','About/About.xml','README.md','CREDITS.md','Compatibility/LocalHskRussian.csproj') {
+        if (!$entries.ContainsKey($required)) { throw "Missing package file: $required" }
+    }
+    $manifest = (Read-EntryText $entries['build-manifest.json']) | ConvertFrom-Json
+    if ($manifest.schemaVersion -ne 1 -or $manifest.target -cne 'hsk-russian-addon' -or $manifest.revision -cne $ExpectedRevision -or $manifest.dirty -ne $false) {
+        throw 'Package must identify expected clean source revision and addon target'
+    }
+    $listed = @{}
+    foreach ($file in $manifest.files) {
+        if ($listed.ContainsKey($file.path) -or !$entries.ContainsKey($file.path)) { throw "Invalid manifest entry: $($file.path)" }
+        $listed[$file.path] = $true
+        $stream = $entries[$file.path].Open()
+        try { $hash = [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($stream)).ToLowerInvariant() } finally { $stream.Dispose() }
+        if ($hash -cne $file.sha256) { throw "File hash mismatch: $($file.path)" }
+    }
+    if ($entries.Count -ne ($listed.Count + 1)) { throw 'Package contains files absent from manifest' }
+    $dlls = @($entries.Keys | Where-Object { $_ -like '*.dll' })
+    if ($dlls.Count -ne 1 -or $dlls[0] -cne 'Assemblies/LocalHskRussian.dll') { throw 'Package must contain only addon DLL' }
+    $translations = 0
+    foreach ($name in $entries.Keys) {
+        if ($name -like '*.xml') {
+            $xml = [xml](Read-EntryText $entries[$name])
+            if ($name -like 'Languages/*') {
+                if ($xml.DocumentElement.Name -cne 'LanguageData') { throw "Invalid translation root: $name" }
+                $translations += $xml.DocumentElement.ChildNodes.Where({ $_.NodeType -eq 'Element' }).Count
+            }
+        } elseif ($name -like '*.json') {
+            $null = (Read-EntryText $entries[$name]) | ConvertFrom-Json
+        }
+    }
+    if ($translations -eq 0) { throw 'No translation entries packaged' }
+    Write-Output "Verified $($entries.Count) files, $translations translation entries, source $ExpectedRevision"
+} finally { $zip.Dispose() }

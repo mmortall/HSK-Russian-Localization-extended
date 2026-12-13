@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <UseReferenceAssemblies Condition="'$(UseReferenceAssemblies)' == ''">false</UseReferenceAssemblies>
+    <RimWorldRoot Condition="'$(RimWorldRoot)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldRoot>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseReferenceAssemblies)' != 'true'">
+    <Reference Include="$(RimWorldRoot)\Assembly-CSharp.dll;$(RimWorldRoot)\UnityStubs.dll;$(RimWorldRoot)\Mods\Harmony\Assemblies\0Harmony.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UseReferenceAssemblies)' == 'true'">
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" PrivateAssets="all" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.7" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>

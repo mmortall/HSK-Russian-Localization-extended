@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Behir.lifeStages.Behir.label>Бехир</Behir.lifeStages.Behir.label>
+  <CE_Mercenary_MachineGunner.label>наемный пулеметчик</CE_Mercenary_MachineGunner.label>
+  <HMC_DirtmoleColonist.label>колонист-кроточеловек</HMC_DirtmoleColonist.label>
+  <HMC_GenieColonist.label>колонист-инж</HMC_GenieColonist.label>
+  <HMC_HighmateColonist.label>колонист-ангел</HMC_HighmateColonist.label>
+  <HMC_Homunculus_person.label>член</HMC_Homunculus_person.label>
+  <HMC_HussarColonist.label>колонист-гусар</HMC_HussarColonist.label>
+  <HMC_ImpidColonist.label>колонист-импид</HMC_ImpidColonist.label>
+  <HMC_LizardoggoColonist.label>колонист-ящеропёс</HMC_LizardoggoColonist.label>
+  <HMC_NeanderthalColonist.label>колонист-неандерталец</HMC_NeanderthalColonist.label>
+  <HMC_PigskinColonist.label>колонист-свиночеловек</HMC_PigskinColonist.label>
+  <HMC_SanguophageColonist.label>колонист-гемофаг</HMC_SanguophageColonist.label>
+  <HMC_TeljorColonist.label>колонист-тельор</HMC_TeljorColonist.label>
+  <HMC_WasterColonist.label>колонист-мусорщик</HMC_WasterColonist.label>
+  <HMC_YttakinColonist.label>колонист-иттакин</HMC_YttakinColonist.label>
+  <ResistanceBodyguard.label>Т-киборг</ResistanceBodyguard.label>
+  <SkynetAgent.label>Т-гибрид</SkynetAgent.label>
+  <SkynetAgentEvent.label>Т-гибрид</SkynetAgentEvent.label>
+  <SkynetAgentHighTech.label>Т-гибрид</SkynetAgentHighTech.label>
+  <SkynetCovert.label>Космический беженец</SkynetCovert.label>
+  <SkynetCovertTraveller.label>Чужестранец</SkynetCovertTraveller.label>
+  <Tribal_Archer_Neanderthal.label>Неандерталец-лучник</Tribal_Archer_Neanderthal.label>
+  <Tribal_Berserker_Neanderthal.label>Неандерталец-берсерк</Tribal_Berserker_Neanderthal.label>
+  <Tribal_ChiefMelee_Neanderthal.label>вождь-берсерк</Tribal_ChiefMelee_Neanderthal.label>
+  <Tribal_ChiefRanged_Neanderthal.label>вождь-лучник</Tribal_ChiefRanged_Neanderthal.label>
+  <Tribal_Demoman_Neanderthal.label>Неандерталец-подрывник</Tribal_Demoman_Neanderthal.label>
+  <Tribal_HeavyArcher_Neanderthal.label>Неандерталец — тяжёлый лучник</Tribal_HeavyArcher_Neanderthal.label>
+  <Tribal_Hunter_Neanderthal.label>Неандерталец-охотник</Tribal_Hunter_Neanderthal.label>
+  <Tribal_Penitent_Neanderthal.label>кающийся неандерталец</Tribal_Penitent_Neanderthal.label>
+  <Tribal_Warrior_Neanderthal.label>Неандерталец-воин</Tribal_Warrior_Neanderthal.label>
+  <WandererJoiner_OldMan.label>сельский житель</WandererJoiner_OldMan.label>
+</LanguageData>

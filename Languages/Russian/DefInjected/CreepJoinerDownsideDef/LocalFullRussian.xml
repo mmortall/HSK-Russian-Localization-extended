@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Aggressive.label>агрессивность</Aggressive.label>
+  <Aggressive.letterLabel>{PAWN_nameDef} проявляет агрессию</Aggressive.letterLabel>
+  <CrumblingMind.label>отмирание разума</CrumblingMind.label>
+  <Disturbing.label>вселяет тревогу</Disturbing.label>
+  <EntityJailbreaker.label>побег твари</EntityJailbreaker.label>
+  <Leaves.label>уходит</Leaves.label>
+  <Leaves.letterLabel>{PAWN_nameDef} уходит</Leaves.letterLabel>
+  <Metalhorror.label>металлическая жуть</Metalhorror.label>
+  <Nothing.label>ничего</Nothing.label>
+  <OrganDecay.label>распад органа</OrganDecay.label>
+  <PsychicAgony.label>пси-агония</PsychicAgony.label>
+  <PsychicAgony.letterLabel>Пси-агония</PsychicAgony.letterLabel>
+</LanguageData>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf8'?>
+<ModMetaData>
+  <name>HSK Russian Localization Extended</name>
+  <url>https://github.com/mmortall/HSK-Russian-Localization-extended</url>
+  <author>mmortall and HSK translation contributors</author>
+  <packageId>local.hsk.russian.supplement</packageId>
+  <description>Русский перевод и исправления локализации для HSK Alpha и включённых дополнений. Загружать после переводимых модов. Исходные файлы HSK не изменяются.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>zeracronius.dynamictradeinterface</li>
+    <li>dra.stylechangeanytime</li>
+    <li>likeafox.haulexplicitly</li>
+    <li>mlie.enemyselfpreservation</li>
+    <li>ninagoblin.nooneleftbehind</li>
+    <li>mehni.pickupandhaul</li>
+    <li>jaxe.bubbles</li>
+    <li>owlchemist.toggleablereadouts</li>
+    <li>nonnonstop.resizefiltertab</li>
+    <li>nonnonstop.resizearchitectinfo</li>
+    <li>nonnonstop.resizecharacterinfo</li>
+    <li>syrus.hmschoice</li>
+    <li>battlemage64.peoplecanchange</li>
+    <li>ceteam.combatextended</li>
+    <li>skyarkhangel.hsk</li>
+    <li>dubwise.dubsbadhygiene</li>
+    <li>mrhydralisk.layeredatmosphereorbit</li>
+    <li>amch.needbaroverflow</li>
+    <li>scherub.planningextended</li>
+    <li>mlie.xndrenameeverything</li>
+    <li>dubwise.rimatomics</li>
+    <li>dubwise.rimefeller</li>
+    <li>mmortall.hsk.woodenweaponrecycling</li>
+  </loadAfter>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+  </modDependencies>
+</ModMetaData>

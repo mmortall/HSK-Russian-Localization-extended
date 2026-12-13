@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AllowAllDesignator.description>Снимает запрет со всех предметов на карте.
+Нажмите для активации.
+&lt;b&gt;Удерживайте Ctrl/Option&lt;/b&gt;, чтобы включить постройки.
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы включить скелеты и несвежие трупы.</AllowAllDesignator.description>
+  <AllowAllDesignator.label>Разрешить всё</AllowAllDesignator.label>
+  <AllowDesignator.description>Снять запрет со всех предметов в выбранной области.
+Нажмите и перетащите курсор, чтобы выделить область.</AllowDesignator.description>
+  <AllowDesignator.label>Разрешить выбранное</AllowDesignator.label>
+  <FinishOffDesignator.description>Быстро и безболезненно добить поверженных существ.
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы включить колонистов и союзников.</FinishOffDesignator.description>
+  <FinishOffDesignator.label>Добить</FinishOffDesignator.label>
+  <ForbidDesignator.description>Запретить все предметы в выбранной области.
+Нажмите и перетащите курсор, чтобы выделить область.</ForbidDesignator.description>
+  <ForbidDesignator.label>Запретить выбранное</ForbidDesignator.label>
+  <HarvestFullyGrownDesignator.description>Приказать собрать урожай и срубить деревья, которые уже дадут максимум ресурсов.
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы выбрать только культуры.
+&lt;b&gt;Удерживайте Ctrl/Option&lt;/b&gt;, чтобы выбрать только деревья.</HarvestFullyGrownDesignator.description>
+  <HarvestFullyGrownDesignator.label>Собрать созревший урожай</HarvestFullyGrownDesignator.label>
+  <HaulUrgentlyDesignator.description>Отметьте предметы для срочной переноски. Поселенцы отложат другие дела, пока не перенесут их.
+Приоритет настраивается на вкладке «Работа».
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы прервать текущую работу поселенцев.</HaulUrgentlyDesignator.description>
+  <HaulUrgentlyDesignator.label>Срочно перенести</HaulUrgentlyDesignator.label>
+  <SelectSimilarDesignator.description>Выбирает только объекты, похожие на уже выделенные.
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы добавить объекты к выделению.
+&lt;b&gt;Удерживайте Alt&lt;/b&gt;, чтобы снять ограничение на количество выбранных объектов.</SelectSimilarDesignator.description>
+  <SelectSimilarDesignator.label>Выбрать похожие</SelectSimilarDesignator.label>
+  <StripMineDesignator.description>Размечает сеть шахтных ходов так, чтобы повысить шансы обнаружить скрытые залежи руды.
+&lt;b&gt;Удерживайте Shift&lt;/b&gt;, чтобы открыть окно настроек или применить текущие настройки при разметке.</StripMineDesignator.description>
+  <StripMineDesignator.label>Копать полосами</StripMineDesignator.label>
+</LanguageData>

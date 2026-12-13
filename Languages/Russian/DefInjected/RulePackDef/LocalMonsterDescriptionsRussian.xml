@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VQEMH_MonsterDescription.rulePack.rulesStrings>
+    <li>r_description(HasAttributes==false)-&gt;О существе «[MonsterName]» мало что известно.</li>
+    <li>r_description(HasAttributes==true)-&gt;[OpeningSentence] [AttributeSentences] [RemainingTraitsSentence]</li>
+    <li>RemainingTraitsSentence(HasRemainingTraits==false)-&gt;</li>
+    <li>RemainingTraitsSentence(HasRemainingTraits==true)-&gt;[RemainingTraitsBeginning] [RemainingTraits].</li>
+  </VQEMH_MonsterDescription.rulePack.rulesStrings>
+  <VQEMH_MonsterDescription_Observations.rulePack.rulesStrings>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;[AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;По распространённым описаниям, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;По описаниям исследователей, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;В полевых заметках сказано, что [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;По словам охотников, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;По имеющимся свидетельствам, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;При внимательном наблюдении видно, что [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Судя по всему, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [AttributeAdjective] [MonsterName] предстает как [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Наблюдатели сходятся во мнении, что [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;Как отмечено в отчётах, [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==AttributeState)-&gt;При ближайшем рассмотрении [AttributeAdjective] [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;[MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;По распространённым описаниям, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;По описаниям исследователей, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;В полевых заметках сказано, что [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;По словам охотников, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;По имеющимся свидетельствам, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;При внимательном наблюдении видно, что [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Судя по всему, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Очевидцы запомнили следующее — [MonsterName] предстает как [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Наблюдатели сходятся во мнении, что [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;Как отмечено в отчётах, [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeState)-&gt;При ближайшем рассмотрении [MonsterName] — [AttributeState]</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==Trait)-&gt;Отличительная черта вида «[AttributeAdjective] [MonsterName]» — [AttributeTrait].</li>
+    <li>r_opening(HasAdjective==true,SentenceForm==Trait)-&gt;Охотники определяют вид «[AttributeAdjective] [MonsterName]» по следующему признаку — [AttributeTrait].</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==Trait)-&gt;Отличительная черта вида «[MonsterName]» — [AttributeTrait].</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==Trait)-&gt;Охотники определяют вид «[MonsterName]» по следующему признаку — [AttributeTrait].</li>
+    <li>OpeningSubject(HasAdjective==true)-&gt;[AttributeAdjective] [MonsterName]</li>
+    <li>OpeningSubject(HasAdjective==false)-&gt;[MonsterName]</li>
+    <li>r_opening(SentenceForm==AttributeScientific)-&gt;Исследователи вида «[OpeningSubject]» сходятся во мнении, что [AttributeScientific]</li>
+    <li>r_opening(SentenceForm==AttributeScientific)-&gt;Изучение вида «[OpeningSubject]» даёт основания считать, что [AttributeScientific]</li>
+    <li>r_opening(SentenceForm==AttributeScientific)-&gt;При внимательном изучении вида «[OpeningSubject]» выяснилось, что [AttributeScientific]</li>
+    <li>r_opening(SentenceForm==AttributeWitness)-&gt;Те, кому встретился зверь «[OpeningSubject]», сообщали, что [AttributeWitness]</li>
+    <li>r_opening(SentenceForm==AttributeWitness)-&gt;Пережившие встречу с видом «[OpeningSubject]» вспоминали, что [AttributeWitness]</li>
+    <li>r_opening(SentenceForm==AttributeWitness)-&gt;Очевидцы, видевшие зверя «[OpeningSubject]», сходятся во мнении, что [AttributeWitness]</li>
+    <li>r_opening(SentenceForm==AttributeCapability)-&gt;Зверь «[OpeningSubject]» может [AttributeCapability]</li>
+    <li>r_opening(SentenceForm==AttributeCapability)-&gt;Охотники видели, как зверь «[OpeningSubject]» способен [AttributeCapability]</li>
+    <li>r_opening(SentenceForm==AttributeCapability)-&gt;Известно, что зверь «[OpeningSubject]» умеет [AttributeCapability]</li>
+    <li>r_opening(HasAdjective==false,SentenceForm==AttributeStandalone)-&gt;[AttributeStandalone]</li>
+    <li>r_observation(SentenceForm==AttributeScientific)-&gt;[AttributeScientificBeginning] [AttributeScientific]</li>
+    <li>r_observation(SentenceForm==AttributeWitness)-&gt;[AttributeWitnessBeginning] [AttributeWitness]</li>
+    <li>r_observation(SentenceForm==AttributeState)-&gt;[AttributeStateBeginning] [AttributeState]</li>
+    <li>r_observation(SentenceForm==AttributeCapability)-&gt;[AttributeCapabilityBeginning] [AttributeCapability]</li>
+    <li>r_observation(SentenceForm==AttributeStandalone)-&gt;[AttributeStandalone]</li>
+    <li>r_observation(SentenceForm==Trait)-&gt;[AttributeTraitBeginning] [AttributeTrait].</li>
+  </VQEMH_MonsterDescription_Observations.rulePack.rulesStrings>
+  <VQEMH_MonsterDescription_Beginnings.rulePack.rulesStrings>
+    <li>AttributeScientificBeginning-&gt;Исследователи сходятся во мнении, что</li>
+    <li>AttributeScientificBeginning-&gt;Полевые исследования позволяют предположить, что</li>
+    <li>AttributeScientificBeginning-&gt;Внимательное изучение показывает, что</li>
+    <li>AttributeScientificBeginning-&gt;Анатомический анализ показывает, что</li>
+    <li>AttributeScientificBeginning-&gt;По результатам текущих наблюдений можно предположить, что</li>
+    <li>AttributeScientificBeginning-&gt;Исследователи установили, что</li>
+    <li>AttributeScientificBeginning-&gt;Имеющиеся данные позволяют предположить, что</li>
+    <li>AttributeScientificBeginning-&gt;Изучение существа показало, что</li>
+    <li>AttributeScientificBeginning-&gt;Полевые исследования указывают на то, что</li>
+    <li>AttributeScientificBeginning-&gt;Исследователи отметили, что</li>
+    <li>AttributeScientificBeginning-&gt;В ходе тщательного наблюдения выяснилось, что</li>
+    <li>AttributeScientificBeginning-&gt;Большинство исследователей полагают, что</li>
+    <li>AttributeWitnessBeginning-&gt;Очевидцы сообщали, что</li>
+    <li>AttributeWitnessBeginning-&gt;Выжившие вспоминали, что</li>
+    <li>AttributeWitnessBeginning-&gt;Разведчики заметили, что</li>
+    <li>AttributeWitnessBeginning-&gt;Охотники утверждали, что</li>
+    <li>AttributeWitnessBeginning-&gt;Те, кому встретилось существо, рассказывали, что</li>
+    <li>AttributeWitnessBeginning-&gt;В местных свидетельствах сказано, что</li>
+    <li>AttributeWitnessBeginning-&gt;Охотник, переживший встречу, сообщил, что</li>
+    <li>AttributeWitnessBeginning-&gt;Очевидцы вспоминали, что</li>
+    <li>AttributeWitnessBeginning-&gt;Следопыты отметили, что</li>
+    <li>AttributeWitnessBeginning-&gt;Полевые наблюдатели сообщили, что</li>
+    <li>AttributeWitnessBeginning-&gt;Несколько свидетелей согласились, что</li>
+    <li>AttributeWitnessBeginning-&gt;Те, кто сумел спастись, запомнили, что</li>
+    <li>AttributeStateBeginning-&gt;Самого зверя можно описать так —</li>
+    <li>AttributeStateBeginning-&gt;Это существо выглядит так —</li>
+    <li>AttributeStateBeginning-&gt;Облик животного —</li>
+    <li>AttributeStateBeginning-&gt;О животном можно сказать следующее —</li>
+    <li>AttributeStateBeginning-&gt;Зверя обычно описывают так —</li>
+    <li>AttributeStateBeginning-&gt;Частое описание этого существа —</li>
+    <li>AttributeStateBeginning-&gt;По рассказам, зверь выглядит так —</li>
+    <li>AttributeStateBeginning-&gt;Наблюдатели описывают существо так —</li>
+    <li>AttributeStateBeginning-&gt;В полевых заметках приводится описание —</li>
+    <li>AttributeStateBeginning-&gt;Охотники описывают зверя так —</li>
+    <li>AttributeStateBeginning-&gt;Согласно отчётам, существо выглядит так —</li>
+    <li>AttributeStateBeginning-&gt;При внимательном наблюдении облик существа можно описать так —</li>
+    <li>AttributeCapabilityBeginning-&gt;Зверь может</li>
+    <li>AttributeCapabilityBeginning-&gt;Это существо умеет</li>
+    <li>AttributeCapabilityBeginning-&gt;Оно способно</li>
+    <li>AttributeCapabilityBeginning-&gt;Животное может</li>
+    <li>AttributeCapabilityBeginning-&gt;Зверь способен</li>
+    <li>AttributeCapabilityBeginning-&gt;Существо может</li>
+    <li>AttributeCapabilityBeginning-&gt;Оно умеет</li>
+    <li>AttributeCapabilityBeginning-&gt;Это существо может</li>
+    <li>AttributeCapabilityBeginning-&gt;По наблюдениям, оно способно</li>
+    <li>AttributeCapabilityBeginning-&gt;Охотники заметили, что оно может</li>
+    <li>AttributeCapabilityBeginning-&gt;Известно, что оно умеет</li>
+    <li>AttributeCapabilityBeginning-&gt;При необходимости зверь может</li>
+    <li>RemainingTraitsBeginning-&gt;Среди других отличительных признаков —</li>
+    <li>RemainingTraitsBeginning-&gt;В других описаниях упоминаются</li>
+    <li>RemainingTraitsBeginning-&gt;Существо выделяют и другие признаки —</li>
+    <li>RemainingTraitsBeginning-&gt;Наблюдатели также отмечают</li>
+    <li>RemainingTraitsBeginning-&gt;Известны и другие особенности —</li>
+    <li>RemainingTraitsBeginning-&gt;Его можно опознать и по другим чертам —</li>
+    <li>RemainingTraitsBeginning-&gt;Другие свидетельства упоминают</li>
+    <li>RemainingTraitsBeginning-&gt;Охотники узнают его и по следующим признакам —</li>
+    <li>RemainingTraitsBeginning-&gt;В отчётах также описываются</li>
+    <li>RemainingTraitsBeginning-&gt;Существо отличают и другие черты —</li>
+    <li>RemainingTraitsBeginning-&gt;Очевидцы также обращали внимание на следующие черты —</li>
+    <li>RemainingTraitsBeginning-&gt;Его можно узнать и по следующим особенностям —</li>
+    <li>AttributeTraitBeginning-&gt;Отличительная черта зверя —</li>
+    <li>AttributeTraitBeginning-&gt;Особенность этого существа —</li>
+    <li>AttributeTraitBeginning-&gt;Наблюдатели выделяют следующую черту —</li>
+    <li>AttributeTraitBeginning-&gt;В рассказах упоминается примета —</li>
+    <li>AttributeTraitBeginning-&gt;Охотники узнают его по следующей примете —</li>
+    <li>AttributeTraitBeginning-&gt;Характерная особенность —</li>
+    <li>AttributeTraitBeginning-&gt;В полевых заметках обращают внимание на особенность —</li>
+    <li>AttributeTraitBeginning-&gt;Существо известно по следующему признаку —</li>
+    <li>AttributeTraitBeginning-&gt;Заметный признак зверя —</li>
+    <li>AttributeTraitBeginning-&gt;Особая примета —</li>
+    <li>AttributeTraitBeginning-&gt;В отчётах отмечен следующий признак —</li>
+    <li>AttributeTraitBeginning-&gt;Среди заметных особенностей —</li>
+  </VQEMH_MonsterDescription_Beginnings.rulePack.rulesStrings>
+</LanguageData>

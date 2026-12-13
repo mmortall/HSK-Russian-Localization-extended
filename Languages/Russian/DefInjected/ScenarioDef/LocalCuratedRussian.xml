@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Expedition.scenario.description>После долгого путешествия вы втроём просыпаетесь в саркофагах криптосна.
+
+Спустя некоторое время вы приземляетесь на незнакомой окраинной планете.
+
+Это ваш шанс начать всё с самого начала.</Expedition.scenario.description>
+  <NorbaliusMechanicus_HMC.scenario.parts.1.xenotypeCounts.0.description>Норбал высоких технологий</NorbaliusMechanicus_HMC.scenario.parts.1.xenotypeCounts.0.description>
+  <HMC_LostHomunculus.scenario.parts.2.xenotypeCounts.0.description>гомункул (старше младенческого возраста)</HMC_LostHomunculus.scenario.parts.2.xenotypeCounts.0.description>
+  <Tutorial.scenario.parts.1.text>     В далёком космосе, вдали от блистательных миров, над затерянной планетой шёл по орбите корабль работорговцев с недавно захваченными пленниками.
+
+     Никто не знает, что вызвало взрыв на грузовой палубе. Корабль разорвало в одно мгновение. Уцелевшие работорговцы бросились к спасательным капсулам, но из-за сбоя аварийной системы капсулы отстыковались раньше времени. Обломки рухнули на поверхность, и все, кто был в сознании, погибли.
+
+     Некоторые пленники пережили падение в саркофагах криптосна. Очнувшись, они не знали, куда попали, как далеко остался дом и удастся ли им вернуться. Когда пыль осела, они выбрались на незнакомую землю. Теперь им предстояло выжить в этом суровом мире на окраине.</Tutorial.scenario.parts.1.text>
+  <NorbaliusMechanicus_HMC.scenario.parts.1.customSummary>Два норбала высоких технологий.</NorbaliusMechanicus_HMC.scenario.parts.1.customSummary>
+</LanguageData>

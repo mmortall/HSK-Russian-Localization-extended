@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <CoordinatesWindow.label>Показать или скрыть окно координат (+ Ctrl)</CoordinatesWindow.label>
+  <DPSelectAllColonists.label>Выбрать всех колонистов</DPSelectAllColonists.label>
+  <DPSendAllColonists.label>Все колонисты на оборонительные позиции</DPSendAllColonists.label>
+  <DPSquad1.label>Выбрать отряд 1</DPSquad1.label>
+  <DPSquad2.label>Выбрать отряд 2</DPSquad2.label>
+  <DPSquad3.label>Выбрать отряд 3</DPSquad3.label>
+  <DPSquad4.label>Выбрать отряд 4</DPSquad4.label>
+  <DPSquad5.label>Выбрать отряд 5</DPSquad5.label>
+  <DPSquad6.label>Выбрать отряд 6</DPSquad6.label>
+  <DPSquad7.label>Выбрать отряд 7</DPSquad7.label>
+  <DPSquad8.label>Выбрать отряд 8</DPSquad8.label>
+  <DPSquad9.label>Выбрать отряд 9</DPSquad9.label>
+  <DPUndraftAll.label>Отменить мобилизацию всех колонистов</DPUndraftAll.label>
+  <DefensivePositionGizmo.label>Отправить персонажа на оборонительную позицию</DefensivePositionGizmo.label>
+  <DesignatorAllow.label>Команда «Разрешить»</DesignatorAllow.label>
+  <DesignatorAllowAll.label>Команда «Разрешить всё»</DesignatorAllowAll.label>
+  <DesignatorFinishOff.label>Команда «Добить»</DesignatorFinishOff.label>
+  <DesignatorForbid.label>Команда «Запретить»</DesignatorForbid.label>
+  <DesignatorHarvestFullyGrown.label>Команда «Собрать созревший урожай»</DesignatorHarvestFullyGrown.label>
+  <DesignatorHaulUrgently.label>Команда «Срочно перенести»</DesignatorHaulUrgently.label>
+  <DesignatorSelectSimilar.label>Команда «Выбрать похожие»</DesignatorSelectSimilar.label>
+  <DesignatorStripMine.label>Команда «Копать полосами»</DesignatorStripMine.label>
+  <Dev_ToggleDevMode.label>Переключить режим разработчика</Dev_ToggleDevMode.label>
+  <MintMenus_MintBillMenu.label>Меню заданий Mint</MintMenus_MintBillMenu.label>
+  <MintMenus_MintGearMenu.label>Меню снаряжения Mint</MintMenus_MintGearMenu.label>
+  <MintMenus_PinningHide.label>Скрыть список ресурсов, кроме закреплённых</MintMenus_PinningHide.label>
+  <PrepareLandingWindow.label>Показать главное окно на карте мира (+ Ctrl)</PrepareLandingWindow.label>
+  <QuickShowKey.label>Переключить обозначения на карте</QuickShowKey.label>
+  <ToolContextMenuAction.label>Текущий инструмент — действие из контекстного меню</ToolContextMenuAction.label>
+  <VFE_Dev_Restart.label>перезапустить игру</VFE_Dev_Restart.label>
+  <VF_DebugSettings.label>Настройки отладки</VF_DebugSettings.label>
+  <VF_QuickStartMenu.label>Меню быстрого старта</VF_QuickStartMenu.label>
+  <VF_RestartGame.label>Быстрый перезапуск</VF_RestartGame.label>
+</LanguageData>

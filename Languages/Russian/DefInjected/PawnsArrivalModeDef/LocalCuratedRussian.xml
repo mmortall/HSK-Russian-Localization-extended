@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ParatrooperDrop.textEnemy>Поблизости высаживается на парашютах отряд ({0}, {1}).</ParatrooperDrop.textEnemy>
+  <DropNear.textEnemy>Отряд ({0}, {1}) прибывает в десантных капсулах. Из-за сбоя капсулы садятся вразброс по всей местности!</DropNear.textEnemy>
+  <ParatrooperDrop.textFriendly>Поблизости высаживается на парашютах дружественный отряд ({0}, {1}).</ParatrooperDrop.textFriendly>
+  <DropNear.textFriendly>Дружественный отряд ({0}, {1}) прибывает в десантных капсулах. Из-за сбоя капсулы садятся вразброс по всей местности!</DropNear.textFriendly>
+  <ParatrooperDrop.textWillArrive>{0_pawnsPluralDef} высадятся сверху.</ParatrooperDrop.textWillArrive>
+  <DropNear.textWillArrive>{0_pawnsPluralDef} прибудут в десантных капсулах.</DropNear.textWillArrive>
+</LanguageData>

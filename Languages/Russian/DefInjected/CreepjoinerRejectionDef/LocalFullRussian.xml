@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AggressiveRejection.label>агрессивность</AggressiveRejection.label>
+  <AggressiveRejection.letterLabel>{PAWN_nameDef} проявляет агрессию</AggressiveRejection.letterLabel>
+  <Departure.label>уходит</Departure.label>
+  <Departure.letterLabel>{PAWN_nameDef} уходит</Departure.letterLabel>
+</LanguageData>

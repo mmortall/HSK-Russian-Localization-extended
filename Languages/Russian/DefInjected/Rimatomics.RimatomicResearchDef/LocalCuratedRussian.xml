@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EnergyShields.ProjTypeLabel>Научно-исследовательский центр</EnergyShields.ProjTypeLabel>
+  <RimatomicsPlusPlus_ABOS.ProjTypeLabel>Модернизация «Карателя»</RimatomicsPlusPlus_ABOS.ProjTypeLabel>
+  <RimatomicsPlusPlus_Afterburners.ProjTypeLabel>Модернизация «Освободителя»</RimatomicsPlusPlus_Afterburners.ProjTypeLabel>
+  <RimatomicsPlusPlus_EEPA.ProjTypeLabel>Модернизация «Карателя»</RimatomicsPlusPlus_EEPA.ProjTypeLabel>
+  <RimatomicsPlusPlus_PPHC.ProjTypeLabel>Научно-исследовательский центр</RimatomicsPlusPlus_PPHC.ProjTypeLabel>
+  <RimatomicsPlusPlus_ABOS.ResearchDesc>Усовершенствованная система наведения ствола (ABOS) управляет гидроприводами у основания стволов «Карателя». Она позволяет точно наводить орудие даже под предельными углами.</RimatomicsPlusPlus_ABOS.ResearchDesc>
+  <RimatomicsPlusPlus_Afterburners.ResearchDesc>Форсажные ускорители заметно повышают максимальную скорость стратегических ракет, сокращая время доставки боевой нагрузки на большие расстояния.
+
+Модернизация применяется ко всем ракетам автоматически после завершения исследования.</RimatomicsPlusPlus_Afterburners.ResearchDesc>
+  <RimatomicsPlusPlus_EEPA.ResearchDesc>Электромагнитный ускоритель снарядов (EEPA) мощными электромагнитами разгоняет подкалиберные снаряды при выстреле. Это заметно повышает их скорость на больших дистанциях.</RimatomicsPlusPlus_EEPA.ResearchDesc>
+  <RimatomicsPlusPlus_PPHC.ResearchDesc>Импульсный силовой гиперконденсатор RA-P4 хранит огромный запас энергии в компактной батарее суперконденсаторов. Совместимое энергетическое оружие Rimatomics может высвободить весь заряд одним импульсом.</RimatomicsPlusPlus_PPHC.ResearchDesc>
+  <RimatomicsPlusPlus_ABOS.ResearchDescDisc>Теперь модули ABOS можно изготавливать на станках Rimatomics.
+
+Чтобы установить модуль, выберите «Каратель» и отдайте команду установить ABOS.</RimatomicsPlusPlus_ABOS.ResearchDescDisc>
+  <RimatomicsPlusPlus_Afterburners.ResearchDescDisc>Установка форсажных ускорителей завершена. Все стратегические ракеты теперь гораздо быстрее перемещаются по карте мира.</RimatomicsPlusPlus_Afterburners.ResearchDescDisc>
+  <RimatomicsPlusPlus_EEPA.ResearchDescDisc>Теперь модули EEPA можно изготавливать на станках Rimatomics.
+
+Чтобы установить модуль, выберите «Каратель» и отдайте команду установить EEPA.</RimatomicsPlusPlus_EEPA.ResearchDescDisc>
+  <RimatomicsPlusPlus_PPHC.ResearchDescDisc>Изучены все технологии, необходимые для изготовления гиперконденсаторов. Импульсные гиперконденсаторы (PPHC) теперь можно строить.</RimatomicsPlusPlus_PPHC.ResearchDescDisc>
+</LanguageData>

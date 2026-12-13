@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HAR_StartingHumanlikes.label>Начать игру с гуманоидами</HAR_StartingHumanlikes.label>
+  <StartingVehicle.label>начать игру с транспортом</StartingVehicle.label>
+  <VFEC_AddStartingStructure.label>добавить свою постройку на стартовую карту</VFEC_AddStartingStructure.label>
+  <VFEC_ForcedFactionGoodwill.label>заданные отношения между фракциями</VFEC_ForcedFactionGoodwill.label>
+  <VFEC_PlayerPawnsArriveMethodEdge.label>способ прибытия персонажа</VFEC_PlayerPawnsArriveMethodEdge.label>
+</LanguageData>

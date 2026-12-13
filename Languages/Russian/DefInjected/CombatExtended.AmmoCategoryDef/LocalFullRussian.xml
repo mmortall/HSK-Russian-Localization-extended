@@ -1,0 +1,267 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ArmorPiercing.labelShort>AP</ArmorPiercing.labelShort>
+  <ArmorPiercing303HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing303HMC.description>
+  <ArmorPiercing303HMC.label>бронебойный (.303)</ArmorPiercing303HMC.label>
+  <ArmorPiercing303HMC.labelShort>AP (.303)</ArmorPiercing303HMC.labelShort>
+  <ArmorPiercing408CTHMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing408CTHMC.description>
+  <ArmorPiercing408CTHMC.label>бронебойный (.408 Chey Tac)</ArmorPiercing408CTHMC.label>
+  <ArmorPiercing408CTHMC.labelShort>АР (408 Chey Tac)</ArmorPiercing408CTHMC.labelShort>
+  <ArmorPiercing45HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing45HMC.description>
+  <ArmorPiercing45HMC.label>бронебойный (.45)</ArmorPiercing45HMC.label>
+  <ArmorPiercing45HMC.labelShort>АП (.45)</ArmorPiercing45HMC.labelShort>
+  <ArmorPiercing54539HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing54539HMC.description>
+  <ArmorPiercing54539HMC.label>бронебойный (5.45x39 мм)</ArmorPiercing54539HMC.label>
+  <ArmorPiercing54539HMC.labelShort>AP (5.45x39mm)</ArmorPiercing54539HMC.labelShort>
+  <ArmorPiercing55645HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing55645HMC.description>
+  <ArmorPiercing55645HMC.label>бронебойный (5.56x45 мм)</ArmorPiercing55645HMC.label>
+  <ArmorPiercing55645HMC.labelShort>AP (5.56x45 мм)</ArmorPiercing55645HMC.labelShort>
+  <ArmorPiercing76225HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76225HMC.description>
+  <ArmorPiercing76225HMC.label>бронебойный (7.62x25)</ArmorPiercing76225HMC.label>
+  <ArmorPiercing76225HMC.labelShort>AP (7.62x25)</ArmorPiercing76225HMC.labelShort>
+  <ArmorPiercing76239HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76239HMC.description>
+  <ArmorPiercing76239HMC.label>бронебойный (7.62x39 мм)</ArmorPiercing76239HMC.label>
+  <ArmorPiercing76239HMC.labelShort>AP (7.62x39mm)</ArmorPiercing76239HMC.labelShort>
+  <ArmorPiercing76251HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76251HMC.description>
+  <ArmorPiercing76251HMC.label>бронебойный (7.62x51)</ArmorPiercing76251HMC.label>
+  <ArmorPiercing76251HMC.labelShort>AP (7.62x51)</ArmorPiercing76251HMC.labelShort>
+  <ArmorPiercing76254HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing76254HMC.description>
+  <ArmorPiercing76254HMC.label>бронебойный (7.62x54)</ArmorPiercing76254HMC.label>
+  <ArmorPiercing76254HMC.labelShort>AP (7.62x54)</ArmorPiercing76254HMC.labelShort>
+  <ArmorPiercing919HMC.description>Имеет закаленное стальное ядро для увеличения бронепробиваемости.</ArmorPiercing919HMC.description>
+  <ArmorPiercing919HMC.label>бронебойный (9x19)</ArmorPiercing919HMC.label>
+  <ArmorPiercing919HMC.labelShort>AP (9x19)</ArmorPiercing919HMC.labelShort>
+  <BallExplosive_HMC.description>Металлический пушечный шар с большим количеством пороха.</BallExplosive_HMC.description>
+  <BallExplosive_HMC.label>разрывное ядро</BallExplosive_HMC.label>
+  <BallExplosive_HMC.labelShort>взрывчатый</BallExplosive_HMC.labelShort>
+  <BallGrape_HMC.description>Маленькие металлические шарики с порохом.</BallGrape_HMC.description>
+  <BallGrape_HMC.label>пушечная картечь</BallGrape_HMC.label>
+  <BallGrape_HMC.labelShort>картечь</BallGrape_HMC.labelShort>
+  <BallIncendiary_HMC.description>Металлический пушечный шарик с горючей жидкостью.</BallIncendiary_HMC.description>
+  <BallIncendiary_HMC.label>зажигательное ядро</BallIncendiary_HMC.label>
+  <BallIncendiary_HMC.labelShort>зажигательный</BallIncendiary_HMC.labelShort>
+  <BallSolid_HMC.description>Простой металлический пушечный шарик с порохом.</BallSolid_HMC.description>
+  <BallSolid_HMC.label>сплошное ядро</BallSolid_HMC.label>
+  <BallSolid_HMC.labelShort>сплошное</BallSolid_HMC.labelShort>
+  <Bioferrite.description>Кристаллический биоферрит воздействует на органику на клеточном уровне, нарушая регенерацию и ослабляя ткани.</Bioferrite.description>
+  <Bioferrite.label>биоферрит</Bioferrite.label>
+  <BlasterAP.description>Энергетические заряды из газа тибанна оставляют небольшие колотые раны и ожоги. Повреждённые ткани часто обугливаются. Риск заражения раны низок. За счёт повышенного давления эти заряды лучше пробивают броню, но наносят менее тяжёлые ранения.</BlasterAP.description>
+  <BlasterAP.label>тибанна под давлением</BlasterAP.label>
+  <BlasterAP.labelShort>AP</BlasterAP.labelShort>
+  <BlasterIonized.description>Энергетические заряды из газа тибанна оставляют небольшие колотые раны и ожоги. Повреждённые ткани часто обугливаются. Риск заражения раны низок. Благодаря ионизации при выстреле наносят больше урона дроидам и механоидам, но менее опасны для живых существ.</BlasterIonized.description>
+  <BlasterIonized.label>ионизированная тибанна</BlasterIonized.label>
+  <BlasterIonized.labelShort>ион.</BlasterIonized.labelShort>
+  <BlasterStandard.description>Энергетические заряды из газа тибанна оставляют небольшие колотые раны и ожоги. Повреждённые ткани часто обугливаются. Риск заражения раны низок.</BlasterStandard.description>
+  <BlasterStandard.label>бластер</BlasterStandard.label>
+  <BlasterStandard.labelShort>бластер</BlasterStandard.labelShort>
+  <BlasterStun.description>Импульсы малой мощности на основе газа тибанна. Временно оглушают цель и выводят её из строя.</BlasterStun.description>
+  <BlasterStun.label>оглушение</BlasterStun.label>
+  <BlasterStun.labelShort>оглушение</BlasterStun.labelShort>
+  <CNGas.description>Наполнен нелетальным химическим агентом, способным вызывать боль, раздражение и временную слепоту.</CNGas.description>
+  <CNGas.label>слезоточивый газ</CNGas.label>
+  <ChargedRocketBB.description>Термобарическая полезная нагрузка, предназначенная для разрушения укреплений и сооружений.</ChargedRocketBB.description>
+  <ChargedRocketBB.label>противобункерный</ChargedRocketBB.label>
+  <ChargedRocketBB.labelShort>BB</ChargedRocketBB.labelShort>
+  <ChargedRocketHEC.description>Взрывная боеголовка с дополнительной зарядно-ионной полезной нагрузкой.</ChargedRocketHEC.description>
+  <ChargedRocketHEC.label>фугасный заряженный</ChargedRocketHEC.label>
+  <ChargedRocketHEC.labelShort>ХЕ-С</ChargedRocketHEC.labelShort>
+  <ChargedRocketICP.description>Зажигательный заряд покрывает большую площадь горящим прометеем. При попадании магниевая боеголовка взрывается, разбрасывая во все стороны расплавленный шлак и горящую жидкость.</ChargedRocketICP.description>
+  <ChargedRocketICP.label>зажигательный прометей</ChargedRocketICP.label>
+  <ChargedRocketICP.labelShort>ICP</ChargedRocketICP.labelShort>
+  <CompositeRigidAP.description>Твёрдый сердечник высокой плотности окружён более лёгкой оболочкой полного калибра. Повышенная начальная скорость значительно увеличивает бронепробиваемость.</CompositeRigidAP.description>
+  <CompositeRigidAP.label>бронебойный подкалиберный</CompositeRigidAP.label>
+  <CompositeRigidAP.labelShort>APCR</CompositeRigidAP.labelShort>
+  <Deadlife.description>При взрыве образует облако пыли, оживляющей трупы поблизости.</Deadlife.description>
+  <Deadlife.label>Мертвая жизнь</Deadlife.label>
+  <Demolition.description>Специальный снаряд, основанный на низком взрывном элементе, используется для разрушения сооружений и укреплений.</Demolition.description>
+  <Demolition.label>снос</Demolition.label>
+  <DisruptorFlare.description>Капсула биоферрита в ружейном патроне создаёт локальные пси-помехи. Они оглушают психочувствительных существ и делают видимыми невидимок.</DisruptorFlare.description>
+  <DisruptorFlare.label>Сигнальная ракета подавления</DisruptorFlare.label>
+  <DragonsBreath.description>Наполненный множеством крошечных осколков прометея, которые распространяются по широкому узору, поджигая все на своем Пути!</DragonsBreath.description>
+  <DragonsBreath.label>дыхание дракона</DragonsBreath.label>
+  <DragonsBreath.labelShort>дыхание дракона</DragonsBreath.labelShort>
+  <EMP408CTHMC.description>Создает электромагнитный взрыв при ударе, временно нарушая работу электронных систем и механоидов.</EMP408CTHMC.description>
+  <EMP408CTHMC.label>EMP (.408 Chey Tac)</EMP408CTHMC.label>
+  <ExplosiveAP.labelShort>БФ</ExplosiveAP.labelShort>
+  <ExplosiveAP127HMC.description>Наполнены взрывчатыми веществами, которые взрываются при ударе для дополнительного повреждения.</ExplosiveAP127HMC.description>
+  <ExplosiveAP127HMC.label>бронебойно-фугасный (12.7x108 мм)</ExplosiveAP127HMC.label>
+  <ExplosiveAP127HMC.labelShort>AP-HE (12,7x108 мм)</ExplosiveAP127HMC.labelShort>
+  <ExplosiveAP50BMGHMC.description>Наполнены взрывчатыми веществами, которые взрываются при ударе для дополнительного повреждения.</ExplosiveAP50BMGHMC.description>
+  <ExplosiveAP50BMGHMC.label>бронебойно-фугасный (.50 BMG)</ExplosiveAP50BMGHMC.label>
+  <ExplosiveAP50BMGHMC.labelShort>AP-HE (.50 BMG)</ExplosiveAP50BMGHMC.labelShort>
+  <ExplosiveAP55645HMC.description>Наполнены взрывчатыми веществами, которые взрываются при ударе для дополнительного повреждения.</ExplosiveAP55645HMC.description>
+  <ExplosiveAP55645HMC.label>бронебойно-фугасный (5.56x45 мм)</ExplosiveAP55645HMC.label>
+  <ExplosiveAP55645HMC.labelShort>AP-HE (5.56x45 мм)</ExplosiveAP55645HMC.labelShort>
+  <Flare.description>Ярко горящий боеприпас для подачи сигналов и освещения.</Flare.description>
+  <Flare.label>сигнальная ракета</Flare.label>
+  <Flechette.description>Много крошечных стальных дротиков, которые имеют большой потенциал прокалывания брони.</Flechette.description>
+  <Flechette.label>флешетта</Flechette.label>
+  <Flechette.labelShort>флешетта</Flechette.labelShort>
+  <FullMetalJacket.labelShort>FMJ</FullMetalJacket.labelShort>
+  <FullMetalJacket127HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket127HMC.description>
+  <FullMetalJacket127HMC.label>оболочечный (12.7x108 мм)</FullMetalJacket127HMC.label>
+  <FullMetalJacket127HMC.labelShort>FMJ (12.7x108 мм)</FullMetalJacket127HMC.labelShort>
+  <FullMetalJacket303HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket303HMC.description>
+  <FullMetalJacket303HMC.label>оболочечный (.303)</FullMetalJacket303HMC.label>
+  <FullMetalJacket303HMC.labelShort>FMJ (.303)</FullMetalJacket303HMC.labelShort>
+  <FullMetalJacket408CTHMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket408CTHMC.description>
+  <FullMetalJacket408CTHMC.label>оболочечный (.408 Chey Tac)</FullMetalJacket408CTHMC.label>
+  <FullMetalJacket408CTHMC.labelShort>FMJ (.408 Chey Tac)</FullMetalJacket408CTHMC.labelShort>
+  <FullMetalJacket45HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket45HMC.description>
+  <FullMetalJacket45HMC.label>оболочечный (.45)</FullMetalJacket45HMC.label>
+  <FullMetalJacket45HMC.labelShort>FMJ (.45)</FullMetalJacket45HMC.labelShort>
+  <FullMetalJacket50BMGHMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket50BMGHMC.description>
+  <FullMetalJacket50BMGHMC.label>оболочечный (.50 BMG)</FullMetalJacket50BMGHMC.label>
+  <FullMetalJacket50BMGHMC.labelShort>FMJ (.50 BMG)</FullMetalJacket50BMGHMC.labelShort>
+  <FullMetalJacket54539HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket54539HMC.description>
+  <FullMetalJacket54539HMC.label>оболочечный (5.45x39 мм)</FullMetalJacket54539HMC.label>
+  <FullMetalJacket54539HMC.labelShort>FMJ (5.45x39mm)</FullMetalJacket54539HMC.labelShort>
+  <FullMetalJacket55645HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket55645HMC.description>
+  <FullMetalJacket55645HMC.label>оболочечный (5.56x45 мм)</FullMetalJacket55645HMC.label>
+  <FullMetalJacket55645HMC.labelShort>FMJ (5.56x45 мм)</FullMetalJacket55645HMC.labelShort>
+  <FullMetalJacket76225HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76225HMC.description>
+  <FullMetalJacket76225HMC.label>оболочечный (7.62x25)</FullMetalJacket76225HMC.label>
+  <FullMetalJacket76225HMC.labelShort>FMJ (7.62x25)</FullMetalJacket76225HMC.labelShort>
+  <FullMetalJacket76239HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76239HMC.description>
+  <FullMetalJacket76239HMC.label>оболочечный (7.62x39 мм)</FullMetalJacket76239HMC.label>
+  <FullMetalJacket76239HMC.labelShort>FMJ (7.62x39mm)</FullMetalJacket76239HMC.labelShort>
+  <FullMetalJacket76251HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76251HMC.description>
+  <FullMetalJacket76251HMC.label>оболочечный (7.62x51)</FullMetalJacket76251HMC.label>
+  <FullMetalJacket76251HMC.labelShort>FMJ (7.62x51)</FullMetalJacket76251HMC.labelShort>
+  <FullMetalJacket76254HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket76254HMC.description>
+  <FullMetalJacket76254HMC.label>оболочечный (7.62x54)</FullMetalJacket76254HMC.label>
+  <FullMetalJacket76254HMC.labelShort>FMJ (7.62x54)</FullMetalJacket76254HMC.labelShort>
+  <FullMetalJacket919HMC.description>Мягкий свинцовый сердечник заключён в оболочку из более твёрдого металла. Останавливающее действие и бронепробиваемость средние.</FullMetalJacket919HMC.description>
+  <FullMetalJacket919HMC.label>оболочечный (9x19)</FullMetalJacket919HMC.label>
+  <FullMetalJacket919HMC.labelShort>FMJ (9x19)</FullMetalJacket919HMC.labelShort>
+  <GrenadeHEDP.description>Граната с кумулятивной боевой частью. При попадании взрывается, образуя раскалённую струю расплавленного металла, которая пробивает броню.</GrenadeHEDP.description>
+  <GrenadeHEDP.label>Фугасный двойного назначения</GrenadeHEDP.label>
+  <GrenadeHEDP.labelShort>HEDP</GrenadeHEDP.labelShort>
+  <GrenadeHETF.description>Граната с замедленной взрывательной системой, предназначенная для детонации в середине полета для максимальной эффективности.</GrenadeHETF.description>
+  <GrenadeHETF.label>Фугасный с воздушным подрывом</GrenadeHETF.label>
+  <GrenadeHETF.labelShort>Воздушный подрыв</GrenadeHETF.labelShort>
+  <HollowPoint.labelShort>HP</HollowPoint.labelShort>
+  <HollowPoint303HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint303HMC.description>
+  <HollowPoint303HMC.label>экспансивный (.303)</HollowPoint303HMC.label>
+  <HollowPoint303HMC.labelShort>HP (.303)</HollowPoint303HMC.labelShort>
+  <HollowPoint408CTHMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint408CTHMC.description>
+  <HollowPoint408CTHMC.label>экспансивный (.408 Chey Tac)</HollowPoint408CTHMC.label>
+  <HollowPoint408CTHMC.labelShort>HP (.408 Chey Tac)</HollowPoint408CTHMC.labelShort>
+  <HollowPoint45HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей за счет проникновения брони.</HollowPoint45HMC.description>
+  <HollowPoint45HMC.label>экспансивный (.45)</HollowPoint45HMC.label>
+  <HollowPoint45HMC.labelShort>HP (.45)</HollowPoint45HMC.labelShort>
+  <HollowPoint54539HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint54539HMC.description>
+  <HollowPoint54539HMC.label>экспансивный (5.45x39 мм)</HollowPoint54539HMC.label>
+  <HollowPoint54539HMC.labelShort>HP (5.45x39 мм)</HollowPoint54539HMC.labelShort>
+  <HollowPoint55645HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint55645HMC.description>
+  <HollowPoint55645HMC.label>экспансивный (5.56x45 мм)</HollowPoint55645HMC.label>
+  <HollowPoint55645HMC.labelShort>HP (5.56x45 мм)</HollowPoint55645HMC.labelShort>
+  <HollowPoint76225HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint76225HMC.description>
+  <HollowPoint76225HMC.label>экспансивный (7.62x25)</HollowPoint76225HMC.label>
+  <HollowPoint76225HMC.labelShort>HP (7.62x25)</HollowPoint76225HMC.labelShort>
+  <HollowPoint76239HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint76239HMC.description>
+  <HollowPoint76239HMC.label>экспансивный (7.62x39 мм)</HollowPoint76239HMC.label>
+  <HollowPoint76239HMC.labelShort>HP (7.62x39 мм)</HollowPoint76239HMC.labelShort>
+  <HollowPoint76251HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint76251HMC.description>
+  <HollowPoint76251HMC.label>экспансивный (7.62x51)</HollowPoint76251HMC.label>
+  <HollowPoint76251HMC.labelShort>HP (7.62x51)</HollowPoint76251HMC.labelShort>
+  <HollowPoint76254HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint76254HMC.description>
+  <HollowPoint76254HMC.label>экспансивный (7.62x54)</HollowPoint76254HMC.label>
+  <HollowPoint76254HMC.labelShort>HP (7.62x54)</HollowPoint76254HMC.labelShort>
+  <HollowPoint919HMC.description>Выдолбленный наконечник заставляет пулю расширяться при ударе, увеличивая повреждение тканей ценой снижения бронепробиваемости.</HollowPoint919HMC.description>
+  <HollowPoint919HMC.label>экспансивный (9x19)</HollowPoint919HMC.label>
+  <HollowPoint919HMC.labelShort>HP (9x19)</HollowPoint919HMC.labelShort>
+  <IncendiaryAP.labelShort>БЗ</IncendiaryAP.labelShort>
+  <IncendiaryAP127HMC.description>Наполнен зажигательным соединением, которое воспламеняется при ударе, нанося дополнительный ущерб и потенциально воспламеняя цели.</IncendiaryAP127HMC.description>
+  <IncendiaryAP127HMC.label>бронебойно-зажигательный (12.7x108 мм)</IncendiaryAP127HMC.label>
+  <IncendiaryAP127HMC.labelShort>AP-I (12,7x108 мм)</IncendiaryAP127HMC.labelShort>
+  <IncendiaryAP50BMGHMC.description>Наполнен зажигательным соединением, которое воспламеняется при ударе, нанося дополнительный ущерб и потенциально воспламеняя цели.</IncendiaryAP50BMGHMC.description>
+  <IncendiaryAP50BMGHMC.label>бронебойно-зажигательный (.50 BMG)</IncendiaryAP50BMGHMC.label>
+  <IncendiaryAP50BMGHMC.labelShort>AP-I (.50 BMG)</IncendiaryAP50BMGHMC.labelShort>
+  <IncendiaryAP76225HMC.description>Наполнен зажигательным соединением, которое воспламеняется при ударе, нанося дополнительный ущерб и потенциально воспламеняя цели.</IncendiaryAP76225HMC.description>
+  <IncendiaryAP76225HMC.label>бронебойно-зажигательный (7.62x25)</IncendiaryAP76225HMC.label>
+  <IncendiaryAP76225HMC.labelShort>AP-I (7.62x25)</IncendiaryAP76225HMC.labelShort>
+  <Inferno.description>Гиростабилизированный снаряд, в котором взрывчатый наполнитель заменён липким легковоспламеняющимся прометеем.</Inferno.description>
+  <Inferno.label>Ад</Inferno.label>
+  <Inferno.labelShort>Ад</Inferno.labelShort>
+  <Ionized_Buck.description>Боеприпас для борьбы с механоидами. При попадании вызывает электрический разряд, который временно нарушает работу электронных систем.</Ionized_Buck.description>
+  <Ionized_Buck.label>картечь с ионным зарядом</Ionized_Buck.label>
+  <Ionized_Buck.labelShort>ионная картечь</Ionized_Buck.labelShort>
+  <Ionized_Slug.description>Боеприпас для борьбы с механоидами. При попадании вызывает электрический разряд, который временно нарушает работу электронных систем.</Ionized_Slug.description>
+  <Ionized_Slug.label>пуля с ионным зарядом</Ionized_Slug.label>
+  <Ionized_Slug.labelShort>ионная пуля</Ionized_Slug.labelShort>
+  <Kraken.description>Гиростабилизированный снаряд с закалённым сердечником и дополнительным разрывным зарядом. Предназначен для пробития тяжёлой брони.</Kraken.description>
+  <Kraken.label>Кракен</Kraken.label>
+  <Kraken.labelShort>Кракен</Kraken.labelShort>
+  <Laser.description>Концентрированный луч или импульс излучения, передающий цели разрушительную энергию.</Laser.description>
+  <Laser.label>лазер</Laser.label>
+  <Laser_Mech.description>Концентрированный луч или импульс излучения, передающий цели разрушительную энергию.</Laser_Mech.description>
+  <Laser_Mech.label>лазер (мех)</Laser_Mech.label>
+  <Melta.description>Концентрированный луч обжигающей плазмы, способный свести даже самую тяжелую броню к расплавленному шлаку.</Melta.description>
+  <Melta.label>Мельта</Melta.label>
+  <Melta.labelShort>Мельта</Melta.labelShort>
+  <MetalStorm.description>Гиростабилизированный снаряд с неконтактным взрывателем. При взрыве осыпает легкобронированные цели градом осколков.</MetalStorm.description>
+  <MetalStorm.label>Металлический шторм</MetalStorm.label>
+  <MetalStorm.labelShort>Металлический шторм</MetalStorm.labelShort>
+  <MetallicSlingBall_HMC.description>Простой металлический снаряд для пращи.</MetallicSlingBall_HMC.description>
+  <MetallicSlingBall_HMC.label>металлический снаряд для пращи</MetallicSlingBall_HMC.label>
+  <MetallicSlingBall_HMC.labelShort>металлический</MetallicSlingBall_HMC.labelShort>
+  <MiniRocketAPHEF.description>Оперённые активно-реактивные снаряды взрываются после пробития цели. Опасны как для бронированных, так и для незащищённых целей. Осколки разлетаются по большой площади.</MiniRocketAPHEF.description>
+  <MiniRocketAPHEF.label>бронебойный осколочно-фугасный</MiniRocketAPHEF.label>
+  <MiniRocketAPHEF.labelShort>БОФ</MiniRocketAPHEF.labelShort>
+  <MiniRocketEMP.description>Оперённые активно-реактивные снаряды с электромагнитным сердечником. После пробития цели мощный электромагнитный импульс выводит её электронику из строя. Особенно опасны для роботов и энергетических щитов.</MiniRocketEMP.description>
+  <MiniRocketEMP.label>бронебойный электромагнитный</MiniRocketEMP.label>
+  <MiniRocketEMP.labelShort>Фугасный ЭМИ</MiniRocketEMP.labelShort>
+  <MiniRocketIncendiary.description>Ракетные стабилизированные фугасные снаряды, которые проникают, затем взрываются в зажигательном огненном шаре.</MiniRocketIncendiary.description>
+  <MiniRocketIncendiary.label>фугасно-зажигательный</MiniRocketIncendiary.label>
+  <MiniRocketIncendiary.labelShort>ОФЗ</MiniRocketIncendiary.labelShort>
+  <MiniRocketPierce.description>Оперённые активно-реактивные снаряды пробивают цель без последующего взрыва. Не наносят урона по площади.</MiniRocketPierce.description>
+  <MiniRocketPierce.label>тяжелый бронебойный</MiniRocketPierce.label>
+  <MiniRocketPierce.labelShort>тяж. ББ</MiniRocketPierce.labelShort>
+  <Nail.description>Острые гвозди в обоймах.</Nail.description>
+  <Nail.label>гвоздь</Nail.label>
+  <Nail.labelShort>гвоздь</Nail.labelShort>
+  <Nerve.description>Снаряд покрыт мощным биоферритовым биотоксином, который оглушает органические мишени и нарушает регенерацию.</Nerve.description>
+  <Nerve.label>нейротоксичный</Nerve.label>
+  <Nerve.labelShort>нейротоксичный</Nerve.labelShort>
+  <RocketGrape.description>Маленькие вольфрамовые шарики с порохом.</RocketGrape.description>
+  <RocketGrape.label>картечь</RocketGrape.label>
+  <RocketGrape.labelShort>картечь</RocketGrape.labelShort>
+  <RocketHE.description>При взрыве наносит урон целям на большой площади.</RocketHE.description>
+  <RocketHE.label>Фугасный</RocketHE.label>
+  <RocketHE.labelShort>ОФ</RocketHE.labelShort>
+  <RocketPlasma.description>Плазменный пушечный снаряд.</RocketPlasma.description>
+  <RocketPlasma.label>плазма</RocketPlasma.label>
+  <RocketPlasma.labelShort>плазма</RocketPlasma.labelShort>
+  <RubberBullet.description>Нелетальный боеприпас. Причиняет болезненные, но обычно несмертельные травмы.</RubberBullet.description>
+  <RubberBullet.label>резиновая пуля</RubberBullet.label>
+  <SWRocketPlasma.description>Заряд сжатой плазмы вызывает мощный бронебойный взрыв и второй, направленный взрыв. В отличие от прежних моделей, осколков не образуется, поэтому радиус поражения меньше.</SWRocketPlasma.description>
+  <SWRocketPlasma.label>плазменный заряд высокой энергии</SWRocketPlasma.label>
+  <SWRocketPlasma.labelShort>HEPC</SWRocketPlasma.labelShort>
+  <Sabot.labelShort>Подкалиберный</Sabot.labelShort>
+  <Sabot127HMC.description>Подкалиберный снаряд с отделяемым поддоном. Повышенная начальная скорость значительно увеличивает бронепробиваемость.</Sabot127HMC.description>
+  <Sabot127HMC.label>бронебойный подкалиберный (12.7x108 мм)</Sabot127HMC.label>
+  <Sabot127HMC.labelShort>Sabot (12.7x108 мм)</Sabot127HMC.labelShort>
+  <Sabot50BMGHMC.description>Подкалиберный снаряд с отделяемым поддоном. Повышенная начальная скорость значительно увеличивает бронепробиваемость.</Sabot50BMGHMC.description>
+  <Sabot50BMGHMC.label>бронебойный подкалиберный (.50 BMG)</Sabot50BMGHMC.label>
+  <Sabot50BMGHMC.labelShort>Сабот (.50 BMG)</Sabot50BMGHMC.labelShort>
+  <Shrapnel.description>Цельный снаряд, до отказа набитый шрапнелью и порохом.</Shrapnel.description>
+  <Shrapnel.label>осколки</Shrapnel.label>
+  <Shrapnel.labelShort>осколки</Shrapnel.labelShort>
+  <SilverBullet.description>Тело этого снаряда — серебро, которое, как полагают некоторые, придает ему сверхъестественные свойства.</SilverBullet.description>
+  <SilverBullet.label>серебро</SilverBullet.label>
+  <SilverBullet.labelShort>Серебро</SilverBullet.labelShort>
+  <Standard.description>Гиростабилизированный снаряд, снабженный затвердевшим наконечником для проникновения брони и нагруженный небольшим взрывным зарядом.</Standard.description>
+  <Standard.label>Стандартный</Standard.label>
+  <Standard.labelShort>Стандартный</Standard.labelShort>
+  <StoneSlingBall_HMC.description>Простой каменный снаряд для пращи.</StoneSlingBall_HMC.description>
+  <StoneSlingBall_HMC.label>каменный снаряд для пращи</StoneSlingBall_HMC.label>
+  <StoneSlingBall_HMC.labelShort>камень</StoneSlingBall_HMC.labelShort>
+  <Taser.description>Нелетальный боеприпас. Временно выводит цель из строя электрическим разрядом.</Taser.description>
+  <Taser.label>тазер</Taser.label>
+  <Tempest.description>Гиростабилизированный снаряд, несущий генератор плазменного шока, который эффективен против машин.</Tempest.description>
+  <Tempest.label>Буря</Tempest.label>
+  <Tempest.labelShort>Буря</Tempest.labelShort>
+  <Toxic.description>Внутри находится едкий токсичный газ, вызывающий ожоги лёгких и глаз. При длительном воздействии в организме накапливаются токсины, что может привести к смерти.</Toxic.description>
+  <Toxic.label>Токсичный</Toxic.label>
+</LanguageData>

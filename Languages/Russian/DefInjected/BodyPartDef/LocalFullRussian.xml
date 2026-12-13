@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HSK_BodyPart_Tailbone.label>хвостовая кость</HSK_BodyPart_Tailbone.label>
+  <LeftAntler.label>левый рог</LeftAntler.label>
+  <OTail.description>Длинный пушистый кошачий хвост.</OTail.description>
+  <OTail.label>хвост орассан</OTail.label>
+  <RightAntler.label>правый рог</RightAntler.label>
+  <SharkTail.label>хвост</SharkTail.label>
+  <emptyBody.label>корпус</emptyBody.label>
+</LanguageData>

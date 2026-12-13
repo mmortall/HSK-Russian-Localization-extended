@@ -1,0 +1,506 @@
+[
+  {
+    "Key": "CaptureLower",
+    "Previous": "захватить {lookup: {1_labelShort}; Case; 3}",
+    "Russian": "захватить «{0_label}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LandInExistingMap",
+    "Previous": "Увеличить масштаб и указать место посадки",
+    "Russian": "Увеличить масштаб и выбрать место посадки ({0})",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "MessagePlantDiedOfBlight",
+    "Previous": "{0} {0_gender ? погиб : погибла : погибло} из-за болезни.",
+    "Russian": "Растение «{1_label}» погибло из-за болезни.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "PawnsAreInfertile",
+    "Previous": "{PAWN_nameDef} и {PAWN2_nameDef} не фертильны.",
+    "Russian": "{PAWN1_nameDef} и {PAWN2_nameDef} бесплодны.",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "PawnsAreTooYoung",
+    "Previous": "{PAWN_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+    "Russian": "{PAWN1_nameDef} и {PAWN2_nameDef} слишком молоды, чтобы иметь детей.",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "LetterLabelShamblerAnimalsArrived",
+    "Previous": "Шамблеры-{0}",
+    "Russian": "Шамблеры ({ANIMALKIND_label})",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "LetterShamblerAnimalsArrived",
+    "Previous": "Осторожно: {0}! К вам ковыляет группа из гниющих трупов. Какая-то нечеловеческая сила оживила эти тела и приказала им убивать.\n\nТеперь они будут бродить в этой области. Если они увидят человека, то нападут, если же нет, то уйдут через несколько дней.\n\nЗахватив и изучив кого-нибудь из них, вы можете получить знания об аномалии.",
+    "Russian": "К вам приближается группа шамблеров ({ANIMALKIND_label}). Какая-то нечеловеческая сила оживила эти гниющие тела и заставила их убивать.\n\nОни будут бродить по окрестностям и нападут на любого человека, которого увидят. Если они никого не встретят, то уйдут через несколько дней.\n\nЕсли поймать одного из них, его можно изучить и получить знания об аномалии.",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "MessageTransmutedStuff",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL_labelShortIndef} — теперь {TRANSMUTED_labelShortIndef}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходный материал — {1}. Результат — «{TRANSMUTED_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageTransmutedStuffPlural",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL_labelPluralIndef} — теперь {TRANSMUTED_labelPluralIndef}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходные материалы — {1}. Результат — «{TRANSMUTED_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "LetterSpeechCancelled",
+    "Previous": "Речь была прервана раньше, чем на середине, и не возымела никакого эффекта.",
+    "Russian": "Выступление прервалось до середины и не дало эффекта. Выступающий — {0}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "MessageTransmutedItem",
+    "Previous": "{PAWN_nameDef} запускает трансмутацию. {ORIGINAL} — теперь {TRANSMUTED}.",
+    "Russian": "{PAWN_nameDef} запускает трансмутацию. Исходные предметы — {ORIGINAL}. Результат — {TRANSMUTED}.",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageBillValidationPawnUnavailable",
+    "Previous": "{0} больше не может работать над задачей «{1}». Ограничение снято.",
+    "Russian": "{0} больше не может выполнять задание «{1}» на рабочем месте «{2}». Ограничение снято.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeZoneDeleted",
+    "Previous": "Невозможно посчитать число предметов, указанное для задачи «{0}», поскольку область {2} была удалена.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из склада «{2}» в задании «{0}». Этот склад удалён.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeZoneUnavailable",
+    "Previous": "Невозможно посчитать число предметов, указанное для задачи «{0}», поскольку {2} вне досягаемости.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из склада «{2}» в задании «{0}». Этот склад недоступен.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeBuildingDeleted",
+    "Previous": "Невозможно посчитать число предметов в удалённом хранилище {2}.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из хранилища «{2}» в задании «{0}». Это хранилище удалено.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageBillValidationIncludeStorageGroupDeleted",
+    "Previous": "Невозможно посчитать число предметов в удалённой группе хранилищ {2}.",
+    "Russian": "Рабочее место «{1}» больше не учитывает предметы из группы хранилищ «{2}» в задании «{0}». Эта группа удалена.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageCorpseEscaped",
+    "Previous": "Труп, который выглядит как {PAWN_nameDef}, каким-то образом вырвался из заточения.",
+    "Russian": "Труп, похожий на {PAWN_nameDef}, каким-то образом выбрался из хранилища «{CONTAINER_label}».",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageMechanitorDisconnectedFromMech",
+    "Previous": "{0_nameDef} {0_gender ? отключён : отключена} от {lookup: {1_kindBase}; Case; 1}.",
+    "Russian": "{0_nameDef} {0_gender ? отключён : отключена} от механоида «{1_nameDef}».",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "CaptureCreeper",
+    "Previous": "Пусть {SPEAKER_nameDef} возьмёт чужака в плен",
+    "Russian": "Пусть {SPEAKER_nameDef} возьмёт в плен цель «{PAWN_nameDef}»",
+    "ArchiveSuffix": "Anomaly\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "CreatureWildness",
+    "Previous": "Дикость",
+    "Russian": "Дикость вида «{0}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "CreatureTrainability",
+    "Previous": "Способность к обучению",
+    "Russian": "Обучаемость вида «{0}»",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "MessageNeedRoyalTitleToCallWithShip",
+    "Previous": "Вызывающй должен обладать титулом {lookup: {0_label}; Case; 1} или выше.",
+    "Russian": "Вызывающий должен обладать титулом {lookup: {0_label}; Case; 1} или выше.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "MessageInsectTameDesignated",
+    "Previous": "Только поселенцы с чертой «любимец насекомых» может приручить {lookup: {INSECT_indefinite}; Case; 3}.",
+    "Russian": "Только поселенцы с чертой «любимец насекомых» могут приручить {lookup: {INSECT_indefinite}; Case; 3}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Messages.xml"
+  },
+  {
+    "Key": "RoyalFavorOn",
+    "Previous": "Вы предпочли выбрать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+    "Russian": "Вы согласились получать {lookup: {FACTION_royalFavorLabel}; Case; 3}.",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/MainTabs.xml"
+  },
+  {
+    "Key": "IsReservedBy",
+    "Previous": "{0} уже использует {lookup: {1}; Case; 3}.",
+    "Russian": "Цель «{0}» уже зарезервирована ({1}).",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "CannotUseReason",
+    "Previous": "Невозможно использовать {lookup: {0}; Case; 3}",
+    "Russian": "Использование недоступно ({0})",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LoadIntoCaravanSome",
+    "Previous": "Взять {lookup: {1_label}; Case; 3} в дорогу...",
+    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} в дорогу...",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "LoadIntoCaravanCount",
+    "Previous": "Взять {lookup: {1_label}; Case; 3} ({{0}} шт) в дорогу",
+    "Russian": "Взять {lookup: {1_labelShort}; Case; 3} ({{0}} шт) в дорогу",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "EnterBuilding",
+    "Previous": "Войти в {lookup: {0}; Case; 3}",
+    "Russian": "Войти в {lookup: {0_labelShort}; Case; 3}",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "FertilizeThing",
+    "Previous": "Оплодотворить {lookup: {0}; Case; 3}",
+    "Russian": "Оплодотворить {lookup: {0_label}; Case; 3}",
+    "ArchiveSuffix": "Biotech\\Languages\\Russian (Русский).tar/Keyed/Misc_Gameplay.xml"
+  },
+  {
+    "Key": "ForceTargetToEquipApparel",
+    "Previous": "Вооружить {lookup: {1_label}; Case; 4}...",
+    "Russian": "Экипировать {lookup: {1_labelShort}; Case; 4}...",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/FloatMenu.xml"
+  },
+  {
+    "Key": "ReturnAllPermits_Desc",
+    "Previous": "Вернуть все привилегии, полученные ранее у этой фракции. Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nЭто потребует {BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}, а также сбросит стоимость для всех привилегий, находящихся в статусе ожидания.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "Russian": "Вернуть все привилегии, полученные ранее у этой фракции. Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nК базовой цене ({BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}) добавляется стоимость досрочного восстановления всех недоступных привилегий.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/ITabs.xml"
+  },
+  {
+    "Key": "ReturnAllPermits_Confirm",
+    "Previous": "Вернуть все привилегии, полученные ранее у фракции {FACTION_name}? Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nЭто потребует {BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}, а также сбросит стоимость для всех привилегий, находящихся в статусе ожидания.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "Russian": "Вернуть все привилегии, полученные ранее у фракции {FACTION_name}? Вы вернёте себе все потраченные очки привилегий и сможете вновь их потратить.\n\nК базовой цене ({BASEFAVORCOST} ед. {lookup: {FAVOR}; Case; 1}) добавляется стоимость досрочного восстановления всех недоступных привилегий.\n\nСейчас возврат привилегий будет стоить {FAVORCOST} ед. {lookup: {FAVOR}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/ITabs.xml"
+  },
+  {
+    "Key": "IdeoBuildingMissingDesc",
+    "Previous": "{IDEO_name} требует наличия {lookup: {0}; Case; 1} в вашем поселении, если {2} или выше.\n\n{0} — это вид {lookup: {BASEBUILDING_label}; Case; 1}.{BUILDINGINFO}\n\nЭто требование актуально, только если {IDEO_name} — основная идеолигия вашей фракции, или у вас есть хотя бы {MINBELIEVERS} её последователей.{4}.\n\nЕсли требования не будут соблюдены, эти последователи будут недовольны:\n{3}",
+    "Russian": "{IDEO_name} требует наличия {lookup: {0}; Case; 1} в вашем поселении, если {2} или выше.\n\n{0} — это вид {lookup: {BASEBUILDING_label}; Case; 1}.{BUILDINGINFO}\n\nЭто требование актуально, только если {IDEO_name} — основная идеолигия вашей фракции, или у вас есть хотя бы {MINBELIEVERS} её последователей.{4}\n\nЕсли требования не будут соблюдены, эти последователи будут недовольны:\n{3}",
+    "ArchiveSuffix": "Ideology\\Languages\\Russian (Русский).tar/Keyed/Alerts.xml"
+  },
+  {
+    "Key": "LetterTitleInheritance_AsReplacement",
+    "Previous": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1}, должен перейти к {HEIR_nameFull}, замещая {HEIR_possessive} титул {lookup: {REPLACEDTITLE}; Case; 1} в ходе церемонии присвоения титула.",
+    "Russian": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1} должен перейти к {HEIR_nameFull}, замещая {HEIR_possessive} титул {lookup: {REPLACEDTITLE}; Case; 1} в ходе церемонии присвоения титула.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "LetterTitleInheritance_NoEffectHigherTitle",
+    "Previous": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1}, должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}.",
+    "Russian": "В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1} должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}.",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Letters.xml"
+  },
+  {
+    "Key": "PsylinkTooLowForGainAbility",
+    "Previous": "{PAWN_labelShort} не обладает пси-связью достаточного уровня чтобы применять «{lookup: {ABILITY}; Case; 3}».\n\nВы уверены, что хотите изучить её?",
+    "Russian": "{PAWN_labelShort} не обладает пси-связью достаточного уровня, чтобы применять «{lookup: {ABILITY}; Case; 3}».\n\nВы уверены, что хотите изучить её?",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/Dialogs_Various.xml"
+  },
+  {
+    "Key": "AllColonistsWithSkillHaveDisabledConstructingTip",
+    "Previous": "Ни один из ваших {lookup: {0}; Case; 1}, владеющих этим навыком, не назначен {1}.",
+    "Russian": "Ни один из ваших {lookup: {0}; Case; 1}, владеющих этим навыком, не назначен на работу «{1}».",
+    "ArchiveSuffix": "Core\\Languages\\Russian (Русский).tar/Keyed/Designators.xml"
+  },
+  {
+    "Key": "CommandCallRoyalAidFavorOption",
+    "Previous": "{0_numCase ? Остался : Осталось : Осталось} {0_numCase ? день : дня : дней}, будет стоить {1} ед. {lookup: {FACTION_royalFavorLabel}; Case; 1}",
+    "Russian": "Осталось {0_numCase ? день : дня : дней}, будет стоить {1} ед. {lookup: {FACTION_royalFavorLabel}; Case; 1}",
+    "ArchiveSuffix": "Royalty\\Languages\\Russian (Русский).tar/Keyed/GameplayCommands.xml"
+  },
+  {
+    "Key": "CE_DetailedWeightTip",
+    "Previous": "Текущий вес: {1}, макс: {0}\\nСкорость перемещения: {2}\\nШтраф: {3}",
+    "Russian": "Текущий вес: {1}\\nГрузоподъёмность: {0}\\n\\nМножитель скорости движения: {2}\\nМножитель шанса уклонения в ближнем бою: {3}\\nШтраф за нагрузку: {4}",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\BulkAndWeight.xml"
+  },
+  {
+    "Key": "CE_DetailedBulkTip",
+    "Previous": "Текущий объём: {1}, макс: {0}\\nСкорость работы: {2}",
+    "Russian": "Текущий объём: {1}\\nВместимость: {0}\\n\\nМножитель скорости работы: {2}\\nМножитель шанса попадания в ближнем бою: {3}\\nМножитель шанса уклонения в ближнем бою: {4}",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\BulkAndWeight.xml"
+  },
+  {
+    "Key": "CE_DetailedBaseWeightTip",
+    "Previous": "Вес: {1}, макс: {0}\\nСкорость перемещения: {2}\\nШтраф: {3}",
+    "Russian": "Текущий вес: {1}\\nБазовая грузоподъёмность: {0}\\n\\nМножитель скорости движения: {2}\\nМножитель шанса уклонения в ближнем бою: {3}\\nШтраф за нагрузку: {4}",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\BulkAndWeight.xml"
+  },
+  {
+    "Key": "CE_DetailedBaseBulkTip",
+    "Previous": "Объём: {1}, макс: {0}\\nСкорость работы: {2}",
+    "Russian": "Текущий объём: {1}\\nБазовая вместимость: {0}\\n\\nМножитель скорости работы: {2}\\nМножитель шанса попадания в ближнем бою: {3}\\nМножитель шанса уклонения в ближнем бою: {4}",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\BulkAndWeight.xml"
+  },
+  {
+    "Key": "CE_Message_CounterRaid",
+    "Previous": " Группа из {0} планирует совершить набег на {1} в ближайшее время в отместку за недавние события.",
+    "Russian": "Группа из поселения «{0}» готовит ответный налёт на фракцию {1} в районе «{2}».",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\Messages.xml"
+  },
+  {
+    "Key": "CE_GiveAmmoToThing",
+    "Previous": " Дать патроны",
+    "Russian": "Передать боеприпасы персонажу {0}",
+    "ArchiveSuffix": "CombatExtended\\Languages\\Russian\\Keyed\\Misc_Gameplay.xml"
+  },
+  {
+    "Key": "LWM.ContentsHeaderMaxSize",
+    "Previous": "    (Не может содержать предметов весом более {1} кг)",
+    "Russian": "    (Нельзя хранить предметы, если {0} превышает {1} кг)",
+    "ArchiveSuffix": "Core_SK\\Languages\\Russian\\Keyed\\LWM.DeepStorage.Keys.xml"
+  },
+  {
+    "Key": "ConnectedHeatingCapacity",
+    "Previous": "Предоставляемый нагрев: {0} U ({1})",
+    "Russian": "Нагрузка / мощность системы отопления: {0} / {1} ед. ({2})",
+    "ArchiveSuffix": "Dubs-Bad-Hygiene\\Languages\\Russian\\Keyed\\DubsHygiene.xml"
+  },
+  {
+    "Key": "ConnectedCoolingCapacity",
+    "Previous": "Предоставляемое охлаждение: {0} U ({1})",
+    "Russian": "Нагрузка / мощность системы охлаждения: {0} / {1} ед. ({2})",
+    "ArchiveSuffix": "Dubs-Bad-Hygiene\\Languages\\Russian\\Keyed\\DubsHygiene.xml"
+  },
+  {
+    "Key": "SolarEfficiencyGood",
+    "Previous": "Эффективность: {0}",
+    "Russian": "Тепловая мощность: {0} ед. ({1} от номинала)",
+    "ArchiveSuffix": "Dubs-Bad-Hygiene\\Languages\\Russian\\Keyed\\DubsHygiene.xml"
+  },
+  {
+    "Key": "LayeredAtmosphereOrbit.FloatingIslandMapParent.TracesOfPreciousResource",
+    "Previous": "{0} с примесями {lookup: {1}; Case; 1}",
+    "Russian": "{0} (примеси — {1})",
+    "ArchiveSuffix": "Layered Atmosphere and Orbit\\Languages\\Russian\\Keyed\\MapParent.xml"
+  },
+  {
+    "Key": "LayeredAtmosphereOrbit.WorldGrid.Gizmo.SelectPlanerLayer.Desc",
+    "Previous": "Переключит с {lookup: {0}; Case; 1}.\\n{1}",
+    "Russian": "Сменить текущий слой «{0}».\\n{1}",
+    "ArchiveSuffix": "Layered Atmosphere and Orbit\\Languages\\Russian\\Keyed\\WorldGrid.xml"
+  },
+  {
+    "Key": "NBO.Need_Food.OverfPerc",
+    "Previous": "Перенасыщение %:",
+    "Russian": "Множитель сытости: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Food.OverfPerc_Tip",
+    "Previous": "Дополнительный процент сытости, который может удерживать пешка\\nЕсли пешка может нормально съесть 1,1 единицы питания, то при 200% они могут съесть 3,3 единицы питания.\\nВ зависимости от фактического размера пищевой панели, будет применяться более высокое результирующее значение этого и единиц переполнения пищи.",
+    "Russian": "Предел сытости составляет {0} от обычного максимума. Применяется тот способ, который даёт больший предел: множитель сытости или дополнительный запас.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Food.OverflowBonus",
+    "Previous": "Перенасыщение значение:",
+    "Russian": "Дополнительный запас сытости: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Food.OverflowBonus_Tip",
+    "Previous": "Сколько дополнительных единиц питания может взять пешка\\nЕсли пешка обычно может съесть 1,1 единицы питания, то при 2 они могут съесть 3,1 единицы питания.\\nВ зависимости от фактического размера пищевой панели будет применяться более высокое результирующее значение этого параметра и % переполнения пищи.",
+    "Russian": "Поселенец может набрать ещё {0} ед. сытости. Применяется тот способ, который даёт больший предел: дополнительный запас или множитель сытости.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Rest.OverfPerc",
+    "Previous": "Переполнение Уровня Отдыха:",
+    "Russian": "Множитель отдыха: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Rest.OverfPerc_Tip",
+    "Previous": "Процент переполнения для потребности в отдыхе\\nесли установлено значение 100%, уровень отдыха может достигать 200%",
+    "Russian": "Предел отдыха составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Joy.OverfPerc",
+    "Previous": "Переполнение Уровня Развлечений:",
+    "Russian": "Множитель развлечений: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Joy.OverfPerc_Tip",
+    "Previous": "Процент переполнения для потребностей в развлечениях\\nесли установлено значение 100%, уровень развлечений может достигать 200%",
+    "Russian": "Предел развлечений составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Mood.OverfPerc",
+    "Previous": "Переполнение Уровня Настроения:",
+    "Russian": "Множитель настроения: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Mood.OverfPerc_Tip",
+    "Previous": "Процент переполнения для уровня настроения\\nесли установить значение 100%, уровень настроения может достигать 200%",
+    "Russian": "Предел настроения составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Beauty.OverfPerc",
+    "Previous": "Переполнение Уровня Красоты:",
+    "Russian": "Множитель восприятия красоты: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Beauty.OverfPerc_Tip",
+    "Previous": "Процент переполнения для потребностей в красоте\\nесли установлено значение 100%, уровень красоты может достигать 200%",
+    "Russian": "Предел восприятия красоты составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Comfort.OverfPerc",
+    "Previous": "Переполнение Уровня Комфорта:",
+    "Russian": "Множитель комфорта: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Comfort.OverfPerc_Tip",
+    "Previous": "Процент переполнения для потребностей в комфорте\\nесли установлено значение 100%, уровень комфорта может достигать 200%",
+    "Russian": "Предел комфорта составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Chemical.OverfPerc",
+    "Previous": "Переполнение Уровня Химии:",
+    "Russian": "Множитель удовлетворения зависимости: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Chemical.OverfPerc_Tip",
+    "Previous": "Процент переполнения для потребностей в химии\\nесли установлено значение 100%, уровень химии может достигать 200%",
+    "Russian": "Предел удовлетворения зависимости составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Chemical_Any.OverfPerc",
+    "Previous": "Множитель Переполнения Уровня Химии (Особенности): {0}",
+    "Russian": "Множитель потребности в психоактивных веществах: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Chemical_Any.OverfPerc_Tip",
+    "Previous": "Максимальный Уровня Химии {0}.",
+    "Russian": "Предел потребности в психоактивных веществах составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Deathrest.OverfPerc",
+    "Previous": "Множитель Переполнения уровня покоя смерти(Deathrest): {0}",
+    "Russian": "Множитель торпора: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Deathrest.OverfPerc_Tip",
+    "Previous": "Максимальный уровень покоя смерти(Deathrest), которого может достичь пешка, равен {0}.",
+    "Russian": "Предел торпора составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_KillThirst.OverfPerc",
+    "Previous": "Множитель Переполнения уровня Насыщения убийством: {0}",
+    "Russian": "Множитель жажды крови: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_KillThirst.OverfPerc_Tip",
+    "Previous": "Максимальный уровень насыщения убийством, которого может достичь пешка, равен {0}",
+    "Russian": "Предел жажды крови составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Authority.OverfPerc",
+    "Previous": "Множитель Переполнения уровня Власти(authority): {0}",
+    "Russian": "Множитель авторитета: {0}",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "NBO.Need_Authority.OverfPerc_Tip",
+    "Previous": "Максимальный уровень Власти(authority), которого может достичь пешка, равен {0}.",
+    "Russian": "Предел авторитета составляет {0} от обычного максимума.",
+    "ArchiveSuffix": "Need Bar Overflow\\Languages\\Russian\\Keyed\\NeedBarOverflow_Keyed_NeedBarOverflow.xml"
+  },
+  {
+    "Key": "PlanningExtended.Designator.PlanDoors.Desc",
+    "Previous": "Разместите план для дверей.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.",
+    "Russian": "Разместите план для дверей.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.\\n\\nЗажмите {1}, чтобы изменить размеры выбранной формы.",
+    "ArchiveSuffix": "Planning Extended\\1.6\\Languages\\Russian\\Keyed\\Translations.xml"
+  },
+  {
+    "Key": "PlanningExtended.Designator.PlanFloors.Desc",
+    "Previous": "Разместите план для полов.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.",
+    "Russian": "Разместите план для полов.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.\\n\\nЗажмите {1}, чтобы изменить размеры выбранной формы.",
+    "ArchiveSuffix": "Planning Extended\\1.6\\Languages\\Russian\\Keyed\\Translations.xml"
+  },
+  {
+    "Key": "PlanningExtended.Designator.PlanObjects.Desc",
+    "Previous": "Разместите план для объектов.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.",
+    "Russian": "Разместите план для объектов.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.\\n\\nЗажмите {1}, чтобы изменить размеры выбранной формы.",
+    "ArchiveSuffix": "Planning Extended\\1.6\\Languages\\Russian\\Keyed\\Translations.xml"
+  },
+  {
+    "Key": "PlanningExtended.Designator.PlanWalls.Desc",
+    "Previous": "Разместите план для стен.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.",
+    "Russian": "Разместите план для стен.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.\\n\\nЗажмите {1}, чтобы изменить размеры выбранной формы.",
+    "ArchiveSuffix": "Planning Extended\\1.6\\Languages\\Russian\\Keyed\\Translations.xml"
+  },
+  {
+    "Key": "PlanningExtended.Designator.PaintPlan.Desc",
+    "Previous": "Перекрасить существующий план.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.",
+    "Russian": "Перекрасить существующий план.\\n\\nЩелкните правой кнопкой мыши, чтобы выбрать одну из форм.\\n\\nУдерживайте {0}, чтобы выбрать уже существующий цвет.\\n\\nЗажмите {1}, чтобы изменить размеры выбранной формы.",
+    "ArchiveSuffix": "Planning Extended\\1.6\\Languages\\Russian\\Keyed\\Translations.xml"
+  },
+  {
+    "Key": "RenameEverything.RenameGizmo_Description",
+    "Previous": "Задать имя для {lookup: {0}; Case; 1} на своё усмотрение.",
+    "Russian": "Задать имя для объекта типа «{0}».",
+    "ArchiveSuffix": "Rename Everything!\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "AutothrotRange",
+    "Previous": "Избыток сетки должен быть в пределах +/- 5000 Вт для включения",
+    "Russian": "Для включения избыток мощности в сети должен отклоняться от диапазона {0}–{1} не более чем на 5000 Вт.",
+    "ArchiveSuffix": "Rimatomics_SK\\Languages\\Russian\\Keyed\\Rimatomics.xml"
+  },
+  {
+    "Key": "AutothrotTip",
+    "Previous": "Включите автоматический дроссель\\n\\nИзменить уровень магнитного потока для соответствия сетевой нагрузке, избыток сети в электросети, к которой подключена эта консоль, должен быть в пределах +/- 5000 Вт для включения",
+    "Russian": "Включить автоматическое регулирование мощности.\\n\\nСистема автоматически меняет поток, чтобы поддерживать избыток мощности между {0} и {1} в каждой сети, которую реактор питает через трансформаторы.",
+    "ArchiveSuffix": "Rimatomics_SK\\Languages\\Russian\\Keyed\\Rimatomics.xml"
+  },
+  {
+    "Key": "TotalOilStorage",
+    "Previous": "Нефти в нефтепроводе: {0} л",
+    "Russian": "Нефти в нефтепроводе: {0} л ({1})",
+    "ArchiveSuffix": "Rimefeller_SK\\Languages\\Russian\\Keyed\\Rimefeller.xml"
+  }
+]

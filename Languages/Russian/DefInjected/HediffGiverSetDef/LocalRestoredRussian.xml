@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Human.hediffGivers.37.letterLabel>Биполярное расстройство</Human.hediffGivers.37.letterLabel>
+  <Human.hediffGivers.37.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.37.letter>
+  <Human.hediffGivers.38.letterLabel>Шизофрения</Human.hediffGivers.38.letterLabel>
+  <Human.hediffGivers.38.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.38.letter>
+  <Human.hediffGivers.39.letterLabel>Синдром Диогена</Human.hediffGivers.39.letterLabel>
+  <Human.hediffGivers.39.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.39.letter>
+  <Human.hediffGivers.41.letterLabel>Маниакальный синдром</Human.hediffGivers.41.letterLabel>
+  <Human.hediffGivers.41.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.41.letter>
+  <Human.hediffGivers.42.letterLabel>Синдром помрачения сознания</Human.hediffGivers.42.letterLabel>
+  <Human.hediffGivers.42.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.42.letter>
+  <Human.hediffGivers.43.letterLabel>Эпилепсия</Human.hediffGivers.43.letterLabel>
+  <Human.hediffGivers.43.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.43.letter>
+  <Human.hediffGivers.44.letterLabel>Гениальность</Human.hediffGivers.44.letterLabel>
+  <Human.hediffGivers.44.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.44.letter>
+  <Human.hediffGivers.45.letterLabel>Депрессия</Human.hediffGivers.45.letterLabel>
+  <Human.hediffGivers.45.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.45.letter>
+  <Human.hediffGivers.46.letterLabel>Параноидальный синдром</Human.hediffGivers.46.letterLabel>
+  <Human.hediffGivers.46.letter>После получения травмы головы {PAWN_nameDef} обнаруживает у себя необычные симптомы.</Human.hediffGivers.46.letter>
+</LanguageData>

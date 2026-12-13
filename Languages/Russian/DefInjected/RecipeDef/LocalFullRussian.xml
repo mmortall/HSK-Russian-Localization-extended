@@ -1,0 +1,221 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <CONN_InstallAurum.description>Установить аурум.</CONN_InstallAurum.description>
+  <CONN_InstallAurum.jobString>Установка аурума.</CONN_InstallAurum.jobString>
+  <CONN_InstallAurum.label>установить аурум</CONN_InstallAurum.label>
+  <CONN_InstallAutonomicViruskiller.description>Установить автономный антивирус.</CONN_InstallAutonomicViruskiller.description>
+  <CONN_InstallAutonomicViruskiller.jobString>Установка автономного антивируса.</CONN_InstallAutonomicViruskiller.jobString>
+  <CONN_InstallAutonomicViruskiller.label>установить автономный антивирус</CONN_InstallAutonomicViruskiller.label>
+  <CONN_InstallBerserkerChip.description>Установить чип берсерка.</CONN_InstallBerserkerChip.description>
+  <CONN_InstallBerserkerChip.jobString>Установка чипа берсерка.</CONN_InstallBerserkerChip.jobString>
+  <CONN_InstallBerserkerChip.label>установить чип берсерка</CONN_InstallBerserkerChip.label>
+  <CONN_InstallBlackPearl.description>Установить чёрную жемчужину.</CONN_InstallBlackPearl.description>
+  <CONN_InstallBlackPearl.jobString>Установка чёрной жемчужины.</CONN_InstallBlackPearl.jobString>
+  <CONN_InstallBlackPearl.label>установить чёрную жемчужину</CONN_InstallBlackPearl.label>
+  <CONN_InstallCombatAI.description>Установить боевой ИИ.</CONN_InstallCombatAI.description>
+  <CONN_InstallCombatAI.jobString>Установка боевого ИИ.</CONN_InstallCombatAI.jobString>
+  <CONN_InstallCombatAI.label>установить боевой ИИ</CONN_InstallCombatAI.label>
+  <CONN_InstallCompressionJaw.description>Установите компрессионную челюсть.</CONN_InstallCompressionJaw.description>
+  <CONN_InstallCompressionJaw.jobString>Установка компрессионной челюсти.</CONN_InstallCompressionJaw.jobString>
+  <CONN_InstallCompressionJaw.label>установить компрессионную челюсть</CONN_InstallCompressionJaw.label>
+  <CONN_InstallCompressionStomach.description>Установить компрессионный желудок.</CONN_InstallCompressionStomach.description>
+  <CONN_InstallCompressionStomach.jobString>Установка компрессионного желудка.</CONN_InstallCompressionStomach.jobString>
+  <CONN_InstallCompressionStomach.label>установить компрессионный желудок</CONN_InstallCompressionStomach.label>
+  <CONN_InstallCyclopsVisor.description>Установить визор циклопа.</CONN_InstallCyclopsVisor.description>
+  <CONN_InstallCyclopsVisor.jobString>Установка визора циклопа.</CONN_InstallCyclopsVisor.jobString>
+  <CONN_InstallCyclopsVisor.label>установить визор циклопа</CONN_InstallCyclopsVisor.label>
+  <CONN_InstallDermalplating.description>Установить подкожную броню.</CONN_InstallDermalplating.description>
+  <CONN_InstallDermalplating.jobString>Установка подкожной брони.</CONN_InstallDermalplating.jobString>
+  <CONN_InstallDermalplating.label>установить подкожную броню</CONN_InstallDermalplating.label>
+  <CONN_InstallElasticAchilles.description>Установить эластичное ахиллово сухожилие.</CONN_InstallElasticAchilles.description>
+  <CONN_InstallElasticAchilles.jobString>Установка эластичного ахиллова сухожилия.</CONN_InstallElasticAchilles.jobString>
+  <CONN_InstallElasticAchilles.label>установить эластичное ахиллово сухожилие</CONN_InstallElasticAchilles.label>
+  <CONN_InstallEnergeticKidney.description>Установить энергетическую почку.</CONN_InstallEnergeticKidney.description>
+  <CONN_InstallEnergeticKidney.jobString>Установка энергетической почки.</CONN_InstallEnergeticKidney.jobString>
+  <CONN_InstallEnergeticKidney.label>установить энергетическую почку</CONN_InstallEnergeticKidney.label>
+  <CONN_InstallEnergeticLung.description>Установить энергетическое лёгкое.</CONN_InstallEnergeticLung.description>
+  <CONN_InstallEnergeticLung.jobString>Установка энергетического лёгкого.</CONN_InstallEnergeticLung.jobString>
+  <CONN_InstallEnergeticLung.label>установить энергетическое лёгкое</CONN_InstallEnergeticLung.label>
+  <CONN_InstallEnergyCore.description>Установить энергетическое ядро.</CONN_InstallEnergyCore.description>
+  <CONN_InstallEnergyCore.jobString>Установка энергетического ядра.</CONN_InstallEnergyCore.jobString>
+  <CONN_InstallEnergyCore.label>установить энергетическое ядро</CONN_InstallEnergyCore.label>
+  <CONN_InstallEnergyFist.description>Установите энергетический кулак.</CONN_InstallEnergyFist.description>
+  <CONN_InstallEnergyFist.jobString>Установка энергетического кулака.</CONN_InstallEnergyFist.jobString>
+  <CONN_InstallEnergyFist.label>установить энергетический кулак</CONN_InstallEnergyFist.label>
+  <CONN_InstallEnergyLink.description>Установить энергетическую связь.</CONN_InstallEnergyLink.description>
+  <CONN_InstallEnergyLink.jobString>Установка энергетической связи.</CONN_InstallEnergyLink.jobString>
+  <CONN_InstallEnergyLink.label>установить энергетическую связь</CONN_InstallEnergyLink.label>
+  <CONN_InstallExoskeletonArmor.description>Установить экзоскелетную броню.</CONN_InstallExoskeletonArmor.description>
+  <CONN_InstallExoskeletonArmor.jobString>Установка экзоскелетной брони.</CONN_InstallExoskeletonArmor.jobString>
+  <CONN_InstallExoskeletonArmor.label>установить экзоскелетную броню</CONN_InstallExoskeletonArmor.label>
+  <CONN_InstallFlashLight.description>Установите фонарик.</CONN_InstallFlashLight.description>
+  <CONN_InstallFlashLight.jobString>Установка фонарика.</CONN_InstallFlashLight.jobString>
+  <CONN_InstallFlashLight.label>установить фонарик</CONN_InstallFlashLight.label>
+  <CONN_InstallGreenthumb.description>Установить зелёный палец.</CONN_InstallGreenthumb.description>
+  <CONN_InstallGreenthumb.jobString>Установка зелёного пальца.</CONN_InstallGreenthumb.jobString>
+  <CONN_InstallGreenthumb.label>установить зелёный палец</CONN_InstallGreenthumb.label>
+  <CONN_InstallHoverFeet.description>Установить парящую стопу.</CONN_InstallHoverFeet.description>
+  <CONN_InstallHoverFeet.jobString>Установка парящей стопы.</CONN_InstallHoverFeet.jobString>
+  <CONN_InstallHoverFeet.label>установить парящую стопу</CONN_InstallHoverFeet.label>
+  <CONN_InstallIndependentEye.description>Установите роботизированный глаз.</CONN_InstallIndependentEye.description>
+  <CONN_InstallIndependentEye.jobString>Установка роботизированного глаза.</CONN_InstallIndependentEye.jobString>
+  <CONN_InstallIndependentEye.label>установить роботизированный глаз</CONN_InstallIndependentEye.label>
+  <CONN_InstallLaserDetection.description>Установить лазерный детектор.</CONN_InstallLaserDetection.description>
+  <CONN_InstallLaserDetection.jobString>Установка лазерного детектора.</CONN_InstallLaserDetection.jobString>
+  <CONN_InstallLaserDetection.label>установить лазерный детектор</CONN_InstallLaserDetection.label>
+  <CONN_InstallLionheart.description>Установить львиное сердце.</CONN_InstallLionheart.description>
+  <CONN_InstallLionheart.jobString>Установка львиного сердца.</CONN_InstallLionheart.jobString>
+  <CONN_InstallLionheart.label>установить львиное сердце</CONN_InstallLionheart.label>
+  <CONN_InstallMindtwist.description>Установить модулятор сознания.</CONN_InstallMindtwist.description>
+  <CONN_InstallMindtwist.jobString>Установка модулятора сознания.</CONN_InstallMindtwist.jobString>
+  <CONN_InstallMindtwist.label>установить модулятор сознания</CONN_InstallMindtwist.label>
+  <CONN_InstallMusclewire.description>Установить мышечное волокно.</CONN_InstallMusclewire.description>
+  <CONN_InstallMusclewire.jobString>Установка мышечного волокна.</CONN_InstallMusclewire.jobString>
+  <CONN_InstallMusclewire.label>установить мышечное волокно</CONN_InstallMusclewire.label>
+  <CONN_InstallMuseChip.description>Установить чип музы.</CONN_InstallMuseChip.description>
+  <CONN_InstallMuseChip.jobString>Установка чипа музы.</CONN_InstallMuseChip.jobString>
+  <CONN_InstallMuseChip.label>установить чип музы</CONN_InstallMuseChip.label>
+  <CONN_InstallNeuroEnhancer.description>Установить нейроусилитель.</CONN_InstallNeuroEnhancer.description>
+  <CONN_InstallNeuroEnhancer.jobString>Установка нейроусилителя.</CONN_InstallNeuroEnhancer.jobString>
+  <CONN_InstallNeuroEnhancer.label>установить нейроусилитель</CONN_InstallNeuroEnhancer.label>
+  <CONN_InstallOuterBlade.description>Установить наружное лезвие.</CONN_InstallOuterBlade.description>
+  <CONN_InstallOuterBlade.jobString>Установка наружного лезвия.</CONN_InstallOuterBlade.jobString>
+  <CONN_InstallOuterBlade.label>установить наружное лезвие</CONN_InstallOuterBlade.label>
+  <CONN_InstallPowerArms.description>Установить силовые руки.</CONN_InstallPowerArms.description>
+  <CONN_InstallPowerArms.jobString>Установка силовых рук.</CONN_InstallPowerArms.jobString>
+  <CONN_InstallPowerArms.label>установить силовые руки</CONN_InstallPowerArms.label>
+  <CONN_InstallSensoricEarside.description>Установить сенсорную ушную раковину.</CONN_InstallSensoricEarside.description>
+  <CONN_InstallSensoricEarside.jobString>Установка сенсорной ушной раковины.</CONN_InstallSensoricEarside.jobString>
+  <CONN_InstallSensoricEarside.label>установить сенсорную ушную раковину</CONN_InstallSensoricEarside.label>
+  <CONN_InstallShadowrunner.description>Установить теневой бегун.</CONN_InstallShadowrunner.description>
+  <CONN_InstallShadowrunner.jobString>Установка теневого бегуна.</CONN_InstallShadowrunner.jobString>
+  <CONN_InstallShadowrunner.label>установить теневой бегун</CONN_InstallShadowrunner.label>
+  <CONN_InstallZoom.description>Установить оптический зум.</CONN_InstallZoom.description>
+  <CONN_InstallZoom.jobString>Установка оптического зума.</CONN_InstallZoom.jobString>
+  <CONN_InstallZoom.label>установить оптический зум</CONN_InstallZoom.label>
+  <CR_HealerSerum.description>Изготовить исцеляющую механитную сыворотку. Это под силу только мастеру с очень высокими навыками ремесла и медицины.</CR_HealerSerum.description>
+  <CR_HealerSerum.jobString>Изготовление механитной сыворотки.</CR_HealerSerum.jobString>
+  <CR_HealerSerum.label>Изготовить исцеляющую сыворотку</CR_HealerSerum.label>
+  <CR_ResurrectorSerum.description>Изготовить механитную сыворотку воскрешения. Это под силу только мастеру с очень высокими навыками ремесла и медицины.</CR_ResurrectorSerum.description>
+  <CR_ResurrectorSerum.jobString>Изготовление механитной сыворотки.</CR_ResurrectorSerum.jobString>
+  <CR_ResurrectorSerum.label>Изготовить сыворотку воскрешения</CR_ResurrectorSerum.label>
+  <CookMealFine.ingredients.1.filter.customSummary>вегетарианские ингредиенты</CookMealFine.ingredients.1.filter.customSummary>
+  <CookMealFineBulk.ingredients.1.filter.customSummary>вегетарианские ингредиенты</CookMealFineBulk.ingredients.1.filter.customSummary>
+  <CookMealLavish.ingredients.2.filter.customSummary>вегетарианские ингредиенты</CookMealLavish.ingredients.2.filter.customSummary>
+  <CookMealLavishBulk.ingredients.1.filter.customSummary>белок</CookMealLavishBulk.ingredients.1.filter.customSummary>
+  <CookMealLavishBulk.ingredients.2.filter.customSummary>вегетарианские ингредиенты</CookMealLavishBulk.ingredients.2.filter.customSummary>
+  <CookMealSimple.ingredients.0.filter.customSummary>вегетарианские ингредиенты</CookMealSimple.ingredients.0.filter.customSummary>
+  <CookMealSimpleBulk.ingredients.0.filter.customSummary>вегетарианские ингредиенты</CookMealSimpleBulk.ingredients.0.filter.customSummary>
+  <CookMealSurvival.ingredients.1.filter.customSummary>вегетарианские ингредиенты</CookMealSurvival.ingredients.1.filter.customSummary>
+  <CookMealSurvival.ingredients.2.filter.customSummary>вегетарианские ингредиенты</CookMealSurvival.ingredients.2.filter.customSummary>
+  <CookMealSurvivalBulk.ingredients.1.filter.customSummary>вегетарианские ингредиенты</CookMealSurvivalBulk.ingredients.1.filter.customSummary>
+  <CookScrambledEggs.ingredients.0.filter.customSummary>белок</CookScrambledEggs.ingredients.0.filter.customSummary>
+  <CookScrambledEggsBulk.ingredients.0.filter.customSummary>белок</CookScrambledEggsBulk.ingredients.0.filter.customSummary>
+  <CurePoisonArrow.label>Лечить отравление стрелой</CurePoisonArrow.label>
+  <CurePoisonBite.label>Вылечить отравление от укуса</CurePoisonBite.label>
+  <CurePoisonScratch.label>Вылечить отравление от царапины</CurePoisonScratch.label>
+  <EnterBasicAntidote.label>Удалить яд</EnterBasicAntidote.label>
+  <ExtractSeed_Fibercorn.description>найти семена в траве</ExtractSeed_Fibercorn.description>
+  <ExtractSeed_Fibercorn.jobString>Добыча семян.</ExtractSeed_Fibercorn.jobString>
+  <ExtractSeed_Fibercorn.label>найти семена волокноцвета</ExtractSeed_Fibercorn.label>
+  <ExtractSeed_Timbershroom.description>Извлечь споры из гриба</ExtractSeed_Timbershroom.description>
+  <ExtractSeed_Timbershroom.jobString>Добыча семян.</ExtractSeed_Timbershroom.jobString>
+  <ExtractSeed_Timbershroom.label>извлечь споры древогриба</ExtractSeed_Timbershroom.label>
+  <InstallHMC_ArchotechCombatArm.description>Устанавливает архотехнологическую боевую руку.</InstallHMC_ArchotechCombatArm.description>
+  <InstallHMC_ArchotechCombatArm.jobString>Установка архотехнологической боевой руки.</InstallHMC_ArchotechCombatArm.jobString>
+  <InstallHMC_ArchotechCombatArm.label>Установить архотехнологическую боевую руку</InstallHMC_ArchotechCombatArm.label>
+  <InstallSK_GhoulClaw.description>Установить коготь упыря.</InstallSK_GhoulClaw.description>
+  <InstallSK_GhoulClaw.jobString>Установка когтя упыря</InstallSK_GhoulClaw.jobString>
+  <InstallSK_GhoulClaw.label>установить коготь упыря</InstallSK_GhoulClaw.label>
+  <InstinctOptimizingEyes.jobString>Оптимизация естественной части тела.</InstinctOptimizingEyes.jobString>
+  <InstinctOptimizingFoot.jobString>Оптимизация естественной части тела.</InstinctOptimizingFoot.jobString>
+  <InstinctOptimizingHands.jobString>Оптимизация естественной части тела.</InstinctOptimizingHands.jobString>
+  <MakeAmmo_15x65mmDiffusingCharged_Buck.description>Изготовить 80 рассеивающих импульсных патронов 15x65 мм.</MakeAmmo_15x65mmDiffusingCharged_Buck.description>
+  <MakeAmmo_15x65mmDiffusingCharged_Buck.jobString>Изготовление рассеивающих импульсных патронов 15x65 мм.</MakeAmmo_15x65mmDiffusingCharged_Buck.jobString>
+  <MakeAmmo_15x65mmDiffusingCharged_Buck.label>изготовить рассеивающие импульсные патроны 15x65 мм x80</MakeAmmo_15x65mmDiffusingCharged_Buck.label>
+  <MakeAmmo_66mmThermalBolt_Incendiary.jobString>Изготовление 66-мм тепловых болтов.</MakeAmmo_66mmThermalBolt_Incendiary.jobString>
+  <MakeAmmo_80mmRocket_HE.description>Изготовить 5 ракет S8 калибра 80 мм (HE).</MakeAmmo_80mmRocket_HE.description>
+  <MakeAmmo_80mmRocket_HE.jobString>Изготовление 80-мм ракет S8 (HE).</MakeAmmo_80mmRocket_HE.jobString>
+  <MakeAmmo_80mmRocket_HE.label>изготовить 80-мм ракеты S8 (HE) x5</MakeAmmo_80mmRocket_HE.label>
+  <MakeAmmo_80mmRocket_HEAT.description>Изготовить 5 ракет S8 калибра 80 мм (HEAT).</MakeAmmo_80mmRocket_HEAT.description>
+  <MakeAmmo_80mmRocket_HEAT.jobString>Изготовление 80-мм ракет S8 (HEAT).</MakeAmmo_80mmRocket_HEAT.jobString>
+  <MakeAmmo_80mmRocket_HEAT.label>изготовить 80-мм ракеты S8 (HEAT) x5</MakeAmmo_80mmRocket_HEAT.label>
+  <MakeAmmo_80mmRocket_Thermobaric.description>Изготовить 5 термобарических ракет S8 калибра 80 мм.</MakeAmmo_80mmRocket_Thermobaric.description>
+  <MakeAmmo_80mmRocket_Thermobaric.jobString>Изготовление 80-мм термобарических ракет S8.</MakeAmmo_80mmRocket_Thermobaric.jobString>
+  <MakeAmmo_80mmRocket_Thermobaric.label>изготовить 80-мм термобарические ракеты S8 x5</MakeAmmo_80mmRocket_Thermobaric.label>
+  <MakeAmmo_80x256mmFuel_Incendiary.description>Изготовить 5 топливных элементов 80x256 мм.</MakeAmmo_80x256mmFuel_Incendiary.description>
+  <MakeAmmo_80x256mmFuel_Incendiary.jobString>Изготовление 80x256 мм топливных элементов.</MakeAmmo_80x256mmFuel_Incendiary.jobString>
+  <MakeAmmo_80x256mmFuel_Incendiary.label>изготовить топливные элементы 80x256 мм x5</MakeAmmo_80x256mmFuel_Incendiary.label>
+  <MakeAmmo_BGM71_HEAT.description>Изготовить ракету BGM-71 TOW.</MakeAmmo_BGM71_HEAT.description>
+  <MakeAmmo_BGM71_HEAT.jobString>Создание ракеты BGM-71 TOW.</MakeAmmo_BGM71_HEAT.jobString>
+  <MakeAmmo_BGM71_HEAT.label>изготовить ракету BGM-71 TOW</MakeAmmo_BGM71_HEAT.label>
+  <MakeAmmo_ChargedRocket.description>Изготовить одну фугасную заряженную ракету.</MakeAmmo_ChargedRocket.description>
+  <MakeAmmo_ChargedRocket.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket.jobString>
+  <MakeAmmo_ChargedRocket.label>изготовить заряженную ракету (HE-C) x1</MakeAmmo_ChargedRocket.label>
+  <MakeAmmo_ChargedRocket_BB.description>Изготовить одну противобункерную заряженную ракету.</MakeAmmo_ChargedRocket_BB.description>
+  <MakeAmmo_ChargedRocket_BB.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket_BB.jobString>
+  <MakeAmmo_ChargedRocket_BB.label>изготовить заряженную ракету (BB) x1</MakeAmmo_ChargedRocket_BB.label>
+  <MakeAmmo_ChargedRocket_ICP.description>Изготовить одну зажигательную заряженную ракету с прометеем.</MakeAmmo_ChargedRocket_ICP.description>
+  <MakeAmmo_ChargedRocket_ICP.jobString>Изготовление заряженной ракеты.</MakeAmmo_ChargedRocket_ICP.jobString>
+  <MakeAmmo_ChargedRocket_ICP.label>изготовить заряженную ракету (ICP) x1</MakeAmmo_ChargedRocket_ICP.label>
+  <MakeAmmo_Nail.description>Изготовить 500 стальных гвоздей.</MakeAmmo_Nail.description>
+  <MakeAmmo_Nail.jobString>Изготовление гвоздей.</MakeAmmo_Nail.jobString>
+  <MakeAmmo_Nail.label>изготовить гвозди x500</MakeAmmo_Nail.label>
+  <MakeAmmo_NerveSpikerBolt.description>Изготовить 50 нейротоксичных шипов.</MakeAmmo_NerveSpikerBolt.description>
+  <MakeAmmo_NerveSpikerBolt.jobString>Изготовление нейротоксичных шипов.</MakeAmmo_NerveSpikerBolt.jobString>
+  <MakeAmmo_NerveSpikerBolt.label>изготовить нейротоксичные шипы x50</MakeAmmo_NerveSpikerBolt.label>
+  <MakeAntidoteSafe.label>Сделать противоядие</MakeAntidoteSafe.label>
+  <MakeAntidoteSimple.label>Сделать простое противоядие</MakeAntidoteSimple.label>
+  <MakeChemfuel.ingredients.0.filter.customSummary>сырье</MakeChemfuel.ingredients.0.filter.customSummary>
+  <MakeDetonator_Radio.description>Сделайте радиодетонатор с дистанционным управлением.</MakeDetonator_Radio.description>
+  <MakeDetonator_Radio.jobString>Изготовление радиодетонатора.</MakeDetonator_Radio.jobString>
+  <MakeDetonator_Radio.label>изготовить радиодетонатор</MakeDetonator_Radio.label>
+  <MakeDetonator_Simple.description>Создайте простой механический детонатор.</MakeDetonator_Simple.description>
+  <MakeDetonator_Simple.jobString>Делаем простой детонатор.</MakeDetonator_Simple.jobString>
+  <MakeDetonator_Simple.label>создайте простой детонатор</MakeDetonator_Simple.label>
+  <MakeOxidizedChemfuel.description>Изготовить 75 единиц окисленного химтоплива из разных химических соединений.</MakeOxidizedChemfuel.description>
+  <MakeOxidizedChemfuel.jobString>Изготовление окисленного химтоплива.</MakeOxidizedChemfuel.jobString>
+  <MakeOxidizedChemfuel.label>Изготовить окисленное химтопливо</MakeOxidizedChemfuel.label>
+  <MakeShell_120mmMortar_EMP.description>Изготовить 2 120-мм минометных снаряда (EMP).</MakeShell_120mmMortar_EMP.description>
+  <MakeShell_120mmMortar_EMP.jobString>Изготовление минометных снарядов 120 мм (ЭМП).</MakeShell_120mmMortar_EMP.jobString>
+  <MakeShell_120mmMortar_EMP.label>120-мм (EMP) минометные снаряды x2</MakeShell_120mmMortar_EMP.label>
+  <MakeShell_120mmMortar_Firefoam.description>Изготовить 2 миномётных снаряда калибра 120 мм с противопожарной пеной.</MakeShell_120mmMortar_Firefoam.description>
+  <MakeShell_120mmMortar_Firefoam.jobString>Изготовление 120-мм миномётных снарядов с противопожарной пеной.</MakeShell_120mmMortar_Firefoam.jobString>
+  <MakeShell_120mmMortar_Firefoam.label>изготовить 120-мм миномётные снаряды с противопожарной пеной x2</MakeShell_120mmMortar_Firefoam.label>
+  <MakeShell_120mmMortar_HE.description>Изготовить 2 120-мм минометных снаряда (HE).</MakeShell_120mmMortar_HE.description>
+  <MakeShell_120mmMortar_HE.jobString>Изготовление 120-мм минометных снарядов (HE).</MakeShell_120mmMortar_HE.jobString>
+  <MakeShell_120mmMortar_HE.label>120-мм (HE) минометные снаряды x2</MakeShell_120mmMortar_HE.label>
+  <MakeShell_120mmMortar_HE_HFuzed.description>Изготовить 2 миномётных снаряда калибра 120 мм с воздушным подрывом.</MakeShell_120mmMortar_HE_HFuzed.description>
+  <MakeShell_120mmMortar_HE_HFuzed.jobString>Изготовление 120-мм миномётных снарядов с воздушным подрывом.</MakeShell_120mmMortar_HE_HFuzed.jobString>
+  <MakeShell_120mmMortar_HE_HFuzed.label>изготовить 120-мм миномётные снаряды с воздушным подрывом x2</MakeShell_120mmMortar_HE_HFuzed.label>
+  <MakeShell_120mmMortar_Incendiary.description>Изготовить 2 120-мм (зажигательных) минометных снаряда.</MakeShell_120mmMortar_Incendiary.description>
+  <MakeShell_120mmMortar_Incendiary.jobString>Изготовление 120-мм (зажигательных) минометных снарядов.</MakeShell_120mmMortar_Incendiary.jobString>
+  <MakeShell_120mmMortar_Incendiary.label>120-мм (зажигательные) минометные снаряды x2</MakeShell_120mmMortar_Incendiary.label>
+  <MakeShell_120mmMortar_Smoke.description>Изготовить 2 дымовых миномётных снаряда калибра 120 мм.</MakeShell_120mmMortar_Smoke.description>
+  <MakeShell_120mmMortar_Smoke.jobString>Изготовление 120-мм дымовых миномётных снарядов.</MakeShell_120mmMortar_Smoke.jobString>
+  <MakeShell_120mmMortar_Smoke.label>изготовить 120-мм дымовые миномётные снаряды x2</MakeShell_120mmMortar_Smoke.label>
+  <MakeVegetables.ingredients.0.filter.customSummary>вегетарианские ингредиенты</MakeVegetables.ingredients.0.filter.customSummary>
+  <MakeVegetablesBulk.ingredients.0.filter.customSummary>вегетарианские ингредиенты</MakeVegetablesBulk.ingredients.0.filter.customSummary>
+  <Make_HemogenPack.description>Переработать «Зелёный сойлент» в гемоген-пакеты.</Make_HemogenPack.description>
+  <Make_HemogenPack.jobString>Изготовление гемоген-пакетов.</Make_HemogenPack.jobString>
+  <Make_HemogenPack.label>Изготовить гемоген-пакет</Make_HemogenPack.label>
+  <Make_Pemmican.ingredients.0.filter.customSummary>белок</Make_Pemmican.ingredients.0.filter.customSummary>
+  <Make_Pemmican.ingredients.1.filter.customSummary>вегетарианские ингредиенты</Make_Pemmican.ingredients.1.filter.customSummary>
+  <Make_PemmicanBulk.ingredients.0.filter.customSummary>белок</Make_PemmicanBulk.ingredients.0.filter.customSummary>
+  <Make_PemmicanBulk.ingredients.1.filter.customSummary>вегетарианские ингредиенты</Make_PemmicanBulk.ingredients.1.filter.customSummary>
+  <Make_RefiningStub.description>бах</Make_RefiningStub.description>
+  <Make_RefiningStub.label>заготовка для переработки</Make_RefiningStub.label>
+  <MendRepairArmor.jobString>Починка.</MendRepairArmor.jobString>
+  <MendTextileApparel.jobString>Починка.</MendTextileApparel.jobString>
+  <OrganicOptimizing.jobString>Оптимизация естественной части тела.</OrganicOptimizing.jobString>
+  <ProcessSmallFish.description>Разделать мелкую рыбу, отделив филе от костей.</ProcessSmallFish.description>
+  <ProcessSmallFish.jobString>разделывает мелкую рыбу на филе.</ProcessSmallFish.jobString>
+  <ProcessSmallFish.label>разделать мелкую рыбу</ProcessSmallFish.label>
+  <SeparateU235.description>Изготовить обогащенный уран из урановой руды путем разделения изотопов.</SeparateU235.description>
+  <SeparateU235.label>Делать обогащенный уран</SeparateU235.label>
+  <SeperatePrometheum.description>отделять прометей от побочного продукта ядерного деления.</SeperatePrometheum.description>
+  <SeperatePrometheum.label>Делать прометей</SeperatePrometheum.label>
+  <avCSDummyRecipeForNutrientPaste.description>dummy_desc</avCSDummyRecipeForNutrientPaste.description>
+  <avCSDummyRecipeForNutrientPaste.jobString>dummy_jobString</avCSDummyRecipeForNutrientPaste.jobString>
+  <avCSDummyRecipeForNutrientPaste.label>служебный рецепт</avCSDummyRecipeForNutrientPaste.label>
+</LanguageData>

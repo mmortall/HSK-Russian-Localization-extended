@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VVE_Driving_Approved.comps.0.description>Поездка на наземном транспорте</VVE_Driving_Approved.comps.0.description>
+  <VVE_Driving_Horrible.comps.0.description>Поездка на наземном транспорте</VVE_Driving_Horrible.comps.0.description>
+  <VVE_Flying_Approved.comps.0.description>Полёт на воздушном транспорте</VVE_Flying_Approved.comps.0.description>
+  <VVE_Flying_Horrible.comps.0.description>Полёт на воздушном транспорте</VVE_Flying_Horrible.comps.0.description>
+  <VVE_Sailing_Approved.comps.0.description>Плавание на водном транспорте</VVE_Sailing_Approved.comps.0.description>
+  <VVE_Sailing_Horrible.comps.0.description>Плавание на водном транспорте</VVE_Sailing_Horrible.comps.0.description>
+</LanguageData>

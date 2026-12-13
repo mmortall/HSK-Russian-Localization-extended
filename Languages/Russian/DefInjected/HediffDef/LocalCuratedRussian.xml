@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Flu.possiblePathways.0.explanation>Недавний контакт с возбудителями инфекции</Flu.possiblePathways.0.explanation>
+  <Plague.possiblePathways.0.explanation>Недавний контакт с возбудителями инфекции</Plague.possiblePathways.0.explanation>
+  <CommonCold.possiblePathways.0.explanation>Недавний контакт с возбудителями инфекции</CommonCold.possiblePathways.0.explanation>
+  <Measles.possiblePathways.0.explanation>Недавний контакт с возбудителями инфекции</Measles.possiblePathways.0.explanation>
+  <Coronavirus.possiblePathways.0.explanation>Недавний контакт с возбудителями инфекции</Coronavirus.possiblePathways.0.explanation>
+  <VEF_PermanentBurn.comps.2.permanentLabel>застарелый ожог</VEF_PermanentBurn.comps.2.permanentLabel>
+  <VEF_AcidBurn.comps.3.permanentLabel>шрам от кислотного ожога</VEF_AcidBurn.comps.3.permanentLabel>
+  <CrackBeanbag.comps.2.permanentLabel>застарелая трещина кости</CrackBeanbag.comps.2.permanentLabel>
+  <TaserStab.comps.3.permanentLabel>шрам от колотой раны</TaserStab.comps.3.permanentLabel>
+  <VenomousBite.comps.3.permanentLabel>шрам от укуса</VenomousBite.comps.3.permanentLabel>
+  <VenomousScratch.comps.3.permanentLabel>шрам от укуса</VenomousScratch.comps.3.permanentLabel>
+  <VenomousArrow.comps.3.permanentLabel>шрам от пореза</VenomousArrow.comps.3.permanentLabel>
+  <BurnSecondary.comps.3.permanentLabel>шрам от ожога</BurnSecondary.comps.3.permanentLabel>
+  <Blast.comps.3.permanentLabel>Старая взрывная травма</Blast.comps.3.permanentLabel>
+  <Acid_Burn.comps.3.permanentLabel>шрам от кислотного ожога</Acid_Burn.comps.3.permanentLabel>
+  <GunshotHP_HMC.comps.3.permanentLabel>старое огнестрельное ранение</GunshotHP_HMC.comps.3.permanentLabel>
+  <VEF_PermanentBurn.injuryProps.destroyedLabel>Сгорело</VEF_PermanentBurn.injuryProps.destroyedLabel>
+  <TaserStab.injuryProps.destroyedLabel>Отрезано</TaserStab.injuryProps.destroyedLabel>
+  <VenomousBite.injuryProps.destroyedLabel>Откушено</VenomousBite.injuryProps.destroyedLabel>
+  <VenomousScratch.injuryProps.destroyedLabel>Откушено</VenomousScratch.injuryProps.destroyedLabel>
+  <VenomousArrow.injuryProps.destroyedLabel>Отрезано</VenomousArrow.injuryProps.destroyedLabel>
+  <BurnSecondary.injuryProps.destroyedLabel>Сгорело</BurnSecondary.injuryProps.destroyedLabel>
+  <GunshotHP_HMC.injuryProps.destroyedLabel>Отстрелено</GunshotHP_HMC.injuryProps.destroyedLabel>
+  <VEF_PermanentBurn.injuryProps.destroyedOutLabel>Выгорело</VEF_PermanentBurn.injuryProps.destroyedOutLabel>
+  <TaserStab.injuryProps.destroyedOutLabel>Вырезано</TaserStab.injuryProps.destroyedOutLabel>
+  <VenomousBite.injuryProps.destroyedOutLabel>Выкушено</VenomousBite.injuryProps.destroyedOutLabel>
+  <VenomousScratch.injuryProps.destroyedOutLabel>Выкушено</VenomousScratch.injuryProps.destroyedOutLabel>
+  <VenomousArrow.injuryProps.destroyedOutLabel>Вырезано</VenomousArrow.injuryProps.destroyedOutLabel>
+  <BurnSecondary.injuryProps.destroyedOutLabel>Выгорело</BurnSecondary.injuryProps.destroyedOutLabel>
+  <GunshotHP_HMC.injuryProps.destroyedOutLabel>Выбито выстрелом</GunshotHP_HMC.injuryProps.destroyedOutLabel>
+  <VEF_AcidBuildup.stages.0.label>лёгкая стадия, получает ожоги</VEF_AcidBuildup.stages.0.label>
+  <VEF_AcidBuildup.stages.1.label>средняя стадия, получает ожоги</VEF_AcidBuildup.stages.1.label>
+  <VEF_AcidBuildup.stages.2.label>тяжёлая стадия, получает ожоги</VEF_AcidBuildup.stages.2.label>
+  <VEF_AcidBuildup.stages.3.label>серьёзная стадия, получает ожоги</VEF_AcidBuildup.stages.3.label>
+  <VEF_LightSustenance.stages.0.label>достаточное освещение</VEF_LightSustenance.stages.0.label>
+  <VEF_LightSustenance.stages.1.label>Низкий уровень освещенности</VEF_LightSustenance.stages.1.label>
+  <VEF_LightSustenance.stages.2.label>Очень низкий уровень освещенности</VEF_LightSustenance.stages.2.label>
+  <VEF_LightSustenance.stages.3.label>Отсутствие солнечного света</VEF_LightSustenance.stages.3.label>
+  <VEF_LightSustenance.stages.4.label>крайняя нехватка пищи</VEF_LightSustenance.stages.4.label>
+  <VEF_ToxicBuildup.stages.0.label>начальный</VEF_ToxicBuildup.stages.0.label>
+  <VEF_ToxicBuildup.stages.1.label>начальный</VEF_ToxicBuildup.stages.1.label>
+  <VEF_ToxicBuildup.stages.2.label>лёгкий</VEF_ToxicBuildup.stages.2.label>
+  <VEF_ToxicBuildup.stages.3.label>умеренный</VEF_ToxicBuildup.stages.3.label>
+  <VEF_ToxicBuildup.stages.4.label>серьезный</VEF_ToxicBuildup.stages.4.label>
+  <VEF_ToxicBuildup.stages.5.label>крайняя стадия</VEF_ToxicBuildup.stages.5.label>
+  <VFEP_HypothermicSlowdown.stages.0.label>лёгкий</VFEP_HypothermicSlowdown.stages.0.label>
+  <VFEP_HypothermicSlowdown.stages.1.label>лёгкий</VFEP_HypothermicSlowdown.stages.1.label>
+  <VFEP_HypothermicSlowdown.stages.2.label>умеренный</VFEP_HypothermicSlowdown.stages.2.label>
+  <VFEP_HypothermicSlowdown.stages.3.label>серьезный</VFEP_HypothermicSlowdown.stages.3.label>
+  <VFEP_HypothermicSlowdown.stages.4.label>крайняя стадия</VFEP_HypothermicSlowdown.stages.4.label>
+  <VEF_Kamikaze.stages.0.label>скрытая начальная стадия</VEF_Kamikaze.stages.0.label>
+  <VEF_Kamikaze.stages.1.label>критическая стадия</VEF_Kamikaze.stages.1.label>
+  <ChjAndroidDroidFaultyLightSensor.stages.3.label>крайняя стадия</ChjAndroidDroidFaultyLightSensor.stages.3.label>
+  <ChjAndroidDroidFaultyLightSensor.stages.4.label>крайняя стадия</ChjAndroidDroidFaultyLightSensor.stages.4.label>
+  <VenomBuildup.comps.1.message>Отравление у персонажа {0}!</VenomBuildup.comps.1.message>
+  <Blast.comps.3.instantlyPermanentLabel>застарелая взрывная травма</Blast.comps.3.instantlyPermanentLabel>
+  <GunshotHP_HMC.comps.3.instantlyPermanentLabel>застарелое огнестрельное ранение</GunshotHP_HMC.comps.3.instantlyPermanentLabel>
+  <FlashBlindness.battleStateLabel>слепой</FlashBlindness.battleStateLabel>
+</LanguageData>

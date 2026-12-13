@@ -1,0 +1,436 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SubCategory_ACannons.description>Различные виды автоматического пушечного оружия.</SubCategory_ACannons.description>
+  <SubCategory_ACannons.label>автоматические пушки</SubCategory_ACannons.label>
+  <SubCategory_ActiveGames.description>Активные игры для активных колонистов.</SubCategory_ActiveGames.description>
+  <SubCategory_ActiveGames.label>активные игры</SubCategory_ActiveGames.label>
+  <SubCategory_AdvancedBeds.description>Футуристические кровати с высокой эффективностью отдыха.</SubCategory_AdvancedBeds.description>
+  <SubCategory_AdvancedBeds.label>улучшенные кровати</SubCategory_AdvancedBeds.label>
+  <SubCategory_Airconditon.description>Кондиционеры и морозильники.</SubCategory_Airconditon.description>
+  <SubCategory_Airconditon.label>Системы охлаждения</SubCategory_Airconditon.label>
+  <SubCategory_AmmoContainers.description>Хранит и охраняет оружие и боеприпасы.</SubCategory_AmmoContainers.description>
+  <SubCategory_AmmoContainers.label>Арсенал</SubCategory_AmmoContainers.label>
+  <SubCategory_AncientRugs.description>Древний коврик, чтобы сделать дом теплее.</SubCategory_AncientRugs.description>
+  <SubCategory_AncientRugs.label>Старинные коврики</SubCategory_AncientRugs.label>
+  <SubCategory_AnimalFurniture.description>Лежанки и спальные места для животных.</SubCategory_AnimalFurniture.description>
+  <SubCategory_AnimalFurniture.label>мебель для животных</SubCategory_AnimalFurniture.label>
+  <SubCategory_ApparelStorage.description>Сюда носильщики приносят одежду на хранение.</SubCategory_ApparelStorage.description>
+  <SubCategory_ApparelStorage.label>Одежда и текстиль</SubCategory_ApparelStorage.label>
+  <SubCategory_ApparelWashing.description>Одежда не испорчена, её просто нужно постирать!</SubCategory_ApparelWashing.description>
+  <SubCategory_ApparelWashing.label>Стирка одежды</SubCategory_ApparelWashing.label>
+  <SubCategory_ArmorRacksHSK.description>Стойки для брони, одежды и других вещей.</SubCategory_ArmorRacksHSK.description>
+  <SubCategory_ArmorRacksHSK.label>стойки для брони</SubCategory_ArmorRacksHSK.label>
+  <SubCategory_AssemblyBench.description>Стол для сборки компонентов, проводов, механизмов и сложных механизмов.</SubCategory_AssemblyBench.description>
+  <SubCategory_AssemblyBench.label>сборочные верстаки</SubCategory_AssemblyBench.label>
+  <SubCategory_AtomicCooling.description>Различные устройства охлаждения.</SubCategory_AtomicCooling.description>
+  <SubCategory_AtomicCooling.label>системы охлаждения реактора</SubCategory_AtomicCooling.label>
+  <SubCategory_AtomicCraft.description>Вы можете построить что угодно без знания и немного серебра.</SubCategory_AtomicCraft.description>
+  <SubCategory_AtomicCraft.label>исследования и производство</SubCategory_AtomicCraft.label>
+  <SubCategory_AtomicPipes.description>Различные трубы и кабели.</SubCategory_AtomicPipes.description>
+  <SubCategory_AtomicPipes.label>трубы и кабели</SubCategory_AtomicPipes.label>
+  <SubCategory_AtomicTurbines.description>И всё это ради того, чтобы вскипятить воду?</SubCategory_AtomicTurbines.description>
+  <SubCategory_AtomicTurbines.label>турбины</SubCategory_AtomicTurbines.label>
+  <SubCategory_AtomicUtilities.description>Устройства для управления реакторами и их эксплуатации.</SubCategory_AtomicUtilities.description>
+  <SubCategory_AtomicUtilities.label>системы управления</SubCategory_AtomicUtilities.label>
+  <SubCategory_AutoDoors.description>Высокотехнологичные двери, которые открываются и закрываются сами по себе, когда вы приближаетесь.</SubCategory_AutoDoors.description>
+  <SubCategory_AutoDoors.label>Автодвери</SubCategory_AutoDoors.label>
+  <SubCategory_Autoloaders.description>Автоматы заряжания для нескончаемого шквала огня.</SubCategory_Autoloaders.description>
+  <SubCategory_Autoloaders.label>автоматы заряжания</SubCategory_Autoloaders.label>
+  <SubCategory_BambooFloors.description>Бамбуковые панели.</SubCategory_BambooFloors.description>
+  <SubCategory_BambooFloors.label>Бамбуковый пол</SubCategory_BambooFloors.label>
+  <SubCategory_Basins.description>Разные умывальники. Здесь можно вымыть руки и попить воды.</SubCategory_Basins.description>
+  <SubCategory_Basins.label>Умывальники</SubCategory_Basins.label>
+  <SubCategory_Battery.description>Накапливает избыток электроэнергии и отдаёт её при нехватке.</SubCategory_Battery.description>
+  <SubCategory_Battery.label>аккумуляторы</SubCategory_Battery.label>
+  <SubCategory_Books.description>Мебель для размещения и использования книг.</SubCategory_Books.description>
+  <SubCategory_Books.label>Книги</SubCategory_Books.label>
+  <SubCategory_BordersPebbles.description>Бордюр из гальки.</SubCategory_BordersPebbles.description>
+  <SubCategory_BordersPebbles.label>Бордюр из гальки</SubCategory_BordersPebbles.label>
+  <SubCategory_BordersStoneBlocks.description>Бордюр из каменных блоков.</SubCategory_BordersStoneBlocks.description>
+  <SubCategory_BordersStoneBlocks.label>Бордюр из каменных блоков</SubCategory_BordersStoneBlocks.label>
+  <SubCategory_BordersWarningRibbon.description>Предупреждающая разметка.</SubCategory_BordersWarningRibbon.description>
+  <SubCategory_BordersWarningRibbon.label>Предупреждающая разметка</SubCategory_BordersWarningRibbon.label>
+  <SubCategory_BossSummoners.description>Вызовите могущественных механоидов-боссов на бой.</SubCategory_BossSummoners.description>
+  <SubCategory_BossSummoners.label>Локаторы механоидов-боссов</SubCategory_BossSummoners.label>
+  <SubCategory_Brewery.description>Рабочее место со всем необходимым для приготовления алкогольных напитков.</SubCategory_Brewery.description>
+  <SubCategory_Brewery.label>пивоварня</SubCategory_Brewery.label>
+  <SubCategory_Bridges.description>Мосты через водоёмы.</SubCategory_Bridges.description>
+  <SubCategory_Bridges.label>Мосты</SubCategory_Bridges.label>
+  <SubCategory_ButcherTable.description>Стол для разделки туш на куски сырого мяса.</SubCategory_ButcherTable.description>
+  <SubCategory_ButcherTable.label>разделка туш</SubCategory_ButcherTable.label>
+  <SubCategory_Cannons.description>Различные виды пушечного оружия.</SubCategory_Cannons.description>
+  <SubCategory_Cannons.label>артиллерия</SubCategory_Cannons.label>
+  <SubCategory_CeilingLEDLamps.description>Светодиодная лампа, которая освещает область.</SubCategory_CeilingLEDLamps.description>
+  <SubCategory_CeilingLEDLamps.label>потолочные светодиодные лампы</SubCategory_CeilingLEDLamps.label>
+  <SubCategory_ClothLockers.description>Шкафчик для хранения комплекта одежды, позволяющий быстро переодеться.</SubCategory_ClothLockers.description>
+  <SubCategory_ClothLockers.label>шкафчики для одежды</SubCategory_ClothLockers.label>
+  <SubCategory_CobbleFloor.description>Простое покрытие из мелких камней, собранных поблизости.</SubCategory_CobbleFloor.description>
+  <SubCategory_CobbleFloor.label>Булыжная мостовая</SubCategory_CobbleFloor.label>
+  <SubCategory_Columns.description>Опоры, придающие прочность и устойчивость крупным постройкам и крышам.</SubCategory_Columns.description>
+  <SubCategory_Columns.label>Колонны</SubCategory_Columns.label>
+  <SubCategory_ComfortableSeats.description>Стулья, диваны и кушетки для комфортного отдыха.</SubCategory_ComfortableSeats.description>
+  <SubCategory_ComfortableSeats.label>удобные сидения</SubCategory_ComfortableSeats.label>
+  <SubCategory_ConcreteMixers.description>Бетон смешивается из щебня и песка.</SubCategory_ConcreteMixers.description>
+  <SubCategory_ConcreteMixers.label>бетоносмесители</SubCategory_ConcreteMixers.label>
+  <SubCategory_ConcreteSurface.description>Бетонная наземная плитка.</SubCategory_ConcreteSurface.description>
+  <SubCategory_ConcreteSurface.label>Бетонные поверхности</SubCategory_ConcreteSurface.label>
+  <SubCategory_Containers.description>Универсальные хранилища для помещений.</SubCategory_Containers.description>
+  <SubCategory_Containers.label>Открытые хранилища</SubCategory_Containers.label>
+  <SubCategory_ConvectionalPower.description>Вырабатывайте электричество из традиционных источников энергии этой планеты.</SubCategory_ConvectionalPower.description>
+  <SubCategory_ConvectionalPower.label>традиционные источники энергии</SubCategory_ConvectionalPower.label>
+  <SubCategory_Conversion.description>Специальное здание для обработки вещей.</SubCategory_Conversion.description>
+  <SubCategory_Conversion.label>обработка</SubCategory_Conversion.label>
+  <SubCategory_CookingStuff.description>Различные вещи для приготовления других распространенных видов пищи и напитков.</SubCategory_CookingStuff.description>
+  <SubCategory_CookingStuff.label>кулинария</SubCategory_CookingStuff.label>
+  <SubCategory_Coolers.description>Встроенное в стену электрическое устройство, подающее холодный воздух в комнату.</SubCategory_Coolers.description>
+  <SubCategory_Coolers.label>Охладители</SubCategory_Coolers.label>
+  <SubCategory_CraftWeapons.description>Верстаки для изготовления оружия и боеприпасов.</SubCategory_CraftWeapons.description>
+  <SubCategory_CraftWeapons.label>изготовление оружия</SubCategory_CraftWeapons.label>
+  <SubCategory_Cultivate.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_Cultivate.description>
+  <SubCategory_Cultivate.label>Культивировать</SubCategory_Cultivate.label>
+  <SubCategory_DBHfloors.description>Плитка для вашей кухни и ванной комнаты.</SubCategory_DBHfloors.description>
+  <SubCategory_DBHfloors.label>Плитка для кухни и ванной</SubCategory_DBHfloors.label>
+  <SubCategory_DarkLamps.description>Лампа, которая освещает область темным светом.</SubCategory_DarkLamps.description>
+  <SubCategory_DarkLamps.label>темные лампы</SubCategory_DarkLamps.label>
+  <SubCategory_DarkRituals.description>Призываем невообразимых чудовищ. Что может пойти не так?</SubCategory_DarkRituals.description>
+  <SubCategory_DarkRituals.label>Тёмные ритуалы</SubCategory_DarkRituals.label>
+  <SubCategory_DoorMats.description>Коврик для чистки ног.</SubCategory_DoorMats.description>
+  <SubCategory_DoorMats.label>Придверные коврики</SubCategory_DoorMats.label>
+  <SubCategory_Doors.description>Простые двери, которые позволяют контролировать доступ между различными частями вашей колонии.</SubCategory_Doors.description>
+  <SubCategory_Doors.label>Двери</SubCategory_Doors.label>
+  <SubCategory_DoubleBeds.description>Двухместная кровать, которая подходит двум людям.</SubCategory_DoubleBeds.description>
+  <SubCategory_DoubleBeds.label>двуспальные кровати</SubCategory_DoubleBeds.label>
+  <SubCategory_DryingRack.description>Стойка для сушки мяса или листьев.</SubCategory_DryingRack.description>
+  <SubCategory_DryingRack.label>сушильные стойки</SubCategory_DryingRack.label>
+  <SubCategory_EffectProjectors.description>Если вы постоянно что-то шепчете прямо в головы колонистов, они наверняка будут счастливы.</SubCategory_EffectProjectors.description>
+  <SubCategory_EffectProjectors.label>Проекторы эффектов</SubCategory_EffectProjectors.label>
+  <SubCategory_EnergyWeapons.description>Разнообразное современное оружие.</SubCategory_EnergyWeapons.description>
+  <SubCategory_EnergyWeapons.label>передовые вооружения</SubCategory_EnergyWeapons.label>
+  <SubCategory_Facilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_Facilities.description>
+  <SubCategory_Facilities.label>Производственные мощности</SubCategory_Facilities.label>
+  <SubCategory_Farming.description>Сельскохозяйственное оборудование и гидропонные установки.</SubCategory_Farming.description>
+  <SubCategory_Farming.label>сельское хозяйство</SubCategory_Farming.label>
+  <SubCategory_Fences.label>Заборы</SubCategory_Fences.label>
+  <SubCategory_Firefoam.description>Особые здания для тушения пожаров.</SubCategory_Firefoam.description>
+  <SubCategory_Firefoam.label>Противопожарная пена</SubCategory_Firefoam.label>
+  <SubCategory_Fishing.description>Здания рыбной промышленности.</SubCategory_Fishing.description>
+  <SubCategory_Fishing.label>рыбалка</SubCategory_Fishing.label>
+  <SubCategory_Flagstone.description>Грубо отёсанные каменные плиты. Невзрачные, но хорошо подходят для мощения дорог и дорожек на открытом воздухе. При разборке материалы не возвращаются.</SubCategory_Flagstone.description>
+  <SubCategory_Flagstone.label>Плитняк</SubCategory_Flagstone.label>
+  <SubCategory_FoodContainers.description>Хранит или сохраняет продукты питания и лекарства.</SubCategory_FoodContainers.description>
+  <SubCategory_FoodContainers.label>Хранение продуктов питания</SubCategory_FoodContainers.label>
+  <SubCategory_FoodProcessing.description>Столы для обработки продуктов перед приготовлением или хранением.</SubCategory_FoodProcessing.description>
+  <SubCategory_FoodProcessing.label>обработка продуктов</SubCategory_FoodProcessing.label>
+  <SubCategory_Fortifications.description>Средневековое осадное оружие, обслуживаемое расчётом.</SubCategory_Fortifications.description>
+  <SubCategory_Fortifications.label>укрепления</SubCategory_Fortifications.label>
+  <SubCategory_FuelStorages.description>Хранит топливо.</SubCategory_FuelStorages.description>
+  <SubCategory_FuelStorages.label>склады топлива</SubCategory_FuelStorages.label>
+  <SubCategory_FueledHeaters.description>Устройства, выделяющие тепло при сжигании топлива.</SubCategory_FueledHeaters.description>
+  <SubCategory_FueledHeaters.label>Топливные нагреватели</SubCategory_FueledHeaters.label>
+  <SubCategory_Furnaces.description>Ранее печь использовалась для плавки.</SubCategory_Furnaces.description>
+  <SubCategory_Furnaces.label>печь</SubCategory_Furnaces.label>
+  <SubCategory_Gather.description>Собрать ресурсы с участка</SubCategory_Gather.description>
+  <SubCategory_Gather.label>Собирать</SubCategory_Gather.label>
+  <SubCategory_GemoStations.description>Устройства для торпора.</SubCategory_GemoStations.description>
+  <SubCategory_GemoStations.label>Торпор</SubCategory_GemoStations.label>
+  <SubCategory_GenesStations.description>Устройства для модификации, хранения и экстракции генов.</SubCategory_GenesStations.description>
+  <SubCategory_GenesStations.label>Генетика</SubCategory_GenesStations.label>
+  <SubCategory_GlowingTiles.description>Красивая светящаяся плитка. Работает без электричества!</SubCategory_GlowingTiles.description>
+  <SubCategory_GlowingTiles.label>светящаяся плитка</SubCategory_GlowingTiles.label>
+  <SubCategory_GlowstoneLights.description>Дорогие светильники из светокамня, которые светят вечно.</SubCategory_GlowstoneLights.description>
+  <SubCategory_GlowstoneLights.label>светильники из светокамня</SubCategory_GlowstoneLights.label>
+  <SubCategory_GravEnergy.description>Летать можно и без электричества. Но стоит ли?</SubCategory_GravEnergy.description>
+  <SubCategory_GravEnergy.label>Электросеть</SubCategory_GravEnergy.label>
+  <SubCategory_GravFuelTanks.description>Всегда носите немного больше, чем достаточно.</SubCategory_GravFuelTanks.description>
+  <SubCategory_GravFuelTanks.label>Топливные баки</SubCategory_GravFuelTanks.label>
+  <SubCategory_GravShipRoofs.description>Крыши космической эры для гравикораблей и орбитальных станций. Выдерживают космический вакуум.</SubCategory_GravShipRoofs.description>
+  <SubCategory_GravShipRoofs.label>Космические крыши</SubCategory_GravShipRoofs.label>
+  <SubCategory_GravStructures.description>Все начинается со стены, не в этот раз.</SubCategory_GravStructures.description>
+  <SubCategory_GravStructures.label>Конструкции гравикорабля</SubCategory_GravStructures.label>
+  <SubCategory_GravSystems.description>Не забудьте включить кислород!</SubCategory_GravSystems.description>
+  <SubCategory_GravSystems.label>Системы гравикорабля</SubCategory_GravSystems.label>
+  <SubCategory_GravThrusters.description>Я - скорость.</SubCategory_GravThrusters.description>
+  <SubCategory_GravThrusters.label>Двигатели</SubCategory_GravThrusters.label>
+  <SubCategory_Gravel.description>Заменить гравий другим покрытием.</SubCategory_Gravel.description>
+  <SubCategory_Gravel.label>Гравий →</SubCategory_Gravel.label>
+  <SubCategory_Graves.description>Поместите умерших в могилы, чтобы дать им приличное место для последнего упокоения.</SubCategory_Graves.description>
+  <SubCategory_Graves.label>Могилы</SubCategory_Graves.label>
+  <SubCategory_HMCMacroTurrets.description>макротурели.</SubCategory_HMCMacroTurrets.description>
+  <SubCategory_HMCMacroTurrets.label>макротурели</SubCategory_HMCMacroTurrets.label>
+  <SubCategory_HMCMicroTurrets.description>микротурели.</SubCategory_HMCMicroTurrets.description>
+  <SubCategory_HMCMicroTurrets.label>микротурели</SubCategory_HMCMicroTurrets.label>
+  <SubCategory_HMCTiles.description>Плитка из мода Hardcore SK More Content.</SubCategory_HMCTiles.description>
+  <SubCategory_HMCTiles.label>плитка HMC</SubCategory_HMCTiles.label>
+  <SubCategory_Heaters.description>Электрические устройства, которые преобразуют электричество в тепло.</SubCategory_Heaters.description>
+  <SubCategory_Heaters.label>Нагреватели</SubCategory_Heaters.label>
+  <SubCategory_HerringboneBricks.description>Кирпичи уложены вперевязку.</SubCategory_HerringboneBricks.description>
+  <SubCategory_HerringboneBricks.label>Кирпичная кладка ёлочкой</SubCategory_HerringboneBricks.label>
+  <SubCategory_Hightech.description>Чтобы построить лучшие миры.</SubCategory_Hightech.description>
+  <SubCategory_Hightech.label>высокотехнологичные устройства</SubCategory_Hightech.label>
+  <SubCategory_HoldingDevices.description>Обезопасить. Удержать. Сохранить.</SubCategory_HoldingDevices.description>
+  <SubCategory_HoldingDevices.label>Устройства для удержания сущностей</SubCategory_HoldingDevices.label>
+  <SubCategory_HospitalBeds.description>Кровати, специально предназначенные для раненых.</SubCategory_HospitalBeds.description>
+  <SubCategory_HospitalBeds.label>больничные койки</SubCategory_HospitalBeds.label>
+  <SubCategory_HygienePumps.description>Насосы.</SubCategory_HygienePumps.description>
+  <SubCategory_HygienePumps.label>Водяные насосы</SubCategory_HygienePumps.label>
+  <SubCategory_KidsBeds.description>Специальные кровати для детей.</SubCategory_KidsBeds.description>
+  <SubCategory_KidsBeds.label>детские кровати</SubCategory_KidsBeds.label>
+  <SubCategory_KidsToys.description>Каждый ребенок заслуживает игрушку для игры.</SubCategory_KidsToys.description>
+  <SubCategory_KidsToys.label>игрушки</SubCategory_KidsToys.label>
+  <SubCategory_LEDLamps.description>Светодиодная лампа, которая освещает область.</SubCategory_LEDLamps.description>
+  <SubCategory_LEDLamps.label>электрические светодиодные лампы</SubCategory_LEDLamps.label>
+  <SubCategory_Lamps.description>Светильник, который освещает область.</SubCategory_Lamps.description>
+  <SubCategory_Lamps.label>электрические лампы</SubCategory_Lamps.label>
+  <SubCategory_Lights.description>Для работы этих светильников требуется топливо.</SubCategory_Lights.description>
+  <SubCategory_Lights.label>топливные светильники</SubCategory_Lights.label>
+  <SubCategory_Lino_Colour.description>Синтетическое напольное покрытие.</SubCategory_Lino_Colour.description>
+  <SubCategory_Lino_Colour.label>Цветной линолеум</SubCategory_Lino_Colour.label>
+  <SubCategory_Lino_ColourTiles.description>Синтетическое напольное покрытие.</SubCategory_Lino_ColourTiles.description>
+  <SubCategory_Lino_ColourTiles.label>Линолеум под цветную плитку</SubCategory_Lino_ColourTiles.label>
+  <SubCategory_Lino_Flagstone.description>Синтетическое напольное покрытие.</SubCategory_Lino_Flagstone.description>
+  <SubCategory_Lino_Flagstone.label>Линолеум под плитняк</SubCategory_Lino_Flagstone.label>
+  <SubCategory_Lino_Herringbone.description>Синтетическое напольное покрытие.</SubCategory_Lino_Herringbone.description>
+  <SubCategory_Lino_Herringbone.label>Линолеум с узором ёлочкой</SubCategory_Lino_Herringbone.label>
+  <SubCategory_Lino_Misc.description>Синтетическое напольное покрытие.</SubCategory_Lino_Misc.description>
+  <SubCategory_Lino_Misc.label>Разный линолеум</SubCategory_Lino_Misc.label>
+  <SubCategory_Lino_Mosaic.description>Синтетическое напольное покрытие.</SubCategory_Lino_Mosaic.description>
+  <SubCategory_Lino_Mosaic.label>Линолеум под мозаику</SubCategory_Lino_Mosaic.label>
+  <SubCategory_Lino_PavementStone.description>Синтетическое напольное покрытие.</SubCategory_Lino_PavementStone.description>
+  <SubCategory_Lino_PavementStone.label>Линолеум под брусчатку</SubCategory_Lino_PavementStone.label>
+  <SubCategory_Lino_StoneTile.description>Синтетическое напольное покрытие.</SubCategory_Lino_StoneTile.description>
+  <SubCategory_Lino_StoneTile.label>Линолеум под каменную плитку</SubCategory_Lino_StoneTile.label>
+  <SubCategory_Lino_Wood.description>Синтетическое напольное покрытие.</SubCategory_Lino_Wood.description>
+  <SubCategory_Lino_Wood.label>Линолеум под дерево</SubCategory_Lino_Wood.label>
+  <SubCategory_LoftBeds.description>Простая односпальная кровать.</SubCategory_LoftBeds.description>
+  <SubCategory_LoftBeds.label>кровати-чердаки</SubCategory_LoftBeds.label>
+  <SubCategory_MFacilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_MFacilities.description>
+  <SubCategory_MFacilities.label>Медицинские учреждения</SubCategory_MFacilities.label>
+  <SubCategory_Machineguns.description>Различные типы установленных пулеметов.</SubCategory_Machineguns.description>
+  <SubCategory_Machineguns.label>пулеметы</SubCategory_Machineguns.label>
+  <SubCategory_Machining.description>Верстак для обработки каменных глыб, обломков, щебня и песка.</SubCategory_Machining.description>
+  <SubCategory_Machining.label>обработка камня</SubCategory_Machining.label>
+  <SubCategory_Marsh.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_Marsh.description>
+  <SubCategory_Marsh.label>Болото →</SubCategory_Marsh.label>
+  <SubCategory_MechGestators.description>Создайте новые механоиды с помощью этих устройств!</SubCategory_MechGestators.description>
+  <SubCategory_MechGestators.label>Гестаторы механоидов</SubCategory_MechGestators.label>
+  <SubCategory_MechRechargers.description>Поддерживайте стабильное электропитание с помощью этих устройств!</SubCategory_MechRechargers.description>
+  <SubCategory_MechRechargers.label>Зарядные станции для механоидов</SubCategory_MechRechargers.label>
+  <SubCategory_MechSubcores.description>С помощью этих устройств можно создавать новые субъядра для механоидов.</SubCategory_MechSubcores.description>
+  <SubCategory_MechSubcores.label>Станции изготовления субъядер</SubCategory_MechSubcores.label>
+  <SubCategory_Medicine.description>Столы для изготовления лекарств и различных устройств.</SubCategory_Medicine.description>
+  <SubCategory_Medicine.label>медицина</SubCategory_Medicine.label>
+  <SubCategory_MedievalTurrets.description>Средневековое осадное оружие, обслуживаемое расчётом.</SubCategory_MedievalTurrets.description>
+  <SubCategory_MedievalTurrets.label>средневековое оружие</SubCategory_MedievalTurrets.label>
+  <SubCategory_MediterraneanBricks.description>Кирпичи уложены в круговой переплетенный узор.</SubCategory_MediterraneanBricks.description>
+  <SubCategory_MediterraneanBricks.label>Средиземноморские кирпичи</SubCategory_MediterraneanBricks.label>
+  <SubCategory_MediumBrickTile.description>Кирпичи уложены вперевязку.</SubCategory_MediumBrickTile.description>
+  <SubCategory_MediumBrickTile.label>Средние кирпичные плитки</SubCategory_MediumBrickTile.label>
+  <SubCategory_MetalTiles.description>Квадратная металлическая плитка, как на космическом корабле.</SubCategory_MetalTiles.description>
+  <SubCategory_MetalTiles.label>металлическая плитка</SubCategory_MetalTiles.label>
+  <SubCategory_Mining.description>Приспособления для добычи полезных ископаемых.</SubCategory_Mining.description>
+  <SubCategory_Mining.label>Горное дело</SubCategory_Mining.label>
+  <SubCategory_Misc.description>Изменить особые типы поверхности</SubCategory_Misc.description>
+  <SubCategory_Misc.label>Прочее</SubCategory_Misc.label>
+  <SubCategory_ModernRoofs.description>Более прочные крыши, способные выдерживать сильные удары. Обладают дополнительными функциями.</SubCategory_ModernRoofs.description>
+  <SubCategory_ModernRoofs.label>Современные крыши</SubCategory_ModernRoofs.label>
+  <SubCategory_ModernRugs.description>Современные коврики придают комнате современный стиль.</SubCategory_ModernRugs.description>
+  <SubCategory_ModernRugs.label>Современные коврики</SubCategory_ModernRugs.label>
+  <SubCategory_Monuments.description>Иногда камни просто прекрасны.</SubCategory_Monuments.description>
+  <SubCategory_Monuments.label>памятники</SubCategory_Monuments.label>
+  <SubCategory_Mortars.description>Различные типы гранатометов.</SubCategory_Mortars.description>
+  <SubCategory_Mortars.label>миномёты</SubCategory_Mortars.label>
+  <SubCategory_Napalm.description>Напалм, сынок. Больше ничто в мире так не пахнет.\nЛюблю запах напалма по утрам. Знаешь, однажды мы 12 часов бомбили холм. Когда всё кончилось, я поднялся наверх. Мы не нашли ни одного из них. Ни одного паршивого трупа. А этот запах, знаешь, запах бензина, стоял над всем холмом. Пахло… победой.\nКогда-нибудь эта война закончится…</SubCategory_Napalm.description>
+  <SubCategory_Napalm.label>напалм</SubCategory_Napalm.label>
+  <SubCategory_OilWells.description>Добыча нефти из подземных резервуаров.</SubCategory_OilWells.description>
+  <SubCategory_OilWells.label>элементы трубопровода</SubCategory_OilWells.label>
+  <SubCategory_OtherTiles.description>Различные типы плиток, которые не вписываются в другие категории.</SubCategory_OtherTiles.description>
+  <SubCategory_OtherTiles.label>другие плитки</SubCategory_OtherTiles.label>
+  <SubCategory_OutdoorStorage.description>Универсальные хранилища, защищающие содержимое от непогоды.</SubCategory_OutdoorStorage.description>
+  <SubCategory_OutdoorStorage.label>Крытые хранилища</SubCategory_OutdoorStorage.label>
+  <SubCategory_Painting.description>Ошибок нет, есть только счастливые случайности.</SubCategory_Painting.description>
+  <SubCategory_Painting.label>Живопись</SubCategory_Painting.label>
+  <SubCategory_Pallets.description>Промышленные хранилища общего назначения, которые не защищают содержимое от непогоды.</SubCategory_Pallets.description>
+  <SubCategory_Pallets.label>Складское хранение</SubCategory_Pallets.label>
+  <SubCategory_PassiveCoolers.description>Такие охладители слегка понижают температуру вокруг за счёт испарения воды.</SubCategory_PassiveCoolers.description>
+  <SubCategory_PassiveCoolers.label>Пассивные охладители</SubCategory_PassiveCoolers.label>
+  <SubCategory_PetsWater.description>Все живые существа испытывают жажду.</SubCategory_PetsWater.description>
+  <SubCategory_PetsWater.label>Вода для домашних животных</SubCategory_PetsWater.label>
+  <SubCategory_PipesAir.description>Трубы для перемещения воздуха.</SubCategory_PipesAir.description>
+  <SubCategory_PipesAir.label>Воздуховоды</SubCategory_PipesAir.label>
+  <SubCategory_PipesRimfeller.description>Трубопроводы для топлива и нефти.</SubCategory_PipesRimfeller.description>
+  <SubCategory_PipesRimfeller.label>трубы</SubCategory_PipesRimfeller.label>
+  <SubCategory_PipesWater.description>Трубы для перемещения воды.</SubCategory_PipesWater.description>
+  <SubCategory_PipesWater.label>Водяные трубы</SubCategory_PipesWater.label>
+  <SubCategory_PlantPots.description>Декоративные цветы в горшке поднимают настроение людям поблизости.</SubCategory_PlantPots.description>
+  <SubCategory_PlantPots.label>Цветочные горшки</SubCategory_PlantPots.label>
+  <SubCategory_PlasmaPower.description>Постройте экологически чистые плазменные электростанции.</SubCategory_PlasmaPower.description>
+  <SubCategory_PlasmaPower.label>плазменная энергетика</SubCategory_PlasmaPower.label>
+  <SubCategory_PlateMetalTiles.description>Металлические пластины с заклёпками в промышленном стиле. Их долго изготавливать, зато легко мыть.</SubCategory_PlateMetalTiles.description>
+  <SubCategory_PlateMetalTiles.label>пластинчатая металлическая плитка</SubCategory_PlateMetalTiles.label>
+  <SubCategory_PolishStoneTile.description>Гладкая полированная каменная плитка. Её долго изготавливать, зато легко мыть.</SubCategory_PolishStoneTile.description>
+  <SubCategory_PolishStoneTile.label>Полированная каменная плитка</SubCategory_PolishStoneTile.label>
+  <SubCategory_Pools.description>Бассейны и джакузи.</SubCategory_Pools.description>
+  <SubCategory_Pools.label>Бассейны</SubCategory_Pools.label>
+  <SubCategory_PowerConduit.description>Связка кабелей для передачи электроэнергии.</SubCategory_PowerConduit.description>
+  <SubCategory_PowerConduit.label>электропроводы</SubCategory_PowerConduit.label>
+  <SubCategory_PowerSafety.description>Защитите свою сеть от различных инцидентов.</SubCategory_PowerSafety.description>
+  <SubCategory_PowerSafety.label>защита электросети</SubCategory_PowerSafety.label>
+  <SubCategory_PreciousMetalTiles.description>Плитка из драгоценных металлов. Укладка требует много времени и средств.</SubCategory_PreciousMetalTiles.description>
+  <SubCategory_PreciousMetalTiles.label>плитка из драгоценных металлов</SubCategory_PreciousMetalTiles.label>
+  <SubCategory_PrimitiveRoofs.description>Простейшие крыши, доступные на ранних этапах развития колонии.</SubCategory_PrimitiveRoofs.description>
+  <SubCategory_PrimitiveRoofs.label>Примитивные крыши</SubCategory_PrimitiveRoofs.label>
+  <SubCategory_PrimitiveWoodFloors.description>Простые полы из дерева, бамбука или сена.</SubCategory_PrimitiveWoodFloors.description>
+  <SubCategory_PrimitiveWoodFloors.label>примитивный пол</SubCategory_PrimitiveWoodFloors.label>
+  <SubCategory_Prosthetics.description>Рабочий стол, оборудованный для производства различных протезов.</SubCategory_Prosthetics.description>
+  <SubCategory_Prosthetics.label>верстак для изготовления протезов</SubCategory_Prosthetics.label>
+  <SubCategory_Pumps.description>Устройства для подачи топлива и предметов.</SubCategory_Pumps.description>
+  <SubCategory_Pumps.label>насосы и загрузочные бункеры</SubCategory_Pumps.label>
+  <SubCategory_Radio.description>Транслирует спокойную музыку, помогающую колонистам расслабиться.</SubCategory_Radio.description>
+  <SubCategory_Radio.label>Радио</SubCategory_Radio.label>
+  <SubCategory_Reactors.description>Атомные реакторы.</SubCategory_Reactors.description>
+  <SubCategory_Reactors.label>реакторы</SubCategory_Reactors.label>
+  <SubCategory_RectangleRugs.description>Прямоугольный коврик.</SubCategory_RectangleRugs.description>
+  <SubCategory_RectangleRugs.label>Прямоугольные ковры</SubCategory_RectangleRugs.label>
+  <SubCategory_RedWoodFloors.description>Панели из красного дерева.</SubCategory_RedWoodFloors.description>
+  <SubCategory_RedWoodFloors.label>Пол из красного дерева</SubCategory_RedWoodFloors.label>
+  <SubCategory_Refinery.description>Перерабатывает химтопливо в другие продукты.</SubCategory_Refinery.description>
+  <SubCategory_Refinery.label>нефтеперерабатывающие заводы</SubCategory_Refinery.label>
+  <SubCategory_Refrigerators.description>Использует электричество для сохранения пищи.</SubCategory_Refrigerators.description>
+  <SubCategory_Refrigerators.label>Холодильники</SubCategory_Refrigerators.label>
+  <SubCategory_RenewablePower.description>Используйте энергию из возобновляемых источников.</SubCategory_RenewablePower.description>
+  <SubCategory_RenewablePower.label>возобновляемые источники энергии</SubCategory_RenewablePower.label>
+  <SubCategory_Repair.description>Рабочие столы для ремонта или переработки вашего старого оружия и одежды.</SubCategory_Repair.description>
+  <SubCategory_Repair.label>ремонт и утилизация</SubCategory_Repair.label>
+  <SubCategory_ResearchBenches.description>Здесь исследователи совершают открытия.</SubCategory_ResearchBenches.description>
+  <SubCategory_ResearchBenches.label>Исследовательские столы</SubCategory_ResearchBenches.label>
+  <SubCategory_ResearchStations.description>Эти станции повышают эффективность исследовательских столов.</SubCategory_ResearchStations.description>
+  <SubCategory_ResearchStations.label>Исследовательские станции</SubCategory_ResearchStations.label>
+  <SubCategory_RetractableRoofs.description>Усовершенствованные крыши, которые можно раздвинуть с пульта управления.</SubCategory_RetractableRoofs.description>
+  <SubCategory_RetractableRoofs.label>Раздвижные крыши</SubCategory_RetractableRoofs.label>
+  <SubCategory_RockDirt.description>Заменить каменистую почву другим покрытием.</SubCategory_RockDirt.description>
+  <SubCategory_RockDirt.label>Каменистая почва →</SubCategory_RockDirt.label>
+  <SubCategory_RocketLaunchers.description>Мощные ракетные системы.</SubCategory_RocketLaunchers.description>
+  <SubCategory_RocketLaunchers.label>ракетные пусковые установки</SubCategory_RocketLaunchers.label>
+  <SubCategory_RoughStone.description>Мощение квадратными и прямоугольными каменными плитами в произвольном порядке.</SubCategory_RoughStone.description>
+  <SubCategory_RoughStone.label>Грубый камень</SubCategory_RoughStone.label>
+  <SubCategory_RoundRugs.description>Круглый коврик.</SubCategory_RoundRugs.description>
+  <SubCategory_RoundRugs.label>Круглые ковры</SubCategory_RoundRugs.label>
+  <SubCategory_RoyaltyStuff.description>Престолы для лиц королевской семьи.</SubCategory_RoyaltyStuff.description>
+  <SubCategory_RoyaltyStuff.label>престолы</SubCategory_RoyaltyStuff.label>
+  <SubCategory_RunnerRugs.description>Узкая ковровая дорожка для коридора.</SubCategory_RunnerRugs.description>
+  <SubCategory_RunnerRugs.label>Ковровые дорожки</SubCategory_RunnerRugs.label>
+  <SubCategory_Sand.description>Заменить песок другим покрытием.</SubCategory_Sand.description>
+  <SubCategory_Sand.label>Песок →</SubCategory_Sand.label>
+  <SubCategory_Sarcophagus.description>Различные саркофаги.</SubCategory_Sarcophagus.description>
+  <SubCategory_Sarcophagus.label>саркофаги</SubCategory_Sarcophagus.label>
+  <SubCategory_Sauna.description>Сауна.</SubCategory_Sauna.description>
+  <SubCategory_Sauna.label>Сауны</SubCategory_Sauna.label>
+  <SubCategory_Sawmills.description>Верстак с пилой для распиловки брёвен на доски и растопку.</SubCategory_Sawmills.description>
+  <SubCategory_Sawmills.label>лесопилка</SubCategory_Sawmills.label>
+  <SubCategory_Scanners.description>Специальные сканеры для обнаружения скрытых минералов.</SubCategory_Scanners.description>
+  <SubCategory_Scanners.label>Сканеры</SubCategory_Scanners.label>
+  <SubCategory_SchoolStuff.description>Обучение — единственный способ сохранить знания (кроме прямых инъекций знаний в мозг).</SubCategory_SchoolStuff.description>
+  <SubCategory_SchoolStuff.label>Школьный инвентарь</SubCategory_SchoolStuff.label>
+  <SubCategory_Seats.description>Табуреты и скамейки на любой вкус.</SubCategory_Seats.description>
+  <SubCategory_Seats.label>сиденья</SubCategory_Seats.label>
+  <SubCategory_SentryTurrets.description>Турель под управлением ИИ, автоматически обстреливающая ближайших врагов.</SubCategory_SentryTurrets.description>
+  <SubCategory_SentryTurrets.label>сторожевые турели</SubCategory_SentryTurrets.label>
+  <SubCategory_Sewage.description>Хранение и очистка воды и стоков.</SubCategory_Sewage.description>
+  <SubCategory_Sewage.label>Канализация</SubCategory_Sewage.label>
+  <SubCategory_Sewing.description>Рабочие столы для изготовления различных предметов одежды.</SubCategory_Sewing.description>
+  <SubCategory_Sewing.label>шитье</SubCategory_Sewing.label>
+  <SubCategory_Shelfs.description>Хранит все, от семян до корма.</SubCategory_Shelfs.description>
+  <SubCategory_Shelfs.label>Амбары</SubCategory_Shelfs.label>
+  <SubCategory_Showers.description>В душе можно помыться быстрее, чем в ванне.</SubCategory_Showers.description>
+  <SubCategory_Showers.label>Душевые</SubCategory_Showers.label>
+  <SubCategory_SmallBrickTile.description>Мелкие кирпичи уложены вперевязку. Укладка занимает чуть больше времени, чем обычно.</SubCategory_SmallBrickTile.description>
+  <SubCategory_SmallBrickTile.label>Маленькая кирпичная плитка</SubCategory_SmallBrickTile.label>
+  <SubCategory_Smithy.description>Используется для изготовления различных видов оружия, одежды и устройств.</SubCategory_Smithy.description>
+  <SubCategory_Smithy.label>кузница</SubCategory_Smithy.label>
+  <SubCategory_Soil.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_Soil.description>
+  <SubCategory_Soil.label>Почва →</SubCategory_Soil.label>
+  <SubCategory_SoilMarshy.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_SoilMarshy.description>
+  <SubCategory_SoilMarshy.label>Болотистая почва →</SubCategory_SoilMarshy.label>
+  <SubCategory_SpTables.description>Особые столы.</SubCategory_SpTables.description>
+  <SubCategory_SpTables.label>Особые столы</SubCategory_SpTables.label>
+  <SubCategory_SpecialBeds.description>Специальные кровати для различных нужд.</SubCategory_SpecialBeds.description>
+  <SubCategory_SpecialBeds.label>специальные кровати</SubCategory_SpecialBeds.label>
+  <SubCategory_SpecialDefences.description>Различные специальные системы обороны.</SubCategory_SpecialDefences.description>
+  <SubCategory_SpecialDefences.label>специальные защитные системы</SubCategory_SpecialDefences.label>
+  <SubCategory_SpecialFoods.description>Некоторые специальные продукты.</SubCategory_SpecialFoods.description>
+  <SubCategory_SpecialFoods.label>специальные продукты</SubCategory_SpecialFoods.label>
+  <SubCategory_Spots.description>Обозначение мест разного назначения.</SubCategory_Spots.description>
+  <SubCategory_Spots.label>Места</SubCategory_Spots.label>
+  <SubCategory_Sprinkler.description>Спринклеры.</SubCategory_Sprinkler.description>
+  <SubCategory_Sprinkler.label>Спринклеры</SubCategory_Sprinkler.label>
+  <SubCategory_SquareRugs.description>Небольшой квадратный коврик.</SubCategory_SquareRugs.description>
+  <SubCategory_SquareRugs.label>Квадратные ковры</SubCategory_SquareRugs.label>
+  <SubCategory_StandardBeds.description>Простая односпальная кровать.</SubCategory_StandardBeds.description>
+  <SubCategory_StandardBeds.label>стандартные кровати</SubCategory_StandardBeds.label>
+  <SubCategory_StickySoil.description>Терраформирование в целях обороны</SubCategory_StickySoil.description>
+  <SubCategory_StickySoil.label>Липкая почва</SubCategory_StickySoil.label>
+  <SubCategory_StoneHexPaving.description>Мощение шестиугольными каменными плитками.</SubCategory_StoneHexPaving.description>
+  <SubCategory_StoneHexPaving.label>Шестиугольная каменная плитка</SubCategory_StoneHexPaving.label>
+  <SubCategory_StoneMosaicPaving.description>Мозаика из светлого и тёмного камня.</SubCategory_StoneMosaicPaving.description>
+  <SubCategory_StoneMosaicPaving.label>Каменная мозаика</SubCategory_StoneMosaicPaving.label>
+  <SubCategory_StoneRandomPaving.description>Мощение квадратными и прямоугольными каменными плитами в произвольном порядке.</SubCategory_StoneRandomPaving.description>
+  <SubCategory_StoneRandomPaving.label>Мощение камнем вразнобой</SubCategory_StoneRandomPaving.label>
+  <SubCategory_StoneRoughPaving.description>Грубая каменная тротуарная плитка.</SubCategory_StoneRoughPaving.description>
+  <SubCategory_StoneRoughPaving.label>Каменная тротуарная плитка</SubCategory_StoneRoughPaving.label>
+  <SubCategory_StoneSlabs.description>Каменный пол, выполненный квадратными плитами.</SubCategory_StoneSlabs.description>
+  <SubCategory_StoneSlabs.label>каменные плиты</SubCategory_StoneSlabs.label>
+  <SubCategory_StoneStaggered.description>Каменная плитка с закруглёнными углами, уложенная со смещением.</SubCategory_StoneStaggered.description>
+  <SubCategory_StoneStaggered.label>Каменная плитка со смещением</SubCategory_StoneStaggered.label>
+  <SubCategory_Stove.description>Плиты для приготовления пищи.</SubCategory_Stove.description>
+  <SubCategory_Stove.label>печи</SubCategory_Stove.label>
+  <SubCategory_Switchers.description>Включает и отключает питание.</SubCategory_Switchers.description>
+  <SubCategory_Switchers.label>выключатели</SubCategory_Switchers.label>
+  <SubCategory_TV.description>Колонисту нужно смотреть старые фильмы.</SubCategory_TV.description>
+  <SubCategory_TV.label>телевидение</SubCategory_TV.label>
+  <SubCategory_TableGames.description>Стол, специально предназначенный для игр.</SubCategory_TableGames.description>
+  <SubCategory_TableGames.label>настольные игры</SubCategory_TableGames.label>
+  <SubCategory_Tables.description>Обеденные, приставные и журнальные столики.</SubCategory_Tables.description>
+  <SubCategory_Tables.label>современные столы</SubCategory_Tables.label>
+  <SubCategory_TablesM.description>Обеденные, приставные и журнальные столики.</SubCategory_TablesM.description>
+  <SubCategory_TablesM.label>столы тысячелетия</SubCategory_TablesM.label>
+  <SubCategory_TablesN.description>Обеденные, приставные и журнальные столики.</SubCategory_TablesN.description>
+  <SubCategory_TablesN.label>неолитические столы</SubCategory_TablesN.label>
+  <SubCategory_TemperatureDevices.description>Специальные устройства.</SubCategory_TemperatureDevices.description>
+  <SubCategory_TemperatureDevices.label>Специальные устройства</SubCategory_TemperatureDevices.label>
+  <SubCategory_Terraforming.description>Специальные устройства для терраформирования территории.</SubCategory_Terraforming.description>
+  <SubCategory_Terraforming.label>Терраформирование</SubCategory_Terraforming.label>
+  <SubCategory_Toilets.description>Туалеты.</SubCategory_Toilets.description>
+  <SubCategory_Toilets.label>Туалеты</SubCategory_Toilets.label>
+  <SubCategory_Trade.description>Объекты, используемые для торговли и связи.</SubCategory_Trade.description>
+  <SubCategory_Trade.label>Торговля</SubCategory_Trade.label>
+  <SubCategory_TrainingFacilities.description>Особые здания, которые могут быть связаны с другими зданиями для повышения их эффективности.</SubCategory_TrainingFacilities.description>
+  <SubCategory_TrainingFacilities.label>Железнодорожные вокзалы</SubCategory_TrainingFacilities.label>
+  <SubCategory_Transportation.description>Организация перевозок между колониями.</SubCategory_Transportation.description>
+  <SubCategory_Transportation.label>Транспортировка</SubCategory_Transportation.label>
+  <SubCategory_Traps.description>Специальные ловушки для защиты.</SubCategory_Traps.description>
+  <SubCategory_Traps.label>ловушки и бомбы</SubCategory_Traps.label>
+  <SubCategory_Tubs.description>Разные ванны для купания и мытья.</SubCategory_Tubs.description>
+  <SubCategory_Tubs.label>Ванны</SubCategory_Tubs.label>
+  <SubCategory_UnevenBricks.description>Кирпичи разных размеров, уложенные на полу, идеально подходят для этого деревенского вида.</SubCategory_UnevenBricks.description>
+  <SubCategory_UnevenBricks.label>Неровные кирпичи</SubCategory_UnevenBricks.label>
+  <SubCategory_VanillaFloor.description>Массивная каменная плитка, как в замке.</SubCategory_VanillaFloor.description>
+  <SubCategory_VanillaFloor.label>Твердые каменные полы</SubCategory_VanillaFloor.label>
+  <SubCategory_Vents.description>Контроль температуры в помещениях с большей точностью.</SubCategory_Vents.description>
+  <SubCategory_Vents.label>Вентиляция</SubCategory_Vents.label>
+  <SubCategory_Walls.description>Стены, которые защищают ваши здания от вторжения и окружающих угроз.</SubCategory_Walls.description>
+  <SubCategory_Walls.label>Стены</SubCategory_Walls.label>
+  <SubCategory_WaterShallow.description>Собрать ресурсы с участка грунта путём терраформирования.</SubCategory_WaterShallow.description>
+  <SubCategory_WaterShallow.label>Мелководье →</SubCategory_WaterShallow.label>
+  <SubCategory_WaterWells.description>Колодцы открывают доступ к грунтовым водам.</SubCategory_WaterWells.description>
+  <SubCategory_WaterWells.label>Водопроводные колодцы</SubCategory_WaterWells.label>
+  <SubCategory_Waterheaters.description>Здания для нагрева воды.</SubCategory_Waterheaters.description>
+  <SubCategory_Waterheaters.label>Водонагреватели</SubCategory_Waterheaters.label>
+  <SubCategory_Watertanks.description>Резервуары для хранения воды.</SubCategory_Watertanks.description>
+  <SubCategory_Watertanks.label>Водяные баки</SubCategory_Watertanks.label>
+  <SubCategory_WeaponsUtilities.description>Различные системы поддержки.</SubCategory_WeaponsUtilities.description>
+  <SubCategory_WeaponsUtilities.label>системы поддержки</SubCategory_WeaponsUtilities.label>
+  <SubCategory_WoodFloors.description>Деревянные панели.</SubCategory_WoodFloors.description>
+  <SubCategory_WoodFloors.label>деревянный пол</SubCategory_WoodFloors.label>
+  <SubCategory_radiator.description>радиаторы.</SubCategory_radiator.description>
+  <SubCategory_radiator.label>Радиаторы</SubCategory_radiator.label>
+</LanguageData>

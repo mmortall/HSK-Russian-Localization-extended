@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EnergyShields1.description>Опытный исследователь должен изучить, как работают энергетические щиты Риматомики.</EnergyShields1.description>
+  <EnergyShields1.label>Исследование энергетических щитов</EnergyShields1.label>
+  <EnergyShields2.description>Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Энергетические щиты Rimatomics нельзя просто подключить и сразу использовать — технологию нужно изучить и испытать.\nНекоторые эксперименты могут быть опасны.</EnergyShields2.description>
+  <EnergyShields2.label>Эксперименты с энергетическими щитами</EnergyShields2.label>
+  <RimatomicsPlusPlus_ABOS1.description>Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа.</RimatomicsPlusPlus_ABOS1.description>
+  <RimatomicsPlusPlus_ABOS1.label>Исследовать гидравлические приводы</RimatomicsPlusPlus_ABOS1.label>
+  <RimatomicsPlusPlus_ABOS2.description>Используйте каратель на любой цели для сбора данных.</RimatomicsPlusPlus_ABOS2.description>
+  <RimatomicsPlusPlus_ABOS2.label>Соберите данные об оружии</RimatomicsPlusPlus_ABOS2.label>
+  <RimatomicsPlusPlus_ABOS3.description>Проанализируйте собранные данные и доработайте дизайн модуля ABOS.</RimatomicsPlusPlus_ABOS3.description>
+  <RimatomicsPlusPlus_ABOS3.label>Завершить проектирование цилиндра</RimatomicsPlusPlus_ABOS3.label>
+  <RimatomicsPlusPlus_Afterburners1.description>Опытному исследователю предстоит спланировать серию испытаний корпусов ракет для сбора и последующего анализа данных.</RimatomicsPlusPlus_Afterburners1.description>
+  <RimatomicsPlusPlus_Afterburners1.label>Исследовать методы строительства</RimatomicsPlusPlus_Afterburners1.label>
+  <RimatomicsPlusPlus_Afterburners2.description>Запуск стратегической ракеты по любой цели для сбора данных.</RimatomicsPlusPlus_Afterburners2.description>
+  <RimatomicsPlusPlus_Afterburners2.label>Соберите данные об оружии</RimatomicsPlusPlus_Afterburners2.label>
+  <RimatomicsPlusPlus_Afterburners3.description>Проанализируйте собранные данные и доработайте конструкции новых фюзеляжей ракет.</RimatomicsPlusPlus_Afterburners3.description>
+  <RimatomicsPlusPlus_Afterburners3.label>Завершить проектирование форсажной камеры</RimatomicsPlusPlus_Afterburners3.label>
+  <RimatomicsPlusPlus_EEPA1.description>Опытный исследователь должен спланировать серию тестов, которые могут быть выполнены на Punishers для сбора данных для анализа.</RimatomicsPlusPlus_EEPA1.description>
+  <RimatomicsPlusPlus_EEPA1.label>Исследования методов электромагнитного ускорения</RimatomicsPlusPlus_EEPA1.label>
+  <RimatomicsPlusPlus_EEPA2.description>Используйте каратель на любой цели для сбора данных.</RimatomicsPlusPlus_EEPA2.description>
+  <RimatomicsPlusPlus_EEPA2.label>Соберите данные об оружии</RimatomicsPlusPlus_EEPA2.label>
+  <RimatomicsPlusPlus_EEPA3.description>Проанализируйте собранные данные и доработайте проекты модуля EEPA.</RimatomicsPlusPlus_EEPA3.description>
+  <RimatomicsPlusPlus_EEPA3.label>Оценка модификаций ствола</RimatomicsPlusPlus_EEPA3.label>
+  <RimatomicsPlusPlus_PPHC1.description>Специалист должен изучить, как можно более эффективно хранить энергию.</RimatomicsPlusPlus_PPHC1.description>
+  <RimatomicsPlusPlus_PPHC1.label>Исследования в области хранения энергии</RimatomicsPlusPlus_PPHC1.label>
+  <RimatomicsPlusPlus_PPHC2.description>Исследователям предстоит провести эксперименты за верстаком оружейных исследований. Гиперконденсаторы Rimatomics небезопасны без всесторонней проверки. Сами эксперименты тоже могут быть опасны.</RimatomicsPlusPlus_PPHC2.description>
+  <RimatomicsPlusPlus_PPHC2.label>Эксперимент с накопителями энергии</RimatomicsPlusPlus_PPHC2.label>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <RadarDish.comps.3.upgrades.0.stats.0>Позволяет обнаруживать угрозы</RadarDish.comps.3.upgrades.0.stats.0>
+  <PPCADS.comps.3.upgrades.0.stats.0>Радиус действия +10</PPCADS.comps.3.upgrades.0.stats.0>
+  <PPCTeslaCoil.comps.3.upgrades.0.stats.0>Урон +15%</PPCTeslaCoil.comps.3.upgrades.0.stats.0>
+  <PPCTeslaCoil.comps.3.upgrades.0.stats.1>Дальность +10</PPCTeslaCoil.comps.3.upgrades.0.stats.1>
+  <PPCTeslaCoil.comps.3.upgrades.0.stats.2>Энергия импульса +15%</PPCTeslaCoil.comps.3.upgrades.0.stats.2>
+  <PPCHEL.comps.3.upgrades.0.stats.0>Время перехвата −50%</PPCHEL.comps.3.upgrades.0.stats.0>
+  <PPCHEL.comps.3.upgrades.0.stats.1>Мощность +50%</PPCHEL.comps.3.upgrades.0.stats.1>
+  <PPCRailgun.comps.3.upgrades.0.stats.0>Дальность +10 клеток</PPCRailgun.comps.3.upgrades.0.stats.0>
+  <PPCRailgun.comps.3.upgrades.0.stats.1>Энергия импульса +15%</PPCRailgun.comps.3.upgrades.0.stats.1>
+  <PPCObelisk.comps.3.upgrades.0.stats.0>Урон +15%</PPCObelisk.comps.3.upgrades.0.stats.0>
+  <PPCObelisk.comps.3.upgrades.0.stats.1>Энергия импульса +15%</PPCObelisk.comps.3.upgrades.0.stats.1>
+  <PPCMarauder.comps.3.upgrades.0.stats.0>Длина очереди +10 выстрелов</PPCMarauder.comps.3.upgrades.0.stats.0>
+  <RimatomicsShieldGenerator.comps.4.upgrades.0.stats.0>Радиус можно регулировать</RimatomicsShieldGenerator.comps.4.upgrades.0.stats.0>
+  <RimatomicsShieldGenerator.comps.4.upgrades.0.stats.1>Ёмкость щита +10%</RimatomicsShieldGenerator.comps.4.upgrades.0.stats.1>
+  <RimatomicsShieldGenerator.comps.4.upgrades.0.stats.2>Скорость зарядки +15%</RimatomicsShieldGenerator.comps.4.upgrades.0.stats.2>
+  <RimatomicsShieldGenerator.comps.4.upgrades.0.stats.3>Мощность зарядки +30%</RimatomicsShieldGenerator.comps.4.upgrades.0.stats.3>
+</LanguageData>

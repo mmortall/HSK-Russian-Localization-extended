@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VF_JoinVehicleLord.reportString>Чем-то занят.</VF_JoinVehicleLord.reportString>
+  <VFEA_UseAbilityUninterruptible.reportString>Чем-то занят.</VFEA_UseAbilityUninterruptible.reportString>
+  <VFEA_UseAbility.reportString>Чем-то занят.</VFEA_UseAbility.reportString>
+  <VFEA_GotoTargetAndUseAbility.reportString>Чем-то занят.</VFEA_GotoTargetAndUseAbility.reportString>
+  <ChJAndroidRechargeEnergyComp.modExtensions.0.extraReportString>Заряжает TargetB с помощью TargetA.</ChJAndroidRechargeEnergyComp.modExtensions.0.extraReportString>
+</LanguageData>

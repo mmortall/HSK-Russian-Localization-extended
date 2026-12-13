@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VQEMH_MonsterName.rulePack.rulesStrings>
+    <li>r_name-&gt;[monster_prefix][monster_suffix]</li>
+    <li>monster_prefix(priority=-1)-&gt;Люто</li>
+    <li>monster_suffix(priority=-1)-&gt;зверь</li>
+  </VQEMH_MonsterName.rulePack.rulesStrings>
+  <NamerVolcano.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;вулкан [narrative_name]</li>
+    <li>terrain_word(p=5)-&gt;вулкан</li>
+  </NamerVolcano.rulePack.rulesStrings>
+</LanguageData>

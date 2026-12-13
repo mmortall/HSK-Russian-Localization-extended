@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <WorldMeteorite.root.nodes.7.node.nodes.0.label.slateRef>Истёк срок задания: [resolvedQuestName]</WorldMeteorite.root.nodes.7.node.nodes.0.label.slateRef>
+  <WorldMeteorite.root.nodes.7.node.nodes.0.text.slateRef>Другие уже разобрали ценный метеорит ([targetMineable_label]). Срок задания [resolvedQuestName] истёк.</WorldMeteorite.root.nodes.7.node.nodes.0.text.slateRef>
+</LanguageData>

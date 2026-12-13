@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AccelerationRate.description>Ускорение машины в клетках в секунду. Чем оно выше, тем быстрее машина набирает максимальную скорость. При торможении скорость снижается вдвое быстрее, чем растёт при разгоне.</AccelerationRate.description>
+  <AccelerationRate.label>Ускорение</AccelerationRate.label>
+  <BodyIntegrity.description>Средняя прочность всех деталей машины. Когда целостность падает до нуля, машина разваливается. От неё остаётся часть материалов, потраченных на постройку.</BodyIntegrity.description>
+  <BodyIntegrity.label>Целостность корпуса</BodyIntegrity.label>
+  <CargoCapacity.description>Максимальная масса груза, которую может перевозить этот транспорт.</CargoCapacity.description>
+  <CargoCapacity.formatString>{0} кг</CargoCapacity.formatString>
+  <CargoCapacity.label>Груз</CargoCapacity.label>
+  <FlightControl.description>Способность транспорта оставаться в воздухе. При значении 0 придётся совершить аварийную посадку.</FlightControl.description>
+  <FlightControl.label>Управляемость в полёте</FlightControl.label>
+  <FlightSpeed.description>Скорость движения на карте мира во время полета.</FlightSpeed.description>
+  <FlightSpeed.label>Скорость полета</FlightSpeed.label>
+  <Mass.description>Масса этого транспортного средства.</Mass.description>
+  <Mass.formatString>{0} кг</Mass.formatString>
+  <Mass.label>Масса</Mass.label>
+  <MoveSpeed.description>Скорость движения в клетках в секунду.</MoveSpeed.description>
+  <MoveSpeed.label>Скорость передвижения</MoveSpeed.label>
+  <RepairRate.description>Сколько единиц прочности восстанавливается за секунду.</RepairRate.description>
+  <RepairRate.formatString>{0} ед. прочности/с</RepairRate.formatString>
+  <RepairRate.label>Скорость ремонта</RepairRate.label>
+  <WorkToSabotage.description>Базовый объём работы, необходимый для саботажа транспорта.</WorkToSabotage.description>
+  <WorkToSabotage.label>Трудоёмкость саботажа</WorkToSabotage.label>
+</LanguageData>

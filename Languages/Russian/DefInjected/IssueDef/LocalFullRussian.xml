@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VVE_Acceleration.label>ускорение</VVE_Acceleration.label>
+  <VVE_Driving.label>вождение</VVE_Driving.label>
+  <VVE_Flying.label>полёты</VVE_Flying.label>
+  <VVE_FuelEfficiency.label>топливная экономичность</VVE_FuelEfficiency.label>
+  <VVE_ImpactDamage.label>урон при столкновении</VVE_ImpactDamage.label>
+  <VVE_MaxSpeed.label>максимальная скорость</VVE_MaxSpeed.label>
+  <VVE_Sailing.label>Судоходство</VVE_Sailing.label>
+  <VVE_VehicleRepairs.label>ремонт транспорта</VVE_VehicleRepairs.label>
+</LanguageData>

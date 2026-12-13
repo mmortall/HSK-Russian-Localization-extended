@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Brotherhood.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Brotherhood.messageDefendersAttacking>
+  <Abomination.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Abomination.messageDefendersAttacking>
+  <Feral.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Feral.messageDefendersAttacking>
+  <Insectoid.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Insectoid.messageDefendersAttacking>
+  <MedievalKingdom.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</MedievalKingdom.messageDefendersAttacking>
+  <NorbalTribe.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</NorbalTribe.messageDefendersAttacking>
+  <NovaAlliance.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</NovaAlliance.messageDefendersAttacking>
+  <OgreMutants.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</OgreMutants.messageDefendersAttacking>
+  <Orassan.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Orassan.messageDefendersAttacking>
+  <OrassanEvil.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</OrassanEvil.messageDefendersAttacking>
+  <Orion.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Orion.messageDefendersAttacking>
+  <PlayerNova.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</PlayerNova.messageDefendersAttacking>
+  <PlayerExiled.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</PlayerExiled.messageDefendersAttacking>
+  <PlayerNorbal.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</PlayerNorbal.messageDefendersAttacking>
+  <OrassanPlayerColony.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</OrassanPlayerColony.messageDefendersAttacking>
+  <NuclearColonySurvivor.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</NuclearColonySurvivor.messageDefendersAttacking>
+  <Predators.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Predators.messageDefendersAttacking>
+  <Sectarian.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Sectarian.messageDefendersAttacking>
+  <Syndicate.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Syndicate.messageDefendersAttacking>
+  <ChjPlayerAndroidColony.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</ChjPlayerAndroidColony.messageDefendersAttacking>
+  <ChjAndroidEnclave.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</ChjAndroidEnclave.messageDefendersAttacking>
+  <DrugCatsHMC.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</DrugCatsHMC.messageDefendersAttacking>
+  <NorbalHighTech.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</NorbalHighTech.messageDefendersAttacking>
+  <IgufHMC.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</IgufHMC.messageDefendersAttacking>
+  <HMC_KotRB.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</HMC_KotRB.messageDefendersAttacking>
+  <HMC_PlayerHomunculusTribe.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</HMC_PlayerHomunculusTribe.messageDefendersAttacking>
+  <PlayerColony_NorbaliusMechanicus_HMC.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</PlayerColony_NorbaliusMechanicus_HMC.messageDefendersAttacking>
+  <Darkness.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</Darkness.messageDefendersAttacking>
+  <MedievalPrincipality.messageDefendersAttacking>Отряд ({0}, {1}) атакует вашу цель: {2}.</MedievalPrincipality.messageDefendersAttacking>
+  <Abomination.leaderTitle>лидер</Abomination.leaderTitle>
+  <Insectoid.leaderTitle>лидер</Insectoid.leaderTitle>
+  <PlayerNova.leaderTitle>лидер</PlayerNova.leaderTitle>
+  <PlayerExiled.leaderTitle>лидер</PlayerExiled.leaderTitle>
+  <PlayerNorbal.leaderTitle>лидер</PlayerNorbal.leaderTitle>
+  <OrassanPlayerColony.leaderTitle>лидер</OrassanPlayerColony.leaderTitle>
+  <NuclearColonySurvivor.leaderTitle>лидер</NuclearColonySurvivor.leaderTitle>
+  <ChjPlayerAndroidColony.leaderTitle>лидер</ChjPlayerAndroidColony.leaderTitle>
+  <HMC_PlayerHomunculusTribe.leaderTitle>лидер</HMC_PlayerHomunculusTribe.leaderTitle>
+  <PlayerColony_NorbaliusMechanicus_HMC.leaderTitle>лидер</PlayerColony_NorbaliusMechanicus_HMC.leaderTitle>
+  <Darkness.leaderTitle>лидер</Darkness.leaderTitle>
+  <Orassan.pawnSingular>орассан</Orassan.pawnSingular>
+  <OrassanEvil.pawnSingular>орассан</OrassanEvil.pawnSingular>
+  <ChjPlayerAndroidColony.pawnSingular>член</ChjPlayerAndroidColony.pawnSingular>
+  <ChjAndroidEnclave.pawnSingular>чужеземец</ChjAndroidEnclave.pawnSingular>
+  <DrugCatsHMC.pawnSingular>кот-наркоторговец</DrugCatsHMC.pawnSingular>
+  <NorbalHighTech.pawnSingular>норбал высоких технологий</NorbalHighTech.pawnSingular>
+  <HMC_KotRB.pawnSingular>рыцарь</HMC_KotRB.pawnSingular>
+  <HMC_PlayerHomunculusTribe.pawnSingular>соплеменник</HMC_PlayerHomunculusTribe.pawnSingular>
+  <PlayerColony_NorbaliusMechanicus_HMC.pawnSingular>поселенец</PlayerColony_NorbaliusMechanicus_HMC.pawnSingular>
+  <PlayerColony_NorbaliusMechanicus_HMC.pawnsPlural>колонисты</PlayerColony_NorbaliusMechanicus_HMC.pawnsPlural>
+</LanguageData>

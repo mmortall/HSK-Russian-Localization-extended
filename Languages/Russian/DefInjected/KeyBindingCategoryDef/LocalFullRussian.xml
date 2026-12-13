@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AllowTool.description>Горячие клавиши для команд мода Allow Tool.</AllowTool.description>
+  <AllowTool.label>Команды Allow Tool</AllowTool.label>
+  <DefensivePositions.description>Горячие клавиши мода Defensive Positions.</DefensivePositions.description>
+  <DefensivePositions.label>Оборонительные позиции</DefensivePositions.label>
+  <PrepareLandingShortcuts.description>Горячие клавиши мода PrepareLanding.</PrepareLandingShortcuts.description>
+  <PrepareLandingShortcuts.label>Настройки PrepareLanding</PrepareLandingShortcuts.label>
+  <ToggleableOverlays.description>Горячие клавиши мода Toggle Overlays.</ToggleableOverlays.description>
+  <ToggleableOverlays.label>Переключаемые обозначения на карте</ToggleableOverlays.label>
+</LanguageData>

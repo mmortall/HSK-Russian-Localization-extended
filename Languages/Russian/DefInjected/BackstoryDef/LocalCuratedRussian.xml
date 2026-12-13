@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SkynetTerminatorPlatform.description>[PAWN_nameDef] — боевая платформа «Скайнет». Все её системы предназначены для поиска, преследования и немедленного уничтожения назначенных целей.</SkynetTerminatorPlatform.description>
+  <SkynetHybridInfiltrator.description>[PAWN_nameDef] — агент, созданный для внедрения среди людей, сбора разведданных и удара в момент, когда риск обнаружения минимален. Подражание людям служит прикрытием. Задание превыше всего.</SkynetHybridInfiltrator.description>
+</LanguageData>

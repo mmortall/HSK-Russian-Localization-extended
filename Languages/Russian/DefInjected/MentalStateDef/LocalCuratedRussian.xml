@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VEF_XenophobicRage.baseInspectLine>Психический срыв: ксенофобская ярость</VEF_XenophobicRage.baseInspectLine>
+  <WanderConfusedCore.baseInspectLine>Психический срыв: блуждание в замешательстве</WanderConfusedCore.baseInspectLine>
+  <BerserkCore.baseInspectLine>Психический срыв: захват управления ИИ</BerserkCore.baseInspectLine>
+  <VEF_XenophobicRage.beginLetter>Ксенофобская ярость охватила {0}.
+
+[PAWN_pronoun] теперь намерен убить {1}.</VEF_XenophobicRage.beginLetter>
+  <VEF_XenophobicRage.recoveryMessage>Ксенофобская ярость проходит у персонажа {0}.</VEF_XenophobicRage.recoveryMessage>
+  <WanderConfusedCore.beginLetterLabel>спутанность сознания</WanderConfusedCore.beginLetterLabel>
+</LanguageData>

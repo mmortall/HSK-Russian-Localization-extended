@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AerialVehicle.description>Летательный аппарат, способный перемещаться по карте мира.</AerialVehicle.description>
+  <AerialVehicle.label>Воздушный транспорт</AerialVehicle.label>
+  <CrashedShipSite.description>Недавно сбитый летательный аппарат. Возможно, кто-то выжил.</CrashedShipSite.description>
+  <CrashedShipSite.label>Место крушения</CrashedShipSite.label>
+  <DebugSettlement.description>Отладка</DebugSettlement.description>
+  <DebugSettlement.label>Исходное местоположение</DebugSettlement.label>
+  <KCSG_UndergroundRoom.description>Подземная комната.</KCSG_UndergroundRoom.description>
+  <KCSG_UndergroundRoom.label>подземная комната</KCSG_UndergroundRoom.label>
+  <StashedVehicle.description>Оставленные транспортные средства.</StashedVehicle.description>
+  <StashedVehicle.label>Оставленный транспорт</StashedVehicle.label>
+  <TravelingRaycast.description>Артиллерийский луч.</TravelingRaycast.description>
+  <TravelingRaycast.label>Артиллерийский луч</TravelingRaycast.label>
+  <TravelingShell.description>Артиллерийский снаряд.</TravelingShell.description>
+  <TravelingShell.label>Артиллерийский снаряд</TravelingShell.label>
+  <VehicleCaravan.description>Группа людей, путешествующих на транспорте.</VehicleCaravan.description>
+  <VehicleCaravan.label>Караван с транспортом</VehicleCaravan.label>
+</LanguageData>

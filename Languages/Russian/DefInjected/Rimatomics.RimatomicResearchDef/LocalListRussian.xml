@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ResearchALC.stats.0>Время перезарядки −15%</ResearchALC.stats.0>
+  <ResearchERS.stats.0>Энергия импульса −15%</ResearchERS.stats.0>
+  <ResearchSCAD.stats.0>Добавляет защитный экран</ResearchSCAD.stats.0>
+  <ResearchDriveActuator.stats.0>Скорость поворота турели 200%</ResearchDriveActuator.stats.0>
+  <ResearchRailgun_TargetingChip.stats.0>Разброс при обстреле −50%</ResearchRailgun_TargetingChip.stats.0>
+  <ResearchRailgun_TargetingChip.stats.1>Дальность +10 клеток</ResearchRailgun_TargetingChip.stats.1>
+  <ResearchObelisk_LenseModule.stats.0>Дальность +10</ResearchObelisk_LenseModule.stats.0>
+  <ResearchObelisk_LenseModule.stats.1>Минимальная дальность +10</ResearchObelisk_LenseModule.stats.1>
+  <ResearchObelisk_BeamSplitter.stats.0>Пробивает щиты и распределяет урон</ResearchObelisk_BeamSplitter.stats.0>
+  <RimatomicsPlusPlus_ABOS.stats.0>Позволяет стрелять без прямой видимости</RimatomicsPlusPlus_ABOS.stats.0>
+  <RimatomicsPlusPlus_ABOS.stats.1>Энергия импульса +20%</RimatomicsPlusPlus_ABOS.stats.1>
+  <RimatomicsPlusPlus_Afterburners.stats.0>Скорость перемещения по миру ×5</RimatomicsPlusPlus_Afterburners.stats.0>
+  <RimatomicsPlusPlus_EEPA.stats.0>Скорость перемещения по миру ×5</RimatomicsPlusPlus_EEPA.stats.0>
+  <RimatomicsPlusPlus_EEPA.stats.1>Снимает ограничение дальности</RimatomicsPlusPlus_EEPA.stats.1>
+  <RimatomicsPlusPlus_EEPA.stats.2>Энергия импульса при обстреле +30%</RimatomicsPlusPlus_EEPA.stats.2>
+  <RimatomicsPlusPlus_PPHC.stats.0>Ёмкость 60 000 Вт·д</RimatomicsPlusPlus_PPHC.stats.0>
+</LanguageData>

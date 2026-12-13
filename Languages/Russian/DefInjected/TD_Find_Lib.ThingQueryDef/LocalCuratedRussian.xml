@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Query_WeaponClass.tooltip>Категория оружия, которое предпочитают последователи идеологии</Query_WeaponClass.tooltip>
+  <Query_WeaponDisposition.tooltip>Учитывает, предпочитает ли оружие ваша идеология или идеология его владельца и пользуется ли человек оружием, которое одобряет его идеология</Query_WeaponDisposition.tooltip>
+  <Query_Accessible.tooltip>Материалы и детали, которые можно получить переплавкой, разборкой, операцией или убийством.</Query_Accessible.tooltip>
+</LanguageData>

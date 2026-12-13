@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VVE_Acceleration_High.description>Стремительный разгон бросает нас вперёд. Мы жадно ловим каждое мгновение.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - Множитель скорости всего транспорта на карте мира — x1.25.</VVE_Acceleration_High.description>
+  <VVE_Acceleration_High.label>высокое</VVE_Acceleration_High.label>
+  <VVE_Acceleration_Standard.description>Наш транспорт движется размеренно, без спешки и промедления.</VVE_Acceleration_Standard.description>
+  <VVE_Acceleration_Standard.label>стандартное</VVE_Acceleration_Standard.label>
+  <VVE_Acceleration_SundayDriver.description>Неспешная езда поддерживает равновесие в мире и даёт нам время насладиться дорогой.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - Множитель скорости всего транспорта на карте мира — x0.8.</VVE_Acceleration_SundayDriver.description>
+  <VVE_Acceleration_SundayDriver.label>неторопливый водитель</VVE_Acceleration_SundayDriver.label>
+  <VVE_Driving_Allowed.description>Навигация по миру в автомобилях является общепринятой практикой в нашем сообществе.</VVE_Driving_Allowed.description>
+  <VVE_Driving_Allowed.label>разрешено</VVE_Driving_Allowed.label>
+  <VVE_Driving_Approved.description>Каждый проезд по земле подтверждает наш общий дух и радость.</VVE_Driving_Approved.description>
+  <VVE_Driving_Approved.label>одобряется</VVE_Driving_Approved.label>
+  <VVE_Driving_Forbidden.description>Пересечь землю на транспортных средствах — это нарушение наших основных убеждений.</VVE_Driving_Forbidden.description>
+  <VVE_Driving_Forbidden.label>запрещено</VVE_Driving_Forbidden.label>
+  <VVE_Driving_Horrible.description>Мы считаем саму посадку в наземный транспорт грубым нарушением наших принципов.</VVE_Driving_Horrible.description>
+  <VVE_Driving_Horrible.label>недопустимо</VVE_Driving_Horrible.label>
+  <VVE_Driving_Required.description>Наш народ верит в необходимость движения, не водить — значит пренебрегать своим долгом перед самим собой.</VVE_Driving_Required.description>
+  <VVE_Driving_Required.label>обязательно</VVE_Driving_Required.label>
+  <VVE_Flying_Allowed.description>Небо открыто для нас и всех, кто хочет летать.</VVE_Flying_Allowed.description>
+  <VVE_Flying_Allowed.label>разрешено</VVE_Flying_Allowed.label>
+  <VVE_Flying_Approved.description>Мы считаем, что полет приближает нас к божественному.</VVE_Flying_Approved.description>
+  <VVE_Flying_Approved.label>одобряется</VVE_Flying_Approved.label>
+  <VVE_Flying_Forbidden.description>Парить в небесах — это оскорбление наших традиций и убеждений.</VVE_Flying_Forbidden.description>
+  <VVE_Flying_Forbidden.label>запрещено</VVE_Flying_Forbidden.label>
+  <VVE_Flying_Horrible.description>Мы считаем, что полет в небо нарушает естественный баланс.</VVE_Flying_Horrible.description>
+  <VVE_Flying_Horrible.label>недопустимо</VVE_Flying_Horrible.label>
+  <VVE_Flying_Required.description>Чистота духа находится среди облаков; необходимо регулярно испытывать свободу полета.</VVE_Flying_Required.description>
+  <VVE_Flying_Required.label>обязательно</VVE_Flying_Required.label>
+  <VVE_FuelEfficiency_Efficient.description>Наши машины расходуют как можно меньше топлива.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - У транспорта, который использует топливо, расход уменьшается на 50%.</VVE_FuelEfficiency_Efficient.description>
+  <VVE_FuelEfficiency_Efficient.label>высокая</VVE_FuelEfficiency_Efficient.label>
+  <VVE_FuelEfficiency_Inefficient.description>Наши машины прожорливы.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - У транспорта, который использует топливо, расход увеличивается на 50%.</VVE_FuelEfficiency_Inefficient.description>
+  <VVE_FuelEfficiency_Inefficient.label>низкая</VVE_FuelEfficiency_Inefficient.label>
+  <VVE_FuelEfficiency_Standard.description>Расход топлива остается традиционным.</VVE_FuelEfficiency_Standard.description>
+  <VVE_FuelEfficiency_Standard.label>стандартная</VVE_FuelEfficiency_Standard.label>
+  <VVE_ImpactDamage_High.description>Мы верим, что истинная мощь машины проявляется при столкновении.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - Дополнительный множитель урона при наезде на человека — x1.25.</VVE_ImpactDamage_High.description>
+  <VVE_ImpactDamage_High.label>высокий</VVE_ImpactDamage_High.label>
+  <VVE_MaxSpeed_Increased.description>Мы ценим машины, способные превзойти привычные пределы скорости.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - Множитель максимальной скорости транспорта — x1.2.</VVE_MaxSpeed_Increased.description>
+  <VVE_MaxSpeed_Increased.label>повышенная</VVE_MaxSpeed_Increased.label>
+  <VVE_Sailing_Allowed.description>Океаны и реки — это пути, по которым нам разрешено идти, если мы уважаем их глубины.</VVE_Sailing_Allowed.description>
+  <VVE_Sailing_Allowed.label>разрешено</VVE_Sailing_Allowed.label>
+  <VVE_Sailing_Approved.description>Мы верим, что плавание на судах приближает нас к божественному.</VVE_Sailing_Approved.description>
+  <VVE_Sailing_Approved.label>одобряется</VVE_Sailing_Approved.label>
+  <VVE_Sailing_Forbidden.description>Наши суда не должны тревожить священные воды.</VVE_Sailing_Forbidden.description>
+  <VVE_Sailing_Forbidden.label>запрещено</VVE_Sailing_Forbidden.label>
+  <VVE_Sailing_Horrible.description>Вода для нас священна. Плавать по ней мы считаем глубоко неправильным.</VVE_Sailing_Horrible.description>
+  <VVE_Sailing_Horrible.label>недопустимо</VVE_Sailing_Horrible.label>
+  <VVE_Sailing_Required.description>Наши души переплетены с ритмами вод; мы должны плыть, чтобы по-настоящему быть живыми.</VVE_Sailing_Required.description>
+  <VVE_Sailing_Required.label>обязательно</VVE_Sailing_Required.label>
+  <VVE_SmallSpaces_Horrible.description>Теснота посягает на нашу свободу.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - Штраф к настроению из-за тесноты удваивается. Бонус к настроению за простор не меняется.</VVE_SmallSpaces_Horrible.description>
+  <VVE_SmallSpaces_Horrible.label>недопустимо</VVE_SmallSpaces_Horrible.label>
+  <VVE_VehicleRepairs_Fast.description>Машины играют в нашей жизни важную роль, поэтому с ремонтом мы не медлим.\n\n&lt;color=#E5E54C&gt;Влияние на игру&lt;/color&gt;\n - К числу поселенцев, которые могут одновременно ремонтировать одну машину, добавляется +1, если в настройках мода разрешена совместная работа над одним заданием.</VVE_VehicleRepairs_Fast.description>
+  <VVE_VehicleRepairs_Fast.label>быстрый</VVE_VehicleRepairs_Fast.label>
+  <VVE_VehicleRepairs_Slow.description>Ремонт — священный ритуал. Выполнять его нужно с почтением и без спешки.</VVE_VehicleRepairs_Slow.description>
+  <VVE_VehicleRepairs_Slow.label>медленный</VVE_VehicleRepairs_Slow.label>
+  <VVE_VehicleRepairs_Standard.description>Наш подход к ремонту сбалансирован, обеспечивая восстановление транспортных средств в их законном состоянии.</VVE_VehicleRepairs_Standard.description>
+  <VVE_VehicleRepairs_Standard.label>стандартный</VVE_VehicleRepairs_Standard.label>
+</LanguageData>

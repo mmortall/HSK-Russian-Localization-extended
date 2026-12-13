@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <BiotechHauling.labelShort>биотехнологии</BiotechHauling.labelShort>
+  <FinishingOff.description>Быстро и безболезненно добивать поверженных существ.\nДобавлено модом Allow Tool. Можно отключить в меню «Настройки &gt; Настройки модов».</FinishingOff.description>
+  <FinishingOff.labelShort>Добивание</FinishingOff.labelShort>
+  <FinishingOff.verb>Добить</FinishingOff.verb>
+  <HaulingUrgent.description>Срочная переноска. Работает как обычная переноска, но только для предметов, отмеченных вручную. Чтобы отметить предметы, выберите &lt;b&gt;Архитектор &gt; Приказы &gt; Срочный перенос&lt;/b&gt;.\nДобавлено модом Allow Tool. Можно отключить в разделе «Настройки &gt; Настройки модов».</HaulingUrgent.description>
+  <HaulingUrgent.labelShort>Переноска+</HaulingUrgent.labelShort>
+  <HaulingUrgent.verb>Срочно перенести</HaulingUrgent.verb>
+  <RimefellerCrafting.description>Работа за пультами управления ресурсами Rimefeller.</RimefellerCrafting.description>
+  <RimefellerCrafting.labelShort>Ресурс</RimefellerCrafting.labelShort>
+  <RimefellerCrafting.verb>Ресурс</RimefellerCrafting.verb>
+</LanguageData>

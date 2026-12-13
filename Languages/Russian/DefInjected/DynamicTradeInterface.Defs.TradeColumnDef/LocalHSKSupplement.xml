@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <colCategoryDef.description>Показывает основную категорию товара.</colCategoryDef.description>
+  <colCategoryDef.label>категория</colCategoryDef.label>
+  <colDurabilityDef.description>Показывает оставшуюся прочность в процентах, если она есть.</colDurabilityDef.description>
+  <colPricePerWeightDef.description>Показывает цену за единицу массы.</colPricePerWeightDef.description>
+  <colPricePerWeightDef.label>за кг</colPricePerWeightDef.label>
+  <colTradeButtonsDef.description>Кнопки увеличивают или уменьшают количество предметов в сделке. Первое нажатие двойной стрелки выбирает максимум в пределах средств покупателя, второе — всё доступное количество. Удерживайте Shift, чтобы пропустить первый шаг.</colTradeButtonsDef.description>
+  <colTradeButtonsDef.label>кнопки</colTradeButtonsDef.label>
+  <colTradeCaptionDef.description>Показывает название товара.</colTradeCaptionDef.description>
+  <colTradeCaptionDef.label>название</colTradeCaptionDef.label>
+  <colTradeCounterDef.description>Показывает число покупаемых или продаваемых предметов. Значение можно ввести вручную.</colTradeCounterDef.description>
+  <colTradeCounterDef.label>количество в сделке</colTradeCounterDef.label>
+  <colTradeCounterLabelDef.description>Быстро показывает число покупаемых или продаваемых предметов, без ручного ввода.</colTradeCounterLabelDef.description>
+  <colTradeCounterLabelDef.label>количество в сделке</colTradeCounterLabelDef.label>
+  <colTradeExtraIconsDef.description>Дополнительные значки, которые появляются в разных ситуациях.</colTradeExtraIconsDef.description>
+  <colTradeExtraIconsDef.label>дополнительные значки</colTradeExtraIconsDef.label>
+  <colTradeIconDef.description>Небольшое изображение товара.</colTradeIconDef.description>
+  <colTradeIconDef.label>значок</colTradeIconDef.label>
+  <colTradeInfoDef.description>Открывает сведения о товаре.</colTradeInfoDef.description>
+  <colTradePriceDef.description>Показывает цену.</colTradePriceDef.description>
+  <colTradePriceDef.label>цена</colTradePriceDef.label>
+  <colTradeQuantityDef.description>Количество, доступное для покупки или продажи.</colTradeQuantityDef.description>
+  <colTradeQuantityDef.label>в наличии</colTradeQuantityDef.label>
+</LanguageData>

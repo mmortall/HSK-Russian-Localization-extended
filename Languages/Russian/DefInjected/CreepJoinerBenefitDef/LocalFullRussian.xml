@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Alchemist.label>алхимик</Alchemist.label>
+  <BodyMastery.label>полное владение телом</BodyMastery.label>
+  <DeathRefusal.label>лекарство от смерти</DeathRefusal.label>
+  <Fleshcrafter.label>ваяние из плоти</Fleshcrafter.label>
+  <Joybringer.label>душа компании</Joybringer.label>
+  <Occultist.label>оккультист</Occultist.label>
+  <PerfectHuman.label>совершенный человек</PerfectHuman.label>
+  <PsychicButcher.label>пси-мясник</PsychicButcher.label>
+  <ShamblerOverlord.label>повелитель шамблеров</ShamblerOverlord.label>
+  <UnnaturalHealing.label>неестественное заживление</UnnaturalHealing.label>
+</LanguageData>

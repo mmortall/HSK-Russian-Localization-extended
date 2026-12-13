@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <ResearchMotionSwitch.discoveredLetterText>Выключатель можно настроить так, чтобы он автоматически включался, когда в помещении кто-то есть. Также стали доступны дальнейшие улучшения.</ResearchMotionSwitch.discoveredLetterText>
+  <RimatomicsActivate.discoveredLetterText>Вы связываетесь с зондом, и включается запись.
+
+Кто-то с манерами скользкого торговца подержанной бионикой представляется посланником торговой фракции Rimatomics.
+
+Пока он расхваливает товар, в консоль поступают эксабайты данных. По его словам, это чертежи исследовательского стола Rimatomics. С его помощью вы сможете покупать чертежи их технологий и вызывать торговые корабли.
+
+Загляните во вкладку Rimatomics в меню строительства.</RimatomicsActivate.discoveredLetterText>
+</LanguageData>

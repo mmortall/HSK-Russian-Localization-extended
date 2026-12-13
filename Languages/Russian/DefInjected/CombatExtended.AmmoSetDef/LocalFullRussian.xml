@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <AmmoSet_110x384mmFuel.label>ячейка «Судный день» 110x384 мм</AmmoSet_110x384mmFuel.label>
+  <AmmoSet_120mmMortarShell.label>120-мм минометные снаряды</AmmoSet_120mmMortarShell.label>
+  <AmmoSet_127x55mmAR.label>12,7×55 мм СЦ-130</AmmoSet_127x55mmAR.label>
+  <AmmoSet_12Gauge_Slug.label>12-й калибр</AmmoSet_12Gauge_Slug.label>
+  <AmmoSet_12Mag.label>12-й калибр «Магнум»</AmmoSet_12Mag.label>
+  <AmmoSet_155mmHowitzerShell_directfire.label>155-мм гаубичные снаряды</AmmoSet_155mmHowitzerShell_directfire.label>
+  <AmmoSet_303British_SB.label>патрон .303 British</AmmoSet_303British_SB.label>
+  <AmmoSet_338LM.label>338 Лапуа Магнум</AmmoSet_338LM.label>
+  <AmmoSet_408CT.label>.408 CheyTac</AmmoSet_408CT.label>
+  <AmmoSet_545x39mmAN94_Abakan.label>5,45×39 мм</AmmoSet_545x39mmAN94_Abakan.label>
+  <AmmoSet_556x45mmNATO_SB.label>5.56x45mm НАТО</AmmoSet_556x45mmNATO_SB.label>
+  <AmmoSet_5mmVersatile.label>5.45x39/5.56x45 мм</AmmoSet_5mmVersatile.label>
+  <AmmoSet_5x50mmCaseless.label>бесгильзовый патрон 5x50 мм</AmmoSet_5x50mmCaseless.label>
+  <AmmoSet_5x50mmCaselessToxic.label>бесгильзовый патрон 5x50 мм (токсичный)</AmmoSet_5x50mmCaselessToxic.label>
+  <AmmoSet_5x50mmCaseless_HV.label>бесгильзовый патрон 5x50 мм</AmmoSet_5x50mmCaseless_HV.label>
+  <AmmoSet_5x50mmCaseless_LV.label>бесгильзовый патрон 5x50 мм</AmmoSet_5x50mmCaseless_LV.label>
+  <AmmoSet_66mmThermalBolt.label>66-мм тепловые болты</AmmoSet_66mmThermalBolt.label>
+  <AmmoSet_67x29mm.label>6,7×29 мм «Магнум»</AmmoSet_67x29mm.label>
+  <AmmoSet_700NE.label>.700 Nitro Express</AmmoSet_700NE.label>
+  <AmmoSet_762x25mmTT.label>7,62×25 мм ТТ</AmmoSet_762x25mmTT.label>
+  <AmmoSet_762x39mmSoviet_SB.label>7.62x39 Советский</AmmoSet_762x39mmSoviet_SB.label>
+  <AmmoSet_762x51mmNATO_SB.label>7,62x51mm НАТО</AmmoSet_762x51mmNATO_SB.label>
+  <AmmoSet_80mmRocket_direct.label>80-мм ракета S8</AmmoSet_80mmRocket_direct.label>
+  <AmmoSet_80mmRocket_indirect.label>80-мм ракета S8</AmmoSet_80mmRocket_indirect.label>
+  <AmmoSet_9mmVersatile.label>9x19/9x39 мм</AmmoSet_9mmVersatile.label>
+  <AmmoSet_BGM71.label>152-мм ПТУР</AmmoSet_BGM71.label>
+  <AmmoSet_BeamRepeater.label>лазерный заряд</AmmoSet_BeamRepeater.label>
+  <AmmoSet_BlasterBoltZeon.label>импульс бластера Зеона</AmmoSet_BlasterBoltZeon.label>
+  <AmmoSet_CannonBall_HMC.label>пушечные ядра</AmmoSet_CannonBall_HMC.label>
+  <AmmoSet_ChargedLaserGreen.label>Лазерный луч</AmmoSet_ChargedLaserGreen.label>
+  <AmmoSet_ChargedRockets.label>Заряженные ракеты</AmmoSet_ChargedRockets.label>
+  <AmmoSet_Flare.label>осветительный снаряд</AmmoSet_Flare.label>
+  <AmmoSet_GaussCharged.label>Заряд Гаусса</AmmoSet_GaussCharged.label>
+  <AmmoSet_IgufSniper_67x29mm.label>6,7×29 мм «Магнум»</AmmoSet_IgufSniper_67x29mm.label>
+  <AmmoSet_Iguf_67x29mm.label>6,7×29 мм «Магнум»</AmmoSet_Iguf_67x29mm.label>
+  <AmmoSet_Incinerator_Burst.label>топливо для огнемёта</AmmoSet_Incinerator_Burst.label>
+  <AmmoSet_MicroTurretAMR_HMC.label>.408 КТ/.50 БМГ/12.7x108 мм/13.2x92 ммСР</AmmoSet_MicroTurretAMR_HMC.label>
+  <AmmoSet_MicroTurretIntermediate_HMC.label>5,56 мм / 5,45 мм / 7,62 мм / 7,92 мм</AmmoSet_MicroTurretIntermediate_HMC.label>
+  <AmmoSet_MicroTurretSniper_HMC.label>303 Британская / 7,62-мм винтовка / 8-мм винтовка Маузер</AmmoSet_MicroTurretSniper_HMC.label>
+  <AmmoSet_MicroTurret_HMC.label>9×19 мм «Парабеллум» / .45 ACP / 7,62×25 мм ТТ / 8 мм «Маузер» пистолетный</AmmoSet_MicroTurret_HMC.label>
+  <AmmoSet_Nail.label>гвоздь</AmmoSet_Nail.label>
+  <AmmoSet_Nail_HV.label>гвоздь</AmmoSet_Nail_HV.label>
+  <AmmoSet_NerveSpikerBolt.label>нейротоксичные шипы</AmmoSet_NerveSpikerBolt.label>
+  <AmmoSet_XcomLaser.label>Лазерный луч</AmmoSet_XcomLaser.label>
+  <AmmoSet_XcomLaserLance.label>Лазерное копьё</AmmoSet_XcomLaserLance.label>
+  <AmmoSet_XcomLaserScatter.label>Рассеянный лазерный луч</AmmoSet_XcomLaserScatter.label>
+</LanguageData>

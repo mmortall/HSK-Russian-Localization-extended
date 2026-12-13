@@ -1,0 +1,433 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VVE_Badger.components.1.label>Левая гусеница</VVE_Badger.components.1.label>
+  <VVE_Badger.components.10.label>Передняя бронеплита</VVE_Badger.components.10.label>
+  <VVE_Badger.components.11.label>Задняя бронеплита</VVE_Badger.components.11.label>
+  <VVE_Badger.components.14.label>Рулевой механизм</VVE_Badger.components.14.label>
+  <VVE_Badger.components.2.label>Правая гусеница</VVE_Badger.components.2.label>
+  <VVE_Badger.components.3.label>Передняя левая ведущая звёздочка</VVE_Badger.components.3.label>
+  <VVE_Badger.components.4.label>Передняя правая ведущая звёздочка</VVE_Badger.components.4.label>
+  <VVE_Badger.components.5.label>Задняя левая ведущая звёздочка</VVE_Badger.components.5.label>
+  <VVE_Badger.components.6.label>Задняя правая ведущая звёздочка</VVE_Badger.components.6.label>
+  <VVE_Badger.components.8.label>Левая бронеплита</VVE_Badger.components.8.label>
+  <VVE_Badger.components.9.label>Правая бронеплита</VVE_Badger.components.9.label>
+  <VVE_BangBus.components.1.label>Переднее левое колесо</VVE_BangBus.components.1.label>
+  <VVE_BangBus.components.11.label>Передний бампер</VVE_BangBus.components.11.label>
+  <VVE_BangBus.components.12.label>Задний бампер</VVE_BangBus.components.12.label>
+  <VVE_BangBus.components.15.label>Рулевое колесо</VVE_BangBus.components.15.label>
+  <VVE_BangBus.components.2.label>Переднее правое колесо</VVE_BangBus.components.2.label>
+  <VVE_BangBus.components.3.label>Заднее левое колесо</VVE_BangBus.components.3.label>
+  <VVE_BangBus.components.4.label>Заднее правое колесо</VVE_BangBus.components.4.label>
+  <VVE_BangBus.components.5.label>Передняя левая подвеска</VVE_BangBus.components.5.label>
+  <VVE_BangBus.components.6.label>Передняя правая подвеска</VVE_BangBus.components.6.label>
+  <VVE_BangBus.components.8.label>Левая боковая панель</VVE_BangBus.components.8.label>
+  <VVE_BangBus.components.9.label>Правая боковая панель</VVE_BangBus.components.9.label>
+  <VVE_BangBus.properties.roles.2.label>пассажир сзади</VVE_BangBus.properties.roles.2.label>
+  <VVE_BigRig.components.1.label>Переднее левое колесо</VVE_BigRig.components.1.label>
+  <VVE_BigRig.components.10.label>Правая средняя подвеска</VVE_BigRig.components.10.label>
+  <VVE_BigRig.components.11.label>Задняя левая подвеска</VVE_BigRig.components.11.label>
+  <VVE_BigRig.components.12.label>Задняя правая подвеска</VVE_BigRig.components.12.label>
+  <VVE_BigRig.components.14.label>Левая боковая панель</VVE_BigRig.components.14.label>
+  <VVE_BigRig.components.15.label>Правая боковая панель</VVE_BigRig.components.15.label>
+  <VVE_BigRig.components.16.label>Левый бак химтоплива</VVE_BigRig.components.16.label>
+  <VVE_BigRig.components.17.label>Правый бак химтоплива</VVE_BigRig.components.17.label>
+  <VVE_BigRig.components.18.label>Передний бампер</VVE_BigRig.components.18.label>
+  <VVE_BigRig.components.19.label>Задний бампер</VVE_BigRig.components.19.label>
+  <VVE_BigRig.components.2.label>Переднее правое колесо</VVE_BigRig.components.2.label>
+  <VVE_BigRig.components.22.label>Рулевое колесо</VVE_BigRig.components.22.label>
+  <VVE_BigRig.components.3.label>Левое среднее колесо</VVE_BigRig.components.3.label>
+  <VVE_BigRig.components.4.label>Правое среднее колесо</VVE_BigRig.components.4.label>
+  <VVE_BigRig.components.5.label>Заднее левое колесо</VVE_BigRig.components.5.label>
+  <VVE_BigRig.components.6.label>Заднее правое колесо</VVE_BigRig.components.6.label>
+  <VVE_BigRig.components.7.label>Передняя левая подвеска</VVE_BigRig.components.7.label>
+  <VVE_BigRig.components.8.label>Передняя правая подвеска</VVE_BigRig.components.8.label>
+  <VVE_BigRig.components.9.label>Левая средняя подвеска</VVE_BigRig.components.9.label>
+  <VVE_Bulldog.components.1.label>Левая гусеница</VVE_Bulldog.components.1.label>
+  <VVE_Bulldog.components.10.label>Правая бронеплита</VVE_Bulldog.components.10.label>
+  <VVE_Bulldog.components.11.label>Задняя бронеплита</VVE_Bulldog.components.11.label>
+  <VVE_Bulldog.components.14.label>Рулевой механизм</VVE_Bulldog.components.14.label>
+  <VVE_Bulldog.components.2.label>Правая гусеница</VVE_Bulldog.components.2.label>
+  <VVE_Bulldog.components.3.label>Передняя левая ведущая звёздочка</VVE_Bulldog.components.3.label>
+  <VVE_Bulldog.components.4.label>Передняя правая ведущая звёздочка</VVE_Bulldog.components.4.label>
+  <VVE_Bulldog.components.5.label>Задняя левая ведущая звёздочка</VVE_Bulldog.components.5.label>
+  <VVE_Bulldog.components.6.label>Задняя правая ведущая звёздочка</VVE_Bulldog.components.6.label>
+  <VVE_Bulldog.components.8.label>Передняя бронеплита</VVE_Bulldog.components.8.label>
+  <VVE_Bulldog.components.9.label>Левая бронеплита</VVE_Bulldog.components.9.label>
+  <VVE_Bunsen.components.1.label>Левая гусеница</VVE_Bunsen.components.1.label>
+  <VVE_Bunsen.components.10.label>Передняя бронеплита</VVE_Bunsen.components.10.label>
+  <VVE_Bunsen.components.11.label>Задняя бронеплита</VVE_Bunsen.components.11.label>
+  <VVE_Bunsen.components.14.label>Рулевой механизм</VVE_Bunsen.components.14.label>
+  <VVE_Bunsen.components.2.label>Правая гусеница</VVE_Bunsen.components.2.label>
+  <VVE_Bunsen.components.3.label>Передняя левая ведущая звёздочка</VVE_Bunsen.components.3.label>
+  <VVE_Bunsen.components.4.label>Передняя правая ведущая звёздочка</VVE_Bunsen.components.4.label>
+  <VVE_Bunsen.components.5.label>Задняя левая ведущая звёздочка</VVE_Bunsen.components.5.label>
+  <VVE_Bunsen.components.6.label>Задняя правая ведущая звёздочка</VVE_Bunsen.components.6.label>
+  <VVE_Bunsen.components.8.label>Левая бронеплита</VVE_Bunsen.components.8.label>
+  <VVE_Bunsen.components.9.label>Правая бронеплита</VVE_Bunsen.components.9.label>
+  <VVE_Burya.components.1.label>Переднее левое колесо</VVE_Burya.components.1.label>
+  <VVE_Burya.components.10.label>Средняя правая подвеска</VVE_Burya.components.10.label>
+  <VVE_Burya.components.11.label>Задняя левая подвеска</VVE_Burya.components.11.label>
+  <VVE_Burya.components.12.label>Задняя правая подвеска</VVE_Burya.components.12.label>
+  <VVE_Burya.components.14.label>Левая бронеплита</VVE_Burya.components.14.label>
+  <VVE_Burya.components.15.label>Правая бронеплита</VVE_Burya.components.15.label>
+  <VVE_Burya.components.16.label>Передняя бронеплита</VVE_Burya.components.16.label>
+  <VVE_Burya.components.17.label>Левый бак химтоплива</VVE_Burya.components.17.label>
+  <VVE_Burya.components.18.label>Правый бак химтоплива</VVE_Burya.components.18.label>
+  <VVE_Burya.components.2.label>Переднее правое колесо</VVE_Burya.components.2.label>
+  <VVE_Burya.components.20.label>Рулевое колесо</VVE_Burya.components.20.label>
+  <VVE_Burya.components.3.label>Среднее левое колесо</VVE_Burya.components.3.label>
+  <VVE_Burya.components.4.label>Среднее правое колесо</VVE_Burya.components.4.label>
+  <VVE_Burya.components.5.label>Заднее левое колесо</VVE_Burya.components.5.label>
+  <VVE_Burya.components.6.label>Заднее правое колесо</VVE_Burya.components.6.label>
+  <VVE_Burya.components.7.label>Передняя левая подвеска</VVE_Burya.components.7.label>
+  <VVE_Burya.components.8.label>Передняя правая подвеска</VVE_Burya.components.8.label>
+  <VVE_Burya.components.9.label>Средняя левая подвеска</VVE_Burya.components.9.label>
+  <VVE_Charley.components.0.label>Переднее колесо</VVE_Charley.components.0.label>
+  <VVE_Charley.components.1.label>Заднее колесо</VVE_Charley.components.1.label>
+  <VVE_Charley.components.3.label>Передняя подвеска</VVE_Charley.components.3.label>
+  <VVE_Charley.components.4.label>Задняя подвеска</VVE_Charley.components.4.label>
+  <VVE_Cherokee.components.0.label>Передний двигатель</VVE_Cherokee.components.0.label>
+  <VVE_Cherokee.components.1.label>Задний двигатель</VVE_Cherokee.components.1.label>
+  <VVE_Cherokee.components.10.label>Правый топливозаборник</VVE_Cherokee.components.10.label>
+  <VVE_Cherokee.components.11.label>Передняя трансмиссия</VVE_Cherokee.components.11.label>
+  <VVE_Cherokee.components.12.label>Задняя трансмиссия</VVE_Cherokee.components.12.label>
+  <VVE_Cherokee.components.13.label>Левый вал турбины</VVE_Cherokee.components.13.label>
+  <VVE_Cherokee.components.14.label>Правый вал турбины</VVE_Cherokee.components.14.label>
+  <VVE_Cherokee.components.15.label>Левая лобовая панель</VVE_Cherokee.components.15.label>
+  <VVE_Cherokee.components.16.label>Правая лобовая панель</VVE_Cherokee.components.16.label>
+  <VVE_Cherokee.components.17.label>Левая задняя панель</VVE_Cherokee.components.17.label>
+  <VVE_Cherokee.components.18.label>Правая задняя панель</VVE_Cherokee.components.18.label>
+  <VVE_Cherokee.components.2.label>Переднее левое колесо шасси</VVE_Cherokee.components.2.label>
+  <VVE_Cherokee.components.20.label>Передняя мачта несущего винта</VVE_Cherokee.components.20.label>
+  <VVE_Cherokee.components.21.label>Задняя мачта несущего винта</VVE_Cherokee.components.21.label>
+  <VVE_Cherokee.components.25.label>Передние сервоприводы</VVE_Cherokee.components.25.label>
+  <VVE_Cherokee.components.26.label>Задние сервоприводы</VVE_Cherokee.components.26.label>
+  <VVE_Cherokee.components.3.label>Переднее правое колесо шасси</VVE_Cherokee.components.3.label>
+  <VVE_Cherokee.components.4.label>Заднее левое колесо шасси</VVE_Cherokee.components.4.label>
+  <VVE_Cherokee.components.5.label>Заднее правое колесо шасси</VVE_Cherokee.components.5.label>
+  <VVE_Cherokee.components.6.label>Передняя левая подвеска</VVE_Cherokee.components.6.label>
+  <VVE_Cherokee.components.7.label>Передний кожух двигателя</VVE_Cherokee.components.7.label>
+  <VVE_Cherokee.components.8.label>Задний кожух двигателя</VVE_Cherokee.components.8.label>
+  <VVE_Cherokee.components.9.label>Левый топливозаборник</VVE_Cherokee.components.9.label>
+  <VVE_Dinghy.components.1.label>Левая боковая панель</VVE_Dinghy.components.1.label>
+  <VVE_Dinghy.components.2.label>Правая боковая панель</VVE_Dinghy.components.2.label>
+  <VVE_Dinghy.properties.roles.1.label>пассажир 1</VVE_Dinghy.properties.roles.1.label>
+  <VVE_Dinghy.properties.roles.2.label>пассажир 2</VVE_Dinghy.properties.roles.2.label>
+  <VVE_Dinghy.properties.roles.3.label>пассажир 3</VVE_Dinghy.properties.roles.3.label>
+  <VVE_Dinghy.properties.roles.4.label>пассажир 4</VVE_Dinghy.properties.roles.4.label>
+  <VVE_Dinghy.properties.roles.5.label>пассажир 5</VVE_Dinghy.properties.roles.5.label>
+  <VVE_Dirtbike.components.0.label>Переднее колесо</VVE_Dirtbike.components.0.label>
+  <VVE_Dirtbike.components.1.label>Заднее колесо</VVE_Dirtbike.components.1.label>
+  <VVE_Dirtbike.components.3.label>Передняя подвеска</VVE_Dirtbike.components.3.label>
+  <VVE_Dirtbike.components.4.label>Задняя подвеска</VVE_Dirtbike.components.4.label>
+  <VVE_Frog.components.1.label>Первый двигатель</VVE_Frog.components.1.label>
+  <VVE_Frog.components.2.label>Второй двигатель</VVE_Frog.components.2.label>
+  <VVE_Frog.components.3.label>Третий двигатель</VVE_Frog.components.3.label>
+  <VVE_Goliath.components.1.label>Первый двигатель</VVE_Goliath.components.1.label>
+  <VVE_Goliath.components.11.label>Противовзрывной экран</VVE_Goliath.components.11.label>
+  <VVE_Goliath.components.2.label>Второй двигатель</VVE_Goliath.components.2.label>
+  <VVE_Goliath.components.3.label>Третий двигатель</VVE_Goliath.components.3.label>
+  <VVE_Goliath.components.4.label>Четвёртый двигатель</VVE_Goliath.components.4.label>
+  <VVE_Goliath.components.5.label>Первый ускоритель</VVE_Goliath.components.5.label>
+  <VVE_Goliath.components.6.label>Второй ускоритель</VVE_Goliath.components.6.label>
+  <VVE_Goliath.components.7.label>Третий ускоритель</VVE_Goliath.components.7.label>
+  <VVE_Goliath.components.8.label>Четвёртый ускоритель</VVE_Goliath.components.8.label>
+  <VVE_Goliath.properties.roles.1.label>оператор роевого вооружения</VVE_Goliath.properties.roles.1.label>
+  <VVE_Goliath.properties.roles.2.label>стрелок 1</VVE_Goliath.properties.roles.2.label>
+  <VVE_Goliath.properties.roles.3.label>стрелок 2</VVE_Goliath.properties.roles.3.label>
+  <VVE_Goliath.properties.roles.4.label>стрелок 3</VVE_Goliath.properties.roles.4.label>
+  <VVE_Goliath.properties.roles.5.label>стрелок 4</VVE_Goliath.properties.roles.5.label>
+  <VVE_Hermano.components.1.label>Переднее левое колесо</VVE_Hermano.components.1.label>
+  <VVE_Hermano.components.10.label>Левая боковая панель</VVE_Hermano.components.10.label>
+  <VVE_Hermano.components.11.label>Правая боковая панель</VVE_Hermano.components.11.label>
+  <VVE_Hermano.components.12.label>Левый бак химтоплива</VVE_Hermano.components.12.label>
+  <VVE_Hermano.components.13.label>Передний бампер</VVE_Hermano.components.13.label>
+  <VVE_Hermano.components.14.label>Задний бампер</VVE_Hermano.components.14.label>
+  <VVE_Hermano.components.17.label>Рулевое колесо</VVE_Hermano.components.17.label>
+  <VVE_Hermano.components.2.label>Переднее правое колесо</VVE_Hermano.components.2.label>
+  <VVE_Hermano.components.3.label>Заднее левое колесо</VVE_Hermano.components.3.label>
+  <VVE_Hermano.components.4.label>Заднее правое колесо</VVE_Hermano.components.4.label>
+  <VVE_Hermano.components.5.label>Передняя левая подвеска</VVE_Hermano.components.5.label>
+  <VVE_Hermano.components.6.label>Передняя правая подвеска</VVE_Hermano.components.6.label>
+  <VVE_Hermano.components.7.label>Задняя левая подвеска</VVE_Hermano.components.7.label>
+  <VVE_Hermano.components.8.label>Задняя правая подвеска</VVE_Hermano.components.8.label>
+  <VVE_Highwayman.components.1.label>Переднее левое колесо</VVE_Highwayman.components.1.label>
+  <VVE_Highwayman.components.10.label>Передняя бронеплита</VVE_Highwayman.components.10.label>
+  <VVE_Highwayman.components.11.label>Левая бронеплита</VVE_Highwayman.components.11.label>
+  <VVE_Highwayman.components.12.label>Правая бронеплита</VVE_Highwayman.components.12.label>
+  <VVE_Highwayman.components.14.label>Передний бампер</VVE_Highwayman.components.14.label>
+  <VVE_Highwayman.components.17.label>Рулевое колесо</VVE_Highwayman.components.17.label>
+  <VVE_Highwayman.components.2.label>Переднее правое колесо</VVE_Highwayman.components.2.label>
+  <VVE_Highwayman.components.20.label>Задняя бронеплита</VVE_Highwayman.components.20.label>
+  <VVE_Highwayman.components.3.label>Заднее левое колесо</VVE_Highwayman.components.3.label>
+  <VVE_Highwayman.components.4.label>Заднее правое колесо</VVE_Highwayman.components.4.label>
+  <VVE_Highwayman.components.5.label>Передняя левая подвеска</VVE_Highwayman.components.5.label>
+  <VVE_Highwayman.components.6.label>Передняя правая подвеска</VVE_Highwayman.components.6.label>
+  <VVE_Highwayman.components.7.label>Задняя левая подвеска</VVE_Highwayman.components.7.label>
+  <VVE_Highwayman.components.8.label>Задняя правая подвеска</VVE_Highwayman.components.8.label>
+  <VVE_Lightning.components.1.label>Переднее левое колесо</VVE_Lightning.components.1.label>
+  <VVE_Lightning.components.10.label>Левая боковая панель</VVE_Lightning.components.10.label>
+  <VVE_Lightning.components.11.label>Правая боковая панель</VVE_Lightning.components.11.label>
+  <VVE_Lightning.components.13.label>Передний бампер</VVE_Lightning.components.13.label>
+  <VVE_Lightning.components.14.label>Задний бампер</VVE_Lightning.components.14.label>
+  <VVE_Lightning.components.17.label>Рулевое колесо</VVE_Lightning.components.17.label>
+  <VVE_Lightning.components.2.label>Переднее правое колесо</VVE_Lightning.components.2.label>
+  <VVE_Lightning.components.3.label>Заднее левое колесо</VVE_Lightning.components.3.label>
+  <VVE_Lightning.components.4.label>Заднее правое колесо</VVE_Lightning.components.4.label>
+  <VVE_Lightning.components.5.label>Передняя левая подвеска</VVE_Lightning.components.5.label>
+  <VVE_Lightning.components.6.label>Передняя правая подвеска</VVE_Lightning.components.6.label>
+  <VVE_Lightning.components.7.label>Задняя левая подвеска</VVE_Lightning.components.7.label>
+  <VVE_Lightning.components.8.label>Задняя правая подвеска</VVE_Lightning.components.8.label>
+  <VVE_Louie.components.0.label>Левая посадочная лыжа</VVE_Louie.components.0.label>
+  <VVE_Louie.components.1.label>Правая посадочная лыжа</VVE_Louie.components.1.label>
+  <VVE_Louie.components.11.label>Мачта несущего винта</VVE_Louie.components.11.label>
+  <VVE_Louie.components.2.label>Левый горизонтальный стабилизатор</VVE_Louie.components.2.label>
+  <VVE_Louie.components.3.label>Правый горизонтальный стабилизатор</VVE_Louie.components.3.label>
+  <VVE_Louie.components.5.label>Топливозаборник</VVE_Louie.components.5.label>
+  <VVE_Louie.components.8.label>Левая боковая панель</VVE_Louie.components.8.label>
+  <VVE_Louie.components.9.label>Правая боковая панель</VVE_Louie.components.9.label>
+  <VVE_Marshal.components.1.label>Левая гусеница</VVE_Marshal.components.1.label>
+  <VVE_Marshal.components.10.label>Правая бронеплита</VVE_Marshal.components.10.label>
+  <VVE_Marshal.components.11.label>Задняя бронеплита</VVE_Marshal.components.11.label>
+  <VVE_Marshal.components.14.label>Рулевой механизм</VVE_Marshal.components.14.label>
+  <VVE_Marshal.components.2.label>Правая гусеница</VVE_Marshal.components.2.label>
+  <VVE_Marshal.components.3.label>Передняя левая ведущая звёздочка</VVE_Marshal.components.3.label>
+  <VVE_Marshal.components.4.label>Передняя правая ведущая звёздочка</VVE_Marshal.components.4.label>
+  <VVE_Marshal.components.5.label>Задняя левая ведущая звёздочка</VVE_Marshal.components.5.label>
+  <VVE_Marshal.components.6.label>Задняя правая ведущая звёздочка</VVE_Marshal.components.6.label>
+  <VVE_Marshal.components.8.label>Передняя бронеплита</VVE_Marshal.components.8.label>
+  <VVE_Marshal.components.9.label>Левая бронеплита</VVE_Marshal.components.9.label>
+  <VVE_Marshal.properties.roles.2.label>пулемётчик</VVE_Marshal.properties.roles.2.label>
+  <VVE_Mosquito.components.0.label>Левая посадочная лыжа</VVE_Mosquito.components.0.label>
+  <VVE_Mosquito.components.1.label>Правая посадочная лыжа</VVE_Mosquito.components.1.label>
+  <VVE_Mosquito.components.11.label>Мачта несущего винта</VVE_Mosquito.components.11.label>
+  <VVE_Mosquito.components.2.label>Левый горизонтальный стабилизатор</VVE_Mosquito.components.2.label>
+  <VVE_Mosquito.components.3.label>Правый горизонтальный стабилизатор</VVE_Mosquito.components.3.label>
+  <VVE_Mosquito.components.5.label>Топливозаборник</VVE_Mosquito.components.5.label>
+  <VVE_Mosquito.components.8.label>Левая боковая панель</VVE_Mosquito.components.8.label>
+  <VVE_Mosquito.components.9.label>Правая боковая панель</VVE_Mosquito.components.9.label>
+  <VVE_Mule.components.1.label>Переднее левое колесо</VVE_Mule.components.1.label>
+  <VVE_Mule.components.10.label>Левая боковая панель</VVE_Mule.components.10.label>
+  <VVE_Mule.components.11.label>Правая боковая панель</VVE_Mule.components.11.label>
+  <VVE_Mule.components.13.label>Передний бампер</VVE_Mule.components.13.label>
+  <VVE_Mule.components.14.label>Задний бампер</VVE_Mule.components.14.label>
+  <VVE_Mule.components.17.label>Рулевое колесо</VVE_Mule.components.17.label>
+  <VVE_Mule.components.2.label>Переднее правое колесо</VVE_Mule.components.2.label>
+  <VVE_Mule.components.3.label>Заднее левое колесо</VVE_Mule.components.3.label>
+  <VVE_Mule.components.4.label>Заднее правое колесо</VVE_Mule.components.4.label>
+  <VVE_Mule.components.5.label>Передняя левая подвеска</VVE_Mule.components.5.label>
+  <VVE_Mule.components.6.label>Передняя правая подвеска</VVE_Mule.components.6.label>
+  <VVE_Mule.components.7.label>Задняя левая подвеска</VVE_Mule.components.7.label>
+  <VVE_Mule.components.8.label>Задняя правая подвеска</VVE_Mule.components.8.label>
+  <VVE_Nomad.components.1.label>Переднее левое колесо</VVE_Nomad.components.1.label>
+  <VVE_Nomad.components.10.label>Левая боковая панель</VVE_Nomad.components.10.label>
+  <VVE_Nomad.components.11.label>Правая боковая панель</VVE_Nomad.components.11.label>
+  <VVE_Nomad.components.12.label>Передняя панель</VVE_Nomad.components.12.label>
+  <VVE_Nomad.components.14.label>Передний бампер</VVE_Nomad.components.14.label>
+  <VVE_Nomad.components.15.label>Задний бампер</VVE_Nomad.components.15.label>
+  <VVE_Nomad.components.18.label>Рулевое колесо</VVE_Nomad.components.18.label>
+  <VVE_Nomad.components.2.label>Переднее правое колесо</VVE_Nomad.components.2.label>
+  <VVE_Nomad.components.3.label>Заднее левое колесо</VVE_Nomad.components.3.label>
+  <VVE_Nomad.components.4.label>Заднее правое колесо</VVE_Nomad.components.4.label>
+  <VVE_Nomad.components.5.label>Передняя левая подвеска</VVE_Nomad.components.5.label>
+  <VVE_Nomad.components.6.label>Передняя правая подвеска</VVE_Nomad.components.6.label>
+  <VVE_Nomad.components.7.label>Задняя левая подвеска</VVE_Nomad.components.7.label>
+  <VVE_Nomad.components.8.label>Задняя правая подвеска</VVE_Nomad.components.8.label>
+  <VVE_Paladin.components.1.label>Первое левое колесо</VVE_Paladin.components.1.label>
+  <VVE_Paladin.components.10.label>Вторая левая подвеска</VVE_Paladin.components.10.label>
+  <VVE_Paladin.components.11.label>Третья левая подвеска</VVE_Paladin.components.11.label>
+  <VVE_Paladin.components.12.label>Четвёртая левая подвеска</VVE_Paladin.components.12.label>
+  <VVE_Paladin.components.13.label>Первая правая подвеска</VVE_Paladin.components.13.label>
+  <VVE_Paladin.components.14.label>Вторая правая подвеска</VVE_Paladin.components.14.label>
+  <VVE_Paladin.components.15.label>Третья правая подвеска</VVE_Paladin.components.15.label>
+  <VVE_Paladin.components.16.label>Четвёртая правая подвеска</VVE_Paladin.components.16.label>
+  <VVE_Paladin.components.18.label>Передняя бронеплита</VVE_Paladin.components.18.label>
+  <VVE_Paladin.components.19.label>Левая бронеплита</VVE_Paladin.components.19.label>
+  <VVE_Paladin.components.2.label>Второе левое колесо</VVE_Paladin.components.2.label>
+  <VVE_Paladin.components.20.label>Правая бронеплита</VVE_Paladin.components.20.label>
+  <VVE_Paladin.components.21.label>Задняя бронеплита</VVE_Paladin.components.21.label>
+  <VVE_Paladin.components.24.label>Рулевой механизм</VVE_Paladin.components.24.label>
+  <VVE_Paladin.components.3.label>Третье левое колесо</VVE_Paladin.components.3.label>
+  <VVE_Paladin.components.4.label>Четвёртое левое колесо</VVE_Paladin.components.4.label>
+  <VVE_Paladin.components.5.label>Первое правое колесо</VVE_Paladin.components.5.label>
+  <VVE_Paladin.components.6.label>Второе правое колесо</VVE_Paladin.components.6.label>
+  <VVE_Paladin.components.7.label>Третье правое колесо</VVE_Paladin.components.7.label>
+  <VVE_Paladin.components.8.label>Четвёртое правое колесо</VVE_Paladin.components.8.label>
+  <VVE_Paladin.components.9.label>Первая левая подвеска</VVE_Paladin.components.9.label>
+  <VVE_Prowler.components.1.label>Переднее левое колесо</VVE_Prowler.components.1.label>
+  <VVE_Prowler.components.10.label>Левая боковая панель</VVE_Prowler.components.10.label>
+  <VVE_Prowler.components.11.label>Правая боковая панель</VVE_Prowler.components.11.label>
+  <VVE_Prowler.components.13.label>Передний бампер</VVE_Prowler.components.13.label>
+  <VVE_Prowler.components.14.label>Задний бампер</VVE_Prowler.components.14.label>
+  <VVE_Prowler.components.17.label>Рулевое колесо</VVE_Prowler.components.17.label>
+  <VVE_Prowler.components.2.label>Переднее правое колесо</VVE_Prowler.components.2.label>
+  <VVE_Prowler.components.3.label>Заднее левое колесо</VVE_Prowler.components.3.label>
+  <VVE_Prowler.components.4.label>Заднее правое колесо</VVE_Prowler.components.4.label>
+  <VVE_Prowler.components.5.label>Передняя левая подвеска</VVE_Prowler.components.5.label>
+  <VVE_Prowler.components.6.label>Передняя правая подвеска</VVE_Prowler.components.6.label>
+  <VVE_Prowler.components.7.label>Задняя левая подвеска</VVE_Prowler.components.7.label>
+  <VVE_Prowler.components.8.label>Задняя правая подвеска</VVE_Prowler.components.8.label>
+  <VVE_Roadkill.components.1.label>Левая гусеница</VVE_Roadkill.components.1.label>
+  <VVE_Roadkill.components.10.label>Передняя бронеплита</VVE_Roadkill.components.10.label>
+  <VVE_Roadkill.components.13.label>Рулевой механизм</VVE_Roadkill.components.13.label>
+  <VVE_Roadkill.components.16.label>Задняя бронеплита</VVE_Roadkill.components.16.label>
+  <VVE_Roadkill.components.2.label>Правая гусеница</VVE_Roadkill.components.2.label>
+  <VVE_Roadkill.components.3.label>Передняя левая ведущая звёздочка</VVE_Roadkill.components.3.label>
+  <VVE_Roadkill.components.4.label>Передняя правая ведущая звёздочка</VVE_Roadkill.components.4.label>
+  <VVE_Roadkill.components.5.label>Задняя левая ведущая звёздочка</VVE_Roadkill.components.5.label>
+  <VVE_Roadkill.components.6.label>Задняя правая ведущая звёздочка</VVE_Roadkill.components.6.label>
+  <VVE_Roadkill.components.8.label>Левая бронеплита</VVE_Roadkill.components.8.label>
+  <VVE_Roadkill.components.9.label>Правая бронеплита</VVE_Roadkill.components.9.label>
+  <VVE_Roadrunner.components.1.label>Переднее левое колесо</VVE_Roadrunner.components.1.label>
+  <VVE_Roadrunner.components.10.label>Левая боковая панель</VVE_Roadrunner.components.10.label>
+  <VVE_Roadrunner.components.11.label>Правая боковая панель</VVE_Roadrunner.components.11.label>
+  <VVE_Roadrunner.components.13.label>Передний бампер</VVE_Roadrunner.components.13.label>
+  <VVE_Roadrunner.components.14.label>Задний бампер</VVE_Roadrunner.components.14.label>
+  <VVE_Roadrunner.components.17.label>Рулевое колесо</VVE_Roadrunner.components.17.label>
+  <VVE_Roadrunner.components.2.label>Переднее правое колесо</VVE_Roadrunner.components.2.label>
+  <VVE_Roadrunner.components.3.label>Заднее левое колесо</VVE_Roadrunner.components.3.label>
+  <VVE_Roadrunner.components.4.label>Заднее правое колесо</VVE_Roadrunner.components.4.label>
+  <VVE_Roadrunner.components.5.label>Передняя левая подвеска</VVE_Roadrunner.components.5.label>
+  <VVE_Roadrunner.components.6.label>Передняя правая подвеска</VVE_Roadrunner.components.6.label>
+  <VVE_Roadrunner.components.7.label>Задняя левая подвеска</VVE_Roadrunner.components.7.label>
+  <VVE_Roadrunner.components.8.label>Задняя правая подвеска</VVE_Roadrunner.components.8.label>
+  <VVE_Scytheman.components.1.label>Переднее левое колесо</VVE_Scytheman.components.1.label>
+  <VVE_Scytheman.components.10.label>Средняя правая подвеска</VVE_Scytheman.components.10.label>
+  <VVE_Scytheman.components.11.label>Задняя левая подвеска</VVE_Scytheman.components.11.label>
+  <VVE_Scytheman.components.12.label>Задняя правая подвеска</VVE_Scytheman.components.12.label>
+  <VVE_Scytheman.components.14.label>Левая боковая панель</VVE_Scytheman.components.14.label>
+  <VVE_Scytheman.components.15.label>Правая боковая панель</VVE_Scytheman.components.15.label>
+  <VVE_Scytheman.components.18.label>Рулевое колесо</VVE_Scytheman.components.18.label>
+  <VVE_Scytheman.components.2.label>Переднее правое колесо</VVE_Scytheman.components.2.label>
+  <VVE_Scytheman.components.3.label>Среднее левое колесо</VVE_Scytheman.components.3.label>
+  <VVE_Scytheman.components.4.label>Среднее правое колесо</VVE_Scytheman.components.4.label>
+  <VVE_Scytheman.components.5.label>Заднее левое колесо</VVE_Scytheman.components.5.label>
+  <VVE_Scytheman.components.6.label>Заднее правое колесо</VVE_Scytheman.components.6.label>
+  <VVE_Scytheman.components.7.label>Передняя левая подвеска</VVE_Scytheman.components.7.label>
+  <VVE_Scytheman.components.8.label>Передняя правая подвеска</VVE_Scytheman.components.8.label>
+  <VVE_Scytheman.components.9.label>Средняя левая подвеска</VVE_Scytheman.components.9.label>
+  <VVE_Smuggler.components.1.label>Левое колесо шасси</VVE_Smuggler.components.1.label>
+  <VVE_Smuggler.components.11.label>Левое крыло</VVE_Smuggler.components.11.label>
+  <VVE_Smuggler.components.12.label>Правое крыло</VVE_Smuggler.components.12.label>
+  <VVE_Smuggler.components.2.label>Правое колесо шасси</VVE_Smuggler.components.2.label>
+  <VVE_Smuggler.components.3.label>Центральное колесо шасси</VVE_Smuggler.components.3.label>
+  <VVE_Smuggler.components.4.label>Левый горизонтальный стабилизатор</VVE_Smuggler.components.4.label>
+  <VVE_Smuggler.components.5.label>Правый горизонтальный стабилизатор</VVE_Smuggler.components.5.label>
+  <VVE_Smuggler.components.6.label>Топливозаборник</VVE_Smuggler.components.6.label>
+  <VVE_Snatcher.components.1.label>Переднее левое колесо</VVE_Snatcher.components.1.label>
+  <VVE_Snatcher.components.11.label>Передний бампер</VVE_Snatcher.components.11.label>
+  <VVE_Snatcher.components.12.label>Задний бампер</VVE_Snatcher.components.12.label>
+  <VVE_Snatcher.components.15.label>Рулевое колесо</VVE_Snatcher.components.15.label>
+  <VVE_Snatcher.components.2.label>Переднее правое колесо</VVE_Snatcher.components.2.label>
+  <VVE_Snatcher.components.3.label>Заднее левое колесо</VVE_Snatcher.components.3.label>
+  <VVE_Snatcher.components.4.label>Заднее правое колесо</VVE_Snatcher.components.4.label>
+  <VVE_Snatcher.components.5.label>Передняя левая подвеска</VVE_Snatcher.components.5.label>
+  <VVE_Snatcher.components.6.label>Передняя правая подвеска</VVE_Snatcher.components.6.label>
+  <VVE_Snatcher.components.8.label>Левая боковая панель</VVE_Snatcher.components.8.label>
+  <VVE_Snatcher.components.9.label>Правая боковая панель</VVE_Snatcher.components.9.label>
+  <VVE_Springbok.components.1.label>Переднее левое колесо</VVE_Springbok.components.1.label>
+  <VVE_Springbok.components.10.label>Левая боковая панель</VVE_Springbok.components.10.label>
+  <VVE_Springbok.components.11.label>Правая боковая панель</VVE_Springbok.components.11.label>
+  <VVE_Springbok.components.13.label>Передний бампер</VVE_Springbok.components.13.label>
+  <VVE_Springbok.components.14.label>Задний бампер</VVE_Springbok.components.14.label>
+  <VVE_Springbok.components.17.label>Рулевое колесо</VVE_Springbok.components.17.label>
+  <VVE_Springbok.components.2.label>Переднее правое колесо</VVE_Springbok.components.2.label>
+  <VVE_Springbok.components.3.label>Заднее левое колесо</VVE_Springbok.components.3.label>
+  <VVE_Springbok.components.4.label>Заднее правое колесо</VVE_Springbok.components.4.label>
+  <VVE_Springbok.components.5.label>Передняя левая подвеска</VVE_Springbok.components.5.label>
+  <VVE_Springbok.components.6.label>Передняя правая подвеска</VVE_Springbok.components.6.label>
+  <VVE_Springbok.components.7.label>Задняя левая подвеска</VVE_Springbok.components.7.label>
+  <VVE_Springbok.components.8.label>Задняя правая подвеска</VVE_Springbok.components.8.label>
+  <VVE_Tango.components.1.label>Левая гусеница</VVE_Tango.components.1.label>
+  <VVE_Tango.components.10.label>Правая бронеплита</VVE_Tango.components.10.label>
+  <VVE_Tango.components.11.label>Задняя бронеплита</VVE_Tango.components.11.label>
+  <VVE_Tango.components.14.label>Рулевой механизм</VVE_Tango.components.14.label>
+  <VVE_Tango.components.2.label>Правая гусеница</VVE_Tango.components.2.label>
+  <VVE_Tango.components.3.label>Передняя левая ведущая звёздочка</VVE_Tango.components.3.label>
+  <VVE_Tango.components.4.label>Передняя правая ведущая звёздочка</VVE_Tango.components.4.label>
+  <VVE_Tango.components.5.label>Задняя левая ведущая звёздочка</VVE_Tango.components.5.label>
+  <VVE_Tango.components.6.label>Задняя правая ведущая звёздочка</VVE_Tango.components.6.label>
+  <VVE_Tango.components.8.label>Передняя бронеплита</VVE_Tango.components.8.label>
+  <VVE_Tango.components.9.label>Левая бронеплита</VVE_Tango.components.9.label>
+  <VVE_Toad.components.1.label>Первый двигатель</VVE_Toad.components.1.label>
+  <VVE_Toad.components.2.label>Второй двигатель</VVE_Toad.components.2.label>
+  <VVE_Toad.components.3.label>Третий двигатель</VVE_Toad.components.3.label>
+  <VVE_Toad.components.4.label>Четвёртый двигатель</VVE_Toad.components.4.label>
+  <VVE_Traveller.components.1.label>Переднее левое колесо</VVE_Traveller.components.1.label>
+  <VVE_Traveller.components.10.label>Левая боковая панель</VVE_Traveller.components.10.label>
+  <VVE_Traveller.components.11.label>Правая боковая панель</VVE_Traveller.components.11.label>
+  <VVE_Traveller.components.13.label>Передний бампер</VVE_Traveller.components.13.label>
+  <VVE_Traveller.components.14.label>Задний бампер</VVE_Traveller.components.14.label>
+  <VVE_Traveller.components.17.label>Рулевое колесо</VVE_Traveller.components.17.label>
+  <VVE_Traveller.components.2.label>Переднее правое колесо</VVE_Traveller.components.2.label>
+  <VVE_Traveller.components.3.label>Заднее левое колесо</VVE_Traveller.components.3.label>
+  <VVE_Traveller.components.4.label>Заднее правое колесо</VVE_Traveller.components.4.label>
+  <VVE_Traveller.components.5.label>Передняя левая подвеска</VVE_Traveller.components.5.label>
+  <VVE_Traveller.components.6.label>Передняя правая подвеска</VVE_Traveller.components.6.label>
+  <VVE_Traveller.components.7.label>Задняя левая подвеска</VVE_Traveller.components.7.label>
+  <VVE_Traveller.components.8.label>Задняя правая подвеска</VVE_Traveller.components.8.label>
+  <VVE_Trawler.components.1.label>Левая боковая панель</VVE_Trawler.components.1.label>
+  <VVE_Trawler.components.2.label>Правая боковая панель</VVE_Trawler.components.2.label>
+  <VVE_Udar.components.1.label>Левая гусеница</VVE_Udar.components.1.label>
+  <VVE_Udar.components.10.label>Правая бронеплита</VVE_Udar.components.10.label>
+  <VVE_Udar.components.11.label>Задняя бронеплита</VVE_Udar.components.11.label>
+  <VVE_Udar.components.14.label>Рулевой механизм</VVE_Udar.components.14.label>
+  <VVE_Udar.components.2.label>Правая гусеница</VVE_Udar.components.2.label>
+  <VVE_Udar.components.3.label>Передняя левая ведущая звёздочка</VVE_Udar.components.3.label>
+  <VVE_Udar.components.4.label>Передняя правая ведущая звёздочка</VVE_Udar.components.4.label>
+  <VVE_Udar.components.5.label>Задняя левая ведущая звёздочка</VVE_Udar.components.5.label>
+  <VVE_Udar.components.6.label>Задняя правая ведущая звёздочка</VVE_Udar.components.6.label>
+  <VVE_Udar.components.8.label>Передняя бронеплита</VVE_Udar.components.8.label>
+  <VVE_Udar.components.9.label>Левая бронеплита</VVE_Udar.components.9.label>
+  <VVE_Wagon.components.1.label>Переднее левое колесо</VVE_Wagon.components.1.label>
+  <VVE_Wagon.components.10.label>Левая боковая панель</VVE_Wagon.components.10.label>
+  <VVE_Wagon.components.11.label>Правая боковая панель</VVE_Wagon.components.11.label>
+  <VVE_Wagon.components.13.label>Передний бампер</VVE_Wagon.components.13.label>
+  <VVE_Wagon.components.14.label>Задний бампер</VVE_Wagon.components.14.label>
+  <VVE_Wagon.components.17.label>Рулевое колесо</VVE_Wagon.components.17.label>
+  <VVE_Wagon.components.2.label>Переднее правое колесо</VVE_Wagon.components.2.label>
+  <VVE_Wagon.components.3.label>Заднее левое колесо</VVE_Wagon.components.3.label>
+  <VVE_Wagon.components.4.label>Заднее правое колесо</VVE_Wagon.components.4.label>
+  <VVE_Wagon.components.5.label>Передняя левая подвеска</VVE_Wagon.components.5.label>
+  <VVE_Wagon.components.6.label>Передняя правая подвеска</VVE_Wagon.components.6.label>
+  <VVE_Wagon.components.7.label>Задняя левая подвеска</VVE_Wagon.components.7.label>
+  <VVE_Wagon.components.8.label>Задняя правая подвеска</VVE_Wagon.components.8.label>
+  <VVE_Warbird.components.1.label>Левое колесо шасси</VVE_Warbird.components.1.label>
+  <VVE_Warbird.components.11.label>Левое крыло</VVE_Warbird.components.11.label>
+  <VVE_Warbird.components.12.label>Правое крыло</VVE_Warbird.components.12.label>
+  <VVE_Warbird.components.2.label>Правое колесо шасси</VVE_Warbird.components.2.label>
+  <VVE_Warbird.components.3.label>Центральное колесо шасси</VVE_Warbird.components.3.label>
+  <VVE_Warbird.components.4.label>Левый горизонтальный стабилизатор</VVE_Warbird.components.4.label>
+  <VVE_Warbird.components.5.label>Правый горизонтальный стабилизатор</VVE_Warbird.components.5.label>
+  <VVE_Warbird.components.6.label>Топливозаборник</VVE_Warbird.components.6.label>
+  <VVE_Wisent.components.1.label>Переднее левое колесо</VVE_Wisent.components.1.label>
+  <VVE_Wisent.components.10.label>Средняя правая подвеска</VVE_Wisent.components.10.label>
+  <VVE_Wisent.components.11.label>Задняя левая подвеска</VVE_Wisent.components.11.label>
+  <VVE_Wisent.components.12.label>Задняя правая подвеска</VVE_Wisent.components.12.label>
+  <VVE_Wisent.components.14.label>Левая боковая панель</VVE_Wisent.components.14.label>
+  <VVE_Wisent.components.15.label>Правая боковая панель</VVE_Wisent.components.15.label>
+  <VVE_Wisent.components.16.label>Левый бак химтоплива</VVE_Wisent.components.16.label>
+  <VVE_Wisent.components.17.label>Правый бак химтоплива</VVE_Wisent.components.17.label>
+  <VVE_Wisent.components.18.label>Левая задняя панель</VVE_Wisent.components.18.label>
+  <VVE_Wisent.components.19.label>Правая задняя панель</VVE_Wisent.components.19.label>
+  <VVE_Wisent.components.2.label>Переднее правое колесо</VVE_Wisent.components.2.label>
+  <VVE_Wisent.components.20.label>Передний бампер</VVE_Wisent.components.20.label>
+  <VVE_Wisent.components.21.label>Задний бампер</VVE_Wisent.components.21.label>
+  <VVE_Wisent.components.24.label>Рулевое колесо</VVE_Wisent.components.24.label>
+  <VVE_Wisent.components.3.label>Среднее левое колесо</VVE_Wisent.components.3.label>
+  <VVE_Wisent.components.4.label>Среднее правое колесо</VVE_Wisent.components.4.label>
+  <VVE_Wisent.components.5.label>Заднее левое колесо</VVE_Wisent.components.5.label>
+  <VVE_Wisent.components.6.label>Заднее правое колесо</VVE_Wisent.components.6.label>
+  <VVE_Wisent.components.7.label>Передняя левая подвеска</VVE_Wisent.components.7.label>
+  <VVE_Wisent.components.8.label>Передняя правая подвеска</VVE_Wisent.components.8.label>
+  <VVE_Wisent.components.9.label>Средняя левая подвеска</VVE_Wisent.components.9.label>
+  <VVE_Wisent.properties.roles.1.label>пассажир 1</VVE_Wisent.properties.roles.1.label>
+  <VVE_Wisent.properties.roles.2.label>пассажир 2</VVE_Wisent.properties.roles.2.label>
+  <VVE_Wisent.properties.roles.3.label>пассажир 3</VVE_Wisent.properties.roles.3.label>
+  <VVE_Wisent.properties.roles.4.label>пассажир 4</VVE_Wisent.properties.roles.4.label>
+  <VVE_Wisent.properties.roles.5.label>пассажир 5</VVE_Wisent.properties.roles.5.label>
+  <VVE_Wisent.properties.roles.6.label>пассажир 6</VVE_Wisent.properties.roles.6.label>
+  <VVE_Wisent.properties.roles.7.label>пассажир 7</VVE_Wisent.properties.roles.7.label>
+  <VVE_Wisent.properties.roles.8.label>пассажир 8</VVE_Wisent.properties.roles.8.label>
+  <VVE_Wisent.properties.roles.9.label>пассажир 9</VVE_Wisent.properties.roles.9.label>
+</LanguageData>

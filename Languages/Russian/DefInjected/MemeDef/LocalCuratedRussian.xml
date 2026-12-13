@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VVE_Skyseekers.symbolPacks.0.adjective>любитель полётов</VVE_Skyseekers.symbolPacks.0.adjective>
+  <VVE_Nauticals.symbolPacks.0.adjective>морской</VVE_Nauticals.symbolPacks.0.adjective>
+  <VVE_Travelers.symbolPacks.0.adjective>путешественник</VVE_Travelers.symbolPacks.0.adjective>
+  <VVE_Roadragers.symbolPacks.0.adjective>лихаческий</VVE_Roadragers.symbolPacks.0.adjective>
+  <VVE_Skyseekers.symbolPacks.0.ideoName>Любители полётов</VVE_Skyseekers.symbolPacks.0.ideoName>
+  <VVE_Nauticals.symbolPacks.0.ideoName>Мореплаватели</VVE_Nauticals.symbolPacks.0.ideoName>
+  <VVE_Travelers.symbolPacks.0.ideoName>Путешественники</VVE_Travelers.symbolPacks.0.ideoName>
+  <VVE_Roadragers.symbolPacks.0.ideoName>Лихачи</VVE_Roadragers.symbolPacks.0.ideoName>
+  <VVE_Skyseekers.symbolPacks.0.member>пилот</VVE_Skyseekers.symbolPacks.0.member>
+  <VVE_Nauticals.symbolPacks.0.member>моряк</VVE_Nauticals.symbolPacks.0.member>
+  <VVE_Travelers.symbolPacks.0.member>путешественник</VVE_Travelers.symbolPacks.0.member>
+  <VVE_Roadragers.symbolPacks.0.member>лихач</VVE_Roadragers.symbolPacks.0.member>
+  <VVE_Skyseekers.symbolPacks.0.theme>любители полётов</VVE_Skyseekers.symbolPacks.0.theme>
+  <VVE_Nauticals.symbolPacks.0.theme>мореплаватели</VVE_Nauticals.symbolPacks.0.theme>
+  <VVE_Travelers.symbolPacks.0.theme>путешествие</VVE_Travelers.symbolPacks.0.theme>
+  <VVE_Roadragers.symbolPacks.0.theme>страсть к вождению</VVE_Roadragers.symbolPacks.0.theme>
+</LanguageData>

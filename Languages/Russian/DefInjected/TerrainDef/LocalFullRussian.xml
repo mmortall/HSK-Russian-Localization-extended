@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <DryLakeBed.description>Песок состоит из мелких частиц горных пород и минералов. Встречается на пляжах и в пустынях.</DryLakeBed.description>
+  <EXF_TileBasalt.description>Гладкая полированная каменная плитка. Её долго изготавливать, зато легко мыть.</EXF_TileBasalt.description>
+  <FlagstoneBasalt.description>Грубо отёсанные каменные плиты. Невзрачные, но хорошо подходят для мощения дорог и дорожек на открытом воздухе. При разборке материалы не возвращаются.</FlagstoneBasalt.description>
+  <Gravel.description>Гравий состоит из небольших камней разного размера. Здесь можно собрать щебень.</Gravel.description>
+  <QRY_QuarriedGround.tools.dirt.label>грязь</QRY_QuarriedGround.tools.dirt.label>
+  <QRY_QuarriedGroundWall.tools.dirt.label>грязь</QRY_QuarriedGroundWall.tools.dirt.label>
+  <QRY_ReclaimedSoil.tools.dirt.label>грязь</QRY_ReclaimedSoil.tools.dirt.label>
+  <SBrickBasalt.description>Мелкие кирпичи уложены вперевязку. Укладка занимает чуть больше времени, чем обычно.</SBrickBasalt.description>
+  <Sand.description>Песок состоит из мелких частиц горных пород и минералов. Встречается на пляжах и в пустынях.</Sand.description>
+  <SoftSand.description>Песок состоит из мелких частиц горных пород и минералов. Встречается на пляжах и в пустынях.</SoftSand.description>
+  <SoilRich.description>Почва, обогащенная удобрениями для улучшения роста урожая.</SoilRich.description>
+  <TileBasalt.description>Тщательно вырезанная и подогнанная каменная плитка, как в замке. Выглядит красиво, но укладывать её долго.</TileBasalt.description>
+  <VEF_NullTerrain.label>пустая поверхность</VEF_NullTerrain.label>
+  <VEF_PrefabBorderBlue.label>граница шаблона (синяя)</VEF_PrefabBorderBlue.label>
+  <VEF_PrefabBorderGreen.label>граница шаблона (зелёная)</VEF_PrefabBorderGreen.label>
+  <VEF_PrefabBorderRed.label>граница шаблона (красная)</VEF_PrefabBorderRed.label>
+  <VEF_PrefabBorderWhite.label>граница шаблона (белая)</VEF_PrefabBorderWhite.label>
+  <VEF_PrefabBorderYellow.label>граница шаблона (жёлтая)</VEF_PrefabBorderYellow.label>
+  <ZF_DBHMosaicAlabaster.description>Тщательно вырезанная и подогнанная каменная плитка в мозаичном узоре, стильная в ванных комнатах или кухнях.</ZF_DBHMosaicAlabaster.description>
+  <ZF_DBHMosaicAlabaster.label>алебастровый плитняк</ZF_DBHMosaicAlabaster.label>
+  <ZF_DBHMosaicBasalt.description>Тщательно вырезанная и подогнанная каменная плитка в мозаичном узоре, стильная в ванных комнатах или кухнях.</ZF_DBHMosaicBasalt.description>
+  <ZF_DBHMosaicBasalt.label>базальтовый плитняк</ZF_DBHMosaicBasalt.label>
+  <ZF_DBHMosaicDunite.description>Тщательно вырезанная и подогнанная каменная плитка в мозаичном узоре, стильная в ванных комнатах или кухнях.</ZF_DBHMosaicDunite.description>
+  <ZF_DBHMosaicDunite.label>дунитовый плитняк</ZF_DBHMosaicDunite.label>
+  <ZF_DBHMosaicPegmatite.description>Тщательно вырезанная и подогнанная каменная плитка в мозаичном узоре, стильная в ванных комнатах или кухнях.</ZF_DBHMosaicPegmatite.description>
+  <ZF_DBHMosaicPegmatite.label>пегматитовый плитняк</ZF_DBHMosaicPegmatite.label>
+  <ZF_FineTileAlabaster.description>Изысканная каменная плитка безупречного качества подчёркивает достаток владельца. Укладка занимает много времени.</ZF_FineTileAlabaster.description>
+  <ZF_FineTileAlabaster.label>изысканная алебастровая плитка</ZF_FineTileAlabaster.label>
+  <ZF_FineTileBasalt.description>Изысканная каменная плитка безупречного качества подчёркивает достаток владельца. Укладка занимает много времени.</ZF_FineTileBasalt.description>
+  <ZF_FineTileBasalt.label>изысканная базальтовая плитка</ZF_FineTileBasalt.label>
+  <ZF_FineTileDunite.description>Изысканная каменная плитка безупречного качества подчёркивает достаток владельца. Укладка занимает много времени.</ZF_FineTileDunite.description>
+  <ZF_FineTileDunite.label>изысканная дунитовая плитка</ZF_FineTileDunite.label>
+  <ZF_FineTilePegmatite.description>Изысканная каменная плитка безупречного качества подчёркивает достаток владельца. Укладка занимает много времени.</ZF_FineTilePegmatite.description>
+  <ZF_FineTilePegmatite.label>изысканная пегматитовая плитка</ZF_FineTilePegmatite.label>
+</LanguageData>

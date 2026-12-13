@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <HMC_Sling.tools.0.label>конечность</HMC_Sling.tools.0.label>
+  <Feenix.verbs.0.label>Феникс</Feenix.verbs.0.label>
+  <Bow_Archotech.verbs.0.label>Архотехнический каркас A-1 «Боу»</Bow_Archotech.verbs.0.label>
+  <Apparel_ArmorMarineGrenadier.verbs.0.label>выпустить гранату 30 × 29 мм</Apparel_ArmorMarineGrenadier.verbs.0.label>
+  <Apparel_ArmorCataphractPhoenix.verbs.0.label>выпустить зажигательный снаряд 30 × 64 мм</Apparel_ArmorCataphractPhoenix.verbs.0.label>
+  <Gun_ZeonBlaster.verbs.0.label>Бластер Unc-B71 «Зеон»</Gun_ZeonBlaster.verbs.0.label>
+  <WoodFiredGenerator.comps.8.fuelGizmoLabel>Вода</WoodFiredGenerator.comps.8.fuelGizmoLabel>
+  <HydroponicsBasin.comps.5.fuelGizmoLabel>Вода</HydroponicsBasin.comps.5.fuelGizmoLabel>
+  <ChemfuelTank.comps.2.fuelGizmoLabel>Топливо</ChemfuelTank.comps.2.fuelGizmoLabel>
+  <LargeChemfuelTank.comps.2.fuelGizmoLabel>Топливо</LargeChemfuelTank.comps.2.fuelGizmoLabel>
+  <SolarWeb-Stratum-FireSprinkler.comps.0.fuelGizmoLabel>Химтопливо</SolarWeb-Stratum-FireSprinkler.comps.0.fuelGizmoLabel>
+  <NewHydroponicsBasin.comps.5.fuelGizmoLabel>Вода</NewHydroponicsBasin.comps.5.fuelGizmoLabel>
+  <ClutterAlloyHydroponicsBasinVS.comps.4.fuelGizmoLabel>Вода</ClutterAlloyHydroponicsBasinVS.comps.4.fuelGizmoLabel>
+  <FertilizerPump.comps.4.fuelGizmoLabel>компост</FertilizerPump.comps.4.fuelGizmoLabel>
+  <FertilizerPump.comps.6.fuelGizmoLabel>Вода</FertilizerPump.comps.6.fuelGizmoLabel>
+  <WoodFiredGenerator.comps.8.fuelLabel>Вода</WoodFiredGenerator.comps.8.fuelLabel>
+  <ChemfuelTank.comps.2.fuelLabel>Топливо</ChemfuelTank.comps.2.fuelLabel>
+  <LargeChemfuelTank.comps.2.fuelLabel>Топливо</LargeChemfuelTank.comps.2.fuelLabel>
+  <SolarWeb-Stratum-FireSprinkler.comps.0.fuelLabel>Химтопливо</SolarWeb-Stratum-FireSprinkler.comps.0.fuelLabel>
+  <FertilizerPump.comps.6.fuelLabel>Вода</FertilizerPump.comps.6.fuelLabel>
+  <DeployableTent.comps.1.useLabel>Установить палатку…</DeployableTent.comps.1.useLabel>
+  <DeployableTentMedium.comps.1.useLabel>Установить палатку…</DeployableTentMedium.comps.1.useLabel>
+  <DeployableTentBig.comps.1.useLabel>Установить палатку…</DeployableTentBig.comps.1.useLabel>
+  <CONN_NeuromodBooster.comps.1.useLabel>Применить усилитель нейромодификаций</CONN_NeuromodBooster.comps.1.useLabel>
+  <CONN_Brainwash.comps.1.useLabel>Использовать устройство промывки мозгов</CONN_Brainwash.comps.1.useLabel>
+  <CONN_PassionGiver.comps.1.useLabel>Использовать стимулятор интереса</CONN_PassionGiver.comps.1.useLabel>
+  <CONN_TraitGiver.comps.1.useLabel>Использовать модификатор черт характера</CONN_TraitGiver.comps.1.useLabel>
+  <CONN_Reconditioner.comps.1.useLabel>Использовать устройство перевоспитания</CONN_Reconditioner.comps.1.useLabel>
+  <ChjAndroidDroidAssemblyKit.comps.1.useLabel>Собрать дроида</ChjAndroidDroidAssemblyKit.comps.1.useLabel>
+  <ChjAndroidBattleDroidAssemblyKit.comps.1.useLabel>Собрать боевого дроида</ChjAndroidBattleDroidAssemblyKit.comps.1.useLabel>
+  <FireSprinkler.comps.2.useLabel>Включить пожарный разбрызгиватель</FireSprinkler.comps.2.useLabel>
+  <Chemfuel.stuffProps.stuffAdjective>топливо</Chemfuel.stuffProps.stuffAdjective>
+  <Tallow.stuffProps.stuffAdjective>топливо</Tallow.stuffProps.stuffAdjective>
+  <OxidizedChemfuel.stuffProps.stuffAdjective>топливо</OxidizedChemfuel.stuffProps.stuffAdjective>
+  <Boomalope.comps.4.growthLabel>запас горючего</Boomalope.comps.4.growthLabel>
+  <Boomrat.comps.4.growthLabel>запас горючего</Boomrat.comps.4.growthLabel>
+  <Muffalo.race.meatLabel>отборное мясо</Muffalo.race.meatLabel>
+  <Elephant.race.meatLabel>Сырое мясо</Elephant.race.meatLabel>
+  <Warg.race.meatLabel>мясо варга</Warg.race.meatLabel>
+  <ThingDefFishSduiggles.race.meatLabel>мясо рыбы</ThingDefFishSduiggles.race.meatLabel>
+  <SpottedHyena.race.meatLabel>мясо гиены</SpottedHyena.race.meatLabel>
+  <Gun_HellcatRifle.comps.0.standardLabel>переключиться на винтовку</Gun_HellcatRifle.comps.0.standardLabel>
+  <Gun_Incinerator.comps.0.standardLabel>переключиться на штатное давление</Gun_Incinerator.comps.0.standardLabel>
+  <Gun_HellcatRifle_Unique.comps.0.standardLabel>переключиться на винтовку</Gun_HellcatRifle_Unique.comps.0.standardLabel>
+  <Gun_HellcatRifle.comps.0.underBarrelLabel>переключиться на огнемёт</Gun_HellcatRifle.comps.0.underBarrelLabel>
+  <Gun_Incinerator.comps.0.underBarrelLabel>переключиться на высокое давление</Gun_Incinerator.comps.0.underBarrelLabel>
+  <Gun_HellcatRifle_Unique.comps.0.underBarrelLabel>переключиться на огнемёт</Gun_HellcatRifle_Unique.comps.0.underBarrelLabel>
+  <Metalhorror.tools.1.labelNoLocation>лезвие</Metalhorror.tools.1.labelNoLocation>
+  <Metalhorror.tools.3.labelNoLocation>лезвие</Metalhorror.tools.3.labelNoLocation>
+  <Bullet_45ACP_FMJ.projectile.genericLabelOverride>пистолет</Bullet_45ACP_FMJ.projectile.genericLabelOverride>
+  <Bullet_45ACP_AP.projectile.genericLabelOverride>пистолет</Bullet_45ACP_AP.projectile.genericLabelOverride>
+  <Bullet_45ACP_HP.projectile.genericLabelOverride>пистолет</Bullet_45ACP_HP.projectile.genericLabelOverride>
+  <Bullet_120mmMortarShell_HE_HFuzed.modExtensions.0.genericLabel>миномётный снаряд (воздушный подрыв)</Bullet_120mmMortarShell_HE_HFuzed.modExtensions.0.genericLabel>
+  <Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>миномётный снаряд (противотанковый)</Bullet_155mmHowitzerShell_Anti.modExtensions.0.genericLabel>
+  <Shell_HighExplosive_HFuzed.modExtensions.0.genericLabel>миномётный снаряд (воздушный подрыв)</Shell_HighExplosive_HFuzed.modExtensions.0.genericLabel>
+  <Bullet_81mmMortarShell_Deadlife.modExtensions.0.genericLabel>миномётный снаряд (мёртвопыль)</Bullet_81mmMortarShell_Deadlife.modExtensions.0.genericLabel>
+  <Berserk_herb.ingestible.ingestReportStringEat>Употребляет {0}.</Berserk_herb.ingestible.ingestReportStringEat>
+  <HerbalTea.ingestible.ingestCommandString>Принять {0}</HerbalTea.ingestible.ingestCommandString>
+  <HMC_fequila.ingestible.ingestCommandString>Выпить {0}</HMC_fequila.ingestible.ingestCommandString>
+  <HerbalTea.ingestible.ingestReportString>Принимает {0}.</HerbalTea.ingestible.ingestReportString>
+  <HMC_fequila.ingestible.ingestReportString>Пьёт {0}.</HMC_fequila.ingestible.ingestReportString>
+  <OilStorage.comps.0.GizmoLabel>Уровень в баке</OilStorage.comps.0.GizmoLabel>
+  <FuelStorage.comps.0.GizmoLabel>Уровень в баке</FuelStorage.comps.0.GizmoLabel>
+  <CrudeCracker.comps.4.GizmoLabel>Режим мощности</CrudeCracker.comps.4.GizmoLabel>
+  <CoolingRadiator.comps.7.GizmoLabel>Режим мощности</CoolingRadiator.comps.7.GizmoLabel>
+  <LogBoiler.comps.1.GizmoLabel>Режим мощности</LogBoiler.comps.1.GizmoLabel>
+  <GasBoiler.comps.2.GizmoLabel>Режим мощности</GasBoiler.comps.2.GizmoLabel>
+  <ElectricBoiler.comps.3.GizmoLabel>Режим мощности</ElectricBoiler.comps.3.GizmoLabel>
+  <SolarHeater.comps.1.GizmoLabel>Режим мощности</SolarHeater.comps.1.GizmoLabel>
+  <GeothermHeater.comps.1.GizmoLabel>Режим мощности</GeothermHeater.comps.1.GizmoLabel>
+</LanguageData>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VQEMH_Attachment.description>Прочие отростки, например шипы или щупальца.</VQEMH_Attachment.description>
+  <VQEMH_Attachment.label>отросток</VQEMH_Attachment.label>
+  <VQEMH_Body.description>Тело монстра.</VQEMH_Body.description>
+  <VQEMH_Body.label>тело</VQEMH_Body.label>
+  <VQEMH_EssentialAttachment.description>Отростки, которые присутствуют всегда.</VQEMH_EssentialAttachment.description>
+  <VQEMH_EssentialAttachment.label>обязательный отросток</VQEMH_EssentialAttachment.label>
+  <VQEMH_Head.description>Голова монстра.</VQEMH_Head.description>
+  <VQEMH_Head.label>голова</VQEMH_Head.label>
+  <VQEMH_Leather.description>Кожа монстра определяет его цвет.</VQEMH_Leather.description>
+  <VQEMH_Leather.label>кожа</VQEMH_Leather.label>
+  <VQEMH_Misc.description>Остальные характеристики.</VQEMH_Misc.description>
+  <VQEMH_Misc.label>прочее</VQEMH_Misc.label>
+  <VQEMH_Tail.description>Хвост монстра.</VQEMH_Tail.description>
+  <VQEMH_Tail.label>хвост</VQEMH_Tail.label>
+  <VQEMH_Wings.description>Это крылья или аналогичные придатки.</VQEMH_Wings.description>
+  <VQEMH_Wings.label>крылья</VQEMH_Wings.label>
+</LanguageData>

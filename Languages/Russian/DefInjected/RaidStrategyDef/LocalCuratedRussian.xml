@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SiegeMechanoid.arrivalTextEnemy>Механоиды развёртывают кластер рядом с колонией вместо прямой атаки. Чтобы устранить угрозу, придётся атаковать кластер.
+
+Поначалу кластер будет в спящем режиме, и у вас есть время выбрать подход к атаке.
+
+Кластер может пробудиться от вмешательства, по таймеру или при приближении к датчику.
+
+Даже спящий кластер опасен. Он может время от времени собирать ударных механоидов или создавать другие проблемы, с которыми со временем придётся разобраться.</SiegeMechanoid.arrivalTextEnemy>
+  <InsectoidSwarm.arrivalTextEnemy>Рой атакует немедленно.</InsectoidSwarm.arrivalTextEnemy>
+  <SrLoggingSurprise.arrivalTextEnemy>Они планируют заготовить древесину поблизости.</SrLoggingSurprise.arrivalTextEnemy>
+  <SrPoachingSurprise.arrivalTextEnemy>Они собираются незаконно охотиться поблизости.</SrPoachingSurprise.arrivalTextEnemy>
+  <ST_CannibalKidnap.arrivalTextEnemy>Они пришли за вашими людьми. Они заберут всех, кто упадёт, и не отступят.</ST_CannibalKidnap.arrivalTextEnemy>
+  <SiegeMechanoid.letterLabelEnemy>Осада механоидов</SiegeMechanoid.letterLabelEnemy>
+  <InsectoidSwarm.letterLabelEnemy>Рой насекомых</InsectoidSwarm.letterLabelEnemy>
+  <SrLoggingSurprise.letterLabelEnemy>лесозаготовка</SrLoggingSurprise.letterLabelEnemy>
+  <SrPoachingSurprise.letterLabelEnemy>браконьерство</SrPoachingSurprise.letterLabelEnemy>
+  <ST_CannibalKidnap.letterLabelEnemy>Налёт каннибалов</ST_CannibalKidnap.letterLabelEnemy>
+  <InsectoidSwarm.arrivalTextFriendly>Рой сразу направляется сюда.</InsectoidSwarm.arrivalTextFriendly>
+  <ST_CannibalKidnap.arrivalTextFriendly>Они направляются сюда.</ST_CannibalKidnap.arrivalTextFriendly>
+  <InsectoidSwarm.letterLabelFriendly>Рой насекомых</InsectoidSwarm.letterLabelFriendly>
+  <ST_CannibalKidnap.letterLabelFriendly>Союзники</ST_CannibalKidnap.letterLabelFriendly>
+</LanguageData>

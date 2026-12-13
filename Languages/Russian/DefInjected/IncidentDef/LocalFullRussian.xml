@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ShuttleCrashed.label>Шаттл сбит</ShuttleCrashed.label>
+  <SrHositleCaravanPassingSurprise.label>Враждебный караван проходит мимо</SrHositleCaravanPassingSurprise.label>
+  <SrHositleTravelerSurprise.label>Заблудившийся налётчик</SrHositleTravelerSurprise.label>
+  <SrLoggingSurprise.label>Лесозаготовка</SrLoggingSurprise.label>
+  <SrPoachingSurprise.label>Браконьерство</SrPoachingSurprise.label>
+  <VSE_Reinforcements.label>подкрепление</VSE_Reinforcements.label>
+  <WandererJoin.letterLabel>К нам присоединяется странник {PAWN_nameDef}</WandererJoin.letterLabel>
+  <WandererJoin.letterText>К поселению присоединяется {PAWN_title} по имени {PAWN_nameDef}.\n\n[PAWN_pronoun] не против помогать, но добровольно не уйдёт. Если вам не нужен такой поселенец, как {PAWN_nameDef}, можно изгнать {PAWN_objective}, продать {PAWN_objective} в рабство или просто убить {PAWN_objective}. Это может расстроить остальных поселенцев.</WandererJoin.letterText>
+</LanguageData>

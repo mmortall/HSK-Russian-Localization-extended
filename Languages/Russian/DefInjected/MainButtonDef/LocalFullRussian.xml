@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <MintBillMenu.description>Показать все задания.</MintBillMenu.description>
+  <MintBillMenu.label>меню заданий Mint</MintBillMenu.label>
+  <MintGearMenu.description>Показать снаряжение всех персонажей.</MintGearMenu.description>
+  <MintGearMenu.label>меню снаряжения Mint</MintGearMenu.label>
+  <ResearchOriginal.description>Просмотр и выбор исследовательских проектов.</ResearchOriginal.description>
+  <ResearchOriginal.label>исследование</ResearchOriginal.label>
+</LanguageData>

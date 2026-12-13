@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VFE_AnimalGenesMechanics.description>Эта функция добавляет все патчи, необходимые для работы системы генов животных.</VFE_AnimalGenesMechanics.description>
+  <VFE_IdeoFloatMenuPlus.description>Расширяет меню создания идеологии, добавляя поиск и полосы прокрутки. Эту функцию используют моды VE Memes и Alpha Memes.</VFE_IdeoFloatMenuPlus.description>
+  <VFE_MonsterAttributesMechanics.description>Эта функция добавляет все патчи, необходимые для работы системы характеристик монстров.</VFE_MonsterAttributesMechanics.description>
+  <VFE_TileMutatorMechanics.description>Эта функция добавляет расширение Def TileMutatorExtension для новых механик модификаторов клеток мира в Odyssey.</VFE_TileMutatorMechanics.description>
+  <VFE_WeaponTraitDefMechanics.description>Эта функция добавляет расширение Def для WeaponTraitDefs, которое позволяет задавать уникальные свойства оружия.</VFE_WeaponTraitDefMechanics.description>
+</LanguageData>

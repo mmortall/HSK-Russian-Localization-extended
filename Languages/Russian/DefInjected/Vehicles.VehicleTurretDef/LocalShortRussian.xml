@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Highwayman_MainTurret.fireModes.0.label>Очередь</Highwayman_MainTurret.fireModes.0.label>
+  <Scytheman_MainTurret.fireModes.0.label>Очередь</Scytheman_MainTurret.fireModes.0.label>
+  <Toad_MainTurret.fireModes.0.label>Одиночный</Toad_MainTurret.fireModes.0.label>
+  <Tango_MainTurret.fireModes.0.label>Одиночный</Tango_MainTurret.fireModes.0.label>
+  <Tango_MainTurret.fireModes.1.label>Очередь</Tango_MainTurret.fireModes.1.label>
+  <Badger_MainTurret.fireModes.0.label>Одиночный</Badger_MainTurret.fireModes.0.label>
+  <Badger_MainTurret.fireModes.1.label>Очередь</Badger_MainTurret.fireModes.1.label>
+  <Badger_MainTurret.fireModes.2.label>Автоматический</Badger_MainTurret.fireModes.2.label>
+  <Burya_MainTurret.fireModes.0.label>Очередь</Burya_MainTurret.fireModes.0.label>
+  <Burya_MainTurret.fireModes.1.label>Одиночный</Burya_MainTurret.fireModes.1.label>
+  <Goliath_MilitaryTurret.fireModes.0.label>Одиночный</Goliath_MilitaryTurret.fireModes.0.label>
+  <Goliath_MilitaryTurret.fireModes.1.label>Очередь</Goliath_MilitaryTurret.fireModes.1.label>
+  <Goliath_MilitaryTurret.fireModes.2.label>Автоматический</Goliath_MilitaryTurret.fireModes.2.label>
+  <Goliath_SwarmTurret.fireModes.0.label>Очередь</Goliath_SwarmTurret.fireModes.0.label>
+  <Marshal_MainTurret.fireModes.0.label>Одиночный</Marshal_MainTurret.fireModes.0.label>
+  <Marshal_MountedTurret.fireModes.0.label>Одиночный</Marshal_MountedTurret.fireModes.0.label>
+  <Marshal_MountedTurret.fireModes.1.label>Очередь</Marshal_MountedTurret.fireModes.1.label>
+  <Marshal_MountedTurret.fireModes.2.label>Автоматический</Marshal_MountedTurret.fireModes.2.label>
+  <Paladin_MainTurret.fireModes.0.label>Одиночный</Paladin_MainTurret.fireModes.0.label>
+  <Paladin_MainTurret.fireModes.1.label>Очередь</Paladin_MainTurret.fireModes.1.label>
+  <Udar_MainTurret.fireModes.0.label>Одиночный</Udar_MainTurret.fireModes.0.label>
+  <HSKV_Turret_HMG50.fireModes.0.label>Одиночный</HSKV_Turret_HMG50.fireModes.0.label>
+  <HSKV_Turret_HMG50.fireModes.1.label>Очередь</HSKV_Turret_HMG50.fireModes.1.label>
+  <HSKV_Turret_AGL30.fireModes.0.label>Одиночный</HSKV_Turret_AGL30.fireModes.0.label>
+  <HSKV_Turret_AGL30.fireModes.1.label>Очередь</HSKV_Turret_AGL30.fireModes.1.label>
+  <HSKV_Turret_AC20.fireModes.0.label>Одиночный</HSKV_Turret_AC20.fireModes.0.label>
+  <HSKV_Turret_AC20.fireModes.1.label>Очередь</HSKV_Turret_AC20.fireModes.1.label>
+  <HSKV_Turret_Mortar81.fireModes.0.label>Одиночный</HSKV_Turret_Mortar81.fireModes.0.label>
+  <HSKV_Turret_MRL130.fireModes.0.label>Залп</HSKV_Turret_MRL130.fireModes.0.label>
+  <HSKV_Turret_MRL130.fireModes.1.label>Одиночный</HSKV_Turret_MRL130.fireModes.1.label>
+  <HSKV_Turret_Howitzer155.fireModes.0.label>Одиночный</HSKV_Turret_Howitzer155.fireModes.0.label>
+  <HSKV_Turret_MG762.fireModes.0.label>Одиночный</HSKV_Turret_MG762.fireModes.0.label>
+  <HSKV_Turret_MG762.fireModes.1.label>Очередь</HSKV_Turret_MG762.fireModes.1.label>
+  <HSKV_Turret_MG762.fireModes.2.label>Автоматический</HSKV_Turret_MG762.fireModes.2.label>
+  <HSKV_Turret_Flamer.fireModes.0.label>Очередь</HSKV_Turret_Flamer.fireModes.0.label>
+  <HSKV_Turret_Flamer.fireModes.1.label>Автоматический</HSKV_Turret_Flamer.fireModes.1.label>
+  <HSKV_Turret_Cannon90.fireModes.0.label>Одиночный</HSKV_Turret_Cannon90.fireModes.0.label>
+  <HSKV_Turret_Cannon120.fireModes.0.label>Одиночный</HSKV_Turret_Cannon120.fireModes.0.label>
+</LanguageData>

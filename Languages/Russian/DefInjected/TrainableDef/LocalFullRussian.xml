@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <VEF_Beastmastery.description>Дрессировка создаёт прочную связь между хозяином и животным, основанную на подчинении и доверии. Она позволяет напрямую управлять движениями и действиями животного.</VEF_Beastmastery.description>
+  <VEF_Beastmastery.label>приручение зверей</VEF_Beastmastery.label>
+  <VEF_ControlledBlinking.description>Научить существо телепортироваться в выбранную точку в пределах досягаемости вместо случайных перемещений.</VEF_ControlledBlinking.description>
+  <VEF_ControlledBlinking.label>управляемая телепортация</VEF_ControlledBlinking.label>
+  <VEF_ControlledCorpseDecay.description>Научить животное управлять своей способностью разлагать трупы.</VEF_ControlledCorpseDecay.description>
+  <VEF_ControlledCorpseDecay.label>контролируемый распад трупов</VEF_ControlledCorpseDecay.label>
+  <VEF_ControlledDetonation.description>Животное может по своей воле пожертвовать собой и разом высвободить все накопленные летучие вещества, вызвав мощный взрыв.</VEF_ControlledDetonation.description>
+  <VEF_ControlledDetonation.label>контролируемая детонация</VEF_ControlledDetonation.label>
+  <VEF_ControlledInvisibility.description>Животное может по своей воле стать невидимым. При этом оно полностью осознаёт происходящее и сохраняет точность действий.</VEF_ControlledInvisibility.description>
+  <VEF_ControlledInvisibility.label>контролируемая невидимость</VEF_ControlledInvisibility.label>
+  <VEF_CycleSeverance.description>Подавить естественный цикл размножения. Существо перестанет производить потомство и полностью утратит способность к бесполому размножению.</VEF_CycleSeverance.description>
+  <VEF_CycleSeverance.label>разрыв цикла</VEF_CycleSeverance.label>
+  <VEF_DiggingDiscipline.description>Научить животное контролировать рытьё земли.</VEF_DiggingDiscipline.description>
+  <VEF_DiggingDiscipline.label>управляемое рытьё</VEF_DiggingDiscipline.label>
+  <VEF_FumeRegulation.description>Научить животное контролировать выделение газа.</VEF_FumeRegulation.description>
+  <VEF_FumeRegulation.label>контроль выделения газа</VEF_FumeRegulation.label>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <BioferriteFlame.deathMessage>{0} сгорел до смерти.</BioferriteFlame.deathMessage>
+  <BioferriteFlame.label>пламя биоферрита</BioferriteFlame.label>
+  <CE_Laser.deathMessage>{0} был выжжен до смерти.</CE_Laser.deathMessage>
+  <CE_Laser.label>лазер</CE_Laser.label>
+  <DemolishScratch.deathMessage>{0} был разорван до смерти.</DemolishScratch.deathMessage>
+  <DemolishScratch.label>царапина</DemolishScratch.label>
+  <ElectricShockHMC.deathMessage>Причина гибели {0} — удар током.</ElectricShockHMC.deathMessage>
+  <ElectricShockHMC.label>Электрошоковая пуля</ElectricShockHMC.label>
+  <Flame_Secondary_Incendiary.deathMessage>{0} сгорел до смерти.</Flame_Secondary_Incendiary.deathMessage>
+  <Flame_Secondary_Incendiary.label>ожог</Flame_Secondary_Incendiary.label>
+  <Flashbang.label>светошумовая граната</Flashbang.label>
+  <MalariaBite.deathMessage>{0} был искусан до смерти.</MalariaBite.deathMessage>
+  <NerveBioferrite.deathMessage>{0} был убит нервным шоком.</NerveBioferrite.deathMessage>
+  <NerveBioferrite.label>нейротоксин</NerveBioferrite.label>
+  <Neuralizer.deathMessage>{0} был убит током.</Neuralizer.deathMessage>
+  <Neuralizer.label>нейрализатор</Neuralizer.label>
+  <Neuralizer_weak.deathMessage>{0} был убит током.</Neuralizer_weak.deathMessage>
+  <Neuralizer_weak.label>нейрализатор малой мощности</Neuralizer_weak.label>
+  <PlagueBite.deathMessage>{0} был искусан до смерти.</PlagueBite.deathMessage>
+  <Poison.label>яд</Poison.label>
+  <Taser.deathMessage>Причина гибели {0} — разряд электрошокера.</Taser.deathMessage>
+  <Taser.label>тазер</Taser.label>
+  <VEF_PermanentBurn.deathMessage>Причина гибели {0} — ожоги.</VEF_PermanentBurn.deathMessage>
+  <VEF_PermanentBurn.label>постоянный ожог</VEF_PermanentBurn.label>
+  <VEF_SecondaryAcidBurn.deathMessage>Причина гибели {0} — разъедание кислотой.</VEF_SecondaryAcidBurn.deathMessage>
+  <VEF_SecondaryAcidBurn.label>кислотный ожог</VEF_SecondaryAcidBurn.label>
+</LanguageData>

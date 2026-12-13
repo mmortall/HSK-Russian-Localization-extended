@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VEF_DamageEvent_Charge.rulePack.rulesStrings>
+    <li>damage_source-&gt;[charging] зверь [crushed]</li>
+    <li>destroyed_participle(p=3)-&gt;отрывая</li>
+    <li>charging-&gt;несущийся</li>
+    <li>charging-&gt;пробегающий мимо</li>
+    <li>crushed(p=8)-&gt;давит</li>
+    <li>crushed-&gt;раздавливает</li>
+    <li>crushed-&gt;сминает</li>
+    <li>damageSource-&gt;[damage_source]</li>
+  </VEF_DamageEvent_Charge.rulePack.rulesStrings>
+  <DamageEvent_Shelling.rulePack.rulesStrings>
+    <li>damage_source-&gt;осколок врезается в</li>
+    <li>damage_source-&gt;осколок пробивает</li>
+    <li>damage_source-&gt;осколок поражает</li>
+    <li>damage_source-&gt;осколок попадает в</li>
+    <li>damage_source-&gt;осколок пронзает</li>
+    <li>damage_source-&gt;осколок задевает</li>
+    <li>damage_source-&gt;осколок ранит</li>
+    <li>damage_source-&gt;осколок травмирует</li>
+    <li>damaged_present-&gt;пробивая</li>
+    <li>damaged_present-&gt;пронизывая</li>
+    <li>damaged_present-&gt;повреждая</li>
+    <li>destroyed_present-&gt;раздробляя</li>
+    <li>destroyed_present-&gt;раздавливая</li>
+    <li>destroyed_present-&gt;сминая</li>
+    <li>destroyed_present-&gt;уничтожая</li>
+    <li>destroyed_present-&gt;пронзая</li>
+    <li>destroyed_present-&gt;пробивая</li>
+    <li>destroyed_present-&gt;прокалывая</li>
+    <li>destroyed_present-&gt;разрывая</li>
+    <li>destroyed_present-&gt;раздирая</li>
+    <li>destroyed_present-&gt;терзая</li>
+    <li>damageSource-&gt;[damage_source]</li>
+    <li>damaged_participle-&gt;[damaged_present]</li>
+    <li>destroyed_participle-&gt;[destroyed_present]</li>
+  </DamageEvent_Shelling.rulePack.rulesStrings>
+  <DamageEvent_ShellingExplosion.rulePack.rulesStrings>
+    <li>damage_source-&gt;бомба поражает</li>
+    <li>damaged_present-&gt;падая на</li>
+    <li>destroyed_present-&gt;раздавливая</li>
+    <li>destroyed_present-&gt;сминая</li>
+    <li>destroyed_present-&gt;уничтожая</li>
+    <li>destroyed_present-&gt;терзая</li>
+    <li>damageSource-&gt;[damage_source]</li>
+    <li>damaged_participle-&gt;[damaged_present]</li>
+    <li>destroyed_participle-&gt;[destroyed_present]</li>
+  </DamageEvent_ShellingExplosion.rulePack.rulesStrings>
+</LanguageData>

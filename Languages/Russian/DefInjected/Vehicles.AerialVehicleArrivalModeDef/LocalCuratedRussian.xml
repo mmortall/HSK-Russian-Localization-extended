@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <EdgeDrop.textEnemy>Поблизости приземлился шаттл с отрядом ({0}, {1}).</EdgeDrop.textEnemy>
+  <CenterDrop.textEnemy>Отряд ({0}, {1}) высадился прямо над вашей колонией!</CenterDrop.textEnemy>
+  <EdgeDrop.textFriendly>Поблизости приземлился шаттл с дружественным отрядом ({0}, {1}).</EdgeDrop.textFriendly>
+  <CenterDrop.textFriendly>Дружественный отряд ({0}, {1}) высадился прямо над вашей колонией!</CenterDrop.textFriendly>
+  <EdgeDrop.textWillArrive>{0_pawnsPluralDef} прибудут на шаттле.</EdgeDrop.textWillArrive>
+  <CenterDrop.textWillArrive>{0_pawnsPluralDef} высадятся из шаттла прямо у вас.</CenterDrop.textWillArrive>
+</LanguageData>

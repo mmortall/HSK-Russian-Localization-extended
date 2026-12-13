@@ -1,0 +1,42 @@
+name: HSK Russian addon
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hsk-russian-addon:
+    name: Build and verify RimWorld 1.7 addon
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Build addon from source
+        run: >-
+          ./tools/Build-HskRussianAddon.ps1
+          -UseReferenceAssemblies
+          -OutputDirectory "$env:RUNNER_TEMP/addon-output"
+          -BuildRoot "$env:RUNNER_TEMP/addon-build"
+      - name: Verify packaged addon
+        run: |
+          $archive = @(Get-ChildItem "$env:RUNNER_TEMP/addon-output/*.zip")
+          if ($archive.Count -ne 1) { throw 'Expected exactly one addon archive' }
+          ./tools/Test-HskRussianAddon.ps1 -Archive $archive[0].FullName -ExpectedRevision $env:GITHUB_SHA
+      - name: Upload ready-to-install addon
+        uses: actions/upload-artifact@v4
+        with:
+          name: HSK-Russian-Addon-${{ github.sha }}
+          path: ${{ runner.temp }}/addon-output/*
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Camera_AmbulanceChaser.description>Кровь и кишки. Чем страшнее, тем лучше.</Camera_AmbulanceChaser.description>
+  <Camera_AmbulanceChaser.label>по следам скорой помощи</Camera_AmbulanceChaser.label>
+  <Camera_Attenborough.description>Круговорот жизни и дикие животные всех размеров. Закадровый голос в комплект не входит.</Camera_Attenborough.description>
+  <Camera_Attenborough.label>Аттенборо</Camera_Attenborough.label>
+  <Camera_FlogIt.description>Антиквариат и редкости. Показывает сокровища, пылящиеся на вашем складе.</Camera_FlogIt.description>
+  <Camera_FlogIt.label>сокровища на продажу</Camera_FlogIt.label>
+  <Camera_RoyaltyWatch.description>Богатые, знаменитые и наделённые свыше правом править. Показывает их лица, наряды и интриги.</Camera_RoyaltyWatch.description>
+  <Camera_RoyaltyWatch.label>светская хроника</Camera_RoyaltyWatch.label>
+</LanguageData>

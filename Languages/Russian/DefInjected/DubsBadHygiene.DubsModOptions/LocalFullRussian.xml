@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <BladderRateD.tip>Как быстро наполняется мочевой пузырь</BladderRateD.tip>
+  <ContaminationChance.tip>Шанс для колониста заразиться от неочищенной воды</ContaminationChance.tip>
+  <FertilizerGridStrength.tip>Насколько удобрения влияют на плодородие почвы</FertilizerGridStrength.tip>
+  <FertilizerLifespan.tip>Как долго после внесения удобрений почва остаётся удобренной</FertilizerLifespan.tip>
+  <FlushSize.tip>Сколько сточных вод производится из каждого смыва</FlushSize.tip>
+  <HygieneRateD.tip>Как быстро снижается уровень гигиены</HygieneRateD.tip>
+  <IrrigationGridStrength.tip>Насколько орошение влияет на плодородие почвы</IrrigationGridStrength.tip>
+  <PipeVisibility.tip>Как отображать трубы</PipeVisibility.tip>
+  <SewageCleanupRateB.tip>Как быстро исчезают сточные воды с поверхности</SewageCleanupRateB.tip>
+  <SewageGridCapacity.tip>Сколько сточных вод может поместиться в клетку на поверхности</SewageGridCapacity.tip>
+  <SewageProcRate.tip>Как быстро очищаются сточные воды в септических резервуарах и очистке сточных вод</SewageProcRate.tip>
+  <TerrainFertilityFactor.tip>Базовое плодородие почвы</TerrainFertilityFactor.tip>
+  <ThirstRateD.tip>Как быстро усиливается жажда</ThirstRateD.tip>
+  <WaterHeatingRate.tip>Сколько горячей воды используется при мытье</WaterHeatingRate.tip>
+  <WaterPumpCapacity.tip>Производительность водяных насосов</WaterPumpCapacity.tip>
+</LanguageData>

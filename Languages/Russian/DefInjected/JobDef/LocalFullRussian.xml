@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ArmDetonatorJob.reportString>вооружая бомбу.</ArmDetonatorJob.reportString>
+  <BetterReload.reportString>перезаряжает TargetA.</BetterReload.reportString>
+  <Board.reportString>Садится в TargetA.</Board.reportString>
+  <CE_Extended_UnloadLoadoutItem.reportString>хранение TargetA.</CE_Extended_UnloadLoadoutItem.reportString>
+  <CarryItemToVehicle.reportString>Загрузка TargetA на TargetB</CarryItemToVehicle.reportString>
+  <CarryPawnToVehicle.reportString>Перенос TargetA в TargetB.</CarryPawnToVehicle.reportString>
+  <DPDraftToPosition.reportString>Переход на оборонительную позицию</DPDraftToPosition.reportString>
+  <DeployVehicle.reportString>Развертывание.</DeployVehicle.reportString>
+  <DisarmDetonatorJob.reportString>разоружение бомбы.</DisarmDetonatorJob.reportString>
+  <DisassembleVehicle.reportString>Разборка TargetA.</DisassembleVehicle.reportString>
+  <EnterAndroidPrinterCasket.reportString>забирается в капсулу принтера андроидов.</EnterAndroidPrinterCasket.reportString>
+  <EnterZGrave.reportString>забирается в могилу.</EnterZGrave.reportString>
+  <EquipFromInventory.reportString>экипирует TargetA.</EquipFromInventory.reportString>
+  <EscortVehicle.reportString>Сопровождает TargetA.</EscortVehicle.reportString>
+  <FindHuntPos.reportString>охота на TargetA.</FindHuntPos.reportString>
+  <FinishOffPawn.reportString>Добивание существа</FinishOffPawn.reportString>
+  <Floordrawing.reportString>рисует на полу.</Floordrawing.reportString>
+  <FollowVehicle.reportString>Следует за TargetA.</FollowVehicle.reportString>
+  <GiveAmmo.reportString>Передаёт TargetB персонажу TargetA.</GiveAmmo.reportString>
+  <HSK_DoFullReconstruction.reportString>реконструкция TargetB.</HSK_DoFullReconstruction.reportString>
+  <HSK_DoWashApparel.reportString>стирает одежду.</HSK_DoWashApparel.reportString>
+  <Hibernate.reportString>в спячке в TargetA.</Hibernate.reportString>
+  <IdleVehicle.reportString>Бездействует.</IdleVehicle.reportString>
+  <IdleVehicleDeSpawned.reportString>Бездействует.</IdleVehicleDeSpawned.reportString>
+  <InstallDetonator.reportString>установка детонатора.</InstallDetonator.reportString>
+  <KCSG_GoToPassage.reportString>входит в TargetA.</KCSG_GoToPassage.reportString>
+  <Lessongiving.reportString>проводит урок.</Lessongiving.reportString>
+  <Lessontaking.reportString>учится на уроке</Lessontaking.reportString>
+  <LoadUpgradeMaterials.reportString>Загрузка материалов для модернизации в TargetB.</LoadUpgradeMaterials.reportString>
+  <LoadVehicle.reportString>Загрузка TargetA на TargetB</LoadVehicle.reportString>
+  <MTA_TakeAmmo.reportString>перезаряжает TargetA.</MTA_TakeAmmo.reportString>
+  <MTA_UnloadAmmo.reportString>перезаряжает TargetA.</MTA_UnloadAmmo.reportString>
+  <ModifyWeapon.reportString>Применение модификаций TargetB на TargetA.</ModifyWeapon.reportString>
+  <NonUnoPinata_StripEquipment.reportString>снимает снаряжение.</NonUnoPinata_StripEquipment.reportString>
+  <OpportunisticAttack.reportString>атакует TargetC с помощью TargetA.</OpportunisticAttack.reportString>
+  <PS_BringToProcessor.reportString>относит TargetB к TargetA.</PS_BringToProcessor.reportString>
+  <PS_DrainFromMarkedStorage.reportString>откачивает содержимое из TargetA.</PS_DrainFromMarkedStorage.reportString>
+  <PS_FillStorage.reportString>заполнение TargetA.</PS_FillStorage.reportString>
+  <PS_PickUpProcessor.reportString>забирает продукцию из TargetA.</PS_PickUpProcessor.reportString>
+  <PaintVehicle.reportString>Покраска TargetA.</PaintVehicle.reportString>
+  <PrepareCaravan_GatheringVehicle.reportString>Загрузка грузов для TargetB.</PrepareCaravan_GatheringVehicle.reportString>
+  <Radiotalking.reportString>говорит по радио.</Radiotalking.reportString>
+  <Recharge.reportString>зарядка в TargetA.</Recharge.reportString>
+  <ReequipSecondary.reportString>снова берёт TargetA в качестве запасного оружия.</ReequipSecondary.reportString>
+  <RefuelVehicle.reportString>Заправка TargetA</RefuelVehicle.reportString>
+  <RefuelVehicleAtomic.reportString>Заправка TargetA</RefuelVehicleAtomic.reportString>
+  <ReloadAutoLoader.reportString>Перезаряжает TargetA с помощью TargetB.</ReloadAutoLoader.reportString>
+  <ReloadFromInventory.reportString>перезаряжает TargetA.</ReloadFromInventory.reportString>
+  <RemoveFuelFromVehicle.reportString>Слив топлива из TargetA</RemoveFuelFromVehicle.reportString>
+  <RepairNaturalArmor.reportString>Восстанавливает природную броню TargetA.</RepairNaturalArmor.reportString>
+  <RepairVehicle.reportString>Ремонт TargetA.</RepairVehicle.reportString>
+  <ReturnInventorySeed.reportString>Возвращаем семена.</ReturnInventorySeed.reportString>
+  <RopeAnimalToVehicle.reportString>Ведёт {0} на привязи к TargetA.</RopeAnimalToVehicle.reportString>
+  <SabotageVehicle.reportString>Саботаж TargetA.</SabotageVehicle.reportString>
+  <SocialRelaxCommonSense.reportString>отдыхает в компании.</SocialRelaxCommonSense.reportString>
+  <SolarWeb-Stratum-BuildCustomRoof.reportString>установка крыши.</SolarWeb-Stratum-BuildCustomRoof.reportString>
+  <SolarWeb-Stratum-CleanSkylight.reportString>моет окно в крыше.</SolarWeb-Stratum-CleanSkylight.reportString>
+  <SolarWeb-Stratum-DeliverRoofIngredients.reportString>переносит материалы для крыши.</SolarWeb-Stratum-DeliverRoofIngredients.reportString>
+  <SolarWeb-Stratum-GreenhouseGaze.reportString>любуется небом из теплицы.</SolarWeb-Stratum-GreenhouseGaze.reportString>
+  <SolarWeb-Stratum-OperateRetractableRoofConsole.reportString>управляет раздвижной крышей с пульта.</SolarWeb-Stratum-OperateRetractableRoofConsole.reportString>
+  <SolarWeb-Stratum-RepairCustomRoof.reportString>ремонт крыши.</SolarWeb-Stratum-RepairCustomRoof.reportString>
+  <SolarWeb-Stratum-SmoothRoof.reportString>сглаживание крыши.</SolarWeb-Stratum-SmoothRoof.reportString>
+  <SrKillMelee.reportString>атакует TargetA в ближнем бою.</SrKillMelee.reportString>
+  <TendSelf.reportString>оказывает помощь TargetA.</TendSelf.reportString>
+  <TriggerObject.reportString>активирует TargetA.</TriggerObject.reportString>
+  <Unload.reportString>разгружает TargetA.</Unload.reportString>
+  <UpgradeVehicle.reportString>Работа над TargetA.</UpgradeVehicle.reportString>
+  <UseMartialArtsTarget_NonJoy_Work.reportString>тренируется в боевых искусствах.</UseMartialArtsTarget_NonJoy_Work.reportString>
+  <UseShootingRange_NonJoy_Work.reportString>делает несколько выстрелов.</UseShootingRange_NonJoy_Work.reportString>
+  <VEF_AnimalResource.reportString>собирает продукцию у TargetA.</VEF_AnimalResource.reportString>
+  <VEF_AutoNutrition.reportString>ест.</VEF_AutoNutrition.reportString>
+  <VEF_BeatCustomFire.reportString>сбивает пламя.</VEF_BeatCustomFire.reportString>
+  <VEF_CustomizeItem.reportString>настройка TargetA.</VEF_CustomizeItem.reportString>
+  <VEF_DestroyItem.reportString>уничтожение предмета.</VEF_DestroyItem.reportString>
+  <VEF_ExtinguishCustomFireSelf.reportString>тушит на себе огонь.</VEF_ExtinguishCustomFireSelf.reportString>
+  <VEF_ExtinguishCustomFiresNearby.reportString>тушение пожаров поблизости.</VEF_ExtinguishCustomFiresNearby.reportString>
+  <VEF_ExtractFlower.reportString>извлекает цветок.</VEF_ExtractFlower.reportString>
+  <VEF_FleeAndCowerShort.reportString>спасается бегством.</VEF_FleeAndCowerShort.reportString>
+  <VEF_IngestWeird.reportString>потребляет TargetA.</VEF_IngestWeird.reportString>
+  <VEF_LayExplodingEgg.reportString>откладывание яйца.</VEF_LayExplodingEgg.reportString>
+  <VEF_RefuelSecondary.reportString>пополняет боезапас TargetA.</VEF_RefuelSecondary.reportString>
+  <VEF_ReloadWeaponTrait.reportString>перезаряжает TargetA.</VEF_ReloadWeaponTrait.reportString>
+  <VEF_RemoveWeeds.reportString>удаление сорняков.</VEF_RemoveWeeds.reportString>
+  <VEF_UseDoorTeleporter.reportString>использует TargetA для телепортации в TargetB</VEF_UseDoorTeleporter.reportString>
+  <VFEA_StandAndFaceTarget.reportString>стоит</VFEA_StandAndFaceTarget.reportString>
+  <VFEC_EquipShield.reportString>экипирует TargetA.</VFEC_EquipShield.reportString>
+  <VFEC_LeaveMap.reportString>уходит.</VFEC_LeaveMap.reportString>
+  <VFE_Loot.reportString>разграбление TargetA.</VFE_Loot.reportString>
+  <VFE_StudyBuilding.reportString>изучает TargetA.</VFE_StudyBuilding.reportString>
+  <VF_CapturePawnToVehicle.reportString>Берёт TargetA в плен и помещает в TargetB.</VF_CapturePawnToVehicle.reportString>
+  <VF_RescuePawnToVehicle.reportString>Перенос TargetA в TargetB.</VF_RescuePawnToVehicle.reportString>
+  <VQEMH_MonsterHunt.reportString>охота на TargetA.</VQEMH_MonsterHunt.reportString>
+  <VVE_CloseGarage.reportString>закрывает гаражные ворота.</VVE_CloseGarage.reportString>
+  <VVE_OpenGarage.reportString>открывает гаражные ворота.</VVE_OpenGarage.reportString>
+  <VVE_RestoreWreck.reportString>восстановление TargetA.</VVE_RestoreWreck.reportString>
+  <Workwatching.reportString>наблюдает за работой.</Workwatching.reportString>
+</LanguageData>

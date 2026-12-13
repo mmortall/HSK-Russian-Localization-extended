@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VVE_Hermano.comps.2.description>Включает и выключает охлаждение груза в рефрижераторе. Холод предотвращает порчу содержимого, но постоянно расходует топливо.</VVE_Hermano.comps.2.description>
+  <VVE_Badger.comps.3.verbs.0.label>поставить дымовую завесу</VVE_Badger.comps.3.verbs.0.label>
+  <VVE_Marshal.comps.3.verbs.0.label>поставить дымовую завесу</VVE_Marshal.comps.3.verbs.0.label>
+  <VVE_Bunsen.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Bunsen.comps.2.turrets.0.gizmoLabel>
+  <VVE_Highwayman.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Highwayman.comps.2.turrets.0.gizmoLabel>
+  <VVE_Roadkill.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Roadkill.comps.2.turrets.0.gizmoLabel>
+  <VVE_Scytheman.comps.2.turrets.0.gizmoLabel>Ракетный залп</VVE_Scytheman.comps.2.turrets.0.gizmoLabel>
+  <VVE_Toad.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Toad.comps.2.turrets.0.gizmoLabel>
+  <VVE_Bulldog.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Bulldog.comps.2.turrets.0.gizmoLabel>
+  <VVE_Tango.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Tango.comps.2.turrets.0.gizmoLabel>
+  <VVE_Badger.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Badger.comps.2.turrets.0.gizmoLabel>
+  <VVE_Burya.comps.2.turrets.0.gizmoLabel>Ракетный залп</VVE_Burya.comps.2.turrets.0.gizmoLabel>
+  <VVE_Goliath.comps.3.turrets.0.gizmoLabel>Турель «Рой»</VVE_Goliath.comps.3.turrets.0.gizmoLabel>
+  <VVE_Goliath.comps.3.turrets.1.gizmoLabel>Военная турель</VVE_Goliath.comps.3.turrets.1.gizmoLabel>
+  <VVE_Goliath.comps.3.turrets.2.gizmoLabel>Военная турель</VVE_Goliath.comps.3.turrets.2.gizmoLabel>
+  <VVE_Goliath.comps.3.turrets.3.gizmoLabel>Военная турель</VVE_Goliath.comps.3.turrets.3.gizmoLabel>
+  <VVE_Goliath.comps.3.turrets.4.gizmoLabel>Военная турель</VVE_Goliath.comps.3.turrets.4.gizmoLabel>
+  <VVE_Marshal.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Marshal.comps.2.turrets.0.gizmoLabel>
+  <VVE_Paladin.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Paladin.comps.2.turrets.0.gizmoLabel>
+  <VVE_Udar.comps.2.turrets.0.gizmoLabel>Основная турель</VVE_Udar.comps.2.turrets.0.gizmoLabel>
+  <VVE_Badger.comps.3.chargeNoun>дымовая завеса</VVE_Badger.comps.3.chargeNoun>
+  <VVE_Marshal.comps.3.chargeNoun>дымовая завеса</VVE_Marshal.comps.3.chargeNoun>
+  <VVE_Badger.comps.3.cooldownGerund>перезарядка</VVE_Badger.comps.3.cooldownGerund>
+  <VVE_Marshal.comps.3.cooldownGerund>перезарядка</VVE_Marshal.comps.3.cooldownGerund>
+  <VVE_Hermano.comps.2.label>Охлаждение груза</VVE_Hermano.comps.2.label>
+</LanguageData>

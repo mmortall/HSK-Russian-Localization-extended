@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings>
+    <li>root-&gt;[intro] [calm_adjective] [calm_sound] [calm_modifier]. [calm_purpose]</li>
+    <li>intro-&gt;Воспроизводим</li>
+    <li>intro-&gt;Транслируем</li>
+    <li>intro-&gt;Передаём в эфир</li>
+    <li>intro-&gt;Пускаем по громкой связи</li>
+    <li>calm_adjective-&gt;фоновую запись</li>
+    <li>calm_adjective-&gt;успокаивающую запись</li>
+    <li>calm_adjective-&gt;мягкую запись</li>
+    <li>calm_adjective-&gt;гипнотическую запись</li>
+    <li>calm_adjective-&gt;запись в стиле АСМР</li>
+    <li>calm_adjective-&gt;едва слышную запись</li>
+    <li>calm_adjective-&gt;сильно отфильтрованную запись</li>
+    <li>calm_adjective-&gt;запись в стиле лоу-фай</li>
+    <li>calm_sound-&gt;дождя по ржавым стальным крышам</li>
+    <li>calm_sound-&gt;звона колокольчиков в искусственном саду</li>
+    <li>calm_sound-&gt;белого шума механизмов</li>
+    <li>calm_sound-&gt;далёких китовых песен</li>
+    <li>calm_sound-&gt;мурлыканья спящей многоножки</li>
+    <li>calm_sound-&gt;журчания охладителя в трубах</li>
+    <li>calm_sound-&gt;шёпота дружелюбного ИИ</li>
+    <li>calm_sound-&gt;бульканья питательной пасты</li>
+    <li>calm_modifier-&gt;во время токсичных осадков</li>
+    <li>calm_modifier-&gt;в дождливый вторник</li>
+    <li>calm_modifier-&gt;на пустом складе</li>
+    <li>calm_modifier-&gt;так, чтобы заглушить взрывы поблизости</li>
+    <li>calm_modifier-&gt;на малой громкости</li>
+    <li>calm_purpose-&gt;Помогает снизить тревогу.</li>
+    <li>calm_purpose-&gt;Помогает работникам сохранять спокойствие.</li>
+    <li>calm_purpose-&gt;Помогает снять напряжение.</li>
+    <li>calm_purpose-&gt;Снижает давление в масштабах колонии.</li>
+    <li>calm_purpose-&gt;Заглушает голоса в стенах.</li>
+  </SolarWeb-Stratum-PA_Calming_RulePack.rulePack.rulesStrings>
+  <SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings>
+    <li>root-&gt;[intro] [insp_adjective] [insp_action] [insp_target]. [insp_purpose]</li>
+    <li>intro-&gt;Сейчас в эфире</li>
+    <li>intro-&gt;Ободряющая передача —</li>
+    <li>intro-&gt;По громкой связи —</li>
+    <li>intro-&gt;На полной громкости —</li>
+    <li>insp_adjective-&gt;героическая запись</li>
+    <li>insp_adjective-&gt;энергичная запись</li>
+    <li>insp_adjective-&gt;агрессивная запись</li>
+    <li>insp_adjective-&gt;мотивационная запись</li>
+    <li>insp_adjective-&gt;неистовая запись</li>
+    <li>insp_adjective-&gt;запись с усиленными басами</li>
+    <li>insp_action-&gt;маршей в честь</li>
+    <li>insp_action-&gt;техноритмов в честь</li>
+    <li>insp_action-&gt;соло на аккордеоне в честь</li>
+    <li>insp_action-&gt;хоровых песен в честь</li>
+    <li>insp_action-&gt;пламенных речей в честь</li>
+    <li>insp_target-&gt;промышленного комплекса</li>
+    <li>insp_target-&gt;легендарных охотников на трумбо</li>
+    <li>insp_target-&gt;инженеров на кофеине</li>
+    <li>insp_target-&gt;героических дроидов-уборщиков</li>
+    <li>insp_target-&gt;славы ручного труда</li>
+    <li>insp_purpose-&gt;Повышает производительность базы.</li>
+    <li>insp_purpose-&gt;Помогает поддерживать оптимальный темп работы.</li>
+    <li>insp_purpose-&gt;Мотивирует работников.</li>
+    <li>insp_purpose-&gt;Прогоняет усталость.</li>
+    <li>insp_purpose-&gt;Вдохновляет трудиться вдвое усерднее.</li>
+  </SolarWeb-Stratum-PA_Inspirational_RulePack.rulePack.rulesStrings>
+  <SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings>
+    <li>root-&gt;[intro] [edu_style] «[edu_topic]». [edu_purpose]</li>
+    <li>intro-&gt;Учебная передача —</li>
+    <li>intro-&gt;Аудиокнига по кругу —</li>
+    <li>intro-&gt;Трансляция семинара —</li>
+    <li>intro-&gt;Диктант —</li>
+    <li>edu_style-&gt;сухое чтение на тему</li>
+    <li>edu_style-&gt;интерактивная викторина на тему</li>
+    <li>edu_style-&gt;десятичасовая лекция на тему</li>
+    <li>edu_style-&gt;детский стишок на тему</li>
+    <li>edu_style-&gt;драматический монолог на тему</li>
+    <li>edu_topic-&gt;Налоговые кодексы миров блеска</li>
+    <li>edu_topic-&gt;Физика конструкций окраинных миров</li>
+    <li>edu_topic-&gt;Гигиена в племенах каннибалов</li>
+    <li>edu_topic-&gt;Как распознать съедобных насекомых</li>
+    <li>edu_topic-&gt;Безопасное обращение с токсичными отходами</li>
+    <li>edu_topic-&gt;Правильная осанка во время налёта</li>
+    <li>edu_purpose-&gt;Помогает учащимся расти.</li>
+    <li>edu_purpose-&gt;Расширяет кругозор поселенцев.</li>
+    <li>edu_purpose-&gt;Даёт небольшую интеллектуальную нагрузку.</li>
+    <li>edu_purpose-&gt;Помогает соблюдать правила обучения.</li>
+    <li>edu_purpose-&gt;Предотвращает застой мышления.</li>
+  </SolarWeb-Stratum-PA_Educational_RulePack.rulePack.rulesStrings>
+  <SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings>
+    <li>root-&gt;[intro] [ana_data] «[ana_process]». [ana_purpose]</li>
+    <li>intro-&gt;Повтор телеметрии —</li>
+    <li>intro-&gt;Поток данных активен —</li>
+    <li>intro-&gt;Частотный канал —</li>
+    <li>intro-&gt;Канал необработанных радиопомех —</li>
+    <li>ana_data-&gt;двоичные дампы по теме</li>
+    <li>ana_data-&gt;отслеживание в реальном времени по теме</li>
+    <li>ana_data-&gt;расшифрованные журналы радиоперехвата по теме</li>
+    <li>ana_data-&gt;химический анализ молекул по теме</li>
+    <li>ana_data-&gt;математические расчёты по теме</li>
+    <li>ana_process-&gt;Неисправный кластер механоидов</li>
+    <li>ana_process-&gt;Миграция местных белок</li>
+    <li>ana_process-&gt;Эффективность производства питательной пасты в колонии</li>
+    <li>ana_process-&gt;Траектория орбитального мусора</li>
+    <li>ana_process-&gt;Тепловыделение реактора</li>
+    <li>ana_purpose-&gt;Повышает эффективность исследований.</li>
+    <li>ana_purpose-&gt;Для тех, кто любит считать.</li>
+    <li>ana_purpose-&gt;Стимулирует работу синапсов.</li>
+    <li>ana_purpose-&gt;Помогает оптимизировать таблицы колонии.</li>
+    <li>ana_purpose-&gt;Предсказывает будущее с точностью 4%.</li>
+  </SolarWeb-Stratum-PA_Analytical_RulePack.rulePack.rulesStrings>
+  <SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings>
+    <li>root-&gt;[intro] [sleep_sound]. [sleep_effect] [sleep_purpose]</li>
+    <li>intro-&gt;Генерируем</li>
+    <li>intro-&gt;Белый шум включён. Слышно</li>
+    <li>intro-&gt;Передаём в эфир</li>
+    <li>intro-&gt;Вместо колыбельной воспроизводим</li>
+    <li>sleep_sound-&gt;глубокий подземный гул</li>
+    <li>sleep_sound-&gt;ритмичный шум сброса давления в гидравлике</li>
+    <li>sleep_sound-&gt;монотонное чтение сводки погоды</li>
+    <li>sleep_sound-&gt;имитацию сердцебиения муффало</li>
+    <li>sleep_sound-&gt;тихое гудение люминесцентных ламп</li>
+    <li>sleep_effect-&gt;Звук мгновенно усыпляет.</li>
+    <li>sleep_effect-&gt;Звук замедляет активность мозга.</li>
+    <li>sleep_effect-&gt;Звук погружает в состояние, похожее на сон без сновидений.</li>
+    <li>sleep_effect-&gt;Звук отдалённо напоминает машинное отделение.</li>
+    <li>sleep_purpose-&gt;Помогает отдохнуть.</li>
+    <li>sleep_purpose-&gt;Для сна без сновидений.</li>
+    <li>sleep_purpose-&gt;Подавляет кошмары.</li>
+    <li>sleep_purpose-&gt;Поощряет спокойное послушание.</li>
+    <li>sleep_purpose-&gt;Помогает поселенцам оставаться в постели.</li>
+  </SolarWeb-Stratum-PA_SleepAid_RulePack.rulePack.rulesStrings>
+</LanguageData>

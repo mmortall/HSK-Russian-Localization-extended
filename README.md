@@ -1,0 +1,66 @@
+# HSK Russian Localization Extended
+
+[![Build addon](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml/badge.svg)](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml)
+
+Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русский перевод и исправления локализации для HSK Alpha / RimWorld 1.7.
+
+## Русский
+
+Аддон дополняет недостающий русский перевод и исправляет ошибки существующей локализации: неверный смысл, пропущенные параметры и некорректные поля перевода. Файлы других модов не заменяются. Корректирующие замены проверяют исходный текст перед применением.
+
+### Скачать и установить
+
+1. Откройте [последние CI-сборки](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml) и выберите успешный запуск ветки `main`.
+2. Скачайте `HSK-Russian-Addon-<commit>` из раздела **Artifacts**. Для скачивания GitHub требует вход в аккаунт. Артефакты хранятся 30 дней.
+3. Распакуйте скачанный артефакт. Внутри находятся ZIP аддона и файл SHA-256. Распакуйте внутренний ZIP в `RimWorld/Mods`.
+4. Включите **HSK Russian Localization Extended** после переводимых модов. Требуется Harmony. Выберите русский язык и перезапустите игру.
+
+Готовый ZIP содержит DLL; компилировать её для установки не нужно. Package ID остаётся `local.hsk.russian.supplement`: при переходе со старого аддона замените его папку и не включайте обе копии одновременно.
+
+[PDF: изменения относительно исходной HSK Alpha](docs/localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf) · [Подробный обзор](docs/localization/1.7-ru/REVIEW.md) · [Обоснование исправлений](docs/localization/1.7-ru/RATIONALE.ru.md)
+
+Переводы и код совместимости перенесены из [нашей HSK-ветки](https://github.com/mmortall/Hardcore-SK/tree/c1e7b557b766ab246662bf3818816c998a314f7b/Mods/Local-HSK-Russian-Supplement). PDF сохранён без изменений: это отчёт о локализации, а не описание нового репозитория и CI. Life Lessons, Settlement Threats и игровые механики Wooden Weapon Recycling распространяются отдельно.
+
+### Проверка
+
+В исходном изолированном профиле RimWorld 1.7.5028 с 183 модами прошли 685 проверок текстов. Отчёт не содержит общих ошибок загрузки, DefInjected и отсутствующих keyed-переводов; в нём остаются 406 предупреждений о числе аргументов и 89 keyed-значений, совпадающих с английскими. [Полный отчёт и ограничения](docs/localization/1.7-ru/ADDON-VALIDATION.md).
+
+CI компилирует DLL и проверяет архив: ревизию исходников, SHA-256 каждого файла, XML/JSON и отсутствие DLL зависимостей. CI не запускает игру. Перенос в новый репозиторий не является новым игровым тестированием.
+
+## English
+
+This standalone addon fills missing Russian translations and fixes translation errors, missing string parameters and invalid translation fields for HSK Alpha / RimWorld 1.7. It applies corrections at load time without replacing other mods' files. Corrective replacements check the original text before applying.
+
+### Download and install
+
+Open [CI builds](https://github.com/mmortall/HSK-Russian-Localization-extended/actions/workflows/hsk-russian-addon.yml), select a successful `main` run and download `HSK-Russian-Addon-<commit>` from **Artifacts**. GitHub requires sign-in; artifacts expire after 30 days. Unpack the artifact, then extract the enclosed addon ZIP into `RimWorld/Mods`. The checksum file is alongside the ZIP.
+
+Enable **HSK Russian Localization Extended** after the mods it translates, keep Harmony enabled, select Russian and restart. The ZIP includes the compiled DLL. The package ID remains `local.hsk.russian.supplement`; replace the old addon directory and keep only one copy enabled.
+
+The linked Russian PDF compares localization against the original HSK Alpha. It is unchanged from the source fork and does not describe this repository migration or CI. The earlier isolated game run checked 685 values in a 183-mod profile; remaining warnings and scope limits are documented in the validation report. CI validates compilation and packaging, not gameplay or every optional mod combination.
+
+## Build
+
+PowerShell 7 and .NET SDK 10 are required. No game installation or Steam credentials are needed for reference-assembly builds:
+
+```powershell
+./tools/Build-HskRussianAddon.ps1 -UseReferenceAssemblies -OutputDirectory ./artifacts
+```
+
+The build pins `Krafs.Rimworld.Ref` 1.7.5028 and `Lib.Harmony` 3.0.0-rc.7, matching the Harmony version used by the source HSK branch. Neither dependency DLL is bundled. You can instead compile against a local RimWorld 1.7 installation by omitting `-UseReferenceAssemblies` and passing `-RimWorldRoot` if needed. `-BuildRoot` selects temporary build storage.
+
+To verify an archive from a clean revision:
+
+```powershell
+./tools/Test-HskRussianAddon.ps1 -Archive ./artifacts/HSK-Russian-Addon-<commit>.zip -ExpectedRevision <full-commit-sha>
+```
+
+A dirty source tree produces a `-working` ZIP and is rejected by clean-revision validation. Keep output outside the checkout for clean CI builds, or use the ignored `artifacts` directory.
+
+## Continuous integration
+
+Every push to `main`, every pull request and manual **Run workflow** compiles the addon, verifies the ZIP and uploads ZIP plus SHA-256 as an artifact. CI does not publish releases or modify branches. The repository is independent of the full HSK checkout.
+
+## Credits and provenance
+
+See [CREDITS.md](CREDITS.md) and [import provenance](docs/import-provenance.json). Original game/mod authors and translators retain their rights; no new blanket license is asserted for third-party material. This is a community addon, not an official Ludeon or HardcoreSK release.

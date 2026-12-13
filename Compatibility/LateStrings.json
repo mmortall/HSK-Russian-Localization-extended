@@ -1,0 +1,128 @@
+[
+  {
+    "Type": "Verse.ThingDef",
+    "Name": "ScytherBlade",
+    "Path": "description",
+    "English": "Mechanoid close-range weapon.",
+    "Russian": "Оружие механоидов для ближнего боя."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericMeal",
+    "Path": "description",
+    "English": "Generic Loadout for perishable meals.  Intended for compatibility with pawns automatically picking up a meal for themself.",
+    "Russian": "Универсальный набор скоропортящейся еды. Совместим с автоматическим подбором еды для себя."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericRawFood",
+    "Path": "description",
+    "English": "Generic Loadout for Raw Food.  Intended for compatibility with pawns automatically picking up raw food to train animals.",
+    "Russian": "Универсальный набор сырой еды. Совместим с автоматическим подбором корма для дрессировки животных."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericDrugs",
+    "Path": "description",
+    "English": "Generic Loadout for Drugs.  Intended for compatibility with pawns automatically picking up drugs in compliance with drug policies.",
+    "Russian": "Универсальный набор препаратов. Совместим с автоматическим подбором препаратов по назначенной политике."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericMedicine",
+    "Path": "description",
+    "English": "Generic Loadout for Medicine.  Intended for pawns which will handle triage activities.",
+    "Russian": "Универсальный набор медикаментов для поселенцев, которые оказывают первую помощь."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericAmmo-Gun_SKS",
+    "Path": "description",
+    "English": "Generic Loadout ammo for SKS. Intended for generic collection of ammo for given gun.",
+    "Russian": "Универсальный набор боеприпасов для карабина СКС."
+  },
+  {
+    "Type": "CombatExtended.LoadoutGenericDef",
+    "Name": "GenericAmmo-Gun_RPD_HMC",
+    "Path": "description",
+    "English": "Generic Loadout ammo for RPD. Intended for generic collection of ammo for given gun.",
+    "Russian": "Универсальный набор боеприпасов для пулемёта РПД."
+  },
+  {
+    "Type": "Verse.DesignatorDropdownGroupDef",
+    "Name": "VCEO_VehicleGroup_oskarpotockivanillavehiclesexpandedtier3",
+    "Path": "label",
+    "English": "VVE Tier 3",
+    "Russian": "VVE — уровень 3"
+  },
+  {
+    "Type": "RimWorld.HairDef",
+    "Name": "ShavedFemale",
+    "Path": "label",
+    "English": "shaved",
+    "Russian": "выбритый"
+  },
+  {
+    "Type": "RimWorld.ScenPartDef",
+    "Name": "StartingHumanlikes",
+    "Path": "label",
+    "English": "Starting with Humanlikes",
+    "Russian": "Начать с человекоподобными"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Name": "ScytherBlade",
+    "Path": "label",
+    "English": "Scyther Blade",
+    "Russian": "Клинок жнеца"
+  },
+  {
+    "Type": "TD_Find_Lib.ThingQueryCategoryDef",
+    "Name": "UnnamedDef",
+    "Path": "label",
+    "English": "Ideology",
+    "Russian": "Идеология"
+  },
+  {
+    "Type": "RimWorld.PawnColumnDef",
+    "Name": "Gender",
+    "Path": "headerTip",
+    "English": "Gender",
+    "Russian": "Пол"
+  },
+  {
+    "Type": "RimWorld.PawnColumnDef",
+    "Name": "LifeStage",
+    "Path": "headerTip",
+    "English": "Lifestage",
+    "Russian": "Возрастная стадия"
+  },
+  {
+    "Type": "RimWorld.PawnColumnDef",
+    "Name": "Pregnant",
+    "Path": "headerTip",
+    "English": "Pregnant",
+    "Russian": "Беременность"
+  },
+  {
+    "Type": "RimWorld.PawnColumnDef",
+    "Name": "Predator",
+    "Path": "headerTip",
+    "English": "Predator",
+    "Russian": "Хищник"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Name": "TentDeployed",
+    "Path": "comps.0.useLabel",
+    "English": "Pack the tent",
+    "Russian": "Свернуть палатку"
+  },
+  {
+    "English": "Ideology and certainty\n\nЩелкните правой кнопкой, чтобы удалить столбец. Зажмите левую кнопку и перетащите для перемещения.",
+    "Name": "Numbers_Ideology",
+    "Russian": "Идеология и убеждённость\n\nЩёлкните правой кнопкой, чтобы удалить столбец. Для перемещения перетащите его левой кнопкой.",
+    "Path": "headerTip",
+    "Type": "RimWorld.PawnColumnDef"
+  }
+]

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <BuildingCollisionMultiplier.label>Урон при столкновении</BuildingCollisionMultiplier.label>
+  <BuildingCollisionRecoilMultiplier.label>Получаемый урон при столкновении</BuildingCollisionRecoilMultiplier.label>
+  <ChargeRate.formatString>{0}/день</ChargeRate.formatString>
+  <ChargeRate.label>Скорость зарядки</ChargeRate.label>
+  <DischargeRate.formatString>{0}/день</DischargeRate.formatString>
+  <DischargeRate.label>Скорость разрядки</DischargeRate.label>
+  <FuelCapacity.label>Вместимость бака</FuelCapacity.label>
+  <FuelConsumptionRate.formatString>{0}/день</FuelConsumptionRate.formatString>
+  <FuelConsumptionRate.label>Расход топлива</FuelConsumptionRate.label>
+  <OffRoadMultiplier.label>Затраты на движение по бездорожью</OffRoadMultiplier.label>
+  <PawnCollisionMultiplier.label>Урон при столкновении</PawnCollisionMultiplier.label>
+  <PawnCollisionRecoilMultiplier.label>Получаемый урон при столкновении</PawnCollisionRecoilMultiplier.label>
+  <WinterCostMultiplier.label>Затраты на движение зимой</WinterCostMultiplier.label>
+  <WorldSpeedMultiplier.label>Скорость на карте мира</WorldSpeedMultiplier.label>
+</LanguageData>

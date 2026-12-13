@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <RimatomicsPlusPlus_Nuked.label>поражение ядерным взрывом</RimatomicsPlusPlus_Nuked.label>
+  <VF_BoardAirVehicle.label>посадка в воздушный транспорт</VF_BoardAirVehicle.label>
+  <VF_BoardLandVehicle.label>посадка в наземный транспорт</VF_BoardLandVehicle.label>
+  <VF_BoardSeaVehicle.label>посадка на судно</VF_BoardSeaVehicle.label>
+  <VF_BoardUniversalVehicle.label>посадка в универсальный транспорт</VF_BoardUniversalVehicle.label>
+  <VF_BoardedAirVehicle.label>в воздушном транспорте</VF_BoardedAirVehicle.label>
+  <VF_BoardedLandVehicle.label>в наземном транспорте</VF_BoardedLandVehicle.label>
+  <VF_BoardedSeaVehicle.label>на борту судна</VF_BoardedSeaVehicle.label>
+  <VF_BoardedUniversalVehicle.label>в универсальном транспорте</VF_BoardedUniversalVehicle.label>
+</LanguageData>

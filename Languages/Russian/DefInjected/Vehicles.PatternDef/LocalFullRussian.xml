@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Abstract_Large.label>Крупная абстракция</Abstract_Large.label>
+  <Abstract_Medium.label>Средняя абстракция</Abstract_Medium.label>
+  <Default.label>По умолчанию</Default.label>
+  <Digital.label>Цифровой</Digital.label>
+  <Hearts.label>Сердца</Hearts.label>
+  <Hexagon.label>Шестиугольник</Hexagon.label>
+  <Lizard.label>Ящерица</Lizard.label>
+  <Panther.label>Пантера</Panther.label>
+  <Polygon.label>Многоугольники</Polygon.label>
+  <Rusty.label>Ржавчина</Rusty.label>
+  <Tiger.label>Тигр</Tiger.label>
+  <TigerStripes.label>Тигровые полосы</TigerStripes.label>
+  <VVE_8bit.label>8 бит</VVE_8bit.label>
+  <VVE_Blocky.label>Блоки</VVE_Blocky.label>
+  <VVE_CallOfDuty.label>Call of Duty</VVE_CallOfDuty.label>
+  <VVE_Dots.label>Точки</VVE_Dots.label>
+  <VVE_GeometricGrunge.label>Геометрический гранж</VVE_GeometricGrunge.label>
+  <VVE_Gloss.label>Глянец</VVE_Gloss.label>
+  <VVE_Grunge.label>Гранж</VVE_Grunge.label>
+  <VVE_Marble.label>Мрамор</VVE_Marble.label>
+  <VVE_Painted.label>Нарисованный</VVE_Painted.label>
+  <VVE_Processor.label>Процессор</VVE_Processor.label>
+  <VVE_Reactive.label>Реагирующий</VVE_Reactive.label>
+  <VVE_Rocky.label>Каменистый</VVE_Rocky.label>
+  <VVE_Savannah.label>Саванна</VVE_Savannah.label>
+  <VVE_Shine.label>Блеск</VVE_Shine.label>
+  <VVE_Smudges.label>Пятна</VVE_Smudges.label>
+  <VVE_Splatter.label>Брызги</VVE_Splatter.label>
+  <VVE_Stamped.label>Штампованный</VVE_Stamped.label>
+  <VVE_Streaky.label>Полосы</VVE_Streaky.label>
+  <VVE_Vinyl.label>Винил</VVE_Vinyl.label>
+  <VVE_Wildcat.label>Дикий кот</VVE_Wildcat.label>
+  <Waves.label>Волны</Waves.label>
+  <Woodland.label>Лесной</Woodland.label>
+  <ZigZag.label>Зигзаг</ZigZag.label>
+</LanguageData>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Ammo110x384mmDoomCell.label>ячейка «Судный день» 110x384 мм</Ammo110x384mmDoomCell.label>
+  <Ammo120mmMortarShells.label>120-мм минометный снаряд</Ammo120mmMortarShells.label>
+  <Ammo127x55mmAR.label>12,7×55 мм СЦ-130</Ammo127x55mmAR.label>
+  <Ammo12Mag.label>12-й калибр «Магнум»</Ammo12Mag.label>
+  <Ammo338LM.label>338 Лапуа Магнум</Ammo338LM.label>
+  <Ammo408CT.label>.408 CheyTac</Ammo408CT.label>
+  <Ammo5x50mmCaseless.label>бесгильзовый патрон 5x50 мм</Ammo5x50mmCaseless.label>
+  <Ammo66mmThermalBolts.label>66-мм тепловой болт</Ammo66mmThermalBolts.label>
+  <Ammo67x29mm.label>6,7×29 мм «Магнум»</Ammo67x29mm.label>
+  <Ammo700NE.label>.700 Nitro Express</Ammo700NE.label>
+  <Ammo762x25mmTT.label>7,62х25 мм Тула Токарев</Ammo762x25mmTT.label>
+  <Ammo80mmRocket.label>80-мм ракета S8</Ammo80mmRocket.label>
+  <AmmoCannonBalls_HMC.label>пушечное ядро</AmmoCannonBalls_HMC.label>
+  <AmmoChargedRockets.label>Заряженные ракеты</AmmoChargedRockets.label>
+  <AmmoGaussCharged.label>Заряд Гаусса</AmmoGaussCharged.label>
+  <AmmoNail.label>гвоздь</AmmoNail.label>
+  <AmmoSlingBalls.label>снаряды для пращи</AmmoSlingBalls.label>
+  <AmmoTOW2A.label>152-мм ПТУР</AmmoTOW2A.label>
+  <BuildingsNeatStorage.label>Хранение</BuildingsNeatStorage.label>
+  <CONN_BodyPartsArtificial.label>кибернетический</CONN_BodyPartsArtificial.label>
+  <Coins.label>монеты</Coins.label>
+  <CoresAndChips.label>ядра и чипы</CoresAndChips.label>
+  <GeneticItems.label>Генетика</GeneticItems.label>
+  <HeadgearMechanitor.label>Головные уборы механитора</HeadgearMechanitor.label>
+  <KidsApparel.label>Дети</KidsApparel.label>
+  <VFEC_Shields.label>щиты</VFEC_Shields.label>
+</LanguageData>

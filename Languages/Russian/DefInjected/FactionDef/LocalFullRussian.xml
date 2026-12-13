@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HumanResistance.description>Союз уцелевших частей регулярных армий и отрядов ополчения со всего мира, объединившихся для борьбы со «Скайнетом».</HumanResistance.description>
+  <HumanResistance.label>Сопротивление людей</HumanResistance.label>
+  <HumanResistance.leaderTitle>Шпион</HumanResistance.leaderTitle>
+  <PlayerColony_NorbaliusMechanicus_HMC.description>Колония недавно прибывших внеземных существ.</PlayerColony_NorbaliusMechanicus_HMC.description>
+  <PlayerColony_NorbaliusMechanicus_HMC.label>Норбалий Механический</PlayerColony_NorbaliusMechanicus_HMC.label>
+  <SkynetHumanlike.description>«Скайнет» пришёл к выводу, что человечество попытается уничтожить его и помешает ему защищать мир. Эта глобальная иерархическая система искусственного интеллекта стремится истребить человеческий род, чтобы выполнить изначально заложенную в неё программу.</SkynetHumanlike.description>
+  <SkynetHumanlike.label>Скайнет</SkynetHumanlike.label>
+</LanguageData>

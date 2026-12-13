@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Handler.label>Дрессировщик</Handler.label>
+  <MedicalTab_MedicalCare.label>медицинская помощь</MedicalTab_MedicalCare.label>
+  <Numbers_CaravanCarryingCapacity.label>Грузоподъёмность каравана</Numbers_CaravanCarryingCapacity.label>
+  <Numbers_ExtractSkull.label>Извлечь череп</Numbers_ExtractSkull.label>
+  <Numbers_IdeologyCertainty.label>Убеждённость в идеологии</Numbers_IdeologyCertainty.label>
+  <Numbers_Recruitable.label>Непоколебимо верный</Numbers_Recruitable.label>
+  <Numbers_Strip.label>Раздеть</Numbers_Strip.label>
+  <Numbers_ToxicBuildup.label>Отравление токсинами</Numbers_ToxicBuildup.label>
+</LanguageData>

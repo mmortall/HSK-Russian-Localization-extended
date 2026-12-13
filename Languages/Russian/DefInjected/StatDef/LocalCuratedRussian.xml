@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <StuffPower_Armor_Sharp.formatString>{0} мм RHA</StuffPower_Armor_Sharp.formatString>
+  <StuffPower_Armor_Blunt.formatString>{0} МПа</StuffPower_Armor_Blunt.formatString>
+  <VEF_VerbRangeFactor.labelForFullStatList>множитель дальности оружия (персонажи)</VEF_VerbRangeFactor.labelForFullStatList>
+  <ToughnessRating.labelForFullStatList>Прочность (характеристика оружия)</ToughnessRating.labelForFullStatList>
+  <VEF_MassCarryCapacity.formatStringUnfinalized>{0} кг</VEF_MassCarryCapacity.formatStringUnfinalized>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HSK_AllowUnmarkedApparel.description>Одежда без отметок о носке или участии в бою.</HSK_AllowUnmarkedApparel.description>
+  <HSK_AllowUnmarkedApparel.label>немаркированная одежда</HSK_AllowUnmarkedApparel.label>
+  <NuclearFuelNew.description>Разрешить хранить здесь свежее топливо.</NuclearFuelNew.description>
+  <NuclearFuelNew.label>Разрешить новое топливо</NuclearFuelNew.label>
+  <NuclearFuelUsed.description>Разрешить хранить использованное топливо здесь.</NuclearFuelUsed.description>
+  <NuclearFuelUsed.label>Разрешить использованное топливо</NuclearFuelUsed.label>
+</LanguageData>

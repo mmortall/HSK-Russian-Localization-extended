@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <CSP_MechCarryBulkUpgrade.description>Повышает допустимый объём, вес груза и грузоподъёмность каждого транспортного дрона на 10. Можно изучить до пяти раз.</CSP_MechCarryBulkUpgrade.description>
+  <CSP_MechCarryBulkUpgrade.label>Увеличение грузоподъёмности механоидов</CSP_MechCarryBulkUpgrade.label>
+  <CSP_MechChargerUpgrade.description>Обновите внутренний адаптер питания, чтобы удвоить скорость зарядки.</CSP_MechChargerUpgrade.description>
+  <CSP_MechChargerUpgrade.label>Улучшение зарядной станции механоидов</CSP_MechChargerUpgrade.label>
+  <CSP_MechEnergyReductionI.description>Оптимизируйте аккумулятор всех механоидов, уменьшив их энергопотребление на 20%.</CSP_MechEnergyReductionI.description>
+  <CSP_MechEnergyReductionI.label>Оптимизация энергопотребления механоидов I</CSP_MechEnergyReductionI.label>
+  <MechSerumProduction.description>Долгие исследования позволили воспроизвести механитные сыворотки. Для их изготовления нужны выдающийся мастер и очень дорогие материалы, но за возможность обмануть саму смерть стоит заплатить.</MechSerumProduction.description>
+  <MechSerumProduction.label>Производство механитных сывороток</MechSerumProduction.label>
+  <VVE_BattleTanks.description>Научитесь строить боевые танки с тяжёлой бронёй и разнообразным вооружением. Для начала исследования найдите и восстановите разбитую машину «Маршал».</VVE_BattleTanks.description>
+  <VVE_BattleTanks.label>боевые танки</VVE_BattleTanks.label>
+  <VVE_BigRigs.description>Научитесь строить вместительные грузовики для дальних рейсов. Для начала исследования найдите и восстановите разбитую машину «Тягач» или «Эрмано».</VVE_BigRigs.description>
+  <VVE_BigRigs.label>тягачи</VVE_BigRigs.label>
+  <VVE_Cherokee.description>Научитесь строить двухвинтовые грузовые вертолёты, перевозящие по воздуху тысячи килограммов ресурсов. Для начала исследования найдите и восстановите разбитый вертолёт «Чероки».</VVE_Cherokee.description>
+  <VVE_Cherokee.label>чероки</VVE_Cherokee.label>
+  <VVE_ClassicCars.description>Научитесь строить стильные классические автомобили. Для начала исследования найдите и восстановите разбитую машину «Спрингбок».</VVE_ClassicCars.description>
+  <VVE_ClassicCars.label>классические автомобили</VVE_ClassicCars.label>
+  <VVE_LightArmoredVehicles.description>Научитесь строить лёгкие бронемашины для перевозки пехоты и огневой поддержки. Для начала исследования найдите и восстановите разбитую машину «Паладин» или «Барсук».</VVE_LightArmoredVehicles.description>
+  <VVE_LightArmoredVehicles.label>легкая бронетехника</VVE_LightArmoredVehicles.label>
+  <VVE_Louie.description>Научитесь строить большие транспортные вертолёты для переброски грузов и войск на большие расстояния. Для начала исследования найдите и восстановите разбитый вертолёт «Луи».</VVE_Louie.description>
+  <VVE_Louie.label>луи</VVE_Louie.label>
+  <VVE_OffroadJeeps.description>Научитесь строить внедорожники, легко преодолевающие любую местность. Для начала исследования найдите и восстановите разбитую машину «Кочевник».</VVE_OffroadJeeps.description>
+  <VVE_OffroadJeeps.label>внедорожные джипы</VVE_OffroadJeeps.label>
+  <VVE_RocketArtillery.description>Научитесь строить системы залпового огня, способные накрыть ракетами целый район. Для начала исследования найдите и восстановите разбитую машину «Буря».</VVE_RocketArtillery.description>
+  <VVE_RocketArtillery.label>ракетная артиллерия</VVE_RocketArtillery.label>
+  <VVE_SelfpropelledArtillery.description>Научитесь строить мощные самоходные артиллерийские установки для обстрела противника на местной карте. Для начала исследования найдите и восстановите разбитую машину «Удар».</VVE_SelfpropelledArtillery.description>
+  <VVE_SelfpropelledArtillery.label>самоходная артиллерия</VVE_SelfpropelledArtillery.label>
+  <VVE_SiegePods.description>Научитесь строить осадные капсулы, которые служат временными передвижными базами при штурме вражеской территории. Для начала исследования найдите и восстановите разбитую капсулу «Голиаф».</VVE_SiegePods.description>
+  <VVE_SiegePods.label>осадные капсулы</VVE_SiegePods.label>
+  <VVE_SuperCars.description>Научитесь строить роскошные скоростные суперкары. Для начала исследования найдите и восстановите разбитую машину «Молния».</VVE_SuperCars.description>
+  <VVE_SuperCars.label>суперкары</VVE_SuperCars.label>
+</LanguageData>

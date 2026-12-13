@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "RimWorld.QuestScriptDef",
+    "Path": "RefugeeBetrayal.questContentRules.rulesStrings",
+    "File": "Script_Hospitality_Refugee.xml",
+    "Previous": "betrayalOfferFailedBecauseRecruitedLetterLabel->Betrayal reward retracted",
+    "Russian": "betrayalOfferFailedBecauseRecruitedLetterLabel->Награда за предательство отозвана"
+  },
+  {
+    "Type": "Verse.RulePackDef",
+    "Path": "DamageEvent_Include.rulePack.rulesStrings",
+    "File": "RulePacks_DamageEvent.xml",
+    "Previous": "r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count!=0)->[damageSource] [RECIPIENT_nameDef], [destroyed_participle] [RECIPIENT_possessive] [destroyed_targets] and [damaged_participle] [RECIPIENT_possessive] [damaged_targets].",
+    "Russian": "r_logentry(recipient_part_destroyed_count!=0,recipient_part_damaged_count!=0)->[damageSource] [RECIPIENT_nameDef], [destroyed_participle] [RECIPIENT_possessive] [destroyed_targets] и [damaged_participle] [RECIPIENT_possessive] [damaged_targets]."
+  },
+  {
+    "Type": "RimWorld.QuestScriptDef",
+    "Path": "ThreatReward_Manhunters_Joiner.questNameRules.rulesStrings",
+    "File": "Scripts_JoinerThreat.xml",
+    "Previous": "questName(animalCount>=2)->[animalKind_labelPlural] and [joiner_nameDef]",
+    "Russian": "questName(animalCount>=2)->[animalKind_labelPlural] и [joiner_nameDef]"
+  },
+  {
+    "Type": "RimWorld.QuestScriptDef",
+    "Path": "Hospitality_Refugee.questDescriptionRules.rulesStrings",
+    "File": "Script_Hospitality_Refugee.xml",
+    "Previous": "lodgersPreposition(lodgerCount==1)->[asker_objective]self",
+    "Russian": "lodgersPreposition(lodgerCount==1)->себя"
+  },
+  {
+    "Type": "RimWorld.QuestScriptDef",
+    "Path": "Hospitality_Refugee.questDescriptionRules.rulesStrings",
+    "File": "Script_Hospitality_Refugee.xml",
+    "Previous": "lodgersPreposition(lodgerCount>=2)->themselves",
+    "Russian": "lodgersPreposition(lodgerCount>=2)->себя"
+  }
+]

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <CynapseCustomAdulthood.description>[PAWN_nameDef] сторонится людей. Почти всё [PAWN_possessive] время проходит в четырёх стенах. Чтобы выжить, [PAWN_pronoun] дрессирует и продаёт почтовых крыс.</CynapseCustomAdulthood.description>
+  <CynapseCustomAdulthood.title>отшельник</CynapseCustomAdulthood.title>
+  <CynapseCustomAdulthood.titleShort>отшельник</CynapseCustomAdulthood.titleShort>
+  <CynapseCustomChildhood.description>[PAWN_nameDef] разбирает и собирает электронные устройства, чтобы понять, как они работают. На это уходит почти всё [PAWN_possessive] время. [PAWN_nameDef] так увлекается этим занятием, что [PAWN_pronoun] совсем забывает о людях и [PAWN_possessive] круг общения остаётся узким.</CynapseCustomChildhood.description>
+  <CynapseCustomChildhood.title>умелец</CynapseCustomChildhood.title>
+  <CynapseCustomChildhood.titleShort>умелец</CynapseCustomChildhood.titleShort>
+  <FeyCustomAdulthood.description>[PAWN_nameDef] ведёт настольные ролевые игры ради общения с людьми. На это уходит всё [PAWN_possessive] время. Игра меняется каждый год, но [PAWN_possessive] миры и истории неизменно нравятся игрокам.</FeyCustomAdulthood.description>
+  <FeyCustomAdulthood.title>мастер игры</FeyCustomAdulthood.title>
+  <FeyCustomAdulthood.titleShort>мастер игры</FeyCustomAdulthood.titleShort>
+  <FeyCustomChildhood.description>[PAWN_nameDef] растёт под опекой взрослых в аркологии мира-города. От скуки [PAWN_objective] спасают настольные военные игры и раскрашивание миниатюр. Хотя [PAWN_pronoun] играет неважно, это увлечение сближает [PAWN_objective] с другими людьми.</FeyCustomChildhood.description>
+  <FeyCustomChildhood.title>фанат военных игр</FeyCustomChildhood.title>
+  <FeyCustomChildhood.titleShort>фанат военных игр</FeyCustomChildhood.titleShort>
+  <JoeCustomAdulthood.description>[PAWN_nameDef] увлекался разработкой игр и жил в бесконечном круговороте грандиозных замыслов и незаконченных проектов.</JoeCustomAdulthood.description>
+  <JoeCustomAdulthood.title>разработчик игр</JoeCustomAdulthood.title>
+  <JoeCustomAdulthood.titleShort>разработчик игр</JoeCustomAdulthood.titleShort>
+  <JoeCustomChildhood.description>[PAWN_nameDef] родом из семьи музыкантов. Когда настают тяжёлые времена, [PAWN_pronoun] вынужденно зарабатывает игрой на барабанах в бродячей группе.</JoeCustomChildhood.description>
+  <JoeCustomChildhood.title>барабанщик</JoeCustomChildhood.title>
+  <JoeCustomChildhood.titleShort>барабанщик</JoeCustomChildhood.titleShort>
+  <LiamCustomAdulthood.description>На мирной высокоразвитой планете [PAWN_nameDef] разрабатывал сверхреалистичный симулятор военных преступлений.</LiamCustomAdulthood.description>
+  <LiamCustomAdulthood.title>разработчик симуляторов</LiamCustomAdulthood.title>
+  <LiamCustomAdulthood.titleShort>разработчик симуляторов</LiamCustomAdulthood.titleShort>
+  <LiamCustomChildhood.description>[PAWN_nameDef] родом из утопического мира. С детства [PAWN_pronoun] настолько увлекается симуляторами, что проводит в виртуальном мире слишком много времени.</LiamCustomChildhood.description>
+  <LiamCustomChildhood.title>фанат симуляторов</LiamCustomChildhood.title>
+  <LiamCustomChildhood.titleShort>фанат симуляторов</LiamCustomChildhood.titleShort>
+  <MateCustomAdulthood.description>После увольнения из межпланетной мегакорпорации [PAWN_nameDef] несколько лет борется с разочарованием и алкогольной зависимостью.\n\nВ конце концов [PAWN_pronoun] начинает зарабатывать музыкой на борту космического грузовоза, развлекая команду старинным блюзом и народными песнями под аккомпанемент потрёпанной гитары.</MateCustomAdulthood.description>
+  <MateCustomAdulthood.title>уличный музыкант</MateCustomAdulthood.title>
+  <MateCustomAdulthood.titleShort>уличный музыкант</MateCustomAdulthood.titleShort>
+  <MateCustomChildhood.description>[PAWN_nameDef] мечтает о славе художника. Почти всё [PAWN_possessive] детство проходит в мечтах о том, как [PAWN_possessive] творения поразят людей.</MateCustomChildhood.description>
+  <MateCustomChildhood.title>любопытный ребенок</MateCustomChildhood.title>
+  <MateCustomChildhood.titleShort>любопытный ребенок</MateCustomChildhood.titleShort>
+  <NathanCustomAdulthood.description>[PAWN_nameDef] вырубает жильё в склонах холмов и гор и добывает там полезные ископаемые. Со временем [PAWN_pronoun] привыкает пробивать ходы в скалах и укреплять стены пещер.</NathanCustomAdulthood.description>
+  <NathanCustomAdulthood.title>землекоп</NathanCustomAdulthood.title>
+  <NathanCustomAdulthood.titleShort>землекоп</NathanCustomAdulthood.titleShort>
+  <NathanCustomChildhood.description>[PAWN_nameDef] растёт в огромном лабиринте пещер в толще горы. Вместе со взрослыми [PAWN_pronoun] обустраивает глубинные пещеры и поддерживает их в порядке.</NathanCustomChildhood.description>
+  <NathanCustomChildhood.title>пещерный ребенок</NathanCustomChildhood.title>
+  <NathanCustomChildhood.titleShort>пещерный ребенок</NathanCustomChildhood.titleShort>
+  <OskarCustomAdulthood.description>[PAWN_nameDef] разрабатывает боевые модификации для солдат на передовой.\n\nОднажды ночью [PAWN_nameDef] видит во сне всех, кто погиб из-за [PAWN_possessive] изобретений. После этого кошмара [PAWN_pronoun] решает отправиться на окраинные миры, где [PAWN_possessive] навыки послужат добру.</OskarCustomAdulthood.description>
+  <OskarCustomAdulthood.title>создатель модов</OskarCustomAdulthood.title>
+  <OskarCustomAdulthood.titleShort>моддер</OskarCustomAdulthood.titleShort>
+  <OskarCustomChildhood.description>[PAWN_nameDef] родом с тёмной окраины мира-города, всегда обращённого к звезде одной стороной. После ссоры [PAWN_possessive] отец продаёт [PAWN_objective] в рабство местному правителю.\n\nПод страхом наказания приходится создавать произведения искусства. Постепенно [PAWN_pronoun] замыкается в себе и теряет способность сближаться с людьми.</OskarCustomChildhood.description>
+  <OskarCustomChildhood.title>раб искусства</OskarCustomChildhood.title>
+  <OskarCustomChildhood.titleShort>художник</OskarCustomChildhood.titleShort>
+  <SkynetHybridInfiltrator.title>Инфильтратор Скайнета</SkynetHybridInfiltrator.title>
+  <SkynetHybridInfiltrator.titleShort>Инфильтратор</SkynetHybridInfiltrator.titleShort>
+  <SkynetTerminatorPlatform.title>Боевая платформа Скайнета</SkynetTerminatorPlatform.title>
+  <SkynetTerminatorPlatform.titleShort>Терминатор</SkynetTerminatorPlatform.titleShort>
+  <TynanCustomAdulthood.description>[PAWN_nameDef] занимается независимой разработкой игр.\n\nПосле первого успеха [PAWN_possessive] карьера быстро превращается в череду нелепых идей, сорванных сделок и отчаянных, но безуспешных попыток привлечь внимание прессы.</TynanCustomAdulthood.description>
+  <TynanCustomAdulthood.title>разработчик игр</TynanCustomAdulthood.title>
+  <TynanCustomAdulthood.titleShort>разработчик игр</TynanCustomAdulthood.titleShort>
+  <TynanCustomChildhood.description>[PAWN_nameDef] в детстве продаёт пятнадцатилетним поддельные сигареты. Внутри часто оказывается скошенная трава.</TynanCustomChildhood.description>
+  <TynanCustomChildhood.title>панк</TynanCustomChildhood.title>
+  <TynanCustomChildhood.titleShort>панк</TynanCustomChildhood.titleShort>
+  <WillCustomAdulthood.description>[PAWN_nameDef] проектирует затейливые развлекательные лабиринты для элиты утопических миров. Даже сейчас [PAWN_pronoun] почти ни о чём другом не думает.</WillCustomAdulthood.description>
+  <WillCustomAdulthood.title>создатель лабиринтов</WillCustomAdulthood.title>
+  <WillCustomAdulthood.titleShort>создатель лабиринтов</WillCustomAdulthood.titleShort>
+  <WillCustomChildhood.description>[PAWN_nameDef] растёт в исследовательском лагере на мёртвой планете. [PAWN_possessive] родители — астробиологи, изучающие загадочные лабиринты под корой планеты. Большую часть времени [PAWN_pronoun] бродит по этим туннелям и гадает, что за неведомое существо могло их создать.</WillCustomChildhood.description>
+  <WillCustomChildhood.title>дитя лабиринта</WillCustomChildhood.title>
+  <WillCustomChildhood.titleShort>дитя лабиринта</WillCustomChildhood.titleShort>
+</LanguageData>

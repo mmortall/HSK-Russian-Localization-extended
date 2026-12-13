@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings>
+    <li>tale_noun-&gt;четверо любуются небом из оранжереи — [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef]</li>
+    <li>tale_noun-&gt;[GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef] наслаждаются минутой покоя под стеклянной крышей</li>
+    <li>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull] и [FOURTHPAWN_nameFull] отдыхают под стеклянной крышей, над ними — [WEATHER_description], [circumstance_group]</li>
+    <li>image-&gt;[GAZER_nameFull], [COMPANION_nameFull], [THIRDPAWN_nameFull] и [FOURTHPAWN_nameFull] смотрят в небо через стекло оранжереи [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;среди пышной зелени</li>
+    <li>circumstance_phrase-&gt;в лучах солнца, пробивающихся сквозь листья</li>
+    <li>circumstance_phrase-&gt;в тихом созерцании</li>
+    <li>desc_sentence-&gt;Все четверо безмятежно смотрят вверх.</li>
+    <li>desc_sentence-&gt;Сквозь стеклянную крышу видно, какая стоит погода — [WEATHER_description].</li>
+    <li>desc_sentence-&gt;Растения и горшки с цветами обрамляют сцену.</li>
+    <li>desc_sentence-&gt;[GAZER_nameDef] указывает на далёкое облако или звезду.</li>
+    <li>desc_sentence-&gt;[COMPANION_nameDef] смотрит на [GAZER_nameDef] с мягкой улыбкой.</li>
+    <li>desc_sentence-&gt;[THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef] отдыхают неподалёку и любуются тихим пейзажем.</li>
+    <li>desc_sentence-&gt;Под стеклянной крышей собрались четверо — [GAZER_nameDef], [COMPANION_nameDef], [THIRDPAWN_nameDef] и [FOURTHPAWN_nameDef].</li>
+  </SolarWeb-Stratum-GreenhouseGazedTogether.rulePack.rulesStrings>
+  <CoreTakeover.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] во власти ИИ</li>
+    <li>image-&gt;[PAWN_nameFull] впадает в бешенство [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] теряет рассудок и приходит в ярость [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] пошатываясь бредёт вперёд, на [PAWN_possessive] лице безумие [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;в попытке сорвать с себя одежду</li>
+    <li>circumstance_phrase-&gt;с отчаянием на [PAWN_possessive] лице</li>
+    <li>circumstance_phrase-&gt;пока остальные съёживаются от страха</li>
+    <li>circumstance_phrase-&gt;пока друг спасается бегством</li>
+    <li>circumstance_phrase-&gt;из-за ядра ИИ</li>
+    <li>circumstance_phrase-&gt;пытаясь сопротивляться ему</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] теряет контроль над ИИ в [PAWN_possessive] голове.</li>
+    <li>desc_sentence-&gt;На [PAWN_possessive] лице зловещий оскал.</li>
+    <li>desc_sentence-&gt;[PAWN_possessive] глаза горят ярко-красным светом.</li>
+    <li>desc_sentence-&gt;В яростном крике, полном боли, из [PAWN_possessive] рта летят брызги слюны.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] теряет часть [PAWN_possessive] одежды.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] корчится от муки.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] больше не владеет собственным телом.</li>
+    <li>desc_sentence-&gt;На изображении [PAWN_pronoun] предстаёт с оскаленной мордой. Узнаваемый зверь — [Animal].</li>
+    <li>desc_sentence-&gt;Вокруг [PAWN_possessive] головы изображены животные. Среди них — [Animal].</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] смотрит так, что в [PAWN_possessive] глазах читается жажда убийства.</li>
+    <li>desc_sentence-&gt;Кажется, всё [PAWN_possessive] тело дрожит от ненависти.</li>
+    <li>desc_sentence-&gt;На [PAWN_possessive] лице застыла жуткая безмятежность.</li>
+    <li>desc_sentence-&gt;По [PAWN_possessive] лицу катится одинокая слеза.</li>
+  </CoreTakeover.rulePack.rulesStrings>
+</LanguageData>

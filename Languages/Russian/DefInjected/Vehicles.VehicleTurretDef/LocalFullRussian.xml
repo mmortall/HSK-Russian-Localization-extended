@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Badger_MainTurret.description>Мощная башня боевой машины пехоты «Барсук». Фугасные снаряды наносят большой урон пехоте, но плохо пробивают броню. Расход боеприпасов велик.</Badger_MainTurret.description>
+  <Badger_MainTurret.label>цепная пушка «Барсука»</Badger_MainTurret.label>
+  <Bulldog_MainTurret.description>Большая дальнобойная пушка, способная стрелять взрывными снарядами на средней дистанции. Обычно устанавливается на танки «Бульдог».</Bulldog_MainTurret.description>
+  <Bulldog_MainTurret.label>пушка «Бульдога»</Bulldog_MainTurret.label>
+  <Burya_MainTurret.description>Мощная система залпового огня, обычно устанавливаемая на «Буре». Накрывает ракетными залпами большую площадь. Стреляет только по приказу. Очень эффективна против больших групп слабых противников, но хуже справляется с немногочисленными бронированными целями. При длительной стрельбе может перегреться и выйти из строя.</Burya_MainTurret.description>
+  <Burya_MainTurret.label>Турель залпового огня</Burya_MainTurret.label>
+  <Goliath_MilitaryTurret.description>Армейская двуствольная автоматическая турель, обычно устанавливаемая на осадных капсулах «Голиаф». После интенсивной стрельбы на восстановление стволов расходуется сталь. При повреждении может взорваться. Сектор обстрела ограничен.</Goliath_MilitaryTurret.description>
+  <Goliath_MilitaryTurret.label>боевая турель «Голиафа»</Goliath_MilitaryTurret.label>
+  <Goliath_SwarmTurret.description>Неточная установка, выпускающая два ракетных залпа по большой площади. Стреляет только по приказу. Очень эффективна против больших групп слабых противников, но хуже справляется с немногочисленными бронированными целями. При длительной стрельбе может перегреться и выйти из строя.</Goliath_SwarmTurret.description>
+  <Goliath_SwarmTurret.label>артиллерия «Голиафа»</Goliath_SwarmTurret.label>
+  <Highwayman_MainTurret.description>Легкобронированная спаренная мини-турель. Обычно устанавливается на бронетранспортёрах «Разбойник». Для перезарядки нужна сталь. Дальность стрельбы мала, зато турель может поражать даже врагов, вступивших с машиной в ближний бой.</Highwayman_MainTurret.description>
+  <Highwayman_MainTurret.label>турель «Разбойника»</Highwayman_MainTurret.label>
+  <Marshal_MainTurret.description>Крупная мощная танковая пушка, способная вести огонь фугасными снарядами на большие расстояния. Обычно устанавливается на танках «Маршал».</Marshal_MainTurret.description>
+  <Marshal_MainTurret.label>Главная башня</Marshal_MainTurret.label>
+  <Marshal_MountedTurret.description>Небольшой пулемёт танка «Маршал». Для перезарядки нужна сталь. Дальность стрельбы мала, зато пулемёт может поражать даже врагов, вступивших с машиной в ближний бой.</Marshal_MountedTurret.description>
+  <Marshal_MountedTurret.label>Установленная турель</Marshal_MountedTurret.label>
+  <Paladin_MainTurret.description>Дымовой гранатомёт лёгкой бронемашины «Паладин». Создаёт плотную дымовую завесу для прикрытия пехоты. Наносить урон не может.</Paladin_MainTurret.description>
+  <Paladin_MainTurret.label>дымовой гранатомёт «Паладина»</Paladin_MainTurret.label>
+  <Roadkill_MainTurret.description>Пушка средней дальности для фугасных танковых снарядов. Обычно устанавливается на танках «Дорожный убийца». Для перезарядки нужна сталь. Не стреляет на ходу. Дальность неплохая, но слишком близкие цели недоступны.</Roadkill_MainTurret.description>
+  <Roadkill_MainTurret.label>пушка «Дорожного убийцы»</Roadkill_MainTurret.label>
+  <Scytheman_MainTurret.description>Неточная установка, выпускающая два ракетных залпа по большой площади. Стреляет только по приказу. Очень эффективна против больших групп слабых противников, но хуже справляется с немногочисленными бронированными целями. При длительной стрельбе может перегреться и выйти из строя.</Scytheman_MainTurret.description>
+  <Scytheman_MainTurret.label>Турель залпового огня</Scytheman_MainTurret.label>
+  <Tango_MainTurret.description>Тяжёлая автоматическая башня бронетранспортёра «Танго». Крупнокалиберные снаряды наносят большой урон на значительном расстоянии, но точность невысока, а расход боеприпасов велик.</Tango_MainTurret.description>
+  <Tango_MainTurret.label>автопушка «Танго»</Tango_MainTurret.label>
+  <Toad_MainTurret.description>Миномётная башня для снарядов всех типов. Обычно устанавливается на осадных капсулах «Жаба». Наносит огромный урон, но из-за низкой точности лучше справляется с крупными укреплениями, чем с группами противников на открытой местности.</Toad_MainTurret.description>
+  <Toad_MainTurret.label>артиллерия «Жабы»</Toad_MainTurret.label>
+  <Udar_MainTurret.description>Огромное орудие, которое стреляет снарядами разных типов на средние дистанции. Не может обстреливать другие клетки карты мира, но подвижная бронированная платформа делает его весьма универсальным. Поворачивается лишь на 35 градусов в каждую сторону. Обычно устанавливается на «Ударе».</Udar_MainTurret.description>
+  <Udar_MainTurret.label>артиллерия «Удара»</Udar_MainTurret.label>
+  <VVE_Bunsen_MainTurret.description>Легкобронированная огнемётная башня средней дальности. Обычно устанавливается на танках «Бунзен». Расходует химтопливо прямо из бака машины. Наносит большой урон пехоте, но малоэффективна против бронированных целей.</VVE_Bunsen_MainTurret.description>
+  <VVE_Bunsen_MainTurret.label>огнемёт «Бунзена»</VVE_Bunsen_MainTurret.label>
+</LanguageData>

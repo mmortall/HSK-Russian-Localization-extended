@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <CONN_SeeEverything.stages.Zoom.description>Никогда ещё всё вокруг не было таким чётким.</CONN_SeeEverything.stages.Zoom.description>
+  <CONN_SeeEverything.stages.Zoom.label>Оптический зум</CONN_SeeEverything.stages.Zoom.label>
+  <CONN_VirtualIdentity.stages.VI.description>Как же здорово, когда рядом всегда есть друг.</CONN_VirtualIdentity.stages.VI.description>
+  <DimonSever000_BipolarDisorder.stages.hypomania.description>Перепады настроения распространены при биполярном расстройстве.</DimonSever000_BipolarDisorder.stages.hypomania.description>
+  <DimonSever000_BipolarDisorder.stages.hypotimia.description>Перепады настроения распространены при биполярном расстройстве.</DimonSever000_BipolarDisorder.stages.hypotimia.description>
+  <EnvironmentCold.stages.freezing.description>Зубы стучат так сильно, что я едва могу говорить. Пальцы на ногах онемели. Надо согреться.</EnvironmentCold.stages.freezing.description>
+  <EnvironmentCold.stages.freezing.label>замерзаю</EnvironmentCold.stages.freezing.label>
+  <SolarWeb-Stratum-SkylightMood.stages.indoor.description>Я в помещении.</SolarWeb-Stratum-SkylightMood.stages.indoor.description>
+  <SolarWeb-Stratum-SkylightMood.stages.indoor.label>в помещении</SolarWeb-Stratum-SkylightMood.stages.indoor.label>
+  <SolarWeb-Stratum-SkylightMood.stages.skylight.description>Через стеклянную крышу открывается прекрасный вид. Здесь кажется гораздо просторнее.</SolarWeb-Stratum-SkylightMood.stages.skylight.description>
+  <SolarWeb-Stratum-SkylightMood.stages.skylight.label>окно в крыше</SolarWeb-Stratum-SkylightMood.stages.skylight.label>
+</LanguageData>

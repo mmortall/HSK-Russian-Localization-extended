@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <VVE_BasicVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;первые машины</li>
+    <li>subject_story-&gt;начали собирать простые машины — багги и одноместные танки</li>
+    <li>subject_story-&gt;расширили дальность поездок и стали брать с собой больше груза</li>
+    <li>subject_story-&gt;сделали поездки быстрее, чем когда-либо</li>
+    <li>subject_gerund-&gt;изобретая новые способы передвижения</li>
+  </VVE_BasicVehicles.generalRules.rulesStrings>
+  <VVE_ComplexVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;усовершенствованные машины</li>
+    <li>subject_story-&gt;построили более сложную технику, от повозок до скоростных автомобилей</li>
+    <li>subject_story-&gt;упростили перевозку грузов и людей на большие расстояния</li>
+    <li>subject_story-&gt;сделали машины полезнее и универсальнее</li>
+    <li>subject_gerund-&gt;совершенствуя транспорт</li>
+  </VVE_ComplexVehicles.generalRules.rulesStrings>
+  <VVE_AerialVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;летательные аппараты</li>
+    <li>subject_story-&gt;создали вертолёты и грузовые самолёты, способные перелетать через препятствия</li>
+    <li>subject_story-&gt;открыли новые возможности для разведки и торговли</li>
+    <li>subject_story-&gt;освоили перелёты и тем самым изменили взгляд на мир</li>
+    <li>subject_gerund-&gt;поднимаясь в небо</li>
+  </VVE_AerialVehicles.generalRules.rulesStrings>
+  <VVE_CombatVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;боевая техника</li>
+    <li>subject_story-&gt;построили мощные боевые машины — танки и бронированные самолёты</li>
+    <li>subject_story-&gt;научились применять машины и для нападения, и для обороны</li>
+    <li>subject_story-&gt;изменили ход сражений благодаря новой технике</li>
+    <li>subject_gerund-&gt;проектируя машины для боя</li>
+  </VVE_CombatVehicles.generalRules.rulesStrings>
+  <VVE_ClassicCars.generalRules.rulesStrings>
+    <li>subject-&gt;восстановление классических автомобилей</li>
+    <li>subject_story-&gt;начали возвращать элегантность на дороги с восстановления «Спрингбока»</li>
+    <li>subject_story-&gt;соединили классический облик с современными технологиями и вернули старым машинам их очарование</li>
+    <li>subject_gerund-&gt;возрождая автомобильную классику</li>
+  </VVE_ClassicCars.generalRules.rulesStrings>
+  <VVE_SuperCars.generalRules.rulesStrings>
+    <li>subject-&gt;проектирование суперкаров</li>
+    <li>subject_story-&gt;создали машины, воплощающие скорость и роскошь, начав с восстановления «Молнии»</li>
+    <li>subject_story-&gt;раздвинули границы скорости и дизайна и построили машины для настоящих ценителей</li>
+    <li>subject_gerund-&gt;сочетая скорость и роскошь</li>
+  </VVE_SuperCars.generalRules.rulesStrings>
+  <VVE_BattleTanks.generalRules.rulesStrings>
+    <li>subject-&gt;производство боевых танков</li>
+    <li>subject_story-&gt;положили начало эпохе бронетехники, восстановив боевой танк «Маршал»</li>
+    <li>subject_story-&gt;сочетали сокрушительную огневую мощь с непробиваемой бронёй, чтобы господствовать на поле боя</li>
+    <li>subject_gerund-&gt;добиваясь превосходства с помощью бронетехники</li>
+  </VVE_BattleTanks.generalRules.rulesStrings>
+  <VVE_LightArmoredVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;лёгкие бронемашины</li>
+    <li>subject_story-&gt;расширили тактические возможности, восстановив «Паладин» и «Барсук»</li>
+    <li>subject_story-&gt;создали машины, в которых скорость, броня и огневая мощь помогают поддерживать войска на ходу</li>
+    <li>subject_gerund-&gt;повышая мобильность на поле боя</li>
+  </VVE_LightArmoredVehicles.generalRules.rulesStrings>
+  <VVE_OffroadJeeps.generalRules.rulesStrings>
+    <li>subject-&gt;производство внедорожников</li>
+    <li>subject_story-&gt;освоили постройку универсальных внедорожников вроде «Кочевника», разобравшись в устройстве разбитой машины</li>
+    <li>subject_story-&gt;получили доступ к местам, куда прежде не могли добраться</li>
+    <li>subject_gerund-&gt;преодолевая бездорожье</li>
+  </VVE_OffroadJeeps.generalRules.rulesStrings>
+  <VVE_Louie.generalRules.rulesStrings>
+    <li>subject-&gt;разработка вертолёта «Луи»</li>
+    <li>subject_story-&gt;освоили воздушные перевозки, восстановив и изучив большой транспортный вертолёт «Луи»</li>
+    <li>subject_story-&gt;научились быстро перебрасывать грузы и войска на большие расстояния</li>
+    <li>subject_gerund-&gt;осваивая воздушные перевозки</li>
+  </VVE_Louie.generalRules.rulesStrings>
+  <VVE_BigRigs.generalRules.rulesStrings>
+    <li>subject-&gt;дальние грузоперевозки</li>
+    <li>subject_story-&gt;приступили к постройке огромных грузовиков для дальних рейсов после изучения разбитой машины</li>
+    <li>subject_story-&gt;резко увеличили дальность наземных перевозок и массу груза за рейс</li>
+    <li>subject_gerund-&gt;преображая наземные грузоперевозки</li>
+  </VVE_BigRigs.generalRules.rulesStrings>
+  <VVE_Cherokee.generalRules.rulesStrings>
+    <li>subject-&gt;создание вертолёта «Чероки»</li>
+    <li>subject_story-&gt;восстановили разбитый двухвинтовой «Чероки» и расширили возможности воздушных перевозок</li>
+    <li>subject_story-&gt;научились перевозить по воздуху тяжёлые грузы, минуя наземные препятствия</li>
+    <li>subject_gerund-&gt;поднимая грузоперевозки на новую высоту</li>
+  </VVE_Cherokee.generalRules.rulesStrings>
+  <VVE_SelfpropelledArtillery.generalRules.rulesStrings>
+    <li>subject-&gt;производство самоходной артиллерии</li>
+    <li>subject_story-&gt;изучили обломки и создали мощную самоходную установку «Удар»</li>
+    <li>subject_story-&gt;получили мобильную артиллерию для точного дальнего огня в пределах карты</li>
+    <li>subject_gerund-&gt;обеспечивая огневую поддержку</li>
+  </VVE_SelfpropelledArtillery.generalRules.rulesStrings>
+  <VVE_RocketArtillery.generalRules.rulesStrings>
+    <li>subject-&gt;разработка реактивной артиллерии</li>
+    <li>subject_story-&gt;после восстановления разбитой машины освоили сборку систем залпового огня вроде «Бури»</li>
+    <li>subject_story-&gt;научились накрывать площади ракетными залпами, изменив тактику подавления противника</li>
+    <li>subject_gerund-&gt;налаживая массированный ракетный огонь</li>
+  </VVE_RocketArtillery.generalRules.rulesStrings>
+  <VVE_SiegePods.generalRules.rulesStrings>
+    <li>subject-&gt;проектирование осадных капсул</li>
+    <li>subject_story-&gt;после изучения обломков «Голиафа» освоили постройку передвижных штурмовых баз</li>
+    <li>subject_story-&gt;создали мобильные базы, которые можно развернуть в бою для снабжения и огневой поддержки на вражеской территории</li>
+    <li>subject_gerund-&gt;возводя передвижные крепости</li>
+  </VVE_SiegePods.generalRules.rulesStrings>
+</LanguageData>
