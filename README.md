@@ -61,7 +61,7 @@ A dirty source tree produces a `-working` ZIP and is rejected by clean-revision 
 
 ## Continuous integration
 
-Every push to `main`, every pull request and manual **Run workflow** compiles the addon, verifies the ZIP and uploads ZIP plus SHA-256 as an artifact. CI does not publish releases or modify branches. The repository is independent of the full HSK checkout.
+Every push to `main` or `master`, every pull request and manual **Run workflow** compiles the addon, verifies the ZIP and uploads ZIP plus SHA-256 as an artifact. CI does not publish releases or modify branches. The repository is independent of the full HSK checkout.
 
 ## Credits and provenance
 
