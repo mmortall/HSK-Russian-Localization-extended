@@ -1,6 +1,48 @@
 {
   "Inactive": [
     {
+      "Type": "RimWorld.TransferableSorterDef",
+      "Path": "Kopp_CISE_SortByColonistBar.label",
+      "File": "CaravanItemSelectionEnhanced.xml",
+      "DefName": "Kopp_CISE_SortByColonistBar"
+    },
+    {
+      "Type": "Verse.ThingDef",
+      "Path": "ST_FireBarrage.label",
+      "File": "LocalHskSettlementThreats.xml",
+      "DefName": "ST_FireBarrage"
+    },
+    {
+      "Type": "Verse.ThingDef",
+      "Path": "ST_ContrabandCrate.label",
+      "File": "LocalHskSettlementThreats.xml",
+      "DefName": "ST_ContrabandCrate"
+    },
+    {
+      "Type": "Verse.ThingDef",
+      "Path": "ST_ContrabandCrate.description",
+      "File": "LocalHskSettlementThreats.xml",
+      "DefName": "ST_ContrabandCrate"
+    },
+    {
+      "Type": "Verse.MechWorkModeDef",
+      "Path": "WVC_RechargeAndShutdown.label",
+      "File": "LocalHskWorkModes.xml",
+      "DefName": "WVC_RechargeAndShutdown"
+    },
+    {
+      "Type": "Verse.MechWorkModeDef",
+      "Path": "WVC_RechargeAndShutdown.description",
+      "File": "LocalHskWorkModes.xml",
+      "DefName": "WVC_RechargeAndShutdown"
+    },
+    {
+      "Type": "Verse.JobDef",
+      "Path": "SocialRelaxCommonSense.reportString",
+      "File": "LocalFullRussian.xml",
+      "DefName": "SocialRelaxCommonSense"
+    },
+    {
       "Type": "RimWorld.BackstoryDef",
       "Path": "TP_BS_Servant_Hive.title",
       "File": "Adulthood_Insect.xml",

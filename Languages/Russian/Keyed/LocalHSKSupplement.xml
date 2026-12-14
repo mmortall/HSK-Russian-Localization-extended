@@ -168,4 +168,6 @@
   <ToggleableReadouts.Settings.Thing>Предмет</ToggleableReadouts.Settings.Thing>
   <ToggleableReadouts.Settings.ThingCategoryDef>Категория</ToggleableReadouts.Settings.ThingCategoryDef>
   <ToggleableReadouts.Unpin>Открепить: {0}</ToggleableReadouts.Unpin>
+  <LocalHsk.RefuelBurner.GatherFuel>Ищет топливо для «{0}».</LocalHsk.RefuelBurner.GatherFuel>
+  <LocalHsk.RefuelBurner.CarryFuel>Несёт топливо «{0}» к «{1}».</LocalHsk.RefuelBurner.CarryFuel>
 </LanguageData>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <HugsLogPublisher.shareBtnDescr>Загрузить журнал и получить ссылку, которой можно поделиться</HugsLogPublisher.shareBtnDescr>
+  <HugsLogPublisher.compactLogMessageStacktraces>Сокращать трассировки стека</HugsLogPublisher.compactLogMessageStacktraces>
+  <HugsLogPublisher.compactLogMessageStacktraces_tip>Экспериментальная настройка. В трассировке каждого сообщения останется только место вызова записи в журнал. Это заметно уменьшит размер файла.</HugsLogPublisher.compactLogMessageStacktraces_tip>
+  <HugsLogPublisher.alternativePlatform>Использовать другой сервис публикации</HugsLogPublisher.alternativePlatform>
+  <HugsLogPublisher.alternativePlatform_tip>Загружает журнал на paste.gg. Пригодится, если GitHub недоступен.</HugsLogPublisher.alternativePlatform_tip>
+  <HugsLogPublisher.usePreviousLog>Использовать предыдущий журнал</HugsLogPublisher.usePreviousLog>
+  <HugsLogPublisher.usePreviousLog_tip>Загружает журнал предыдущего сеанса. Пригодится, если игра уже закрылась или аварийно завершилась.</HugsLogPublisher.usePreviousLog_tip>
+  <HugsLogPublisher.errorTryAlternativePlatformHint>Не удалось загрузить журнал на GitHub. Нажмите «Повторить», чтобы попробовать загрузить его на paste.gg.</HugsLogPublisher.errorTryAlternativePlatformHint>
+  <HugsLogPublisher.githubToken>Токен доступа GitHub</HugsLogPublisher.githubToken>
+  <HugsLogPublisher.githubToken_tip>Если указать токен, журнал будет опубликован в вашей учётной записи GitHub. Токен можно создать в настройках GitHub в разделе Developer settings → Personal access tokens. Если оставить поле пустым, будет использована общая учётная запись HugsLib.\n\nПросмотреть журналы в вашей учётной записи смогут те, у кого есть ссылка.</HugsLogPublisher.githubToken_tip>
+  <GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>Показывать, из какого мода взяты особенности карты</GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel>
+</LanguageData>

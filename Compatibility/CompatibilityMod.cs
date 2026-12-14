@@ -7,7 +7,9 @@ using System.IO;
 using System.Linq;
 using System.Text.Json;
 using HarmonyLib;
+using RimWorld;
 using Verse;
+using Verse.AI;
 
 namespace LocalHskRussian;
 
@@ -49,6 +51,54 @@ public sealed class CompatibilityMod : Mod
             AccessTools.Method(typeof(LoadedLanguage), nameof(LoadedLanguage.InjectIntoData_AfterImpliedDefs)),
             prefix: new HarmonyMethod(typeof(CompatibilityMod), nameof(RepairAfterImpliedDefs)));
 
+        PatchJobReport(harmony, "SK.JobDriver_RefuelBurner", nameof(TranslateRefuelBurnerReport));
+        PatchJobReport(harmony, "SeedsPlease.JobDriver_PlantSowWithSeeds", nameof(TranslateSowingReport));
+    }
+
+    private static void PatchJobReport(Harmony harmony, string driverName, string postfix)
+    {
+        var driver = AccessTools.TypeByName(driverName);
+        var report = driver == null
+            ? null
+            : AccessTools.DeclaredMethod(driver, nameof(JobDriver.GetReport), Type.EmptyTypes);
+        if (report?.ReturnType == typeof(string))
+        {
+            harmony.Patch(report, postfix: new HarmonyMethod(typeof(CompatibilityMod), postfix));
+        }
+    }
+
+    private static void TranslateSowingReport(JobDriver __instance, ref string __result)
+    {
+        if (LanguageDatabase.activeLanguage?.FriendlyNameEnglish == "Russian / Русский" &&
+            __instance.job != null && __instance.job.plantDefToSow == null &&
+            __result == JobDefOf.Sow.reportString.Replace("TargetA", "area"))
+        {
+            __result = "LocalHsk.SeedsPlease.SowArea".Translate();
+        }
+    }
+
+    private static void TranslateRefuelBurnerReport(JobDriver __instance, ref string __result)
+    {
+        if (LanguageDatabase.activeLanguage?.FriendlyNameEnglish != "Russian / Русский")
+        {
+            return;
+        }
+
+        string burner = __instance.job?.GetTarget(TargetIndex.B).Thing?.Label;
+        if (string.IsNullOrEmpty(burner))
+        {
+            return;
+        }
+
+        string fuel = __instance.pawn?.carryTracker?.CarriedThing?.Label;
+        if (fuel == null && __result == $"Gathering fuel for {burner}")
+        {
+            __result = "LocalHsk.RefuelBurner.GatherFuel".Translate(burner);
+        }
+        else if (fuel != null && __result == $"Carry {fuel} to {burner}")
+        {
+            __result = "LocalHsk.RefuelBurner.CarryFuel".Translate(fuel, burner);
+        }
     }
 
     private static void RepairExistingRules(LoadedLanguage __instance)

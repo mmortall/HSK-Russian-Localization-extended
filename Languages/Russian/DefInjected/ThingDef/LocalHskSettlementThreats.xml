@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <ST_FireBarrage.label MayRequire="rimmodding.settlementthreats">зажигательный обстрел</ST_FireBarrage.label>
+  <ST_ContrabandCrate.label MayRequire="rimmodding.settlementthreats">запечатанный ящик</ST_ContrabandCrate.label>
+  <ST_ContrabandCrate.description MayRequire="rimmodding.settlementthreats">Запечатанный ящик без маркировки. Кто-то хочет его вернуть.</ST_ContrabandCrate.description>
+</LanguageData>

@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <Kopp_CISE_Weapons>Оружие и одежда</Kopp_CISE_Weapons>
+  <Kopp_CISE_Textiles>Текстиль</Kopp_CISE_Textiles>
+  <Kopp_CISE_Misc>Редко используемое</Kopp_CISE_Misc>
+  <Kopp_CISE_Unassigned>Не распределено</Kopp_CISE_Unassigned>
+  <Kopp_CISE_UnassignedCopy>Не распределено (копия)</Kopp_CISE_UnassignedCopy>
+  <Kopp_CISE_PackAnimalsSection>Вьючные животные</Kopp_CISE_PackAnimalsSection>
+  <Kopp_CISE_TrainedAnimalsObedienceSection>Обученные животные: охрана</Kopp_CISE_TrainedAnimalsObedienceSection>
+  <Kopp_CISE_TrainedAnimalsReleaseSection>Обученные животные: атака</Kopp_CISE_TrainedAnimalsReleaseSection>
+  <Kopp_CISE_TrainedAnimalsRescueSection>Обученные животные: спасение</Kopp_CISE_TrainedAnimalsRescueSection>
+  <Kopp_CISE_TrainedAnimalsHaulSection>Обученные животные: переноска</Kopp_CISE_TrainedAnimalsHaulSection>
+  <Kopp_CISE_PawnsOthers>Прочие</Kopp_CISE_PawnsOthers>
+  <Kopp_CISE_BuildingMaterials>Материалы</Kopp_CISE_BuildingMaterials>
+  <Kopp_CISE_Stoneblocks>Каменные блоки</Kopp_CISE_Stoneblocks>
+  <Kopp_CISE_Components>Компоненты</Kopp_CISE_Components>
+  <Kopp_CISE_Shells>Снаряды</Kopp_CISE_Shells>
+  <Kopp_CISE_Rest>Без категории</Kopp_CISE_Rest>
+  <Kopp_CISE_Books>Книги</Kopp_CISE_Books>
+  <Kopp_CISE_PlantMatter>Растительное сырьё</Kopp_CISE_PlantMatter>
+  <Kopp_CISE_Artifacts>Артефакты</Kopp_CISE_Artifacts>
+  <Kopp_CISE_BuildingsItem>Постройки</Kopp_CISE_BuildingsItem>
+  <Kopp_CISE_Bodyparts>Части тела</Kopp_CISE_Bodyparts>
+  <Kopp_CISE_Genes>Гены и ксенозародыши</Kopp_CISE_Genes>
+  <Kopp_CISE_Anomalistic>Аномалии</Kopp_CISE_Anomalistic>
+  <Kopp_CISE_Mechanitor>Механитор</Kopp_CISE_Mechanitor>
+  <Kopp_CISE_Odyssey>Одиссея</Kopp_CISE_Odyssey>
+  <Kopp_CISE_Relicts>Реликвии</Kopp_CISE_Relicts>
+  <Kopp_CISE_Skilltrainers>Нейротренажёры</Kopp_CISE_Skilltrainers>
+  <Kopp_CISE_Techprints>Техпроекты</Kopp_CISE_Techprints>
+  <Kopp_CISE_Food>Готовые блюда</Kopp_CISE_Food>
+  <Kopp_CISE_Medicine>Лекарства</Kopp_CISE_Medicine>
+  <Kopp_CISE_Drugs>Препараты</Kopp_CISE_Drugs>
+  <Kopp_CISE_BuildingsTravelSupply>Постройки</Kopp_CISE_BuildingsTravelSupply>
+  <Kopp_CISE_Ammunition>Боеприпасы</Kopp_CISE_Ammunition>
+  <Kopp_CISE_AnimalFood>Корм для животных</Kopp_CISE_AnimalFood>
+  <Kopp_CISE_WeaponRangedSection>Дальнобойное оружие</Kopp_CISE_WeaponRangedSection>
+  <Kopp_CISE_WeaponMeleeSection>Оружие ближнего боя</Kopp_CISE_WeaponMeleeSection>
+  <Kopp_CISE_ApparelArmorSection>Броня</Kopp_CISE_ApparelArmorSection>
+  <Kopp_CISE_ApparelUtilitySection>Снаряжение</Kopp_CISE_ApparelUtilitySection>
+  <Kopp_CISE_ApparelNonArmorSection>Одежда</Kopp_CISE_ApparelNonArmorSection>
+  <Kopp_CISE_ApparelTainted>Запятнанная одежда</Kopp_CISE_ApparelTainted>
+  <Kopp_CISE_TextilesRest>Прочий текстиль</Kopp_CISE_TextilesRest>
+  <Kopp_CISE_TextilesLeather>Кожа</Kopp_CISE_TextilesLeather>
+  <Kopp_CISE_TextilesWool>Шерсть</Kopp_CISE_TextilesWool>
+  <Kopp_CISE_Meat>Сырое мясо</Kopp_CISE_Meat>
+  <Kopp_CISE_RawFood>Сырые продукты</Kopp_CISE_RawFood>
+  <Kopp_CISE_Eggs>Яйца</Kopp_CISE_Eggs>
+  <Kopp_CISE_Beddings>Спальные места</Kopp_CISE_Beddings>
+  <Kopp_CISE_StoneChunks>Глыбы</Kopp_CISE_StoneChunks>
+  <Kopp_CISE_Corpses>Трупы</Kopp_CISE_Corpses>
+  <Kopp_CISE_Button_SettingsMenu>Настроить вкладки</Kopp_CISE_Button_SettingsMenu>
+  <Kopp_CISE_SettingsMenuResetsSelection>При открытии настроек вкладок текущий выбор предметов и персонажей сбросится.</Kopp_CISE_SettingsMenuResetsSelection>
+  <Kopp_CISE_DefsNotPresentAnymore>Эти объекты есть в конфигурации, но сейчас отсутствуют в игре. Если открыть настройки вкладок, они будут удалены из конфигурации:</Kopp_CISE_DefsNotPresentAnymore>
+  <Kopp_CISE_MainTabs_TabsSettings>Настройки вкладок</Kopp_CISE_MainTabs_TabsSettings>
+  <Kopp_CISE_MainTabs_TabsSubcategories>Настройки подкатегорий</Kopp_CISE_MainTabs_TabsSubcategories>
+  <Kopp_CISE_Button_Helper>Справка</Kopp_CISE_Button_Helper>
+  <Kopp_CISE_Button_NewTab>Новая вкладка</Kopp_CISE_Button_NewTab>
+  <Kopp_CISE_Button_SwitchTab>Переместить вкладку</Kopp_CISE_Button_SwitchTab>
+  <Kopp_CISE_Button_RenameTab>Переименовать вкладку</Kopp_CISE_Button_RenameTab>
+  <Kopp_CISE_Button_NewTabFromCfg>Вкладка из сохранённой конфигурации</Kopp_CISE_Button_NewTabFromCfg>
+  <Kopp_CISE_Button_DeleteTab>Удалить вкладку</Kopp_CISE_Button_DeleteTab>
+  <Kopp_CISE_Button_LoadConfig>Загрузить конфигурацию</Kopp_CISE_Button_LoadConfig>
+  <Kopp_CISE_Button_SaveConfig>Сохранить конфигурацию</Kopp_CISE_Button_SaveConfig>
+  <Kopp_CISE_Button_DeleteConfig>Удалить конфигурацию</Kopp_CISE_Button_DeleteConfig>
+  <Kopp_CISE_Button_RecreateDefaultConfig>Воссоздать исходную конфигурацию</Kopp_CISE_Button_RecreateDefaultConfig>
+  <Kopp_CISE_TabGainsName>Вкладка теперь называется «{0}».</Kopp_CISE_TabGainsName>
+  <Kopp_CISE_ConfirmLoadConfig>Загрузить конфигурацию «{0}»?\n\nНесохранённые изменения текущей конфигурации будут потеряны.</Kopp_CISE_ConfirmLoadConfig>
+  <Kopp_CISE_DefaultConfigRecreated>Исходная конфигурация воссоздана. В старой было {0} типов предметов, в новой — {1}.</Kopp_CISE_DefaultConfigRecreated>
+  <Kopp_CISE_UseVanillaPawnsTab>Показывать стандартную вкладку «Люди и животные». Это может пригодиться, если её меняют другие моды.\nНастройка действует для всех конфигураций.</Kopp_CISE_UseVanillaPawnsTab>
+  <Kopp_CISE_ContentPawnsTab>Состав вкладки «Люди и животные» задан игрой.\n\nВкладку можно переименовать и переместить.</Kopp_CISE_ContentPawnsTab>
+  <Kopp_CISE_Button_NewSubcategory>Новая подкатегория</Kopp_CISE_Button_NewSubcategory>
+  <Kopp_CISE_Button_SwitchSubcategory>Переместить подкатегорию</Kopp_CISE_Button_SwitchSubcategory>
+  <Kopp_CISE_Button_RenameSubcategory>Переименовать подкатегорию</Kopp_CISE_Button_RenameSubcategory>
+  <Kopp_CISE_Button_ExclusiveSubcategory>Исключительность подкатегории</Kopp_CISE_Button_ExclusiveSubcategory>
+  <Kopp_CISE_Button_DeleteSubcategory>Удалить подкатегорию</Kopp_CISE_Button_DeleteSubcategory>
+  <Kopp_CISE_SubcategoryGainsName>Подкатегория теперь называется «{0}».</Kopp_CISE_SubcategoryGainsName>
+  <Kopp_CISE_ConfigSaved>Конфигурация сохранена как «{0}». Чтобы переименовать её, введите новое имя.</Kopp_CISE_ConfigSaved>
+  <Kopp_CISE_ConfigGainsName>Конфигурация переименована в «{0}».</Kopp_CISE_ConfigGainsName>
+  <Kopp_CISE_ConfigGainsNameFail>Имя «{0}» недопустимо или занято. Выберите другое.</Kopp_CISE_ConfigGainsNameFail>
+  <Kopp_CISE_Helper_MainTabs>У мода два окна: «Настройки вкладок» и «Настройки подкатегорий».\nВ стандартном меню три вкладки: «Люди и животные», «Припасы» и «Вещи».\nВ стандартном меню подкатегории есть только на вкладке «Люди и животные»: колонисты, пленники, рабы, животные и другие.\nВ ряду ниже можно переключаться между вкладками текущей конфигурации и менять их настройки.</Kopp_CISE_Helper_MainTabs>
+  <Kopp_CISE_Helper_FilterUI>В фильтре отметьте предметы, которые должны появляться на вкладке. Затем их можно распределить по подкатегориям.\n\nОдин предмет может появляться на нескольких вкладках.\n\nПредметы на карте, которым не назначена вкладка, автоматически попадают во вкладку «Не распределено». Она не показывается в настройках вкладок, поскольку её состав нельзя менять напрямую.\n\nЧтобы сохранить её как обычную вкладку, справа нажмите «Вкладка из сохранённой конфигурации», выберите «tmpConfig», затем «Не распределено».\nЕсли предметы не были распределены из-за качества или прочности, в копию попадут только те, которые сейчас есть на карте. После копирования фильтр разрешит для них любое качество и прочность.</Kopp_CISE_Helper_FilterUI>
+  <Kopp_CISE_Helper_CategoryTabs>Создайте пустую вкладку или независимую копию существующей. В копию попадут все подкатегории и разрешённые предметы исходной вкладки.\n\nЛимит — 15 вкладок и 15 подкатегорий на вкладку.</Kopp_CISE_Helper_CategoryTabs>
+  <Kopp_CISE_Helper_Configs>Конфигурация хранит вкладки, их названия, подкатегории и разрешённые предметы для окон каравана и транспортников.\n\nИнтерфейс использует рабочую конфигурацию «tmpConfig». Все изменения сразу вносятся в неё. При загрузке сохранённой конфигурации её копия заменяет рабочую. При сохранении создаётся копия рабочей конфигурации. Дальнейшие изменения действуют только на рабочую копию.\n\nЧтобы сохранить изменения под прежним именем, удалите старую сохранённую конфигурацию и сохраните новую.\n\nКонфигурации общие для всех сохранений. Изменения записываются сразу или при закрытии настроек вкладок. При первом запуске рабочая конфигурация копируется из «defaultConfig». Если вам хватает одной конфигурации, достаточно менять вкладки в настройках.\n\nПосле добавления или удаления модов можно воссоздать исходную конфигурацию, чтобы обновить список предметов.</Kopp_CISE_Helper_Configs>
+  <Kopp_CISE_Helper_Close>Чтобы закрыть справку, нажмите кнопку ниже, Esc, кнопку, которой открыли справку, или крестик в правом верхнем углу.</Kopp_CISE_Helper_Close>
+  <Kopp_CISE_NeedsRestart>Для применения следующих настроек перезапустите игру.</Kopp_CISE_NeedsRestart>
+  <Kopp_CISE_ShowLoadingList>Показывать список погрузки:</Kopp_CISE_ShowLoadingList>
+  <Kopp_CISE_ShowLoadingListTooltip>Показывает уже выбранные предметы и персонажей при формировании или разделении каравана и при загрузке транспортников.</Kopp_CISE_ShowLoadingListTooltip>
+  <Kopp_CISE_Pawns>Персонажи</Kopp_CISE_Pawns>
+  <Kopp_CISE_Items>Предметы</Kopp_CISE_Items>
+  <Kopp_CISE_CaravanItemSelectionEnhanced>Расширенный выбор для каравана</Kopp_CISE_CaravanItemSelectionEnhanced>
+  <Kopp_CISE_ShowSelectEveryhing>Показывать кнопку «Выбрать всё» при формировании каравана даже в обычном режиме:</Kopp_CISE_ShowSelectEveryhing>
+  <Kopp_CISE_ReformCaravanDropdown>При нажатии «Собрать караван» показывать меню выбора предметов и персонажей:</Kopp_CISE_ReformCaravanDropdown>
+  <Kopp_CISE_ReformSelectEverything>Заранее выбрать все подходящие предметы и персонажей (как в базовой игре)</Kopp_CISE_ReformSelectEverything>
+  <Kopp_CISE_ReformSelectNone>Оставить список выбора пустым</Kopp_CISE_ReformSelectNone>
+  <Kopp_CISE_PresetGainsName>Набор теперь называется «{0}».</Kopp_CISE_PresetGainsName>
+  <Kopp_CISE_UnselectedStuff>Не удалось выбрать:</Kopp_CISE_UnselectedStuff>
+  <Kopp_CISE_PresetContains>В набор входят:</Kopp_CISE_PresetContains>
+  <Kopp_CISE_Presets>Готовые наборы</Kopp_CISE_Presets>
+  <Kopp_CISE_Preset>Набор:&#160;</Kopp_CISE_Preset>
+  <Kopp_CISE_Load>Загрузить</Kopp_CISE_Load>
+  <Kopp_CISE_LoadOnTop>Добавить к текущему выбору</Kopp_CISE_LoadOnTop>
+  <Kopp_CISE_Rename>Переименовать</Kopp_CISE_Rename>
+  <Kopp_CISE_Overwrite>Заменить текущим выбором</Kopp_CISE_Overwrite>
+  <Kopp_CISE_OverwriteConfirmation>Заменить этот набор текущим выбором?</Kopp_CISE_OverwriteConfirmation>
+  <Kopp_CISE_Delete>Удалить</Kopp_CISE_Delete>
+  <Kopp_CISE_DeleteConfirmation>Удалить этот набор?</Kopp_CISE_DeleteConfirmation>
+  <Kopp_CISE_ShowContent>Показать содержимое</Kopp_CISE_ShowContent>
+  <Kopp_CISE_SavePreset>Сохранить текущий выбор как новый набор</Kopp_CISE_SavePreset>
+  <Kopp_CISE_NewPreset>Новый набор</Kopp_CISE_NewPreset>
+  <Kopp_CISE_UnselectedStuffAgain>Снова показать, что не удалось выбрать</Kopp_CISE_UnselectedStuffAgain>
+  <Kopp_CISE_HitpointRange>Наборы: допустимое отклонение прочности:&#160;</Kopp_CISE_HitpointRange>
+  <Kopp_CISE_HitpointRangeTooltip>При значении меньше 100% при загрузке набора учитывается прочность предметов с качеством и построек.\n\nНапример, в наборе сохранён револьвер с прочностью 60%, а допустимое отклонение — 20 процентных пунктов. Подойдёт револьвер того же качества с прочностью от 40% до 80%.</Kopp_CISE_HitpointRangeTooltip>
+  <Kopp_CISE_NoVehiclesAllowed>Технику нельзя включать в наборы.</Kopp_CISE_NoVehiclesAllowed>
+  <Kopp_CISE_NotAssignedToTab>Предметы без вкладки:</Kopp_CISE_NotAssignedToTab>
+  <Kopp_CISE_NotAssignedToSubcategory>Предметы на этой вкладке без подкатегории:</Kopp_CISE_NotAssignedToSubcategory>
+  <Kopp_CISE_None>Нет</Kopp_CISE_None>
+  <Kopp_CISE_AddSelectedItems>Автоматически добавлять выбранные предметы и персонажей в караван или транспортники:</Kopp_CISE_AddSelectedItems>
+  <Kopp_CISE_CouldNotAdd>Не удалось добавить в караван или транспортник, поскольку перечисленное находится за пределами домашней зоны и складов: {0}</Kopp_CISE_CouldNotAdd>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<LanguageData>
+  <WVC_RechargeAndShutdown.label MayRequire="wvc.sergkart.biotech.moremechanoidsworkmodes">зарядка и отключение</WVC_RechargeAndShutdown.label>
+  <WVC_RechargeAndShutdown.description MayRequire="wvc.sergkart.biotech.moremechanoidsworkmodes">Механоиды сначала отправятся на зарядку, затем перейдут в зону отключения.\n\n&lt;color=#f5ffa2&gt;Тип:&lt;/color&gt; безопасный\n&lt;color=#f5ffa2&gt;Поиск врагов:&lt;/color&gt; нет\n&lt;color=#f5ffa2&gt;Отключение:&lt;/color&gt; да\n&lt;color=#f5ffa2&gt;Умная зарядка:&lt;/color&gt; да</WVC_RechargeAndShutdown.description>
+</LanguageData>
