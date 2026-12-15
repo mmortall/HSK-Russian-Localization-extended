@@ -28,7 +28,7 @@ for p in (ROOT/'Languages').rglob('*.xml'):
             identity=(p.relative_to(ROOT).as_posix(),node.tag,index)
             assert identity not in actual,identity
             actual[identity]=value
-assert len(actual)==9520 and top==9006
+assert len(actual)==9657 and top==9143
 assert {(e['file'],e['key'],e['index']):e['after'] for e in catalog['xml']}==actual
 assert len(catalog['xml'])==len(actual)
 assert all(e['type']==Path(e['file']).parent.name for e in catalog['xml'])
@@ -43,8 +43,14 @@ for e in typed:
 section=main.split('<a id="inherited-types"></a>',1)[1].split('<a id="loading"></a>',1)[0]
 actual_binding_rows=[line for line in section.splitlines() if line.startswith('| ')][2:]
 assert Counter(actual_binding_rows)==Counter(row((e['key'],'ThingDef',e['type'])) for e in typed)
-assert Counter(e['category'] for e in catalog['xml'])=={'translation':9324,'nonCyrillic':105,'missing':91}
-sources=load(OUT/'english-sources.json')['entries']
+assert Counter(e['category'] for e in catalog['xml'])=={'translation':9461,'nonCyrillic':105,'missing':91}
+sources=load(OUT/'english-sources.json')['entries'] + load(OUT/'english-supplement.json')['entries']
+assert len(sources)==len(actual)
+assert all(e['english'] for e in load(OUT/'english-supplement.json')['entries'])
+translated_sources={e['before'] for e in catalog['xml'] if e['category']=='translation'}
+translated_sources.update(e['English'] for e in load(ROOT/'Compatibility/LateStrings.json') if not re.search('[А-Яа-яЁё]',e['English']))
+translated_sources.update(e['Previous'] for e in load(ROOT/'Compatibility/ExistingRuleCorrections.json'))
+assert len(translated_sources)==7208
 assert {(e['file'],e['key'],e['index']):e['english'] for e in sources}=={(e['file'],e['key'],e['index']):e['before'] for e in catalog['xml']}
 for e in catalog['xml']:
     key=e['key']+(f' [li {e["index"]}]' if e['index'] is not None else '')
@@ -58,7 +64,7 @@ for name,field,prefix,cat in [('KeyedCorrections.json','Key','K','correctedKeyed
         assert all(saved[k]==v for k,v in entry.items())
         assert mainrows[row((f'{prefix}{i:03}',entry[field],entry['Previous'],entry['Russian'],saved['Reason']))]==1
 repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
-assert {k:len(v) for k,v in repairs.items()}=={'Inactive':3989,'ObsoleteFields':255,'Duplicates':27}
+assert {k:len(v) for k,v in repairs.items()}=={'Inactive':3996,'ObsoleteFields':255,'Duplicates':27}
 for kind,entries in repairs.items():
     for i,e in enumerate(entries,1):
         values=[f'{kind[0]}{i:04}',e['Path']]
@@ -95,6 +101,6 @@ assert (OUT/'TRANSLATIONS.md').stat().st_size<2_000_000
 for name in ['Build-HskLocalizationCatalog.py','Render-HskPostCards.py','Test-HskPostCatalog.py']:ast.parse(read(ROOT/'tools'/name))
 pdf=ROOT/'docs/localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf'
 assert sha(pdf)=='5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f'
-result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9520,'englishToRussianRecords':9346,'xmlTranslationRecords':9324,'russianCorrectionRecords':112,'compatibilityRecords':4271,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':True,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','examples.json','layout-check.json']}}
+result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9657,'englishToRussianRecords':9483,'xmlTranslationRecords':9461,'russianCorrectionRecords':116,'compatibilityRecords':4278,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':False,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','english-supplement.json','examples.json','layout-check.json']}}
 (OUT/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
-print('PASS: 9520 XML entries; 112 corrections; 4271 compatibility rules; 9346 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')
+print('PASS: 9657 XML entries; 116 corrections; 4278 compatibility rules; 9483 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')

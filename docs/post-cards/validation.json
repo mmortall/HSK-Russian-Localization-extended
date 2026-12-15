@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "pdfSha256": "5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f",
   "pdfUnchanged": true,
-  "translationLeafEntries": 9520,
-  "englishToRussianRecords": 9346,
-  "xmlTranslationRecords": 9324,
-  "russianCorrectionRecords": 112,
-  "compatibilityRecords": 4271,
+  "translationLeafEntries": 9657,
+  "englishToRussianRecords": 9483,
+  "xmlTranslationRecords": 9461,
+  "russianCorrectionRecords": 116,
+  "compatibilityRecords": 4278,
   "uniqueCardExamples": 28,
-  "allFiveCardsReviewedAtFullSize": true,
+  "allFiveCardsReviewedAtFullSize": false,
   "freshGameplayTest": false,
   "checks": "All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.",
   "archiveSha256": "d7a4faffc74e14a87e02b2e0abc052da78d59f46911c80bc272f681b2212c4da",
@@ -46,20 +46,24 @@
   ],
   "catalogFiles": {
     "README.md": {
-      "bytes": 341094,
-      "sha256": "7eb1c6ca7f36f3bf40c4949e3758156517f7a7774e6de02c179ccddb782d5678"
+      "bytes": 344570,
+      "sha256": "12bda13d102a0c15affdb63de0bdaab0915c0bc8425b49056a51f9ae6c27e4a9"
     },
     "TRANSLATIONS.md": {
-      "bytes": 1816864,
-      "sha256": "8c5c9d61297f30187d9fd18effb2e4cc55cdf6989923a1e76dd02ca50dce9122"
+      "bytes": 1848745,
+      "sha256": "c2ae3bd9d9fe82e9fc5462e8dd1b3fd6dd144e838737f716f342445470e70d6a"
     },
     "catalog.json": {
-      "bytes": 3409757,
-      "sha256": "b642758a0001368be1409197d92d2fe63b036da0de4c1c6787d635367445448e"
+      "bytes": 3463759,
+      "sha256": "80e328fa8843584ed0e02b5c302ed5addae3c19aedeee689d737f47bc4423f9a"
     },
     "english-sources.json": {
       "bytes": 2040381,
       "sha256": "4be5b6da35d0a603f810d90c49d66aa73552078e53ac9cca43e56bcc029efe48"
+    },
+    "english-supplement.json": {
+      "bytes": 38652,
+      "sha256": "6137e6c08e746074ecff3ab8f39b41c591a60f23cd3c8d5d6cbf143c57a275ec"
     },
     "examples.json": {
       "bytes": 11339,

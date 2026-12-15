@@ -10,20 +10,20 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 
 Аддон дополняет недостающий русский перевод и исправляет ошибки существующей локализации: неверный смысл, пропущенные параметры и некорректные поля перевода. Файлы других модов не заменяются. Корректирующие замены проверяют исходный текст перед применением.
 
-При активном Combat Extended аддон также исправляет описания рогов трумбо и альфа-трумбо, бивней слона и мастодонта. Эти четыре правки не входят в приведённые ниже результаты прежнего сравнения.
+При активном Combat Extended аддон также исправляет описания рогов трумбо и альфа-трумбо, бивней слона и мастодонта.
 
 ### Объём изменений
 
-Сравнение с исходной HSK Alpha `d3e6faa251`:
+По каталогу аддона от 15 декабря 2026 года
 
 | Изменение | Количество |
 | --- | ---: |
-| Переводы с английского на русский | 9 346 записей |
-| Исправления существующего русского текста | 112 |
+| Переводы с английского на русский | 9 483 записи |
+| Исправления существующего русского текста | 116 |
 | Восстановленные подстановки в 34 шаблонах | 38 |
-| Правила совместимости | 4 271 |
+| Правила совместимости | 4 278 |
 
-Переводы включают отдельные элементы списков и повторяющиеся фразы; уникальных английских исходных строк — 7 081. Правила совместимости — настроенные случаи, а не число ошибок за один запуск. Все пары «было → стало» и обоснования доступны по ссылкам выше.
+Переводы включают отдельные элементы списков и повторяющиеся фразы; уникальных английских исходных строк — 7 208. Правила совместимости — настроенные случаи, а не число ошибок за один запуск. Все пары «было → стало» и обоснования доступны по ссылкам выше.
 
 ### Скачать и установить
 
@@ -54,20 +54,20 @@ CI компилирует DLL и проверяет архив: ревизию �
 
 This standalone addon fills missing Russian translations and fixes translation errors, missing string parameters and invalid translation fields for HSK Alpha / RimWorld 1.7. It applies corrections at load time without replacing other mods' files. Corrective replacements check the original text before applying.
 
-With Combat Extended active, the addon also corrects the descriptions of both thrumbo horns and the elephant and mastodon tusks. These four corrections are separate from the historical counts below.
+With Combat Extended active, the addon also corrects the descriptions of both thrumbo horns and the elephant and mastodon tusks.
 
 ### Change summary
 
-Compared with original HSK Alpha `d3e6faa251`:
+Based on the December 15, 2026 addon catalog
 
 | Change | Count |
 | --- | ---: |
-| English-to-Russian translations | 9,346 entries |
-| Corrections to existing Russian text | 112 |
+| English-to-Russian translations | 9,483 entries |
+| Corrections to existing Russian text | 116 |
 | Restored placeholders across 34 templates | 38 |
-| Compatibility rules | 4,271 |
+| Compatibility rules | 4,278 |
 
-Translation counts include list elements and repeated text, representing 7,081 unique English source strings. Compatibility counts describe configured cases, not errors observed in one run. Full before/after catalogs are linked above.
+Translation counts include list elements and repeated text, representing 7,208 unique English source strings. Compatibility counts describe configured cases, not errors observed in one run. Full before/after catalogs are linked above.
 
 ### Download and install
 

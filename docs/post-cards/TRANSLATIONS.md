@@ -2,15 +2,15 @@
 
 [Все исправления русского текста и совместимости](README.md) · [PDF](../localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf)
 
-**9 346 переводов**: 9 324 записи XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 081; одинаковые фразы в разных ключах не объединяются.
+**9 483 перевода**: 9 461 запись XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 208; одинаковые фразы в разных ключах не объединяются.
 
-В конце отдельно приведены все остальные 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 346. Вложенные элементы списков имеют индекс, начиная с нуля.
+В конце отдельно приведены все остальные 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
 
-Исходный английский реестр получен в изолированном HSK-аудите и сопоставлен с текущими XML по файлу, ключу и индексу. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
+Английские строки из аудита HSK дополнены 137 записями из XML модов и шаблонов заданий. Сопоставление учитывает файл, ключ и индекс. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
 
 ## Навигация
 
-- [Все 9 324 пары из XML](#xml)
+- [Пары из XML (9 461)](#xml)
 - [17 поздних полей](#late)
 - [5 правил фраз](#rules)
 - [Динамические шаблоны](#generated)
@@ -18,7 +18,7 @@
 - [91 запись без найденного английского исходника](#unresolved)
 
 <a id="xml"></a>
-## 9 324 перевода из XML
+## 9 461 перевод из XML
 
 ### Languages/Russian/DefInjected/AbilityDef/LocalFullRussian.xml
 
@@ -1905,6 +1905,13 @@
 | MintGearMenu.label | Dubs Mint Menus | mint gear menu | меню снаряжения Mint |
 | ResearchOriginal.description | Research Tree SK | Examine and decide on research projects. | Просмотр и выбор исследовательских проектов. |
 | ResearchOriginal.label | Research Tree SK | research | исследование |
+
+### Languages/Russian/DefInjected/MechWorkModeDef/LocalHskWorkModes.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| WVC_RechargeAndShutdown.label | wvc.sergkart.biotech.MoreMechanoidsWorkModes | recharge and shutdown | зарядка и отключение |
+| WVC_RechargeAndShutdown.description | wvc.sergkart.biotech.MoreMechanoidsWorkModes | Mechanoids, regardless of type, will first go to charge, and then to the shutdown zone.<br><br>&lt;color=#f5ffa2&gt;Type:&lt;/color&gt; Safe<br>&lt;color=#f5ffa2&gt;Enemy searching:&lt;/color&gt; No<br>&lt;color=#f5ffa2&gt;Shutdown:&lt;/color&gt; Yes<br>&lt;color=#f5ffa2&gt;Smart charging:&lt;/color&gt; Yes | Механоиды сначала отправятся на зарядку, затем перейдут в зону отключения.<br><br>&lt;color=#f5ffa2&gt;Тип:&lt;/color&gt; безопасный<br>&lt;color=#f5ffa2&gt;Поиск врагов:&lt;/color&gt; нет<br>&lt;color=#f5ffa2&gt;Отключение:&lt;/color&gt; да<br>&lt;color=#f5ffa2&gt;Умная зарядка:&lt;/color&gt; да |
 
 ### Languages/Russian/DefInjected/MemeDef/LocalCuratedRussian.xml
 
@@ -5187,6 +5194,14 @@
 | waterPipeHidden.description | Rimatomics | Hidden pipes for pumping cold water from the turbine or heat exchanger back to the core. Can be placed under walls and other buildings. | Скрытые трубы для возврата холодной воды от турбины или теплообменника в активную зону реактора. Можно прокладывать под стенами и другими постройками. |
 | waterPipeHidden.label | Rimatomics | cold water pipe (hidden) | труба холодной воды (скрытая) |
 
+### Languages/Russian/DefInjected/ThingDef/LocalHskSettlementThreats.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| ST_FireBarrage.label | Settlement Threats (HSK) | incendiary barrage | зажигательный обстрел |
+| ST_ContrabandCrate.label | Settlement Threats (HSK) | sealed crate | запечатанный ящик |
+| ST_ContrabandCrate.description | Settlement Threats (HSK) | A sealed, unmarked crate. Someone wants it back. | Запечатанный ящик без маркировки. Кто-то хочет его вернуть. |
+
 ### Languages/Russian/DefInjected/ThingDef/LocalLiveRussian.xml
 
 | Ключ / элемент списка | Пакет | Было | Стало |
@@ -5929,6 +5944,12 @@
 | VEF_DiggingDiscipline.label | Vanilla Expanded Framework | digging discipline | управляемое рытьё |
 | VEF_FumeRegulation.description | Vanilla Expanded Framework | Teach the animal to control its gas production abilities. | Научить животное контролировать выделение газа. |
 | VEF_FumeRegulation.label | Vanilla Expanded Framework | fume regulation | контроль выделения газа |
+
+### Languages/Russian/DefInjected/TransferableSorterDef/CaravanItemSelectionEnhanced.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| Kopp_CISE_SortByColonistBar.label | Kopp.CaravanItemSelectionEnhanced | colonist bar | панель колонистов |
 
 ### Languages/Russian/DefInjected/VEF.Monsters.MonsterAttributeCategoryDef/LocalFullRussian.xml
 
@@ -7301,6 +7322,128 @@
 | TravelingShell.label | Combat Extended | Artillery Shell | Артиллерийский снаряд |
 | VehicleCaravan.description | Vehicle Framework | A group of traveling people with vehicles. | Группа людей, путешествующих на транспорте. |
 | VehicleCaravan.label | Vehicle Framework | Vehicle Caravan | Караван с транспортом |
+
+### Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| Kopp_CISE_Weapons | Kopp.CaravanItemSelectionEnhanced | Weapons and apparel | Оружие и одежда |
+| Kopp_CISE_Textiles | Kopp.CaravanItemSelectionEnhanced | Textiles | Текстиль |
+| Kopp_CISE_Misc | Kopp.CaravanItemSelectionEnhanced | Rarely used | Редко используемое |
+| Kopp_CISE_Unassigned | Kopp.CaravanItemSelectionEnhanced | Unassigned | Не распределено |
+| Kopp_CISE_UnassignedCopy | Kopp.CaravanItemSelectionEnhanced | Unassigned (copy) | Не распределено (копия) |
+| Kopp_CISE_PackAnimalsSection | Kopp.CaravanItemSelectionEnhanced | Pack animals | Вьючные животные |
+| Kopp_CISE_TrainedAnimalsObedienceSection | Kopp.CaravanItemSelectionEnhanced | Trained animals: Guard | Обученные животные: охрана |
+| Kopp_CISE_TrainedAnimalsReleaseSection | Kopp.CaravanItemSelectionEnhanced | Trained animals: Attack | Обученные животные: атака |
+| Kopp_CISE_TrainedAnimalsRescueSection | Kopp.CaravanItemSelectionEnhanced | Trained animals: Rescue | Обученные животные: спасение |
+| Kopp_CISE_TrainedAnimalsHaulSection | Kopp.CaravanItemSelectionEnhanced | Trained animals: Haul | Обученные животные: переноска |
+| Kopp_CISE_PawnsOthers | Kopp.CaravanItemSelectionEnhanced | Others | Прочие |
+| Kopp_CISE_BuildingMaterials | Kopp.CaravanItemSelectionEnhanced | Materials | Материалы |
+| Kopp_CISE_Stoneblocks | Kopp.CaravanItemSelectionEnhanced | Stoneblocks | Каменные блоки |
+| Kopp_CISE_Components | Kopp.CaravanItemSelectionEnhanced | Components | Компоненты |
+| Kopp_CISE_Shells | Kopp.CaravanItemSelectionEnhanced | Shells | Снаряды |
+| Kopp_CISE_Rest | Kopp.CaravanItemSelectionEnhanced | Uncategorized | Без категории |
+| Kopp_CISE_Books | Kopp.CaravanItemSelectionEnhanced | Books | Книги |
+| Kopp_CISE_PlantMatter | Kopp.CaravanItemSelectionEnhanced | Plant matter | Растительное сырьё |
+| Kopp_CISE_Artifacts | Kopp.CaravanItemSelectionEnhanced | Artifacts | Артефакты |
+| Kopp_CISE_BuildingsItem | Kopp.CaravanItemSelectionEnhanced | Buildings | Постройки |
+| Kopp_CISE_Bodyparts | Kopp.CaravanItemSelectionEnhanced | Bodyparts | Части тела |
+| Kopp_CISE_Genes | Kopp.CaravanItemSelectionEnhanced | Genes &amp; Xenogerms | Гены и ксенозародыши |
+| Kopp_CISE_Anomalistic | Kopp.CaravanItemSelectionEnhanced | Anomalistic | Аномалии |
+| Kopp_CISE_Mechanitor | Kopp.CaravanItemSelectionEnhanced | Mechanitor | Механитор |
+| Kopp_CISE_Odyssey | Kopp.CaravanItemSelectionEnhanced | Odyssey | Одиссея |
+| Kopp_CISE_Relicts | Kopp.CaravanItemSelectionEnhanced | Relics | Реликвии |
+| Kopp_CISE_Skilltrainers | Kopp.CaravanItemSelectionEnhanced | Neurotrainers | Нейротренажёры |
+| Kopp_CISE_Techprints | Kopp.CaravanItemSelectionEnhanced | Techprints | Техпроекты |
+| Kopp_CISE_Food | Kopp.CaravanItemSelectionEnhanced | Meals | Готовые блюда |
+| Kopp_CISE_Medicine | Kopp.CaravanItemSelectionEnhanced | Medicine | Лекарства |
+| Kopp_CISE_Drugs | Kopp.CaravanItemSelectionEnhanced | Drugs | Препараты |
+| Kopp_CISE_BuildingsTravelSupply | Kopp.CaravanItemSelectionEnhanced | Buildings | Постройки |
+| Kopp_CISE_Ammunition | Kopp.CaravanItemSelectionEnhanced | Ammunition | Боеприпасы |
+| Kopp_CISE_AnimalFood | Kopp.CaravanItemSelectionEnhanced | Animal food | Корм для животных |
+| Kopp_CISE_WeaponRangedSection | Kopp.CaravanItemSelectionEnhanced | Ranged weapons | Дальнобойное оружие |
+| Kopp_CISE_WeaponMeleeSection | Kopp.CaravanItemSelectionEnhanced | Melee weapons | Оружие ближнего боя |
+| Kopp_CISE_ApparelArmorSection | Kopp.CaravanItemSelectionEnhanced | Armored apparel | Броня |
+| Kopp_CISE_ApparelUtilitySection | Kopp.CaravanItemSelectionEnhanced | Utility apparel | Снаряжение |
+| Kopp_CISE_ApparelNonArmorSection | Kopp.CaravanItemSelectionEnhanced | Apparel | Одежда |
+| Kopp_CISE_ApparelTainted | Kopp.CaravanItemSelectionEnhanced | Tainted apparel | Запятнанная одежда |
+| Kopp_CISE_TextilesRest | Kopp.CaravanItemSelectionEnhanced | Misc | Прочий текстиль |
+| Kopp_CISE_TextilesLeather | Kopp.CaravanItemSelectionEnhanced | Leather | Кожа |
+| Kopp_CISE_TextilesWool | Kopp.CaravanItemSelectionEnhanced | Wool | Шерсть |
+| Kopp_CISE_Meat | Kopp.CaravanItemSelectionEnhanced | Raw meat | Сырое мясо |
+| Kopp_CISE_RawFood | Kopp.CaravanItemSelectionEnhanced | Raw food | Сырые продукты |
+| Kopp_CISE_Eggs | Kopp.CaravanItemSelectionEnhanced | Eggs | Яйца |
+| Kopp_CISE_Beddings | Kopp.CaravanItemSelectionEnhanced | Beddings | Спальные места |
+| Kopp_CISE_StoneChunks | Kopp.CaravanItemSelectionEnhanced | Chunks | Глыбы |
+| Kopp_CISE_Corpses | Kopp.CaravanItemSelectionEnhanced | Corpses | Трупы |
+| Kopp_CISE_Button_SettingsMenu | Kopp.CaravanItemSelectionEnhanced | Tabs configuration | Настроить вкладки |
+| Kopp_CISE_SettingsMenuResetsSelection | Kopp.CaravanItemSelectionEnhanced | Opening the tabs configuration will reset your current selection of items and pawns. | При открытии настроек вкладок текущий выбор предметов и персонажей сбросится. |
+| Kopp_CISE_DefsNotPresentAnymore | Kopp.CaravanItemSelectionEnhanced | The following defs are in the config file, but are not present in the game at the moment. Opening the tab settings will remove them from the config file: | Эти объекты есть в конфигурации, но сейчас отсутствуют в игре. Если открыть настройки вкладок, они будут удалены из конфигурации: |
+| Kopp_CISE_MainTabs_TabsSettings | Kopp.CaravanItemSelectionEnhanced | Tab settings | Настройки вкладок |
+| Kopp_CISE_MainTabs_TabsSubcategories | Kopp.CaravanItemSelectionEnhanced | Subcategory settings | Настройки подкатегорий |
+| Kopp_CISE_Button_Helper | Kopp.CaravanItemSelectionEnhanced | Help me | Справка |
+| Kopp_CISE_Button_NewTab | Kopp.CaravanItemSelectionEnhanced | New tab | Новая вкладка |
+| Kopp_CISE_Button_SwitchTab | Kopp.CaravanItemSelectionEnhanced | Put tab on position | Переместить вкладку |
+| Kopp_CISE_Button_RenameTab | Kopp.CaravanItemSelectionEnhanced | Rename tab | Переименовать вкладку |
+| Kopp_CISE_Button_NewTabFromCfg | Kopp.CaravanItemSelectionEnhanced | New tab from saved config | Вкладка из сохранённой конфигурации |
+| Kopp_CISE_Button_DeleteTab | Kopp.CaravanItemSelectionEnhanced | Delete tab | Удалить вкладку |
+| Kopp_CISE_Button_LoadConfig | Kopp.CaravanItemSelectionEnhanced | Load config | Загрузить конфигурацию |
+| Kopp_CISE_Button_SaveConfig | Kopp.CaravanItemSelectionEnhanced | Save config | Сохранить конфигурацию |
+| Kopp_CISE_Button_DeleteConfig | Kopp.CaravanItemSelectionEnhanced | Delete config | Удалить конфигурацию |
+| Kopp_CISE_Button_RecreateDefaultConfig | Kopp.CaravanItemSelectionEnhanced | Recreate default config | Воссоздать исходную конфигурацию |
+| Kopp_CISE_TabGainsName | Kopp.CaravanItemSelectionEnhanced | The tab is now called {0}. | Вкладка теперь называется «{0}». |
+| Kopp_CISE_ConfirmLoadConfig | Kopp.CaravanItemSelectionEnhanced | Really load config {0}?<br><br>If the config you are using right now is not saved it will be lost if you proceed. | Загрузить конфигурацию «{0}»?<br><br>Несохранённые изменения текущей конфигурации будут потеряны. |
+| Kopp_CISE_DefaultConfigRecreated | Kopp.CaravanItemSelectionEnhanced | The default config has been recreated! The old default config held {0} thingDefs while the new default config holds {1} thingDefs. | Исходная конфигурация воссоздана. В старой было {0} типов предметов, в новой — {1}. |
+| Kopp_CISE_UseVanillaPawnsTab | Kopp.CaravanItemSelectionEnhanced | Set this to true to show the vanilla pawns tab instead of the mods one.<br>It might be useful/necessary if you use mods that alter the vanilla pawns tab.<br>This setting gets applied to all configs. | Показывать стандартную вкладку «Люди и животные». Это может пригодиться, если её меняют другие моды.<br>Настройка действует для всех конфигураций. |
+| Kopp_CISE_ContentPawnsTab | Kopp.CaravanItemSelectionEnhanced | The content of the pawns tab is hard coded<br>and can not be changed.<br><br><br><br>The tab can be renamed and its position can<br>be switched though. | Состав вкладки «Люди и животные» задан игрой.<br><br>Вкладку можно переименовать и переместить. |
+| Kopp_CISE_Button_NewSubcategory | Kopp.CaravanItemSelectionEnhanced | New subcategory | Новая подкатегория |
+| Kopp_CISE_Button_SwitchSubcategory | Kopp.CaravanItemSelectionEnhanced | Put subcategory on position | Переместить подкатегорию |
+| Kopp_CISE_Button_RenameSubcategory | Kopp.CaravanItemSelectionEnhanced | Rename subcategory | Переименовать подкатегорию |
+| Kopp_CISE_Button_ExclusiveSubcategory | Kopp.CaravanItemSelectionEnhanced | Exclusive or not | Исключительность подкатегории |
+| Kopp_CISE_Button_DeleteSubcategory | Kopp.CaravanItemSelectionEnhanced | Delete subcategory | Удалить подкатегорию |
+| Kopp_CISE_SubcategoryGainsName | Kopp.CaravanItemSelectionEnhanced | The subcategory is now called {0} | Подкатегория теперь называется «{0}». |
+| Kopp_CISE_ConfigSaved | Kopp.CaravanItemSelectionEnhanced | The config is saved as {0}. Enter a valid name to rename it. | Конфигурация сохранена как «{0}». Чтобы переименовать её, введите новое имя. |
+| Kopp_CISE_ConfigGainsName | Kopp.CaravanItemSelectionEnhanced | Config renamed to {0}. | Конфигурация переименована в «{0}». |
+| Kopp_CISE_ConfigGainsNameFail | Kopp.CaravanItemSelectionEnhanced | The name {0} is either invalid or already in use. Choose another one. | Имя «{0}» недопустимо или занято. Выберите другое. |
+| Kopp_CISE_Helper_MainTabs | Kopp.CaravanItemSelectionEnhanced | The mod has 2 different windows: 'Tab settings' and 'Subcategory settings'.<br><br>Vanilla has three tabs: Pawns, Travel Supplies and Items.<br><br>In Vanilla only the Pawns tab has subcategories: Colonists, Prisoners, Slaves, Animals, ...<br><br>In the row below you can see all the tabs that your config has and switch between them and then do changes. | У мода два окна: «Настройки вкладок» и «Настройки подкатегорий».<br>В стандартном меню три вкладки: «Люди и животные», «Припасы» и «Вещи».<br>В стандартном меню подкатегории есть только на вкладке «Люди и животные»: колонисты, пленники, рабы, животные и другие.<br>В ряду ниже можно переключаться между вкладками текущей конфигурации и менять их настройки. |
+| Kopp_CISE_Helper_FilterUI | Kopp.CaravanItemSelectionEnhanced | The filter UI:<br>Allow items that should be shown in the corresponding tab.<br>You can then attach these items to subcategories in the subcategory settings if you like.<br><br>Items can appear in more than one tab.<br><br>Things on the map that are in no tab will appear in a new tab called 'Unassigned' automatically.<br>This tab is not visible in the tab settings as it can not be changed.<br><br>However: You can easily make a new tab with all the things that you have not assigned to a tab yet by using the button 'New tab from saved config' on the right side of the gui, then select 'tmpConfig', then 'Unassigned'.<br>Note that if you did not assign items of a certain quality (e.g. legendary weapons) or with a certain hitpoints percentage to a tab, the copied unassigned tab will only have the ones allowed, that are on the map right now. And every quality level/hitpoint percentage is allowed. | В фильтре отметьте предметы, которые должны появляться на вкладке. Затем их можно распределить по подкатегориям.<br><br>Один предмет может появляться на нескольких вкладках.<br><br>Предметы на карте, которым не назначена вкладка, автоматически попадают во вкладку «Не распределено». Она не показывается в настройках вкладок, поскольку её состав нельзя менять напрямую.<br><br>Чтобы сохранить её как обычную вкладку, справа нажмите «Вкладка из сохранённой конфигурации», выберите «tmpConfig», затем «Не распределено».<br>Если предметы не были распределены из-за качества или прочности, в копию попадут только те, которые сейчас есть на карте. После копирования фильтр разрешит для них любое качество и прочность. |
+| Kopp_CISE_Helper_CategoryTabs | Kopp.CaravanItemSelectionEnhanced | Add a new tab, either a blank one or a (independent) copy of a existing one.<br>The copy will have all subcategories of the parent included and all allowed items of the parent selected.<br><br>There is a maximum of 15 tabs and a maximum of 15 subcategories per tab. | Создайте пустую вкладку или независимую копию существующей. В копию попадут все подкатегории и разрешённые предметы исходной вкладки.<br><br>Лимит — 15 вкладок и 15 подкатегорий на вкладку. |
+| Kopp_CISE_Helper_Configs | Kopp.CaravanItemSelectionEnhanced | A config contains all the infos needed to 'draw' the tabs and their content in the caravan/transporter gui.<br>E.g. the number of tabs, the names, the subcategories and the selected items.<br><br>Imagine having a sheet of paper in front of you with that infos. This sheet of paper will ALWAYS be used to draw the tabs.<br>All the changes you do will ALWAYS be done to that sheet, too. It is called 'tmpConfig'.<br>Next to the sheet is a stack of papers, which represent the saved configs.<br><br>If you load a config, the corresponding paper of the stack gets copied and is replacing the sheet in front of you.<br>If you save a config the sheet in front of you gets copied and the copy gets put on the stack of papers.<br><br>That means if you save a config and make changes to it afterwards these changes apply to the sheet in front of you but not to the saved config.<br><br>As a result it is not possible to overwrite a config. You have to delete the old one and save the new one.<br>Configs are global, not per savegame. Your changes are either saved immediately or when closing the tab settings menu.<br>The config you see when using this mod for the first time is a copy of 'defaultConfig'.<br>If you only work with one config you dont have to worry about saving/loading or the config system at all. Just make changes and be happy.<br><br>The 'recreate default config' button may be useful if you add/remove mods while using this mod so the default config gets updated with new items. | Конфигурация хранит вкладки, их названия, подкатегории и разрешённые предметы для окон каравана и транспортников.<br><br>Интерфейс использует рабочую конфигурацию «tmpConfig». Все изменения сразу вносятся в неё. При загрузке сохранённой конфигурации её копия заменяет рабочую. При сохранении создаётся копия рабочей конфигурации. Дальнейшие изменения действуют только на рабочую копию.<br><br>Чтобы сохранить изменения под прежним именем, удалите старую сохранённую конфигурацию и сохраните новую.<br><br>Конфигурации общие для всех сохранений. Изменения записываются сразу или при закрытии настроек вкладок. При первом запуске рабочая конфигурация копируется из «defaultConfig». Если вам хватает одной конфигурации, достаточно менять вкладки в настройках.<br><br>После добавления или удаления модов можно воссоздать исходную конфигурацию, чтобы обновить список предметов. |
+| Kopp_CISE_Helper_Close | Kopp.CaravanItemSelectionEnhanced | To close the helper overlay either press the button below, ESC, the button you used to open the overlay or use the close button in the top right corner. | Чтобы закрыть справку, нажмите кнопку ниже, Esc, кнопку, которой открыли справку, или крестик в правом верхнем углу. |
+| Kopp_CISE_NeedsRestart | Kopp.CaravanItemSelectionEnhanced | The following settings need a restart to be applied! | Для применения следующих настроек перезапустите игру. |
+| Kopp_CISE_ShowLoadingList | Kopp.CaravanItemSelectionEnhanced | Show loading list:  | Показывать список погрузки: |
+| Kopp_CISE_ShowLoadingListTooltip | Kopp.CaravanItemSelectionEnhanced | If set to true, you can see a list of all the items/pawns already selected when forming a caravan (or splitting, or loading transporters). | Показывает уже выбранные предметы и персонажей при формировании или разделении каравана и при загрузке транспортников. |
+| Kopp_CISE_Pawns | Kopp.CaravanItemSelectionEnhanced | Pawns | Персонажи |
+| Kopp_CISE_Items | Kopp.CaravanItemSelectionEnhanced | Items | Предметы |
+| Kopp_CISE_CaravanItemSelectionEnhanced | Kopp.CaravanItemSelectionEnhanced | Caravan Item Selection Enhanced | Расширенный выбор для каравана |
+| Kopp_CISE_ShowSelectEveryhing | Kopp.CaravanItemSelectionEnhanced | Show the button 'Select everything' in the caravan forming dialog, regardless of whether the dev mode is acive:  | Показывать кнопку «Выбрать всё» при формировании каравана даже в обычном режиме: |
+| Kopp_CISE_ReformCaravanDropdown | Kopp.CaravanItemSelectionEnhanced | Show a dropdown menu when clicking 'Reform caravan' to define if items and pawns should be preselected:  | При нажатии «Собрать караван» показывать меню выбора предметов и персонажей: |
+| Kopp_CISE_ReformSelectEverything | Kopp.CaravanItemSelectionEnhanced | Preselect all (relevant) items and pawns (vanilla) | Заранее выбрать все подходящие предметы и персонажей (как в базовой игре) |
+| Kopp_CISE_ReformSelectNone | Kopp.CaravanItemSelectionEnhanced | Do not preselect any items or pawns | Оставить список выбора пустым |
+| Kopp_CISE_PresetGainsName | Kopp.CaravanItemSelectionEnhanced | The tab is now called {0}. | Набор теперь называется «{0}». |
+| Kopp_CISE_UnselectedStuff | Kopp.CaravanItemSelectionEnhanced | The following things could not be selected: | Не удалось выбрать: |
+| Kopp_CISE_PresetContains | Kopp.CaravanItemSelectionEnhanced | The preset contains the following things: | В набор входят: |
+| Kopp_CISE_Presets | Kopp.CaravanItemSelectionEnhanced | Presets | Готовые наборы |
+| Kopp_CISE_Preset | Kopp.CaravanItemSelectionEnhanced | Preset:  | Набор:  |
+| Kopp_CISE_Load | Kopp.CaravanItemSelectionEnhanced | Load | Загрузить |
+| Kopp_CISE_LoadOnTop | Kopp.CaravanItemSelectionEnhanced | Load on top of the current selection | Добавить к текущему выбору |
+| Kopp_CISE_Rename | Kopp.CaravanItemSelectionEnhanced | Rename | Переименовать |
+| Kopp_CISE_Overwrite | Kopp.CaravanItemSelectionEnhanced | Overwrite with the current selection | Заменить текущим выбором |
+| Kopp_CISE_OverwriteConfirmation | Kopp.CaravanItemSelectionEnhanced | Are you sure you want to overwrite this preset with the current selection? | Заменить этот набор текущим выбором? |
+| Kopp_CISE_Delete | Kopp.CaravanItemSelectionEnhanced | Delete | Удалить |
+| Kopp_CISE_DeleteConfirmation | Kopp.CaravanItemSelectionEnhanced | Are you sure you want to delete this preset? | Удалить этот набор? |
+| Kopp_CISE_ShowContent | Kopp.CaravanItemSelectionEnhanced | Show content | Показать содержимое |
+| Kopp_CISE_SavePreset | Kopp.CaravanItemSelectionEnhanced | Save the current selection as a new preset | Сохранить текущий выбор как новый набор |
+| Kopp_CISE_NewPreset | Kopp.CaravanItemSelectionEnhanced | New preset | Новый набор |
+| Kopp_CISE_UnselectedStuffAgain | Kopp.CaravanItemSelectionEnhanced | Show again what could not be selected | Снова показать, что не удалось выбрать |
+| Kopp_CISE_HitpointRange | Kopp.CaravanItemSelectionEnhanced | Presets: Allowed hitpoint range:  | Наборы: допустимое отклонение прочности:  |
+| Kopp_CISE_HitpointRangeTooltip | Kopp.CaravanItemSelectionEnhanced | If set to a different value than 100%, the mod takes hitpoints of items (that have a quality or are buildings) into account when loading a preset.<br><br>Example: You save a preset with a revolver that has 60% hitpoints left and you set this value to 20%.<br>When loading the preset there needs to be a revolver available that has between 40% and 80% hitpoints left (and has the same quality as the saved one), otherwise no revolver gets selected. | При значении меньше 100% при загрузке набора учитывается прочность предметов с качеством и построек.<br><br>Например, в наборе сохранён револьвер с прочностью 60%, а допустимое отклонение — 20 процентных пунктов. Подойдёт револьвер того же качества с прочностью от 40% до 80%. |
+| Kopp_CISE_NoVehiclesAllowed | Kopp.CaravanItemSelectionEnhanced | Vehicles can not be used in presets. | Технику нельзя включать в наборы. |
+| Kopp_CISE_NotAssignedToTab | Kopp.CaravanItemSelectionEnhanced | Items not assigned to a tab: | Предметы без вкладки: |
+| Kopp_CISE_NotAssignedToSubcategory | Kopp.CaravanItemSelectionEnhanced | Items of this tab not assigned to a subcategory: | Предметы на этой вкладке без подкатегории: |
+| Kopp_CISE_None | Kopp.CaravanItemSelectionEnhanced | None | Нет |
+| Kopp_CISE_AddSelectedItems | Kopp.CaravanItemSelectionEnhanced | Add selected items and pawns automatically to a caravan/transporters: | Автоматически добавлять выбранные предметы и персонажей в караван или транспортники: |
+| Kopp_CISE_CouldNotAdd | Kopp.CaravanItemSelectionEnhanced | The following things are not in the home area or a stockpile and could not be added to the caravan/transporter: {0} | Не удалось добавить в караван или транспортник, поскольку перечисленное находится за пределами домашней зоны и складов: {0} |
 
 ### Languages/Russian/Keyed/LocalFullRussian.xml
 
@@ -10233,6 +10376,30 @@
 | ToggleableReadouts.Settings.Thing | Пакет не определён | Thing | Предмет |
 | ToggleableReadouts.Settings.ThingCategoryDef | Пакет не определён | Category | Категория |
 | ToggleableReadouts.Unpin | Пакет не определён | Unpin {0} | Открепить: {0} |
+| LocalHsk.RefuelBurner.GatherFuel | local.hsk.russian.supplement | Gathering fuel for {0} | Ищет топливо для «{0}». |
+| LocalHsk.RefuelBurner.CarryFuel | local.hsk.russian.supplement | Carry {0} to {1} | Несёт топливо «{0}» к «{1}». |
+
+### Languages/Russian/Keyed/LocalHskMapTools.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| HugsLogPublisher.shareBtnDescr | m00nl1ght.MapPreview | Upload log file and get a link that you can share with others | Загрузить журнал и получить ссылку, которой можно поделиться |
+| HugsLogPublisher.compactLogMessageStacktraces | m00nl1ght.MapPreview | Compact message stacktraces | Сокращать трассировки стека |
+| HugsLogPublisher.compactLogMessageStacktraces_tip | m00nl1ght.MapPreview | [Experimental] When enabled, the publisher will attempt to trim the stacktrace of every log message, leaving only the call site of the log method. Significantly reduces log file size. | Экспериментальная настройка. В трассировке каждого сообщения останется только место вызова записи в журнал. Это заметно уменьшит размер файла. |
+| HugsLogPublisher.alternativePlatform | m00nl1ght.MapPreview | Use alternative sharing service | Использовать другой сервис публикации |
+| HugsLogPublisher.alternativePlatform_tip | m00nl1ght.MapPreview | Use an alternative online platform (paste.gg) as the upload destination. Useful if GitHub is not working. | Загружает журнал на paste.gg. Пригодится, если GitHub недоступен. |
+| HugsLogPublisher.usePreviousLog | m00nl1ght.MapPreview | Use previous log file | Использовать предыдущий журнал |
+| HugsLogPublisher.usePreviousLog_tip | m00nl1ght.MapPreview | Instead of uploading the current log file, upload the one from the previous game session. Useful if the game closed / crashed to desktop. | Загружает журнал предыдущего сеанса. Пригодится, если игра уже закрылась или аварийно завершилась. |
+| HugsLogPublisher.errorTryAlternativePlatformHint | m00nl1ght.MapPreview | Upload failed. Looks like sharing via GitHub is currently unavailable. You can try again using an alternative sharing service (paste.gg) by clicking "Retry" below. | Не удалось загрузить журнал на GitHub. Нажмите «Повторить», чтобы попробовать загрузить его на paste.gg. |
+| HugsLogPublisher.githubToken | m00nl1ght.MapPreview | GitHub access token | Токен доступа GitHub |
+| HugsLogPublisher.githubToken_tip | m00nl1ght.MapPreview | Publishes logs to your own GitHub account when set. Paste a token from GitHub &gt; Settings &gt; Developer Settings &gt; Personal access tokens. Leave blank to publish to the public HugsLib account.<br><br>Logs published to your account can only be viewed by others using a link. | Если указать токен, журнал будет опубликован в вашей учётной записи GitHub. Токен можно создать в настройках GitHub в разделе Developer settings → Personal access tokens. Если оставить поле пустым, будет использована общая учётная запись HugsLib.<br><br>Просмотреть журналы в вашей учётной записи смогут те, у кого есть ссылка. |
+| GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel | m00nl1ght.GeologicalLandforms | Show content source labels for map features | Показывать, из какого мода взяты особенности карты |
+
+### Languages/Russian/Keyed/LocalHskSeedsPlease.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| LocalHsk.SeedsPlease.SowArea | local.hsk.russian.supplement | sowing area. | засеивает участок. |
 
 <a id="late"></a>
 ## 17 переводов поздних полей

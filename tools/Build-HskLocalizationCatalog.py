@@ -16,7 +16,9 @@ def table(headers,rows):
     return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(cell(v) for v in row)+' |' for row in rows])+'\n\n'
 
 source=load(OUT/'english-sources.json')
+source['entries'].extend(load(OUT/'english-supplement.json')['entries'])
 source_map={(e['file'],e['key'],e['index']):e for e in source['entries']}
+assert len(source_map)==len(source['entries']), 'Duplicate English source identity'
 xml=[]
 for p in sorted((ROOT/'Languages').rglob('*.xml')):
     for node in ET.parse(p).getroot():
@@ -29,13 +31,13 @@ for p in sorted((ROOT/'Languages').rglob('*.xml')):
             elif not ru_re.search(rus):record['category']='nonCyrillic'
             else:record['category']='other'
             xml.append(record)
-assert Counter(e['category'] for e in xml)=={'translation':9324,'missing':91,'nonCyrillic':105}
+assert Counter(e['category'] for e in xml)=={'translation':9461,'missing':91,'nonCyrillic':105}
 keyed=load(ROOT/'Compatibility/KeyedCorrections.json')
 defs=load(ROOT/'Compatibility/DefCorrections.json')
 late=load(ROOT/'Compatibility/LateStrings.json')
 rules=load(ROOT/'Compatibility/ExistingRuleCorrections.json')
 repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
-assert len(keyed)+len(defs)==112
+assert len(keyed)+len(defs)==116
 
 reasons={}
 for line in (ROOT/'docs/localization/1.7-ru/RATIONALE.ru.md').read_text(encoding='utf-8-sig').splitlines():
@@ -69,6 +71,8 @@ manual={
 }
 def reason(record):
     key=record.get('Key',record.get('Path'))
+    if record.get('RequiredMod') == 'ceteam.combatextended':
+        return 'При активном Combat Extended убрано упоминание ударов и меньшего веса.' if key == 'AlphaThrumboHorn.description' else 'При активном Combat Extended описание трофея больше не обещает боевое применение.'
     if key in reasons:return reasons[key]
     if key in manual:return manual[key]
     if key.startswith(('MessageBillValidation','MessageTransmuted','LetterSpeechCancelled','MessageCorpseEscaped','MessageMechanitor','MessagePlantDied','CaptureCreeper','MessageNeedRoyalTitle','MessageInsect')):
@@ -77,18 +81,18 @@ def reason(record):
 
 header='''# Все исправления локализации HSK Russian Localization Extended
 
-Эта страница содержит **все 112 корректирующих замен русского текста**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 271 правила совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
+Эта страница содержит **все 116 корректирующих замен русского текста**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
 
-**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 346 переводов и отдельно 196 остальных XML-записей, не включённых в эту цифру.
+**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 483 перевода и отдельно 196 остальных XML-записей, не включённых в эту цифру.
 
-Сравнение: официальная HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
+Каталог от 15 декабря 2026 года включает дополнения к исходному аудиту HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
 
 ## Содержание
 
 - [84 исправления строк интерфейса](#keyed)
-- [28 исправлений полей Rimatomics](#defs)
+- [32 исправления полей Rimatomics и Combat Extended](#defs)
 - [Смешанная подсказка и динамические подписи](#additional)
-- [Правила для отсутствующих определений — 3 989](#inactive)
+- [Правила для отсутствующих определений — 3 996](#inactive)
 - [Устаревшие поля — 255](#obsolete)
 - [Дублирующиеся привязки — 27](#duplicates)
 - [136 исправлений привязок наследуемых типов](#inherited-types)
@@ -102,17 +106,18 @@ for suffix in sorted({e['ArchiveSuffix'] for e in keyed}):
     group=[(i,e) for i,e in enumerate(keyed,1) if e['ArchiveSuffix']==suffix]
     parts.append('### '+suffix.replace('\\','/')+'\n\n')
     parts.append(table(['№','Ключ','Было','Стало','Почему'],[(f'K{i:03}',e['Key'],e['Previous'],e['Russian'],reason(e)) for i,e in group]))
-parts.append('<a id="defs"></a>\n## 28 исправлений полей Rimatomics\n\nТип: `Rimatomics.ResearchStepDef`.\n\n')
+parts.append('<a id="defs"></a>\n## 32 исправления полей Rimatomics и Combat Extended\n\n')
 for filename in sorted({e['File'] for e in defs}):
-    parts.append('### Rimatomics / '+filename+'\n\n')
+    mod = 'Combat Extended' if filename == 'Items_Exotic.xml' else 'Rimatomics'
+    parts.append('### '+mod+' / '+filename+'\n\n')
     parts.append(table(['№','Поле','Было','Стало','Почему'],[(f'D{i:03}',e['Path'],e['Previous'],e['Russian'],reason(e)) for i,e in enumerate(defs,1) if e['File']==filename]))
-parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 112 заменам выше.\n\n')
+parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 116 заменам выше.\n\n')
 mixed=[e for e in late if ru_re.search(e['English'])];assert len(mixed)==1
 parts.append(table(['Где','Ключ / поле','Было','Стало','Почему'],[(e['Type'],e['Name']+'.'+e['Path'],e['English'],e['Russian'],'Завершён перевод смешанной англо-русской подсказки.') for e in mixed]))
 ammo=next(e['after'] for e in xml if e['key']=='LocalHsk.GeneratedAmmoLabel')
 parts.append(table(['Где','Было','Стало','Условие'],[('CombatExtended.LoadoutGenericDef / GenericAmmo-*.label','Любые боеприпасы для {название оружия}',ammo,'Заменяется только подпись с указанным русским префиксом; {0} получает название оружия. Это правило для генерируемого семейства, а не одна фиксированная строка.')]))
 
-sections=[('inactive','Inactive','3 989 правил для отсутствующих определений','До: загрузчик пытается привязать перевод к определению. После: запись пропускается **только если** соответствующий Def действительно отсутствует. Наличие правила не означает, что оно сработало в текущем профиле. Имя Def — часть пути до первой точки.',''),('obsolete','ObsoleteFields','255 устаревших полей','До: загрузчик пытается применить перевод к старому пути. После: запись пропускается **только если** такого переводимого поля больше нет. В том числе здесь находится Mosquito.tools.head.label.',''),('duplicates','Duplicates','27 дублирующихся привязок','До: два пути могут указывать на одно поле. После: повтор удаляется только при наличии уже применённого непустого алиаса с тем же нормализованным путём.','AppliedAlias')]
+sections=[('inactive','Inactive','3 996 правил для отсутствующих определений','До: загрузчик пытается привязать перевод к определению. После: запись пропускается **только если** соответствующий Def действительно отсутствует. Наличие правила не означает, что оно сработало в текущем профиле. Имя Def — часть пути до первой точки.',''),('obsolete','ObsoleteFields','255 устаревших полей','До: загрузчик пытается применить перевод к старому пути. После: запись пропускается **только если** такого переводимого поля больше нет. В том числе здесь находится Mosquito.tools.head.label.',''),('duplicates','Duplicates','27 дублирующихся привязок','До: два пути могут указывать на одно поле. После: повтор удаляется только при наличии уже применённого непустого алиаса с тем же нормализованным путём.','AppliedAlias')]
 for anchor,kind,title,desc,extra in sections:
     parts.append(f'<a id="{anchor}"></a>\n## {title}\n\n{desc}\n\n')
     groups=defaultdict(list)
@@ -128,7 +133,7 @@ assert len(typed) == 136
 parts.append('<a id="inherited-types"></a>\n## 136 исправлений привязок наследуемых типов\n\n'
              'Проверка основного профиля выявила 128 полей семян и 8 полей рас, которые заменялись старыми переводами дочерних типов. '
              'Записи перенесены из `ThingDef` в точные типы определений. Формулировки сохранены. '
-             'Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 271 правило JSON выше.\n\n')
+             'Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 278 правил JSON выше.\n\n')
 parts.append(table(['Ключ', 'Было: тип', 'Стало: тип'],
                    [(e['key'], 'ThingDef', e['type']) for e in typed]))
 parts.append('''<a id="loading"></a>
@@ -147,7 +152,7 @@ parts.append('''<a id="loading"></a>
 <a id="cards"></a>
 ## Карточки для поста
 
-Пять самостоятельных PNG **3200 × 2400**. Каждая картинка читается отдельно; общий обзор служит только навигацией.
+Карточки отражают предыдущий выпуск. Актуальные цифры приведены в каталоге выше. Пять самостоятельных PNG **3200 × 2400**. Каждая картинка читается отдельно; общий обзор служит только навигацией.
 
 [Скачать все PNG одним ZIP](HSK-Russian-Localization-extended-post-cards.zip) · [Текст поста](POST.ru.md)
 
@@ -168,15 +173,15 @@ parts=['''# Полный список переводов английский �
 
 [Все исправления русского текста и совместимости](README.md) · [PDF](../localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf)
 
-**9 346 переводов**: 9 324 записи XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 081; одинаковые фразы в разных ключах не объединяются.
+**9 483 перевода**: 9 461 запись XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 208; одинаковые фразы в разных ключах не объединяются.
 
-В конце отдельно приведены все остальные 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 346. Вложенные элементы списков имеют индекс, начиная с нуля.
+В конце отдельно приведены все остальные 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
 
-Исходный английский реестр получен в изолированном HSK-аудите и сопоставлен с текущими XML по файлу, ключу и индексу. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
+Английские строки из аудита HSK дополнены 137 записями из XML модов и шаблонов заданий. Сопоставление учитывает файл, ключ и индекс. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
 
 ## Навигация
 
-- [Все 9 324 пары из XML](#xml)
+- [Пары из XML (9 461)](#xml)
 - [17 поздних полей](#late)
 - [5 правил фраз](#rules)
 - [Динамические шаблоны](#generated)
@@ -184,7 +189,7 @@ parts=['''# Полный список переводов английский �
 - [91 запись без найденного английского исходника](#unresolved)
 
 <a id="xml"></a>
-## 9 324 перевода из XML
+## 9 461 перевод из XML
 
 ''']
 package_names={}
@@ -228,4 +233,4 @@ for name in ['README.md','TRANSLATIONS.md']:
     p=OUT/name
     assert p.stat().st_size<2_000_000,(name,p.stat().st_size)
     print(name,p.stat().st_size,'bytes')
-print('Complete: 112 Russian corrections, 4271 compatibility cases, 9346 translations, 196 other XML entries')
+print('Complete: 116 Russian corrections, 4278 compatibility cases, 9483 translations, 196 other XML entries')

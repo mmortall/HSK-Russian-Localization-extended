@@ -1,0 +1,964 @@
+{
+  "provenance": "2026-12-15: English mod XML, definitions and job report templates from HSK 1.7 and Caravan Item Selection Enhanced.",
+  "entries": [
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "GeologicalLandforms.Settings.ShowTileMutatorContentSourceLabel",
+      "index": null,
+      "english": "Show content source labels for map features",
+      "owner": "m00nl1ght.GeologicalLandforms"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.alternativePlatform",
+      "index": null,
+      "english": "Use alternative sharing service",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.alternativePlatform_tip",
+      "index": null,
+      "english": "Use an alternative online platform (paste.gg) as the upload destination. Useful if GitHub is not working.",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.compactLogMessageStacktraces",
+      "index": null,
+      "english": "Compact message stacktraces",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.compactLogMessageStacktraces_tip",
+      "index": null,
+      "english": "[Experimental] When enabled, the publisher will attempt to trim the stacktrace of every log message, leaving only the call site of the log method. Significantly reduces log file size.",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.errorTryAlternativePlatformHint",
+      "index": null,
+      "english": "Upload failed. Looks like sharing via GitHub is currently unavailable. You can try again using an alternative sharing service (paste.gg) by clicking \"Retry\" below.",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.githubToken",
+      "index": null,
+      "english": "GitHub access token",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.githubToken_tip",
+      "index": null,
+      "english": "Publishes logs to your own GitHub account when set. Paste a token from GitHub > Settings > Developer Settings > Personal access tokens. Leave blank to publish to the public HugsLib account.\\n\\nLogs published to your account can only be viewed by others using a link.",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.shareBtnDescr",
+      "index": null,
+      "english": "Upload log file and get a link that you can share with others",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.usePreviousLog",
+      "index": null,
+      "english": "Use previous log file",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
+      "key": "HugsLogPublisher.usePreviousLog_tip",
+      "index": null,
+      "english": "Instead of uploading the current log file, upload the one from the previous game session. Useful if the game closed / crashed to desktop.",
+      "owner": "m00nl1ght.MapPreview"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_AddSelectedItems",
+      "index": null,
+      "english": "Add selected items and pawns automatically to a caravan/transporters:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Ammunition",
+      "index": null,
+      "english": "Ammunition",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_AnimalFood",
+      "index": null,
+      "english": "Animal food",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Anomalistic",
+      "index": null,
+      "english": "Anomalistic",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ApparelArmorSection",
+      "index": null,
+      "english": "Armored apparel",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ApparelNonArmorSection",
+      "index": null,
+      "english": "Apparel",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ApparelTainted",
+      "index": null,
+      "english": "Tainted apparel",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ApparelUtilitySection",
+      "index": null,
+      "english": "Utility apparel",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Artifacts",
+      "index": null,
+      "english": "Artifacts",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Beddings",
+      "index": null,
+      "english": "Beddings",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Bodyparts",
+      "index": null,
+      "english": "Bodyparts",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Books",
+      "index": null,
+      "english": "Books",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_BuildingMaterials",
+      "index": null,
+      "english": "Materials",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_BuildingsItem",
+      "index": null,
+      "english": "Buildings",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_BuildingsTravelSupply",
+      "index": null,
+      "english": "Buildings",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_DeleteConfig",
+      "index": null,
+      "english": "Delete config",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_DeleteSubcategory",
+      "index": null,
+      "english": "Delete subcategory",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_DeleteTab",
+      "index": null,
+      "english": "Delete tab",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_ExclusiveSubcategory",
+      "index": null,
+      "english": "Exclusive or not",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_Helper",
+      "index": null,
+      "english": "Help me",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_LoadConfig",
+      "index": null,
+      "english": "Load config",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_NewSubcategory",
+      "index": null,
+      "english": "New subcategory",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_NewTab",
+      "index": null,
+      "english": "New tab",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_NewTabFromCfg",
+      "index": null,
+      "english": "New tab from saved config",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_RecreateDefaultConfig",
+      "index": null,
+      "english": "Recreate default config",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_RenameSubcategory",
+      "index": null,
+      "english": "Rename subcategory",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_RenameTab",
+      "index": null,
+      "english": "Rename tab",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_SaveConfig",
+      "index": null,
+      "english": "Save config",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_SettingsMenu",
+      "index": null,
+      "english": "Tabs configuration",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_SwitchSubcategory",
+      "index": null,
+      "english": "Put subcategory on position",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Button_SwitchTab",
+      "index": null,
+      "english": "Put tab on position",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_CaravanItemSelectionEnhanced",
+      "index": null,
+      "english": "Caravan Item Selection Enhanced",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Components",
+      "index": null,
+      "english": "Components",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ConfigGainsName",
+      "index": null,
+      "english": "Config renamed to {0}.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ConfigGainsNameFail",
+      "index": null,
+      "english": "The name {0} is either invalid or already in use. Choose another one.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ConfigSaved",
+      "index": null,
+      "english": "The config is saved as {0}. Enter a valid name to rename it.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ConfirmLoadConfig",
+      "index": null,
+      "english": "Really load config {0}?\\n\\nIf the config you are using right now is not saved it will be lost if you proceed.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ContentPawnsTab",
+      "index": null,
+      "english": "The content of the pawns tab is hard coded\\nand can not be changed.\\n\\n\\n\\nThe tab can be renamed and its position can\\nbe switched though.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Corpses",
+      "index": null,
+      "english": "Corpses",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_CouldNotAdd",
+      "index": null,
+      "english": "The following things are not in the home area or a stockpile and could not be added to the caravan/transporter: {0}",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_DefaultConfigRecreated",
+      "index": null,
+      "english": "The default config has been recreated! The old default config held {0} thingDefs while the new default config holds {1} thingDefs.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_DefsNotPresentAnymore",
+      "index": null,
+      "english": "The following defs are in the config file, but are not present in the game at the moment. Opening the tab settings will remove them from the config file:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Delete",
+      "index": null,
+      "english": "Delete",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_DeleteConfirmation",
+      "index": null,
+      "english": "Are you sure you want to delete this preset?",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Drugs",
+      "index": null,
+      "english": "Drugs",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Eggs",
+      "index": null,
+      "english": "Eggs",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Food",
+      "index": null,
+      "english": "Meals",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Genes",
+      "index": null,
+      "english": "Genes & Xenogerms",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Helper_CategoryTabs",
+      "index": null,
+      "english": "Add a new tab, either a blank one or a (independent) copy of a existing one.\nThe copy will have all subcategories of the parent included and all allowed items of the parent selected.\n\\nThere is a maximum of 15 tabs and a maximum of 15 subcategories per tab.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Helper_Close",
+      "index": null,
+      "english": "To close the helper overlay either press the button below, ESC, the button you used to open the overlay or use the close button in the top right corner.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Helper_Configs",
+      "index": null,
+      "english": "A config contains all the infos needed to 'draw' the tabs and their content in the caravan/transporter gui.\nE.g. the number of tabs, the names, the subcategories and the selected items.\n\\nImagine having a sheet of paper in front of you with that infos. This sheet of paper will ALWAYS be used to draw the tabs.\nAll the changes you do will ALWAYS be done to that sheet, too. It is called 'tmpConfig'.\nNext to the sheet is a stack of papers, which represent the saved configs.\n\\nIf you load a config, the corresponding paper of the stack gets copied and is replacing the sheet in front of you.\nIf you save a config the sheet in front of you gets copied and the copy gets put on the stack of papers.\n\\nThat means if you save a config and make changes to it afterwards these changes apply to the sheet in front of you but not to the saved config.\n\\nAs a result it is not possible to overwrite a config. You have to delete the old one and save the new one.\nConfigs are global, not per savegame. Your changes are either saved immediately or when closing the tab settings menu.\nThe config you see when using this mod for the first time is a copy of 'defaultConfig'.\nIf you only work with one config you dont have to worry about saving/loading or the config system at all. Just make changes and be happy.\n\\nThe 'recreate default config' button may be useful if you add/remove mods while using this mod so the default config gets updated with new items.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Helper_FilterUI",
+      "index": null,
+      "english": "The filter UI:\nAllow items that should be shown in the corresponding tab.\nYou can then attach these items to subcategories in the subcategory settings if you like.\n\\nItems can appear in more than one tab.\n\\nThings on the map that are in no tab will appear in a new tab called 'Unassigned' automatically.\nThis tab is not visible in the tab settings as it can not be changed.\n\\nHowever: You can easily make a new tab with all the things that you have not assigned to a tab yet by using the button 'New tab from saved config' on the right side of the gui, then select 'tmpConfig', then 'Unassigned'.\nNote that if you did not assign items of a certain quality (e.g. legendary weapons) or with a certain hitpoints percentage to a tab, the copied unassigned tab will only have the ones allowed, that are on the map right now. And every quality level/hitpoint percentage is allowed.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Helper_MainTabs",
+      "index": null,
+      "english": "The mod has 2 different windows: 'Tab settings' and 'Subcategory settings'.\n\\nVanilla has three tabs: Pawns, Travel Supplies and Items.\n\\nIn Vanilla only the Pawns tab has subcategories: Colonists, Prisoners, Slaves, Animals, ...\n\\nIn the row below you can see all the tabs that your config has and switch between them and then do changes.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_HitpointRange",
+      "index": null,
+      "english": "Presets: Allowed hitpoint range: ",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_HitpointRangeTooltip",
+      "index": null,
+      "english": "If set to a different value than 100%, the mod takes hitpoints of items (that have a quality or are buildings) into account when loading a preset.\\n\\nExample: You save a preset with a revolver that has 60% hitpoints left and you set this value to 20%.\\nWhen loading the preset there needs to be a revolver available that has between 40% and 80% hitpoints left (and has the same quality as the saved one), otherwise no revolver gets selected.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Items",
+      "index": null,
+      "english": "Items",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Load",
+      "index": null,
+      "english": "Load",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_LoadOnTop",
+      "index": null,
+      "english": "Load on top of the current selection",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_MainTabs_TabsSettings",
+      "index": null,
+      "english": "Tab settings",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_MainTabs_TabsSubcategories",
+      "index": null,
+      "english": "Subcategory settings",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Meat",
+      "index": null,
+      "english": "Raw meat",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Mechanitor",
+      "index": null,
+      "english": "Mechanitor",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Medicine",
+      "index": null,
+      "english": "Medicine",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Misc",
+      "index": null,
+      "english": "Rarely used",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_NeedsRestart",
+      "index": null,
+      "english": "The following settings need a restart to be applied!",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_NewPreset",
+      "index": null,
+      "english": "New preset",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_NoVehiclesAllowed",
+      "index": null,
+      "english": "Vehicles can not be used in presets.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_None",
+      "index": null,
+      "english": "None",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_NotAssignedToSubcategory",
+      "index": null,
+      "english": "Items of this tab not assigned to a subcategory:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_NotAssignedToTab",
+      "index": null,
+      "english": "Items not assigned to a tab:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Odyssey",
+      "index": null,
+      "english": "Odyssey",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Overwrite",
+      "index": null,
+      "english": "Overwrite with the current selection",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_OverwriteConfirmation",
+      "index": null,
+      "english": "Are you sure you want to overwrite this preset with the current selection?",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_PackAnimalsSection",
+      "index": null,
+      "english": "Pack animals",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Pawns",
+      "index": null,
+      "english": "Pawns",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_PawnsOthers",
+      "index": null,
+      "english": "Others",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_PlantMatter",
+      "index": null,
+      "english": "Plant matter",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Preset",
+      "index": null,
+      "english": "Preset: ",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_PresetContains",
+      "index": null,
+      "english": "The preset contains the following things:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_PresetGainsName",
+      "index": null,
+      "english": "The tab is now called {0}.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Presets",
+      "index": null,
+      "english": "Presets",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_RawFood",
+      "index": null,
+      "english": "Raw food",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ReformCaravanDropdown",
+      "index": null,
+      "english": "Show a dropdown menu when clicking 'Reform caravan' to define if items and pawns should be preselected: ",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ReformSelectEverything",
+      "index": null,
+      "english": "Preselect all (relevant) items and pawns (vanilla)",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ReformSelectNone",
+      "index": null,
+      "english": "Do not preselect any items or pawns",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Relicts",
+      "index": null,
+      "english": "Relics",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Rename",
+      "index": null,
+      "english": "Rename",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Rest",
+      "index": null,
+      "english": "Uncategorized",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_SavePreset",
+      "index": null,
+      "english": "Save the current selection as a new preset",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_SettingsMenuResetsSelection",
+      "index": null,
+      "english": "Opening the tabs configuration will reset your current selection of items and pawns.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Shells",
+      "index": null,
+      "english": "Shells",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ShowContent",
+      "index": null,
+      "english": "Show content",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ShowLoadingList",
+      "index": null,
+      "english": "Show loading list: ",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ShowLoadingListTooltip",
+      "index": null,
+      "english": "If set to true, you can see a list of all the items/pawns already selected when forming a caravan (or splitting, or loading transporters).",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_ShowSelectEveryhing",
+      "index": null,
+      "english": "Show the button 'Select everything' in the caravan forming dialog, regardless of whether the dev mode is acive: ",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Skilltrainers",
+      "index": null,
+      "english": "Neurotrainers",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/TransferableSorterDef/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_SortByColonistBar.label",
+      "index": null,
+      "english": "colonist bar",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_StoneChunks",
+      "index": null,
+      "english": "Chunks",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Stoneblocks",
+      "index": null,
+      "english": "Stoneblocks",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_SubcategoryGainsName",
+      "index": null,
+      "english": "The subcategory is now called {0}",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TabGainsName",
+      "index": null,
+      "english": "The tab is now called {0}.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Techprints",
+      "index": null,
+      "english": "Techprints",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Textiles",
+      "index": null,
+      "english": "Textiles",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TextilesLeather",
+      "index": null,
+      "english": "Leather",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TextilesRest",
+      "index": null,
+      "english": "Misc",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TextilesWool",
+      "index": null,
+      "english": "Wool",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TrainedAnimalsHaulSection",
+      "index": null,
+      "english": "Trained animals: Haul",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TrainedAnimalsObedienceSection",
+      "index": null,
+      "english": "Trained animals: Guard",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TrainedAnimalsReleaseSection",
+      "index": null,
+      "english": "Trained animals: Attack",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_TrainedAnimalsRescueSection",
+      "index": null,
+      "english": "Trained animals: Rescue",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Unassigned",
+      "index": null,
+      "english": "Unassigned",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_UnassignedCopy",
+      "index": null,
+      "english": "Unassigned (copy)",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_UnselectedStuff",
+      "index": null,
+      "english": "The following things could not be selected:",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_UnselectedStuffAgain",
+      "index": null,
+      "english": "Show again what could not be selected",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_UseVanillaPawnsTab",
+      "index": null,
+      "english": "Set this to true to show the vanilla pawns tab instead of the mods one.\\nIt might be useful/necessary if you use mods that alter the vanilla pawns tab.\\nThis setting gets applied to all configs.",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_WeaponMeleeSection",
+      "index": null,
+      "english": "Melee weapons",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_WeaponRangedSection",
+      "index": null,
+      "english": "Ranged weapons",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/CaravanItemSelectionEnhanced.xml",
+      "key": "Kopp_CISE_Weapons",
+      "index": null,
+      "english": "Weapons and apparel",
+      "owner": "Kopp.CaravanItemSelectionEnhanced"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHSKSupplement.xml",
+      "key": "LocalHsk.RefuelBurner.CarryFuel",
+      "index": null,
+      "english": "Carry {0} to {1}",
+      "owner": "local.hsk.russian.supplement"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHSKSupplement.xml",
+      "key": "LocalHsk.RefuelBurner.GatherFuel",
+      "index": null,
+      "english": "Gathering fuel for {0}",
+      "owner": "local.hsk.russian.supplement"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskSeedsPlease.xml",
+      "key": "LocalHsk.SeedsPlease.SowArea",
+      "index": null,
+      "english": "sowing area.",
+      "owner": "local.hsk.russian.supplement"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/ThingDef/LocalHskSettlementThreats.xml",
+      "key": "ST_ContrabandCrate.description",
+      "index": null,
+      "english": "A sealed, unmarked crate. Someone wants it back.",
+      "owner": "rimmodding.settlementthreats"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/ThingDef/LocalHskSettlementThreats.xml",
+      "key": "ST_ContrabandCrate.label",
+      "index": null,
+      "english": "sealed crate",
+      "owner": "rimmodding.settlementthreats"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/ThingDef/LocalHskSettlementThreats.xml",
+      "key": "ST_FireBarrage.label",
+      "index": null,
+      "english": "incendiary barrage",
+      "owner": "rimmodding.settlementthreats"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/MechWorkModeDef/LocalHskWorkModes.xml",
+      "key": "WVC_RechargeAndShutdown.description",
+      "index": null,
+      "english": "Mechanoids, regardless of type, will first go to charge, and then to the shutdown zone.\n\n<color=#f5ffa2>Type:</color> Safe\n<color=#f5ffa2>Enemy searching:</color> No\n<color=#f5ffa2>Shutdown:</color> Yes\n<color=#f5ffa2>Smart charging:</color> Yes",
+      "owner": "wvc.sergkart.biotech.MoreMechanoidsWorkModes"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/MechWorkModeDef/LocalHskWorkModes.xml",
+      "key": "WVC_RechargeAndShutdown.label",
+      "index": null,
+      "english": "recharge and shutdown",
+      "owner": "wvc.sergkart.biotech.MoreMechanoidsWorkModes"
+    }
+  ]
+}

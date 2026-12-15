@@ -1,17 +1,17 @@
 # Все исправления локализации HSK Russian Localization Extended
 
-Эта страница содержит **все 112 корректирующих замен русского текста**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 271 правила совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
+Эта страница содержит **все 116 корректирующих замен русского текста**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
 
-**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 346 переводов и отдельно 196 остальных XML-записей, не включённых в эту цифру.
+**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 483 перевода и отдельно 196 остальных XML-записей, не включённых в эту цифру.
 
-Сравнение: официальная HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
+Каталог от 15 декабря 2026 года включает дополнения к исходному аудиту HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
 
 ## Содержание
 
 - [84 исправления строк интерфейса](#keyed)
-- [28 исправлений полей Rimatomics](#defs)
+- [32 исправления полей Rimatomics и Combat Extended](#defs)
 - [Смешанная подсказка и динамические подписи](#additional)
-- [Правила для отсутствующих определений — 3 989](#inactive)
+- [Правила для отсутствующих определений — 3 996](#inactive)
 - [Устаревшие поля — 255](#obsolete)
 - [Дублирующиеся привязки — 27](#duplicates)
 - [136 исправлений привязок наследуемых типов](#inherited-types)
@@ -251,9 +251,16 @@
 | K036 | LetterTitleInheritance_NoEffectHigherTitle | В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1}, должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}. | В соответствии с законами о наследовании фракции {FACTION_name}, {PAWN_possessive} титул {lookup: {TITLE}; Case; 1} должен был перейти к {HEIR_nameFull}, но {HEIR_pronoun} уже обладает более высоким титулом {lookup: {HIGHERTITLE}; Case; 1}. | Убрана запятая, ошибочно отделявшая подлежащее от сказуемого. |
 
 <a id="defs"></a>
-## 28 исправлений полей Rimatomics
+## 32 исправления полей Rimatomics и Combat Extended
 
-Тип: `Rimatomics.ResearchStepDef`.
+### Combat Extended / Items_Exotic.xml
+
+| № | Поле | Было | Стало | Почему |
+| --- | --- | --- | --- | --- |
+| D029 | ThrumboHorn.description | Рог трумбо — острый как бритва, очень прочный и чрезвычайно редкий трофей. Может быть использован в качестве оружия ближнего боя. | Рог трумбо. Редкий и ценный трофей, за который торговцы готовы хорошо заплатить. | При активном Combat Extended описание трофея больше не обещает боевое применение. |
+| D030 | AlphaThrumboHorn.description | Рог альфа-трумбо. Невероятно острый и крайне высоко ценится на большинстве рынков. Это настоящий трофей, а также смертельно опасное оружие ближнего боя.<br><br>Рог альфа-трумбо гораздо легче рога обычного трумбо, поэтому им намного быстрее наносить удары. | Невероятно острый и прочный рог альфа-трумбо. Этот редкий трофей высоко ценится на большинстве рынков. | При активном Combat Extended убрано упоминание ударов и меньшего веса. |
+| D031 | ElephantTusk.description | Бивень слона, очень прочный и ценный. Не самое удобное, но всё же опасное оружие. | Прочный слоновий бивень. Высоко ценится у торговцев экзотическими товарами. | При активном Combat Extended описание трофея больше не обещает боевое применение. |
+| D032 | MastodonTusk.description | Бивень мастодонта. Торговцы хорошо платят за такие экземпляры. Хотя как оружие ближнего боя он не очень удобен, его удары всё же весьма сильны. | Бивень мастодонта. Торговцы хорошо платят за такие экземпляры. | При активном Combat Extended описание трофея больше не обещает боевое применение. |
 
 ### Rimatomics / Rimatomics_APower.xml
 
@@ -301,7 +308,7 @@
 <a id="additional"></a>
 ## Дополнительные исправления
 
-Следующие случаи не прибавляются повторно к 112 заменам выше.
+Следующие случаи не прибавляются повторно к 116 заменам выше.
 
 | Где | Ключ / поле | Было | Стало | Почему |
 | --- | --- | --- | --- | --- |
@@ -312,7 +319,7 @@
 | CombatExtended.LoadoutGenericDef / GenericAmmo-*.label | Любые боеприпасы для {название оружия} | Любые боеприпасы ({0}) | Заменяется только подпись с указанным русским префиксом; {0} получает название оружия. Это правило для генерируемого семейства, а не одна фиксированная строка. |
 
 <a id="inactive"></a>
-## 3 989 правил для отсутствующих определений
+## 3 996 правил для отсутствующих определений
 
 До: загрузчик пытается привязать перевод к определению. После: запись пропускается **только если** соответствующий Def действительно отсутствует. Наличие правила не означает, что оно сработало в текущем профиле. Имя Def — часть пути до первой точки.
 
@@ -320,6880 +327,6907 @@
 
 | № | Путь перевода |
 | --- | --- |
-| I3897 | SubCategory_FloorLight.label |
-| I3898 | SubCategory_FloorLight.description |
-| I3899 | SubCategory_Robots.label |
-| I3900 | SubCategory_Robots.description |
-| I3901 | SubCategory_SoftCarpet.label |
-| I3902 | SubCategory_SoftCarpet.description |
-| I3903 | SubCategory_SoftCarpetAdditional.label |
-| I3904 | SubCategory_SoftCarpetAdditional.description |
-| I3905 | SubCategory_CheckeredCarpet.label |
-| I3906 | SubCategory_CheckeredCarpet.description |
+| I3904 | SubCategory_FloorLight.label |
+| I3905 | SubCategory_FloorLight.description |
+| I3906 | SubCategory_Robots.label |
+| I3907 | SubCategory_Robots.description |
+| I3908 | SubCategory_SoftCarpet.label |
+| I3909 | SubCategory_SoftCarpet.description |
+| I3910 | SubCategory_SoftCarpetAdditional.label |
+| I3911 | SubCategory_SoftCarpetAdditional.description |
+| I3912 | SubCategory_CheckeredCarpet.label |
+| I3913 | SubCategory_CheckeredCarpet.description |
 
 ### CombatExtended.AmmoCategoryDef / AmmoCategories_Advanced.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3738 | ForsakenArrow.label |
-| I3739 | ForsakenArrow.labelShort |
-| I3740 | ForsakenArrow.description |
-| I3964 | Plasma.label |
-| I3965 | Plasma.labelShort |
-| I3966 | Plasma.description |
-| I3967 | RailgunSabot.label |
-| I3968 | RailgunSabot.description |
+| I3745 | ForsakenArrow.label |
+| I3746 | ForsakenArrow.labelShort |
+| I3747 | ForsakenArrow.description |
+| I3971 | Plasma.label |
+| I3972 | Plasma.labelShort |
+| I3973 | Plasma.description |
+| I3974 | RailgunSabot.label |
+| I3975 | RailgunSabot.description |
 
 ### CombatExtended.AmmoCategoryDef / AmmoCategories_Medieval.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3741 | BallistaBolt.label |
-| I3742 | BallistaBolt.description |
-| I3743 | BallistaBoltHeavy.label |
-| I3744 | BallistaBoltHeavy.description |
-| I3745 | BallistaBoltArmorPiercing.label |
-| I3746 | BallistaBoltArmorPiercing.description |
+| I3748 | BallistaBolt.label |
+| I3749 | BallistaBolt.description |
+| I3750 | BallistaBoltHeavy.label |
+| I3751 | BallistaBoltHeavy.description |
+| I3752 | BallistaBoltArmorPiercing.label |
+| I3753 | BallistaBoltArmorPiercing.description |
 
 ### CombatExtended.AmmoCategoryDef / AmmoCategories_Missiles.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3747 | TomahawkLAM.label |
-| I3748 | TomahawkLAM.labelShort |
-| I3749 | TomahawkLAM.description |
+| I3754 | TomahawkLAM.label |
+| I3755 | TomahawkLAM.labelShort |
+| I3756 | TomahawkLAM.description |
 
 ### CombatExtended.AmmoCategoryDef / AmmoCategories_Neolithic.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3750 | Kunai.label |
-| I3751 | Kunai.description |
-| I3752 | SteelArrow.label |
-| I3753 | SteelArrow.labelShort |
-| I3754 | SteelArrow.description |
-| I3755 | PlasteelArrow.label |
-| I3756 | PlasteelArrow.labelShort |
-| I3757 | PlasteelArrow.description |
-| I3758 | StoneSlingBullet.label |
-| I3759 | StoneSlingBullet.labelShort |
-| I3760 | StoneSlingBullet.description |
-| I3761 | SteelSlingBullet.label |
-| I3762 | SteelSlingBullet.labelShort |
-| I3763 | SteelSlingBullet.description |
-| I3764 | PlasteelSlingBullet.label |
-| I3765 | PlasteelSlingBullet.labelShort |
-| I3766 | PlasteelSlingBullet.description |
-| I3767 | StoneCrossbowBolt.label |
-| I3768 | StoneCrossbowBolt.labelShort |
-| I3769 | StoneCrossbowBolt.description |
-| I3770 | SteelCrossbowBolt.label |
-| I3771 | SteelCrossbowBolt.labelShort |
-| I3772 | SteelCrossbowBolt.description |
-| I3773 | PlasteelCrossbowBolt.label |
-| I3774 | PlasteelCrossbowBolt.labelShort |
-| I3775 | PlasteelCrossbowBolt.description |
+| I3757 | Kunai.label |
+| I3758 | Kunai.description |
+| I3759 | SteelArrow.label |
+| I3760 | SteelArrow.labelShort |
+| I3761 | SteelArrow.description |
+| I3762 | PlasteelArrow.label |
+| I3763 | PlasteelArrow.labelShort |
+| I3764 | PlasteelArrow.description |
+| I3765 | StoneSlingBullet.label |
+| I3766 | StoneSlingBullet.labelShort |
+| I3767 | StoneSlingBullet.description |
+| I3768 | SteelSlingBullet.label |
+| I3769 | SteelSlingBullet.labelShort |
+| I3770 | SteelSlingBullet.description |
+| I3771 | PlasteelSlingBullet.label |
+| I3772 | PlasteelSlingBullet.labelShort |
+| I3773 | PlasteelSlingBullet.description |
+| I3774 | StoneCrossbowBolt.label |
+| I3775 | StoneCrossbowBolt.labelShort |
+| I3776 | StoneCrossbowBolt.description |
+| I3777 | SteelCrossbowBolt.label |
+| I3778 | SteelCrossbowBolt.labelShort |
+| I3779 | SteelCrossbowBolt.description |
+| I3780 | PlasteelCrossbowBolt.label |
+| I3781 | PlasteelCrossbowBolt.labelShort |
+| I3782 | PlasteelCrossbowBolt.description |
 
 ### CombatExtended.AmmoCategoryDef / Cats.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3776 | PiercingArrow.label |
-| I3777 | PiercingArrow.description |
-| I3778 | FullMetalJacket79233HMC.label |
-| I3779 | FullMetalJacket79233HMC.description |
-| I3780 | ArmorPiercing79233HMC.label |
-| I3781 | ArmorPiercing79233HMC.description |
-| I3782 | J79233HMC.label |
-| I3783 | J79233HMC.description |
-| I3969 | Poison.label |
-| I3970 | Poison.description |
+| I3783 | PiercingArrow.label |
+| I3784 | PiercingArrow.description |
+| I3785 | FullMetalJacket79233HMC.label |
+| I3786 | FullMetalJacket79233HMC.description |
+| I3787 | ArmorPiercing79233HMC.label |
+| I3788 | ArmorPiercing79233HMC.description |
+| I3789 | J79233HMC.label |
+| I3790 | J79233HMC.description |
+| I3976 | Poison.label |
+| I3977 | Poison.description |
 
 ### CombatExtended.AmmoSetDef / 100x695mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3784 | AmmoSet_100x695mmRCannonShell.label |
+| I3791 | AmmoSet_100x695mmRCannonShell.label |
 
 ### CombatExtended.AmmoSetDef / 10mmAuto.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3785 | AmmoSet_10mmAuto.label |
+| I3792 | AmmoSet_10mmAuto.label |
 
 ### CombatExtended.AmmoSetDef / 127x55mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3786 | AmmoSet_127x55mm.label |
+| I3793 | AmmoSet_127x55mm.label |
 
 ### CombatExtended.AmmoSetDef / 12GaugeCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3787 | AmmoSet_12GaugeCharged.label |
+| I3794 | AmmoSet_12GaugeCharged.label |
 
 ### CombatExtended.AmmoSetDef / 12mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3788 | AmmoSet_12mmRailgun.label |
+| I3795 | AmmoSet_12mmRailgun.label |
 
 ### CombatExtended.AmmoSetDef / 13.2x92mmSRTuF.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3789 | AmmoSet_132x92mmSRTuF.label |
+| I3796 | AmmoSet_132x92mmSRTuF.label |
 
 ### CombatExtended.AmmoSetDef / 130mmType63.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3790 | AmmoSet_130mmType63.label |
+| I3797 | AmmoSet_130mmType63.label |
 
 ### CombatExtended.AmmoSetDef / 13mmGyrojet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3791 | AmmoSet_13mmGyrojet.label |
+| I3798 | AmmoSet_13mmGyrojet.label |
 
 ### CombatExtended.AmmoSetDef / 15.2x169mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3792 | AmmoSet_152x169mm.label |
+| I3799 | AmmoSet_152x169mm.label |
 
 ### CombatExtended.AmmoSetDef / 2-Bore.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3793 | AmmoSet_2Bore.label |
+| I3800 | AmmoSet_2Bore.label |
 
 ### CombatExtended.AmmoSetDef / 20Gauge.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3794 | AmmoSet_20Gauge.label |
+| I3801 | AmmoSet_20Gauge.label |
 
 ### CombatExtended.AmmoSetDef / 20mmFliegerfaust.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3795 | AmmoSet_20mmFliegerfaust.label |
+| I3802 | AmmoSet_20mmFliegerfaust.label |
 
 ### CombatExtended.AmmoSetDef / 20x102mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3796 | AmmoSet_20x102mmNATO.label |
+| I3803 | AmmoSet_20x102mmNATO.label |
 
 ### CombatExtended.AmmoSetDef / 20x110mmHispano.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3797 | AmmoSet_20x110mmHispano.label |
+| I3804 | AmmoSet_20x110mmHispano.label |
 
 ### CombatExtended.AmmoSetDef / 20x128mmOerlikon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3798 | AmmoSet_20x128mmOerlikon.label |
+| I3805 | AmmoSet_20x128mmOerlikon.label |
 
 ### CombatExtended.AmmoSetDef / 20x138mmB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3799 | AmmoSet_20x138mmB.label |
+| I3806 | AmmoSet_20x138mmB.label |
 
 ### CombatExtended.AmmoSetDef / 20x42mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3800 | AmmoSet_20x42mmGrenade.label |
+| I3807 | AmmoSet_20x42mmGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 20x82mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3801 | AmmoSet_20x82mmMauser.label |
+| I3808 | AmmoSet_20x82mmMauser.label |
 
 ### CombatExtended.AmmoSetDef / 20x99mmShVAK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3802 | AmmoSet_20x99mmRShVAK.label |
+| I3809 | AmmoSet_20x99mmRShVAK.label |
 
 ### CombatExtended.AmmoSetDef / 22LR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3803 | AmmoSet_22LR.label |
+| I3810 | AmmoSet_22LR.label |
 
 ### CombatExtended.AmmoSetDef / 22Short.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3804 | AmmoSet_22Short.label |
+| I3811 | AmmoSet_22Short.label |
 
 ### CombatExtended.AmmoSetDef / 23x75mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3805 | AmmoSet_23x75mmR.label |
+| I3812 | AmmoSet_23x75mmR.label |
 
 ### CombatExtended.AmmoSetDef / 25ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3806 | AmmoSet_25ACP.label |
+| I3813 | AmmoSet_25ACP.label |
 
 ### CombatExtended.AmmoSetDef / 25x137mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3807 | AmmoSet_25x137mmNATO.label |
+| I3814 | AmmoSet_25x137mmNATO.label |
 
 ### CombatExtended.AmmoSetDef / 25x59mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3808 | AmmoSet_25x59mmGrenade.label |
+| I3815 | AmmoSet_25x59mmGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 28cmSpgr.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3809 | AmmoSet_28cmSpgrShell.label |
+| I3816 | AmmoSet_28cmSpgrShell.label |
 
 ### CombatExtended.AmmoSetDef / 3006Springfield.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3810 | AmmoSet_3006Springfield.label |
+| I3817 | AmmoSet_3006Springfield.label |
 
 ### CombatExtended.AmmoSetDef / 300AACBlackout.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3811 | AmmoSet_300AACBlackout.label |
+| I3818 | AmmoSet_300AACBlackout.label |
 
 ### CombatExtended.AmmoSetDef / 300WinchesterMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3812 | AmmoSet_300WinchesterMagnum.label |
+| I3819 | AmmoSet_300WinchesterMagnum.label |
 
 ### CombatExtended.AmmoSetDef / 30Carbine.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3813 | AmmoSet_30Carbine.label |
+| I3820 | AmmoSet_30Carbine.label |
 
 ### CombatExtended.AmmoSetDef / 30x173mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3814 | AmmoSet_30x173mmNATO.label |
+| I3821 | AmmoSet_30x173mmNATO.label |
 
 ### CombatExtended.AmmoSetDef / 32ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3815 | AmmoSet_32ACP.label |
+| I3822 | AmmoSet_32ACP.label |
 
 ### CombatExtended.AmmoSetDef / 338LapuaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3816 | AmmoSet_338Lapua.label |
+| I3823 | AmmoSet_338Lapua.label |
 
 ### CombatExtended.AmmoSetDef / 338NormaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3817 | AmmoSet_338Norma.label |
+| I3824 | AmmoSet_338Norma.label |
 
 ### CombatExtended.AmmoSetDef / 357Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3818 | AmmoSet_357Magnum.label |
+| I3825 | AmmoSet_357Magnum.label |
 
 ### CombatExtended.AmmoSetDef / 357SIG.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3819 | AmmoSet_357SIG.label |
+| I3826 | AmmoSet_357SIG.label |
 
 ### CombatExtended.AmmoSetDef / 35x32mmSRGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3820 | AmmoSet_35x32mmSRGrenade.label |
+| I3827 | AmmoSet_35x32mmSRGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 380ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3821 | AmmoSet_380ACP.label |
+| I3828 | AmmoSet_380ACP.label |
 
 ### CombatExtended.AmmoSetDef / 38ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3822 | AmmoSet_38ACP.label |
+| I3829 | AmmoSet_38ACP.label |
 
 ### CombatExtended.AmmoSetDef / 38Special.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3823 | AmmoSet_38Special.label |
+| I3830 | AmmoSet_38Special.label |
 
 ### CombatExtended.AmmoSetDef / 408CheyenneTactical.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3824 | AmmoSet_408CheyenneTactical.label |
+| I3831 | AmmoSet_408CheyenneTactical.label |
 
 ### CombatExtended.AmmoSetDef / 40SW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3825 | AmmoSet_40SW.label |
+| I3832 | AmmoSet_40SW.label |
 
 ### CombatExtended.AmmoSetDef / 40x365mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3826 | AmmoSet_40x365mmBofors.label |
+| I3833 | AmmoSet_40x365mmBofors.label |
 
 ### CombatExtended.AmmoSetDef / 40x47mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3827 | AmmoSet_40x47mmGrenade.label |
+| I3834 | AmmoSet_40x47mmGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 40x53mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3828 | AmmoSet_40x53mmGrenade.label |
+| I3835 | AmmoSet_40x53mmGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 40x53mmVOG25Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3829 | AmmoSet_40x53mmVOG25Grenade.label |
+| I3836 | AmmoSet_40x53mmVOG25Grenade.label |
 
 ### CombatExtended.AmmoSetDef / 41Rimfire.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3830 | AmmoSet_41Rimfire.label |
+| I3837 | AmmoSet_41Rimfire.label |
 
 ### CombatExtended.AmmoSetDef / 44-40Winchester.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3831 | AmmoSet_44-40Winchester.label |
+| I3838 | AmmoSet_44-40Winchester.label |
 
 ### CombatExtended.AmmoSetDef / 44Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3832 | AmmoSet_44Magnum.label |
+| I3839 | AmmoSet_44Magnum.label |
 
 ### CombatExtended.AmmoSetDef / 454Casull.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3833 | AmmoSet_454Casull.label |
+| I3840 | AmmoSet_454Casull.label |
 
 ### CombatExtended.AmmoSetDef / 455Webley.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3834 | AmmoSet_455Webley.label |
+| I3841 | AmmoSet_455Webley.label |
 
 ### CombatExtended.AmmoSetDef / 4570Gov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3835 | AmmoSet_4570Gov.label |
+| I3842 | AmmoSet_4570Gov.label |
 
 ### CombatExtended.AmmoSetDef / 45Colt.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3836 | AmmoSet_45Colt.label |
-| I3837 | AmmoSet_45Colt410Bore.label |
+| I3843 | AmmoSet_45Colt.label |
+| I3844 | AmmoSet_45Colt410Bore.label |
 
 ### CombatExtended.AmmoSetDef / 46x30mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3838 | AmmoSet_46x30mm.label |
+| I3845 | AmmoSet_46x30mm.label |
 
 ### CombatExtended.AmmoSetDef / 470NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3839 | AmmoSet_470NitroExpress.label |
+| I3846 | AmmoSet_470NitroExpress.label |
 
 ### CombatExtended.AmmoSetDef / 500SWMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3840 | AmmoSet_500SWMagnum.label |
+| I3847 | AmmoSet_500SWMagnum.label |
 
 ### CombatExtended.AmmoSetDef / 50AE.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3841 | AmmoSet_50AE.label |
+| I3848 | AmmoSet_50AE.label |
 
 ### CombatExtended.AmmoSetDef / 50mmGS50Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3842 | AmmoSet_50mmGS50Grenade.label |
+| I3849 | AmmoSet_50mmGS50Grenade.label |
 
 ### CombatExtended.AmmoSetDef / 50mmType89Mortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3843 | AmmoSet_50mmType89MortarShell.label |
+| I3850 | AmmoSet_50mmType89MortarShell.label |
 
 ### CombatExtended.AmmoSetDef / 55Boys.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3844 | AmmoSet_55Boys.label |
+| I3851 | AmmoSet_55Boys.label |
 
 ### CombatExtended.AmmoSetDef / 56-56Spencer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3845 | AmmoSet_5656Spencer.label |
+| I3852 | AmmoSet_5656Spencer.label |
 
 ### CombatExtended.AmmoSetDef / 57x483mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3846 | AmmoSet_57x483mmBofors.label |
+| I3853 | AmmoSet_57x483mmBofors.label |
 
 ### CombatExtended.AmmoSetDef / 58x21mmDAP92.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3847 | AmmoSet_58x21mmDAP92.label |
+| I3854 | AmmoSet_58x21mmDAP92.label |
 
 ### CombatExtended.AmmoSetDef / 58x42mmDBP10.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3848 | AmmoSet_58x42mmDBP10.label |
+| I3855 | AmmoSet_58x42mmDBP10.label |
 
 ### CombatExtended.AmmoSetDef / 5x100mmCaseless.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3849 | AmmoSet_5x100mmCaseless.label |
-| I3850 | AmmoSet_5x100mmCaselessToxic.label |
+| I3856 | AmmoSet_5x100mmCaseless.label |
+| I3857 | AmmoSet_5x100mmCaselessToxic.label |
 
 ### CombatExtended.AmmoSetDef / 5x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3851 | AmmoSet_5x35mmCharged.label |
+| I3858 | AmmoSet_5x35mmCharged.label |
 
 ### CombatExtended.AmmoSetDef / 600NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3852 | AmmoSet_600NitroExpress.label |
+| I3859 | AmmoSet_600NitroExpress.label |
 
 ### CombatExtended.AmmoSetDef / 60mmMortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3853 | AmmoSet_60mmMortarShell.label |
+| I3860 | AmmoSet_60mmMortarShell.label |
 
 ### CombatExtended.AmmoSetDef / 60x225mmGammaShell.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3854 | AmmoSet_60x225mmGamma.label |
+| I3861 | AmmoSet_60x225mmGamma.label |
 
 ### CombatExtended.AmmoSetDef / 65x50mmSRArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3855 | AmmoSet_65x50mmSRArisaka.label |
+| I3862 | AmmoSet_65x50mmSRArisaka.label |
 
 ### CombatExtended.AmmoSetDef / 6mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3856 | AmmoSet_6mmRailgun.label |
+| I3863 | AmmoSet_6mmRailgun.label |
 
 ### CombatExtended.AmmoSetDef / 6x18mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3857 | AmmoSet_6x18mmCharged.label |
+| I3864 | AmmoSet_6x18mmCharged.label |
 
 ### CombatExtended.AmmoSetDef / 7.92x57mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3858 | AmmoSet_792x57mmMauser.label |
+| I3865 | AmmoSet_792x57mmMauser.label |
 
 ### CombatExtended.AmmoSetDef / 7.92x94mm Patronen.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3859 | AmmoSet_792x94mmPatronen.label |
+| I3866 | AmmoSet_792x94mmPatronen.label |
 
 ### CombatExtended.AmmoSetDef / 70mmAPKWS.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3860 | AmmoSet_70mmAPKWS.label |
+| I3867 | AmmoSet_70mmAPKWS.label |
 
 ### CombatExtended.AmmoSetDef / 70mmMechanoidGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3861 | AmmoSet_70mmMechanoidGrenade.label |
+| I3868 | AmmoSet_70mmMechanoidGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 75x54mmFrench.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3862 | AmmoSet_75x54mmFrench.label |
+| I3869 | AmmoSet_75x54mmFrench.label |
 
 ### CombatExtended.AmmoSetDef / 762x25mmTokarev.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3863 | AmmoSet_762x25mmTokarev.label |
+| I3870 | AmmoSet_762x25mmTokarev.label |
 
 ### CombatExtended.AmmoSetDef / 762x385mmRCannon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3864 | AmmoSet_762x385mmRCannonShell.label |
+| I3871 | AmmoSet_762x385mmRCannonShell.label |
 
 ### CombatExtended.AmmoSetDef / 762x38mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3865 | AmmoSet_762x38mmR.label |
+| I3872 | AmmoSet_762x38mmR.label |
 
 ### CombatExtended.AmmoSetDef / 763x25mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3866 | AmmoSet_763x25mmMauser.label |
+| I3873 | AmmoSet_763x25mmMauser.label |
 
 ### CombatExtended.AmmoSetDef / 765x20mmLongue.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3867 | AmmoSet_765x20mmLongue.label |
+| I3874 | AmmoSet_765x20mmLongue.label |
 
 ### CombatExtended.AmmoSetDef / 77x58mmArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3868 | AmmoSet_77x58mmArisaka.label |
+| I3875 | AmmoSet_77x58mmArisaka.label |
 
 ### CombatExtended.AmmoSetDef / 792x33mmKurz.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3869 | AmmoSet_792x33mmKurz.label |
+| I3876 | AmmoSet_792x33mmKurz.label |
 
 ### CombatExtended.AmmoSetDef / 83mmPIATGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3870 | AmmoSet_83mmPIATGrenade.label |
+| I3877 | AmmoSet_83mmPIATGrenade.label |
 
 ### CombatExtended.AmmoSetDef / 83mmSMAW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3871 | AmmoSet_83mmSMAW.label |
+| I3878 | AmmoSet_83mmSMAW.label |
 
 ### CombatExtended.AmmoSetDef / 84x246mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3872 | AmmoSet_84x246mmR.label |
+| I3879 | AmmoSet_84x246mmR.label |
 
 ### CombatExtended.AmmoSetDef / 88mmRPzB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3873 | AmmoSet_88mmRPzBRocket.label |
+| I3880 | AmmoSet_88mmRPzBRocket.label |
 
 ### CombatExtended.AmmoSetDef / 8mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3874 | AmmoSet_8mmRailgun.label |
+| I3881 | AmmoSet_8mmRailgun.label |
 
 ### CombatExtended.AmmoSetDef / 8x22mmNambu.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3875 | AmmoSet_8x22mmNambu.label |
+| I3882 | AmmoSet_8x22mmNambu.label |
 
 ### CombatExtended.AmmoSetDef / 8x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3876 | AmmoSet_8x35mmCharged.label |
+| I3883 | AmmoSet_8x35mmCharged.label |
 
 ### CombatExtended.AmmoSetDef / 8x50mmRLebel.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3877 | AmmoSet_8x50mmRLebel.label |
+| I3884 | AmmoSet_8x50mmRLebel.label |
 
 ### CombatExtended.AmmoSetDef / 950JDJ.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3878 | AmmoSet_950JDJ.label |
+| I3885 | AmmoSet_950JDJ.label |
 
 ### CombatExtended.AmmoSetDef / 9x18mmMakarov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3879 | AmmoSet_9x18mmMakarov.label |
+| I3886 | AmmoSet_9x18mmMakarov.label |
 
 ### CombatExtended.AmmoSetDef / 9x21mmGyurza.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3880 | AmmoSet_9x21mmGyurza.label |
+| I3887 | AmmoSet_9x21mmGyurza.label |
 
 ### CombatExtended.AmmoSetDef / CrossbowBolts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3881 | AmmoSet_CrossbowBolt.label |
+| I3888 | AmmoSet_CrossbowBolt.label |
 
 ### CombatExtended.AmmoSetDef / FN57x28mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3882 | AmmoSet_FN57x28mm.label |
+| I3889 | AmmoSet_FN57x28mm.label |
 
 ### CombatExtended.AmmoSetDef / GreatArrows.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3883 | AmmoSet_GreatArrow.label |
+| I3890 | AmmoSet_GreatArrow.label |
 
 ### CombatExtended.AmmoSetDef / M6.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3884 | AmmoSet_M6Rocket.label |
+| I3891 | AmmoSet_M6Rocket.label |
 
 ### CombatExtended.AmmoSetDef / M74.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3885 | AmmoSet_M74.label |
+| I3892 | AmmoSet_M74.label |
 
 ### CombatExtended.AmmoSetDef / MusketBall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3886 | AmmoSet_FastMusketBall.label |
-| I3887 | AmmoSet_SlowMusketBall.label |
+| I3893 | AmmoSet_FastMusketBall.label |
+| I3894 | AmmoSet_SlowMusketBall.label |
 
 ### CombatExtended.AmmoSetDef / PlasmaCellHeavy.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3888 | AmmoSet_PlasmaCellHeavy.label |
+| I3895 | AmmoSet_PlasmaCellHeavy.label |
 
 ### CombatExtended.AmmoSetDef / PlasmaCellPistol.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3889 | AmmoSet_PlasmaCellPistol.label |
+| I3896 | AmmoSet_PlasmaCellPistol.label |
 
 ### CombatExtended.AmmoSetDef / PlasmaCellRifle.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3890 | AmmoSet_PlasmaCellRifle.label |
+| I3897 | AmmoSet_PlasmaCellRifle.label |
 
 ### CombatExtended.AmmoSetDef / RPG32.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3891 | AmmoSet_RPG32Rocket.label |
+| I3898 | AmmoSet_RPG32Rocket.label |
 
 ### CombatExtended.AmmoSetDef / SPG9.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3895 | AmmoSet_SPG9Grenade.label |
+| I3902 | AmmoSet_SPG9Grenade.label |
 
 ### CombatExtended.AmmoSetDef / Sets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3892 | AmmoSet_40Rimfire.label |
-| I3893 | AmmoSet_30x165mm.label |
+| I3899 | AmmoSet_40Rimfire.label |
+| I3900 | AmmoSet_30x165mm.label |
 
 ### CombatExtended.AmmoSetDef / SlingBullet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3894 | AmmoSet_SlingBullet.label |
+| I3901 | AmmoSet_SlingBullet.label |
 
 ### CombatExtended.AmmoSetDef / TomahawkLAM.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3896 | AmmoSet_TomahawkLAM.label |
+| I3903 | AmmoSet_TomahawkLAM.label |
 
 ### RimWorld.BackstoryDef / Adulthood_Insect.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0001 | TP_BS_Servant_Hive.title |
-| I0002 | TP_BS_Servant_Hive.titleFemale |
-| I0003 | TP_BS_Servant_Hive.titleShort |
-| I0004 | TP_BS_Servant_Hive.titleShortFemale |
-| I0005 | TP_BS_Servant_Hive.description |
-| I0006 | TP_BS_HiveForeman.title |
-| I0007 | TP_BS_HiveForeman.titleFemale |
-| I0008 | TP_BS_HiveForeman.titleShort |
-| I0009 | TP_BS_HiveForeman.titleShortFemale |
-| I0010 | TP_BS_HiveForeman.description |
-| I0011 | TP_BS_HiveBuilder.title |
-| I0012 | TP_BS_HiveBuilder.titleFemale |
-| I0013 | TP_BS_HiveBuilder.titleShort |
-| I0014 | TP_BS_HiveBuilder.titleShortFemale |
-| I0015 | TP_BS_HiveBuilder.description |
-| I0016 | TP_BS_HiveHarvester.title |
-| I0017 | TP_BS_HiveHarvester.titleFemale |
-| I0018 | TP_BS_HiveHarvester.titleShort |
-| I0019 | TP_BS_HiveHarvester.titleShortFemale |
-| I0020 | TP_BS_HiveHarvester.description |
-| I0021 | TP_BS_HiveNanny.title |
-| I0022 | TP_BS_HiveNanny.titleFemale |
-| I0023 | TP_BS_HiveNanny.titleShort |
-| I0024 | TP_BS_HiveNanny.titleShortFemale |
-| I0025 | TP_BS_HiveNanny.description |
-| I0026 | TP_BS_HiveArchitect.title |
-| I0027 | TP_BS_HiveArchitect.titleFemale |
-| I0028 | TP_BS_HiveArchitect.titleShort |
-| I0029 | TP_BS_HiveArchitect.titleShortFemale |
-| I0030 | TP_BS_HiveArchitect.description |
-| I0031 | TP_BS_HiveGatherer.title |
-| I0032 | TP_BS_HiveGatherer.titleFemale |
-| I0033 | TP_BS_HiveGatherer.titleShort |
-| I0034 | TP_BS_HiveGatherer.titleShortFemale |
-| I0035 | TP_BS_HiveGatherer.description |
-| I0036 | TP_BS_HiveProducer.title |
-| I0037 | TP_BS_HiveProducer.titleFemale |
-| I0038 | TP_BS_HiveProducer.titleShort |
-| I0039 | TP_BS_HiveProducer.titleShortFemale |
-| I0040 | TP_BS_HiveProducer.description |
-| I0041 | TP_BS_HiveCleaner.title |
-| I0042 | TP_BS_HiveCleaner.titleFemale |
-| I0043 | TP_BS_HiveCleaner.titleShort |
-| I0044 | TP_BS_HiveCleaner.titleShortFemale |
-| I0045 | TP_BS_HiveCleaner.description |
-| I0046 | TP_BS_HiveCourier.title |
-| I0047 | TP_BS_HiveCourier.titleFemale |
-| I0048 | TP_BS_HiveCourier.titleShort |
-| I0049 | TP_BS_HiveCourier.titleShortFemale |
-| I0050 | TP_BS_HiveCourier.description |
-| I0051 | TP_BS_RebelHive.title |
-| I0052 | TP_BS_RebelHive.titleFemale |
-| I0053 | TP_BS_RebelHive.titleShort |
-| I0054 | TP_BS_RebelHive.titleShortFemale |
-| I0055 | TP_BS_RebelHive.description |
-| I0056 | TP_BS_HiveSoldier.title |
-| I0057 | TP_BS_HiveSoldier.titleFemale |
-| I0058 | TP_BS_HiveSoldier.titleShort |
-| I0059 | TP_BS_HiveSoldier.titleShortFemale |
-| I0060 | TP_BS_HiveSoldier.description |
-| I0061 | TP_BS_HiveSurvivingSoldier.title |
-| I0062 | TP_BS_HiveSurvivingSoldier.titleFemale |
-| I0063 | TP_BS_HiveSurvivingSoldier.titleShort |
-| I0064 | TP_BS_HiveSurvivingSoldier.titleShortFemale |
-| I0065 | TP_BS_HiveSurvivingSoldier.description |
-| I0066 | TP_BS_HiveDefender.title |
-| I0067 | TP_BS_HiveDefender.titleFemale |
-| I0068 | TP_BS_HiveDefender.titleShort |
-| I0069 | TP_BS_HiveDefender.titleShortFemale |
-| I0070 | TP_BS_HiveDefender.description |
-| I0071 | TP_BS_HiveCombatCommander.title |
-| I0072 | TP_BS_HiveCombatCommander.titleFemale |
-| I0073 | TP_BS_HiveCombatCommander.titleShort |
-| I0074 | TP_BS_HiveCombatCommander.titleShortFemale |
-| I0075 | TP_BS_HiveCombatCommander.description |
-| I0076 | TP_BS_HiveShaman.title |
-| I0077 | TP_BS_HiveShaman.titleFemale |
-| I0078 | TP_BS_HiveShaman.titleShort |
-| I0079 | TP_BS_HiveShaman.titleShortFemale |
-| I0080 | TP_BS_HiveShaman.description |
-| I0081 | TP_BS_HiveCommonSoldier.title |
-| I0082 | TP_BS_HiveCommonSoldier.titleFemale |
-| I0083 | TP_BS_HiveCommonSoldier.titleShort |
-| I0084 | TP_BS_HiveCommonSoldier.titleShortFemale |
-| I0085 | TP_BS_HiveCommonSoldier.description |
-| I0086 | TP_BS_HiveScout.title |
-| I0087 | TP_BS_HiveScout.titleFemale |
-| I0088 | TP_BS_HiveScout.titleShort |
-| I0089 | TP_BS_HiveScout.titleShortFemale |
-| I0090 | TP_BS_HiveScout.description |
-| I0091 | TP_BS_HiveEliteGuardian.title |
-| I0092 | TP_BS_HiveEliteGuardian.titleFemale |
-| I0093 | TP_BS_HiveEliteGuardian.titleShort |
-| I0094 | TP_BS_HiveEliteGuardian.titleShortFemale |
-| I0095 | TP_BS_HiveEliteGuardian.description |
-| I0096 | TP_BS_HiveBraveSoldier.title |
-| I0097 | TP_BS_HiveBraveSoldier.titleFemale |
-| I0098 | TP_BS_HiveBraveSoldier.titleShort |
-| I0099 | TP_BS_HiveBraveSoldier.titleShortFemale |
-| I0100 | TP_BS_HiveBraveSoldier.description |
+| I0008 | TP_BS_Servant_Hive.title |
+| I0009 | TP_BS_Servant_Hive.titleFemale |
+| I0010 | TP_BS_Servant_Hive.titleShort |
+| I0011 | TP_BS_Servant_Hive.titleShortFemale |
+| I0012 | TP_BS_Servant_Hive.description |
+| I0013 | TP_BS_HiveForeman.title |
+| I0014 | TP_BS_HiveForeman.titleFemale |
+| I0015 | TP_BS_HiveForeman.titleShort |
+| I0016 | TP_BS_HiveForeman.titleShortFemale |
+| I0017 | TP_BS_HiveForeman.description |
+| I0018 | TP_BS_HiveBuilder.title |
+| I0019 | TP_BS_HiveBuilder.titleFemale |
+| I0020 | TP_BS_HiveBuilder.titleShort |
+| I0021 | TP_BS_HiveBuilder.titleShortFemale |
+| I0022 | TP_BS_HiveBuilder.description |
+| I0023 | TP_BS_HiveHarvester.title |
+| I0024 | TP_BS_HiveHarvester.titleFemale |
+| I0025 | TP_BS_HiveHarvester.titleShort |
+| I0026 | TP_BS_HiveHarvester.titleShortFemale |
+| I0027 | TP_BS_HiveHarvester.description |
+| I0028 | TP_BS_HiveNanny.title |
+| I0029 | TP_BS_HiveNanny.titleFemale |
+| I0030 | TP_BS_HiveNanny.titleShort |
+| I0031 | TP_BS_HiveNanny.titleShortFemale |
+| I0032 | TP_BS_HiveNanny.description |
+| I0033 | TP_BS_HiveArchitect.title |
+| I0034 | TP_BS_HiveArchitect.titleFemale |
+| I0035 | TP_BS_HiveArchitect.titleShort |
+| I0036 | TP_BS_HiveArchitect.titleShortFemale |
+| I0037 | TP_BS_HiveArchitect.description |
+| I0038 | TP_BS_HiveGatherer.title |
+| I0039 | TP_BS_HiveGatherer.titleFemale |
+| I0040 | TP_BS_HiveGatherer.titleShort |
+| I0041 | TP_BS_HiveGatherer.titleShortFemale |
+| I0042 | TP_BS_HiveGatherer.description |
+| I0043 | TP_BS_HiveProducer.title |
+| I0044 | TP_BS_HiveProducer.titleFemale |
+| I0045 | TP_BS_HiveProducer.titleShort |
+| I0046 | TP_BS_HiveProducer.titleShortFemale |
+| I0047 | TP_BS_HiveProducer.description |
+| I0048 | TP_BS_HiveCleaner.title |
+| I0049 | TP_BS_HiveCleaner.titleFemale |
+| I0050 | TP_BS_HiveCleaner.titleShort |
+| I0051 | TP_BS_HiveCleaner.titleShortFemale |
+| I0052 | TP_BS_HiveCleaner.description |
+| I0053 | TP_BS_HiveCourier.title |
+| I0054 | TP_BS_HiveCourier.titleFemale |
+| I0055 | TP_BS_HiveCourier.titleShort |
+| I0056 | TP_BS_HiveCourier.titleShortFemale |
+| I0057 | TP_BS_HiveCourier.description |
+| I0058 | TP_BS_RebelHive.title |
+| I0059 | TP_BS_RebelHive.titleFemale |
+| I0060 | TP_BS_RebelHive.titleShort |
+| I0061 | TP_BS_RebelHive.titleShortFemale |
+| I0062 | TP_BS_RebelHive.description |
+| I0063 | TP_BS_HiveSoldier.title |
+| I0064 | TP_BS_HiveSoldier.titleFemale |
+| I0065 | TP_BS_HiveSoldier.titleShort |
+| I0066 | TP_BS_HiveSoldier.titleShortFemale |
+| I0067 | TP_BS_HiveSoldier.description |
+| I0068 | TP_BS_HiveSurvivingSoldier.title |
+| I0069 | TP_BS_HiveSurvivingSoldier.titleFemale |
+| I0070 | TP_BS_HiveSurvivingSoldier.titleShort |
+| I0071 | TP_BS_HiveSurvivingSoldier.titleShortFemale |
+| I0072 | TP_BS_HiveSurvivingSoldier.description |
+| I0073 | TP_BS_HiveDefender.title |
+| I0074 | TP_BS_HiveDefender.titleFemale |
+| I0075 | TP_BS_HiveDefender.titleShort |
+| I0076 | TP_BS_HiveDefender.titleShortFemale |
+| I0077 | TP_BS_HiveDefender.description |
+| I0078 | TP_BS_HiveCombatCommander.title |
+| I0079 | TP_BS_HiveCombatCommander.titleFemale |
+| I0080 | TP_BS_HiveCombatCommander.titleShort |
+| I0081 | TP_BS_HiveCombatCommander.titleShortFemale |
+| I0082 | TP_BS_HiveCombatCommander.description |
+| I0083 | TP_BS_HiveShaman.title |
+| I0084 | TP_BS_HiveShaman.titleFemale |
+| I0085 | TP_BS_HiveShaman.titleShort |
+| I0086 | TP_BS_HiveShaman.titleShortFemale |
+| I0087 | TP_BS_HiveShaman.description |
+| I0088 | TP_BS_HiveCommonSoldier.title |
+| I0089 | TP_BS_HiveCommonSoldier.titleFemale |
+| I0090 | TP_BS_HiveCommonSoldier.titleShort |
+| I0091 | TP_BS_HiveCommonSoldier.titleShortFemale |
+| I0092 | TP_BS_HiveCommonSoldier.description |
+| I0093 | TP_BS_HiveScout.title |
+| I0094 | TP_BS_HiveScout.titleFemale |
+| I0095 | TP_BS_HiveScout.titleShort |
+| I0096 | TP_BS_HiveScout.titleShortFemale |
+| I0097 | TP_BS_HiveScout.description |
+| I0098 | TP_BS_HiveEliteGuardian.title |
+| I0099 | TP_BS_HiveEliteGuardian.titleFemale |
+| I0100 | TP_BS_HiveEliteGuardian.titleShort |
+| I0101 | TP_BS_HiveEliteGuardian.titleShortFemale |
+| I0102 | TP_BS_HiveEliteGuardian.description |
+| I0103 | TP_BS_HiveBraveSoldier.title |
+| I0104 | TP_BS_HiveBraveSoldier.titleFemale |
+| I0105 | TP_BS_HiveBraveSoldier.titleShort |
+| I0106 | TP_BS_HiveBraveSoldier.titleShortFemale |
+| I0107 | TP_BS_HiveBraveSoldier.description |
 
 ### RimWorld.BackstoryDef / Childhood_Insect.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0101 | TP_CH_SmallServantHive.title |
-| I0102 | TP_CH_SmallServantHive.titleFemale |
-| I0103 | TP_CH_SmallServantHive.titleShort |
-| I0104 | TP_CH_SmallServantHive.titleShortFemale |
-| I0105 | TP_CH_SmallServantHive.description |
-| I0106 | TP_CH_HiveKeeper.title |
-| I0107 | TP_CH_HiveKeeper.titleFemale |
-| I0108 | TP_CH_HiveKeeper.titleShort |
-| I0109 | TP_CH_HiveKeeper.titleShortFemale |
-| I0110 | TP_CH_HiveKeeper.description |
-| I0111 | TP_CH_HiveMiner.title |
-| I0112 | TP_CH_HiveMiner.titleFemale |
-| I0113 | TP_CH_HiveMiner.titleShort |
-| I0114 | TP_CH_HiveMiner.titleShortFemale |
-| I0115 | TP_CH_HiveMiner.description |
-| I0116 | TP_CH_AbandonedChildHive.title |
-| I0117 | TP_CH_AbandonedChildHive.titleFemale |
-| I0118 | TP_CH_AbandonedChildHive.titleShort |
-| I0119 | TP_CH_AbandonedChildHive.titleShortFemale |
-| I0120 | TP_CH_AbandonedChildHive.description |
-| I0121 | TP_CH_CaveFarmer.title |
-| I0122 | TP_CH_CaveFarmer.titleFemale |
-| I0123 | TP_CH_CaveFarmer.titleShort |
-| I0124 | TP_CH_CaveFarmer.titleShortFemale |
-| I0125 | TP_CH_CaveFarmer.description |
-| I0126 | TP_CH_CookHive.title |
-| I0127 | TP_CH_CookHive.titleFemale |
-| I0128 | TP_CH_CookHive.titleShort |
-| I0129 | TP_CH_CookHive.titleShortFemale |
-| I0130 | TP_CH_CookHive.description |
-| I0131 | TP_CH_SickChildHive.title |
-| I0132 | TP_CH_SickChildHive.titleFemale |
-| I0133 | TP_CH_SickChildHive.titleShort |
-| I0134 | TP_CH_SickChildHive.titleShortFemale |
-| I0135 | TP_CH_SickChildHive.description |
-| I0136 | TP_CH_StrangeChildHive.title |
-| I0137 | TP_CH_StrangeChildHive.titleFemale |
-| I0138 | TP_CH_StrangeChildHive.titleShort |
-| I0139 | TP_CH_StrangeChildHive.titleShortFemale |
-| I0140 | TP_CH_StrangeChildHive.description |
-| I0141 | TP_CH_HiveShepherd.title |
-| I0142 | TP_CH_HiveShepherd.titleFemale |
-| I0143 | TP_CH_HiveShepherd.titleShort |
-| I0144 | TP_CH_HiveShepherd.titleShortFemale |
-| I0145 | TP_CH_HiveShepherd.description |
-| I0146 | TP_CH_HiveTraitor.title |
-| I0147 | TP_CH_HiveTraitor.titleFemale |
-| I0148 | TP_CH_HiveTraitor.titleShort |
-| I0149 | TP_CH_HiveTraitor.titleShortFemale |
-| I0150 | TP_CH_HiveTraitor.description |
-| I0151 | TP_CH_HiveSoldier.title |
-| I0152 | TP_CH_HiveSoldier.titleFemale |
-| I0153 | TP_CH_HiveSoldier.titleShort |
-| I0154 | TP_CH_HiveSoldier.titleShortFemale |
-| I0155 | TP_CH_HiveSoldier.description |
-| I0156 | TP_CH_HiveScout.title |
-| I0157 | TP_CH_HiveScout.titleFemale |
-| I0158 | TP_CH_HiveScout.titleShort |
-| I0159 | TP_CH_HiveScout.titleShortFemale |
-| I0160 | TP_CH_HiveScout.description |
-| I0161 | TP_CH_WorkersGuard.title |
-| I0162 | TP_CH_WorkersGuard.titleFemale |
-| I0163 | TP_CH_WorkersGuard.titleShort |
-| I0164 | TP_CH_WorkersGuard.titleShortFemale |
-| I0165 | TP_CH_WorkersGuard.description |
-| I0166 | TP_CH_SickChildSoldier.title |
-| I0167 | TP_CH_SickChildSoldier.titleFemale |
-| I0168 | TP_CH_SickChildSoldier.titleShort |
-| I0169 | TP_CH_SickChildSoldier.titleShortFemale |
-| I0170 | TP_CH_SickChildSoldier.description |
-| I0171 | TP_CH_HiveJailer.title |
-| I0172 | TP_CH_HiveJailer.titleFemale |
-| I0173 | TP_CH_HiveJailer.titleShort |
-| I0174 | TP_CH_HiveJailer.titleShortFemale |
-| I0175 | TP_CH_HiveJailer.description |
-| I0176 | TP_CH_HiveAvenger.title |
-| I0177 | TP_CH_HiveAvenger.titleFemale |
-| I0178 | TP_CH_HiveAvenger.titleShort |
-| I0179 | TP_CH_HiveAvenger.titleShortFemale |
-| I0180 | TP_CH_HiveAvenger.description |
-| I0181 | TP_CH_HiveSquire.title |
-| I0182 | TP_CH_HiveSquire.titleFemale |
-| I0183 | TP_CH_HiveSquire.titleShort |
-| I0184 | TP_CH_HiveSquire.titleShortFemale |
-| I0185 | TP_CH_HiveSquire.description |
-| I0186 | TP_CH_HiveGuard.title |
-| I0187 | TP_CH_HiveGuard.titleFemale |
-| I0188 | TP_CH_HiveGuard.titleShort |
-| I0189 | TP_CH_HiveGuard.titleShortFemale |
-| I0190 | TP_CH_HiveGuard.description |
-| I0191 | TP_CH_HiveRaider.title |
-| I0192 | TP_CH_HiveRaider.titleFemale |
-| I0193 | TP_CH_HiveRaider.titleShort |
-| I0194 | TP_CH_HiveRaider.titleShortFemale |
-| I0195 | TP_CH_HiveRaider.description |
-| I0196 | TP_CH_HiveAbandoned.title |
-| I0197 | TP_CH_HiveAbandoned.titleFemale |
-| I0198 | TP_CH_HiveAbandoned.titleShort |
-| I0199 | TP_CH_HiveAbandoned.titleShortFemale |
-| I0200 | TP_CH_HiveAbandoned.description |
-| I0201 | TP_CH_HiveWarrior.title |
-| I0202 | TP_CH_HiveWarrior.titleFemale |
-| I0203 | TP_CH_HiveWarrior.titleShort |
-| I0204 | TP_CH_HiveWarrior.titleShortFemale |
-| I0205 | TP_CH_HiveWarrior.description |
-| I0206 | TP_CH_HiveDefector.title |
-| I0207 | TP_CH_HiveDefector.titleFemale |
-| I0208 | TP_CH_HiveDefector.titleShort |
-| I0209 | TP_CH_HiveDefector.titleShortFemale |
-| I0210 | TP_CH_HiveDefector.description |
-| I0211 | TP_CH_HiveCommander.title |
-| I0212 | TP_CH_HiveCommander.titleFemale |
-| I0213 | TP_CH_HiveCommander.titleShort |
-| I0214 | TP_CH_HiveCommander.titleShortFemale |
-| I0215 | TP_CH_HiveCommander.description |
-| I0216 | TP_CH_HiveCommonWarrior.title |
-| I0217 | TP_CH_HiveCommonWarrior.titleFemale |
-| I0218 | TP_CH_HiveCommonWarrior.titleShort |
-| I0219 | TP_CH_HiveCommonWarrior.titleShortFemale |
-| I0220 | TP_CH_HiveCommonWarrior.description |
-| I0221 | TP_CH_HiveExile.title |
-| I0222 | TP_CH_HiveExile.titleFemale |
-| I0223 | TP_CH_HiveExile.titleShort |
-| I0224 | TP_CH_HiveExile.titleShortFemale |
-| I0225 | TP_CH_HiveExile.description |
+| I0108 | TP_CH_SmallServantHive.title |
+| I0109 | TP_CH_SmallServantHive.titleFemale |
+| I0110 | TP_CH_SmallServantHive.titleShort |
+| I0111 | TP_CH_SmallServantHive.titleShortFemale |
+| I0112 | TP_CH_SmallServantHive.description |
+| I0113 | TP_CH_HiveKeeper.title |
+| I0114 | TP_CH_HiveKeeper.titleFemale |
+| I0115 | TP_CH_HiveKeeper.titleShort |
+| I0116 | TP_CH_HiveKeeper.titleShortFemale |
+| I0117 | TP_CH_HiveKeeper.description |
+| I0118 | TP_CH_HiveMiner.title |
+| I0119 | TP_CH_HiveMiner.titleFemale |
+| I0120 | TP_CH_HiveMiner.titleShort |
+| I0121 | TP_CH_HiveMiner.titleShortFemale |
+| I0122 | TP_CH_HiveMiner.description |
+| I0123 | TP_CH_AbandonedChildHive.title |
+| I0124 | TP_CH_AbandonedChildHive.titleFemale |
+| I0125 | TP_CH_AbandonedChildHive.titleShort |
+| I0126 | TP_CH_AbandonedChildHive.titleShortFemale |
+| I0127 | TP_CH_AbandonedChildHive.description |
+| I0128 | TP_CH_CaveFarmer.title |
+| I0129 | TP_CH_CaveFarmer.titleFemale |
+| I0130 | TP_CH_CaveFarmer.titleShort |
+| I0131 | TP_CH_CaveFarmer.titleShortFemale |
+| I0132 | TP_CH_CaveFarmer.description |
+| I0133 | TP_CH_CookHive.title |
+| I0134 | TP_CH_CookHive.titleFemale |
+| I0135 | TP_CH_CookHive.titleShort |
+| I0136 | TP_CH_CookHive.titleShortFemale |
+| I0137 | TP_CH_CookHive.description |
+| I0138 | TP_CH_SickChildHive.title |
+| I0139 | TP_CH_SickChildHive.titleFemale |
+| I0140 | TP_CH_SickChildHive.titleShort |
+| I0141 | TP_CH_SickChildHive.titleShortFemale |
+| I0142 | TP_CH_SickChildHive.description |
+| I0143 | TP_CH_StrangeChildHive.title |
+| I0144 | TP_CH_StrangeChildHive.titleFemale |
+| I0145 | TP_CH_StrangeChildHive.titleShort |
+| I0146 | TP_CH_StrangeChildHive.titleShortFemale |
+| I0147 | TP_CH_StrangeChildHive.description |
+| I0148 | TP_CH_HiveShepherd.title |
+| I0149 | TP_CH_HiveShepherd.titleFemale |
+| I0150 | TP_CH_HiveShepherd.titleShort |
+| I0151 | TP_CH_HiveShepherd.titleShortFemale |
+| I0152 | TP_CH_HiveShepherd.description |
+| I0153 | TP_CH_HiveTraitor.title |
+| I0154 | TP_CH_HiveTraitor.titleFemale |
+| I0155 | TP_CH_HiveTraitor.titleShort |
+| I0156 | TP_CH_HiveTraitor.titleShortFemale |
+| I0157 | TP_CH_HiveTraitor.description |
+| I0158 | TP_CH_HiveSoldier.title |
+| I0159 | TP_CH_HiveSoldier.titleFemale |
+| I0160 | TP_CH_HiveSoldier.titleShort |
+| I0161 | TP_CH_HiveSoldier.titleShortFemale |
+| I0162 | TP_CH_HiveSoldier.description |
+| I0163 | TP_CH_HiveScout.title |
+| I0164 | TP_CH_HiveScout.titleFemale |
+| I0165 | TP_CH_HiveScout.titleShort |
+| I0166 | TP_CH_HiveScout.titleShortFemale |
+| I0167 | TP_CH_HiveScout.description |
+| I0168 | TP_CH_WorkersGuard.title |
+| I0169 | TP_CH_WorkersGuard.titleFemale |
+| I0170 | TP_CH_WorkersGuard.titleShort |
+| I0171 | TP_CH_WorkersGuard.titleShortFemale |
+| I0172 | TP_CH_WorkersGuard.description |
+| I0173 | TP_CH_SickChildSoldier.title |
+| I0174 | TP_CH_SickChildSoldier.titleFemale |
+| I0175 | TP_CH_SickChildSoldier.titleShort |
+| I0176 | TP_CH_SickChildSoldier.titleShortFemale |
+| I0177 | TP_CH_SickChildSoldier.description |
+| I0178 | TP_CH_HiveJailer.title |
+| I0179 | TP_CH_HiveJailer.titleFemale |
+| I0180 | TP_CH_HiveJailer.titleShort |
+| I0181 | TP_CH_HiveJailer.titleShortFemale |
+| I0182 | TP_CH_HiveJailer.description |
+| I0183 | TP_CH_HiveAvenger.title |
+| I0184 | TP_CH_HiveAvenger.titleFemale |
+| I0185 | TP_CH_HiveAvenger.titleShort |
+| I0186 | TP_CH_HiveAvenger.titleShortFemale |
+| I0187 | TP_CH_HiveAvenger.description |
+| I0188 | TP_CH_HiveSquire.title |
+| I0189 | TP_CH_HiveSquire.titleFemale |
+| I0190 | TP_CH_HiveSquire.titleShort |
+| I0191 | TP_CH_HiveSquire.titleShortFemale |
+| I0192 | TP_CH_HiveSquire.description |
+| I0193 | TP_CH_HiveGuard.title |
+| I0194 | TP_CH_HiveGuard.titleFemale |
+| I0195 | TP_CH_HiveGuard.titleShort |
+| I0196 | TP_CH_HiveGuard.titleShortFemale |
+| I0197 | TP_CH_HiveGuard.description |
+| I0198 | TP_CH_HiveRaider.title |
+| I0199 | TP_CH_HiveRaider.titleFemale |
+| I0200 | TP_CH_HiveRaider.titleShort |
+| I0201 | TP_CH_HiveRaider.titleShortFemale |
+| I0202 | TP_CH_HiveRaider.description |
+| I0203 | TP_CH_HiveAbandoned.title |
+| I0204 | TP_CH_HiveAbandoned.titleFemale |
+| I0205 | TP_CH_HiveAbandoned.titleShort |
+| I0206 | TP_CH_HiveAbandoned.titleShortFemale |
+| I0207 | TP_CH_HiveAbandoned.description |
+| I0208 | TP_CH_HiveWarrior.title |
+| I0209 | TP_CH_HiveWarrior.titleFemale |
+| I0210 | TP_CH_HiveWarrior.titleShort |
+| I0211 | TP_CH_HiveWarrior.titleShortFemale |
+| I0212 | TP_CH_HiveWarrior.description |
+| I0213 | TP_CH_HiveDefector.title |
+| I0214 | TP_CH_HiveDefector.titleFemale |
+| I0215 | TP_CH_HiveDefector.titleShort |
+| I0216 | TP_CH_HiveDefector.titleShortFemale |
+| I0217 | TP_CH_HiveDefector.description |
+| I0218 | TP_CH_HiveCommander.title |
+| I0219 | TP_CH_HiveCommander.titleFemale |
+| I0220 | TP_CH_HiveCommander.titleShort |
+| I0221 | TP_CH_HiveCommander.titleShortFemale |
+| I0222 | TP_CH_HiveCommander.description |
+| I0223 | TP_CH_HiveCommonWarrior.title |
+| I0224 | TP_CH_HiveCommonWarrior.titleFemale |
+| I0225 | TP_CH_HiveCommonWarrior.titleShort |
+| I0226 | TP_CH_HiveCommonWarrior.titleShortFemale |
+| I0227 | TP_CH_HiveCommonWarrior.description |
+| I0228 | TP_CH_HiveExile.title |
+| I0229 | TP_CH_HiveExile.titleFemale |
+| I0230 | TP_CH_HiveExile.titleShort |
+| I0231 | TP_CH_HiveExile.titleShortFemale |
+| I0232 | TP_CH_HiveExile.description |
 
 ### RimWorld.ConceptDef / Concepts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0228 | Concept_SidearmsInInventory.label |
-| I0229 | Concept_SidearmsInInventory.helpText |
-| I0230 | Concept_SidearmsPrimary.label |
-| I0231 | Concept_SidearmsPrimary.helpText |
-| I0232 | Concept_SimpleSidearmsAdvanced.label |
-| I0233 | Concept_SimpleSidearmsAdvanced.helpText |
-| I0234 | Concept_SimpleSidearmsDropping.label |
-| I0235 | Concept_SimpleSidearmsDropping.helpText |
+| I0235 | Concept_SidearmsInInventory.label |
+| I0236 | Concept_SidearmsInInventory.helpText |
+| I0237 | Concept_SidearmsPrimary.label |
+| I0238 | Concept_SidearmsPrimary.helpText |
+| I0239 | Concept_SimpleSidearmsAdvanced.label |
+| I0240 | Concept_SimpleSidearmsAdvanced.helpText |
+| I0241 | Concept_SimpleSidearmsDropping.label |
+| I0242 | Concept_SimpleSidearmsDropping.helpText |
 
 ### RimWorld.FactionDef / Factions_Ogre.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0239 | OgreClan.label |
-| I0240 | OgreClan.pawnSingular |
-| I0241 | OgreClan.pawnsPlural |
-| I0242 | OgreClan.leaderTitle |
+| I0246 | OgreClan.label |
+| I0247 | OgreClan.pawnSingular |
+| I0248 | OgreClan.pawnsPlural |
+| I0249 | OgreClan.leaderTitle |
 
 ### RimWorld.FactionDef / Factions_Player.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0243 | PlayerSurvivor.label |
-| I0244 | PlayerSurvivor.description |
-| I0245 | PlayerSurvivor.pawnsPlural |
+| I0250 | PlayerSurvivor.label |
+| I0251 | PlayerSurvivor.description |
+| I0252 | PlayerSurvivor.pawnsPlural |
 
 ### RimWorld.HairDef / Hairs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0255 | Blowzy.label |
-| I0256 | RHEmo.label |
-| I0257 | StraightLong.label |
-| I0258 | FemShort.label |
-| I0259 | Fluffymess.label |
-| I0260 | Onion.label |
-| I0261 | AnimuSamurai.label |
-| I0262 | StrongCurly.label |
-| I0263 | JaffaAfro.label |
-| I0264 | NorbalHairBeardy.label |
-| I0265 | NorbalHairBeardyy.label |
-| I0266 | Hair_Scat.label |
-| I0267 | Hair_Elvis.label |
-| I0268 | Prodigyhair.label |
-| I0269 | Hair_Poms.label |
-| I0270 | Hair_Gaston.label |
-| I0271 | Scorpiontail.label |
-| I0272 | topdog.label |
-| I0273 | Wulf.label |
-| I0274 | TribalTattoo.label |
-| I0275 | SkullTattoo.label |
-| I0276 | ClassyM.label |
-| I0277 | ClassyF.label |
-| I0278 | BushyRS.label |
-| I0279 | Neat.label |
-| I0280 | RBraid.label |
-| I0281 | NB_daria.label |
-| I0282 | NB_panda.label |
-| I0283 | NB_curly.label |
-| I0284 | NB_trent.label |
-| I0285 | NB_tom.label |
-| I0286 | NB_bushy.label |
-| I0287 | NB_trimmed.label |
-| I0288 | NB_crisis.label |
-| I0289 | NB_jr.label |
-| I0290 | NB_ruff.label |
-| I0291 | NB_bun.label |
-| I0292 | NB_fierce.label |
-| I0293 | NB_marcie.label |
-| I0294 | NB_nora.label |
-| I0295 | NB_regal.label |
-| I0296 | NB_royal.label |
-| I0297 | NB_karl.label |
-| I0298 | NB_olof.label |
-| I0299 | NB_erik.label |
-| I0300 | NB_manbun.label |
-| I0301 | NB_sokka.label |
-| I0302 | TS.label |
-| I0303 | PCat.label |
-| I0304 | SShortCat.label |
-| I0305 | OAfro.label |
-| I0306 | OBob.label |
-| I0307 | OBurgundy.label |
-| I0308 | OFlowy.label |
-| I0309 | OLong.label |
-| I0310 | OMop.label |
-| I0311 | OWavy.label |
-| I0312 | OBraidedKnot.label |
-| I0313 | OSenorita.label |
-| I0314 | OBriefPonytail.label |
-| I0315 | OPrincess.label |
-| I0316 | SPSBeard.label |
-| I0317 | SPSScot.label |
-| I0318 | SPSViking.label |
-| I0319 | SPSOlga.label |
-| I0320 | SPSMomo.label |
-| I0321 | WavyLong.label |
-| I0322 | StraightShort.label |
+| I0262 | Blowzy.label |
+| I0263 | RHEmo.label |
+| I0264 | StraightLong.label |
+| I0265 | FemShort.label |
+| I0266 | Fluffymess.label |
+| I0267 | Onion.label |
+| I0268 | AnimuSamurai.label |
+| I0269 | StrongCurly.label |
+| I0270 | JaffaAfro.label |
+| I0271 | NorbalHairBeardy.label |
+| I0272 | NorbalHairBeardyy.label |
+| I0273 | Hair_Scat.label |
+| I0274 | Hair_Elvis.label |
+| I0275 | Prodigyhair.label |
+| I0276 | Hair_Poms.label |
+| I0277 | Hair_Gaston.label |
+| I0278 | Scorpiontail.label |
+| I0279 | topdog.label |
+| I0280 | Wulf.label |
+| I0281 | TribalTattoo.label |
+| I0282 | SkullTattoo.label |
+| I0283 | ClassyM.label |
+| I0284 | ClassyF.label |
+| I0285 | BushyRS.label |
+| I0286 | Neat.label |
+| I0287 | RBraid.label |
+| I0288 | NB_daria.label |
+| I0289 | NB_panda.label |
+| I0290 | NB_curly.label |
+| I0291 | NB_trent.label |
+| I0292 | NB_tom.label |
+| I0293 | NB_bushy.label |
+| I0294 | NB_trimmed.label |
+| I0295 | NB_crisis.label |
+| I0296 | NB_jr.label |
+| I0297 | NB_ruff.label |
+| I0298 | NB_bun.label |
+| I0299 | NB_fierce.label |
+| I0300 | NB_marcie.label |
+| I0301 | NB_nora.label |
+| I0302 | NB_regal.label |
+| I0303 | NB_royal.label |
+| I0304 | NB_karl.label |
+| I0305 | NB_olof.label |
+| I0306 | NB_erik.label |
+| I0307 | NB_manbun.label |
+| I0308 | NB_sokka.label |
+| I0309 | TS.label |
+| I0310 | PCat.label |
+| I0311 | SShortCat.label |
+| I0312 | OAfro.label |
+| I0313 | OBob.label |
+| I0314 | OBurgundy.label |
+| I0315 | OFlowy.label |
+| I0316 | OLong.label |
+| I0317 | OMop.label |
+| I0318 | OWavy.label |
+| I0319 | OBraidedKnot.label |
+| I0320 | OSenorita.label |
+| I0321 | OBriefPonytail.label |
+| I0322 | OPrincess.label |
+| I0323 | SPSBeard.label |
+| I0324 | SPSScot.label |
+| I0325 | SPSViking.label |
+| I0326 | SPSOlga.label |
+| I0327 | SPSMomo.label |
+| I0328 | WavyLong.label |
+| I0329 | StraightShort.label |
 
 ### RimWorld.IncidentDef / IncidentDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0368 | DeathOfDistantStar.label |
-| I0369 | DeathOfDistantStar.letterLabel |
-| I0370 | DeathOfDistantStar.letterText |
-| I0371 | DeathOfSun.label |
-| I0372 | DeathOfSun.letterLabel |
-| I0373 | DeathOfSun.letterText |
-| I0374 | GlobalCooling.label |
-| I0375 | GlobalCooling.letterLabel |
-| I0376 | GlobalCooling.letterText |
+| I0375 | DeathOfDistantStar.label |
+| I0376 | DeathOfDistantStar.letterLabel |
+| I0377 | DeathOfDistantStar.letterText |
+| I0378 | DeathOfSun.label |
+| I0379 | DeathOfSun.letterLabel |
+| I0380 | DeathOfSun.letterText |
+| I0381 | GlobalCooling.label |
+| I0382 | GlobalCooling.letterLabel |
+| I0383 | GlobalCooling.letterText |
 
 ### RimWorld.IncidentDef / Incidents_Map_Disease.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0377 | DimonSever000_CommonCold.label |
-| I0378 | DimonSever000_CommonCold.letterLabel |
-| I0379 | DimonSever000_CommonCold.letterText |
-| I0380 | DimonSever000_Pneumonia.label |
-| I0381 | DimonSever000_Pneumonia.letterLabel |
-| I0382 | DimonSever000_Pneumonia.letterText |
+| I0384 | DimonSever000_CommonCold.label |
+| I0385 | DimonSever000_CommonCold.letterLabel |
+| I0386 | DimonSever000_CommonCold.letterText |
+| I0387 | DimonSever000_Pneumonia.label |
+| I0388 | DimonSever000_Pneumonia.letterLabel |
+| I0389 | DimonSever000_Pneumonia.letterText |
 
 ### RimWorld.IncidentDef / Incidents_Map_Misc.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0362 | TowerContamination.label |
-| I0363 | TowerContamination.letterText |
-| I0364 | TowerContamination.letterLabel |
-| I0365 | Sharknado.label |
-| I0366 | Sharknado.letterLabel |
-| I0367 | Sharknado.letterText |
+| I0369 | TowerContamination.label |
+| I0370 | TowerContamination.letterText |
+| I0371 | TowerContamination.letterLabel |
+| I0372 | Sharknado.label |
+| I0373 | Sharknado.letterLabel |
+| I0374 | Sharknado.letterText |
 
 ### RimWorld.IncidentDef / Incidents_Real_Ruins.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0357 | Quest_PristineRuins.label |
-| I0358 | SmallRuinsFound.label |
-| I0359 | Quest_PristineRuins.letterLabel |
-| I0360 | Quest_PristineRuins.letterText |
+| I0364 | Quest_PristineRuins.label |
+| I0365 | SmallRuinsFound.label |
+| I0366 | Quest_PristineRuins.letterLabel |
+| I0367 | Quest_PristineRuins.letterText |
 
 ### RimWorld.IncidentDef / Incidents_SK_Events.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0361 | WildMenWanderIn.label |
+| I0368 | WildMenWanderIn.label |
 
 ### RimWorld.JoyKindDef / JoyGivers.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3931 | DBHGoSwimming.reportString |
-| I3932 | UseHotTub.reportString |
+| I3938 | DBHGoSwimming.reportString |
+| I3939 | UseHotTub.reportString |
 
 ### RimWorld.PawnColumnDef / PawnColumns_Misc.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0405 | SurvivalToolAssignment.label |
+| I0412 | SurvivalToolAssignment.label |
 
 ### RimWorld.PawnColumnDef / PawnColumns_Numbers.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0406 | Numbers_PrisonerRecruitmentDifficulty.label |
-| I0407 | Numbers_ManhunterOnTameFailChance.headerTip |
-| I0408 | Numbers_Wildness.label |
+| I0413 | Numbers_PrisonerRecruitmentDifficulty.label |
+| I0414 | Numbers_ManhunterOnTameFailChance.headerTip |
+| I0415 | Numbers_Wildness.label |
 
 ### RimWorld.ResearchTabDef / ResearchProjects_Hygiene.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1357 | DubsBadHygiene.label |
+| I1364 | DubsBadHygiene.label |
 
 ### RimWorld.ResearchTabDef / ResearchProjects_Turrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1356 | CE_Turrets.label |
+| I1363 | CE_Turrets.label |
 
 ### RimWorld.ScenarioDef / Scenarios.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1358 | LAO_StrandedAboveTribe.label |
-| I1359 | LAO_StrandedAboveTribe.description |
-| I1360 | LAO_StrandedAboveTribe.scenario.description |
-| I1361 | LAO_StrandedAboveTribe.scenario.name |
-| I1362 | LAO_StrandedAboveTribe.scenario.parts.GameStartDialog.text |
-| I1363 | LAO_StrandedAboveTribe.scenario.summary |
+| I1365 | LAO_StrandedAboveTribe.label |
+| I1366 | LAO_StrandedAboveTribe.description |
+| I1367 | LAO_StrandedAboveTribe.scenario.description |
+| I1368 | LAO_StrandedAboveTribe.scenario.name |
+| I1369 | LAO_StrandedAboveTribe.scenario.parts.GameStartDialog.text |
+| I1370 | LAO_StrandedAboveTribe.scenario.summary |
 
 ### RimWorld.StatDef / Stats_Pawn_WorkGeneral.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1368 | DiggingSpeed.label |
-| I1369 | DiggingSpeed.description |
+| I1375 | DiggingSpeed.label |
+| I1376 | DiggingSpeed.description |
 
 ### RimWorld.StatDef / Stats_Pawns_WorkRecipes.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1366 | SculptingSpeed.label |
-| I1367 | SculptingSpeed.description |
+| I1373 | SculptingSpeed.label |
+| I1374 | SculptingSpeed.description |
 
 ### RimWorld.ThoughtDef / ThoughtDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3657 | DeathOfDistantStar.stages.0.label |
-| I3658 | DeathOfDistantStar.stages.0.description |
+| I3664 | DeathOfDistantStar.stages.0.label |
+| I3665 | DeathOfDistantStar.stages.0.description |
 
 ### RimWorld.ThoughtDef / Thoughts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3659 | DimonSever000_Fever.stages.fever.label |
-| I3660 | DimonSever000_Fever.stages.fever.description |
-| I3661 | DimonSever000_Coma.stages.coma.label |
-| I3662 | DimonSever000_Coma.stages.coma.description |
+| I3666 | DimonSever000_Fever.stages.fever.label |
+| I3667 | DimonSever000_Fever.stages.fever.description |
+| I3668 | DimonSever000_Coma.stages.coma.label |
+| I3669 | DimonSever000_Coma.stages.coma.description |
 
 ### RimWorld.ThoughtDef / Thoughts_Situation_Special.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3653 | ANN_VirtualIdentity.stages.0.label |
-| I3654 | ANN_VirtualIdentity.stages.0.description |
-| I3655 | ANN_SeeEverything.stages.0.label |
-| I3656 | ANN_SeeEverything.stages.0.description |
+| I3660 | ANN_VirtualIdentity.stages.0.label |
+| I3661 | ANN_VirtualIdentity.stages.0.description |
+| I3662 | ANN_SeeEverything.stages.0.label |
+| I3663 | ANN_SeeEverything.stages.0.description |
+
+### RimWorld.TransferableSorterDef / CaravanItemSelectionEnhanced.xml
+
+| № | Путь перевода |
+| --- | --- |
+| I0001 | Kopp_CISE_SortByColonistBar.label |
 
 ### RimWorld.WeaponTraitDef / WeaponTraitDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3698 | BioferriteBurner.label |
-| I3699 | BioferriteBurner.description |
-| I3700 | BioferriteBurner.abilityProps.chargeNoun |
-| I3701 | BioferriteBurner.abilityProps.cooldownGerund |
-| I3702 | BioferriteBurner.traitAdjectives.0 |
-| I3703 | BioferriteBurner.traitAdjectives.1 |
-| I3704 | BioferriteBurner.traitAdjectives.2 |
-| I3705 | BioferriteBurner.traitAdjectives.3 |
-| I3706 | EMPLauncher.label |
-| I3707 | EMPLauncher.description |
-| I3708 | EMPLauncher.abilityProps.chargeNoun |
-| I3709 | EMPLauncher.abilityProps.cooldownGerund |
-| I3710 | EMPLauncher.traitAdjectives.0 |
-| I3711 | EMPLauncher.traitAdjectives.1 |
-| I3712 | EMPLauncher.traitAdjectives.2 |
-| I3713 | SmokeLauncher.label |
-| I3714 | SmokeLauncher.description |
-| I3715 | SmokeLauncher.abilityProps.chargeNoun |
-| I3716 | SmokeLauncher.abilityProps.cooldownGerund |
-| I3717 | SmokeLauncher.traitAdjectives.0 |
-| I3718 | SmokeLauncher.traitAdjectives.1 |
-| I3719 | SmokeLauncher.traitAdjectives.2 |
+| I3705 | BioferriteBurner.label |
+| I3706 | BioferriteBurner.description |
+| I3707 | BioferriteBurner.abilityProps.chargeNoun |
+| I3708 | BioferriteBurner.abilityProps.cooldownGerund |
+| I3709 | BioferriteBurner.traitAdjectives.0 |
+| I3710 | BioferriteBurner.traitAdjectives.1 |
+| I3711 | BioferriteBurner.traitAdjectives.2 |
+| I3712 | BioferriteBurner.traitAdjectives.3 |
+| I3713 | EMPLauncher.label |
+| I3714 | EMPLauncher.description |
+| I3715 | EMPLauncher.abilityProps.chargeNoun |
+| I3716 | EMPLauncher.abilityProps.cooldownGerund |
+| I3717 | EMPLauncher.traitAdjectives.0 |
+| I3718 | EMPLauncher.traitAdjectives.1 |
+| I3719 | EMPLauncher.traitAdjectives.2 |
+| I3720 | SmokeLauncher.label |
+| I3721 | SmokeLauncher.description |
+| I3722 | SmokeLauncher.abilityProps.chargeNoun |
+| I3723 | SmokeLauncher.abilityProps.cooldownGerund |
+| I3724 | SmokeLauncher.traitAdjectives.0 |
+| I3725 | SmokeLauncher.traitAdjectives.1 |
+| I3726 | SmokeLauncher.traitAdjectives.2 |
 
 ### RimWorld.WorkGiverDef / WorkGivers.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3664 | DoBillsRefinery.label |
-| I3665 | DoBillsRefinery.gerund |
-| I3666 | DoBillsRefinery.verb |
-| I3679 | DBHAdministerFluids.label |
-| I3680 | DBHAdministerFluids.verb |
-| I3681 | DBHAdministerFluids.gerund |
-| I3682 | DBHAdministerFluidsWarden.label |
-| I3683 | DBHAdministerFluidsWarden.verb |
-| I3684 | DBHAdministerFluidsWarden.gerund |
+| I3671 | DoBillsRefinery.label |
+| I3672 | DoBillsRefinery.gerund |
+| I3673 | DoBillsRefinery.verb |
+| I3686 | DBHAdministerFluids.label |
+| I3687 | DBHAdministerFluids.verb |
+| I3688 | DBHAdministerFluids.gerund |
+| I3689 | DBHAdministerFluidsWarden.label |
+| I3690 | DBHAdministerFluidsWarden.verb |
+| I3691 | DBHAdministerFluidsWarden.gerund |
 
 ### RimWorld.WorkGiverDef / WorkGivers_FishIndustry.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3667 | WorkGiver_FishAtFishingZone.label |
-| I3668 | WorkGiver_FishAtFishingZone.verb |
-| I3669 | WorkGiver_FishAtFishingZone.gerund |
+| I3674 | WorkGiver_FishAtFishingZone.label |
+| I3675 | WorkGiver_FishAtFishingZone.verb |
+| I3676 | WorkGiver_FishAtFishingZone.gerund |
 
 ### RimWorld.WorkGiverDef / WorkGivers_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3670 | CookRefuel.label |
-| I3671 | CookRefuel.verb |
-| I3672 | CookRefuel.gerund |
-| I3673 | DoBillOilRefinery.label |
-| I3674 | DoBillOilRefinery.verb |
-| I3675 | DoBillOilRefinery.gerund |
-| I3676 | DoBillsMakePainting.label |
-| I3677 | DoBillsMakePainting.verb |
-| I3678 | DoBillsMakePainting.gerund |
-| I3961 | RefuelBurner.label |
-| I3962 | RefuelBurner.verb |
-| I3963 | RefuelBurner.gerund |
+| I3677 | CookRefuel.label |
+| I3678 | CookRefuel.verb |
+| I3679 | CookRefuel.gerund |
+| I3680 | DoBillOilRefinery.label |
+| I3681 | DoBillOilRefinery.verb |
+| I3682 | DoBillOilRefinery.gerund |
+| I3683 | DoBillsMakePainting.label |
+| I3684 | DoBillsMakePainting.verb |
+| I3685 | DoBillsMakePainting.gerund |
+| I3968 | RefuelBurner.label |
+| I3969 | RefuelBurner.verb |
+| I3970 | RefuelBurner.gerund |
 
 ### RimWorld.WorkGiverDef / WorkGivers_Skynet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3685 | RechargeSkynet.label |
-| I3686 | RechargeSkynet.verb |
-| I3687 | RechargeSkynet.gerund |
+| I3692 | RechargeSkynet.label |
+| I3693 | RechargeSkynet.verb |
+| I3694 | RechargeSkynet.gerund |
 
 ### RimWorld.WorldObjectDef / WorldObjects.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3688 | RimatomicsProbe.label |
-| I3689 | RimatomicsProbe.description |
+| I3695 | RimatomicsProbe.label |
+| I3696 | RimatomicsProbe.description |
 
 ### RimWorld.XenotypeDef / Xenotypes_Orassan.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3720 | Student_Orassan.label |
-| I3721 | Student_Orassan.description |
-| I3722 | Student_Orassan.descriptionShort |
-| I3723 | Psion_Orassan.label |
-| I3724 | Psion_Orassan.description |
-| I3725 | Psion_Orassan.descriptionShort |
-| I3726 | Paramedic_Orassan.label |
-| I3727 | Paramedic_Orassan.description |
-| I3728 | Paramedic_Orassan.descriptionShort |
-| I3729 | SuperSoldier_Orassan.label |
-| I3730 | SuperSoldier_Orassan.description |
-| I3731 | SuperSoldier_Orassan.descriptionShort |
-| I3732 | Diplomat_Orassan.label |
-| I3733 | Diplomat_Orassan.description |
-| I3734 | Diplomat_Orassan.descriptionShort |
-| I3735 | Engineer_Orassan.label |
-| I3736 | Engineer_Orassan.description |
-| I3737 | Engineer_Orassan.descriptionShort |
+| I3727 | Student_Orassan.label |
+| I3728 | Student_Orassan.description |
+| I3729 | Student_Orassan.descriptionShort |
+| I3730 | Psion_Orassan.label |
+| I3731 | Psion_Orassan.description |
+| I3732 | Psion_Orassan.descriptionShort |
+| I3733 | Paramedic_Orassan.label |
+| I3734 | Paramedic_Orassan.description |
+| I3735 | Paramedic_Orassan.descriptionShort |
+| I3736 | SuperSoldier_Orassan.label |
+| I3737 | SuperSoldier_Orassan.description |
+| I3738 | SuperSoldier_Orassan.descriptionShort |
+| I3739 | Diplomat_Orassan.label |
+| I3740 | Diplomat_Orassan.description |
+| I3741 | Diplomat_Orassan.descriptionShort |
+| I3742 | Engineer_Orassan.label |
+| I3743 | Engineer_Orassan.description |
+| I3744 | Engineer_Orassan.descriptionShort |
 
 ### Rimatomics.DubsModOptions / ModOptions.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3907 | ReactorPipeVisibility.label |
-| I3908 | ReactorPipeVisibility.options.0.label |
-| I3909 | ReactorPipeVisibility.options.1.label |
-| I3910 | ReactorPipeVisibility.options.2.label |
-| I3911 | ReactorPipeVisibility.options.3.label |
+| I3914 | ReactorPipeVisibility.label |
+| I3915 | ReactorPipeVisibility.options.0.label |
+| I3916 | ReactorPipeVisibility.options.1.label |
+| I3917 | ReactorPipeVisibility.options.2.label |
+| I3918 | ReactorPipeVisibility.options.3.label |
 
 ### SeedsPlease.SeedDef / Items_Seeds_AlphaBiomes.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3912 | Seed_ABGiantStikehr.label |
-| I3913 | Seed_ABGiantStikehr.description |
-| I3914 | Seed_ABAlienTree.label |
-| I3915 | Seed_ABAlienTree.description |
-| I3916 | Seed_ABCrystalFlower.label |
-| I3917 | Seed_ABCrystalFlower.description |
-| I3918 | Seed_ABFireVineTree.label |
-| I3919 | Seed_ABFireVineTree.description |
+| I3919 | Seed_ABGiantStikehr.label |
+| I3920 | Seed_ABGiantStikehr.description |
+| I3921 | Seed_ABAlienTree.label |
+| I3922 | Seed_ABAlienTree.description |
+| I3923 | Seed_ABCrystalFlower.label |
+| I3924 | Seed_ABCrystalFlower.description |
+| I3925 | Seed_ABFireVineTree.label |
+| I3926 | Seed_ABFireVineTree.description |
 
 ### SeedsPlease.SeedDef / Items_Seeds_CoreSK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3920 | SeedWildHealroot.label |
-| I3921 | SeedWildHealroot.description |
-| I3922 | Seed_Hazelnut.label |
-| I3923 | Seed_Hazelnut.description |
-| I3924 | Seed_SavannaGrass.label |
-| I3925 | Seed_SavannaGrass.description |
-| I3926 | Seed_Bonsai.label |
-| I3927 | Seed_Bonsai.description |
+| I3927 | SeedWildHealroot.label |
+| I3928 | SeedWildHealroot.description |
+| I3929 | Seed_Hazelnut.label |
+| I3930 | Seed_Hazelnut.description |
+| I3931 | Seed_SavannaGrass.label |
+| I3932 | Seed_SavannaGrass.description |
+| I3933 | Seed_Bonsai.label |
+| I3934 | Seed_Bonsai.description |
 
 ### TD_Find_Lib.ThingQueryDef / Queries.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3971 | Query_MarketValue.label |
+| I3978 | Query_MarketValue.label |
 
 ### Verse.BodyPartDef / BodyParts_Mechanoid_Internal.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0226 | MechanicalCoolantPump.label |
-| I0227 | MechanicalHydraulicsControl.label |
+| I0233 | MechanicalCoolantPump.label |
+| I0234 | MechanicalHydraulicsControl.label |
 
 ### Verse.DamageDef / Damages_LocalInjury_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0236 | AntiMateriel.label |
-| I0237 | AntiMateriel.deathMessage |
-| I3928 | ArmorPiercing.label |
-| I3929 | ArmorPiercing.deathMessage |
+| I0243 | AntiMateriel.label |
+| I0244 | AntiMateriel.deathMessage |
+| I3935 | ArmorPiercing.label |
+| I3936 | ArmorPiercing.deathMessage |
 
 ### Verse.DesignationCategoryDef / Stratum_Roofs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0238 | SolarWeb-Stratum-Roofs.label |
+| I0245 | SolarWeb-Stratum-Roofs.label |
 
 ### Verse.GameConditionDef / GameConditionDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0246 | DeathOfSun.label |
-| I0247 | DeathOfSun.description |
-| I0248 | DeathOfSun.endMessage |
-| I0249 | ClimateChange.label |
-| I0250 | ClimateChange.description |
-| I0251 | ClimateChange.endMessage |
-| I0252 | DeathOfDistantStar.label |
-| I0253 | DeathOfDistantStar.description |
-| I0254 | DeathOfDistantStar.endMessage |
+| I0253 | DeathOfSun.label |
+| I0254 | DeathOfSun.description |
+| I0255 | DeathOfSun.endMessage |
+| I0256 | ClimateChange.label |
+| I0257 | ClimateChange.description |
+| I0258 | ClimateChange.endMessage |
+| I0259 | DeathOfDistantStar.label |
+| I0260 | DeathOfDistantStar.description |
+| I0261 | DeathOfDistantStar.endMessage |
 
 ### Verse.HediffDef / BodyParts_Orassan.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0327 | ClothTail.label |
-| I0328 | ClothTail.labelNoun |
-| I0329 | ClothTail.description |
-| I0330 | BionicTail.label |
-| I0331 | BionicTail.labelNoun |
-| I0332 | BionicTail.description |
+| I0334 | ClothTail.label |
+| I0335 | ClothTail.labelNoun |
+| I0336 | ClothTail.description |
+| I0337 | BionicTail.label |
+| I0338 | BionicTail.labelNoun |
+| I0339 | BionicTail.description |
 
 ### Verse.HediffDef / Global.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0340 | DimonSever000_Coma.label |
-| I0341 | DimonSever000_Coma.description |
-| I0342 | DimonSever000_Fever.label |
-| I0343 | DimonSever000_Fever.description |
+| I0347 | DimonSever000_Coma.label |
+| I0348 | DimonSever000_Coma.description |
+| I0349 | DimonSever000_Fever.label |
+| I0350 | DimonSever000_Fever.description |
 
 ### Verse.HediffDef / Hediffs_Food.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0323 | HedGmeat.label |
-| I0324 | HedGmeat.stages.0.label |
-| I0325 | HedGrilledchz.label |
-| I0326 | HedGrilledchz.stages.0.label |
+| I0330 | HedGmeat.label |
+| I0331 | HedGmeat.stages.0.label |
+| I0332 | HedGrilledchz.label |
+| I0333 | HedGrilledchz.stages.0.label |
 
 ### Verse.HediffDef / Hediffs_Hygiene.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0333 | DBHDehydration.label |
-| I0334 | DBHDehydration.description |
-| I0335 | DBHDehydration.stages.0.label |
-| I0336 | DBHDehydration.stages.1.label |
-| I0337 | DBHDehydration.stages.2.label |
-| I0338 | DBHDehydration.stages.3.label |
-| I0339 | DBHDehydration.stages.4.label |
+| I0340 | DBHDehydration.label |
+| I0341 | DBHDehydration.description |
+| I0342 | DBHDehydration.stages.0.label |
+| I0343 | DBHDehydration.stages.1.label |
+| I0344 | DBHDehydration.stages.2.label |
+| I0345 | DBHDehydration.stages.3.label |
+| I0346 | DBHDehydration.stages.4.label |
 
 ### Verse.HediffDef / Lung.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0344 | DimonSever000_Angina.label |
-| I0345 | DimonSever000_Angina.description |
-| I0346 | DimonSever000_Pneumonia.label |
-| I0347 | DimonSever000_Pneumonia.description |
-| I0348 | DimonSever000_Pneumonia.stages.minor.label |
-| I0349 | DimonSever000_Pneumonia.stages.major.label |
-| I0350 | DimonSever000_Pneumonia.stages.extreme.label |
-| I0351 | DimonSever000_CommonCold.label |
-| I0352 | DimonSever000_CommonCold.description |
-| I0353 | DimonSever000_CommonCold.stages.minor.label |
-| I0354 | DimonSever000_CommonCold.stages.medium.label |
-| I0355 | DimonSever000_CommonCold.stages.major.label |
-| I0356 | DimonSever000_CommonCold.stages.severe.label |
+| I0351 | DimonSever000_Angina.label |
+| I0352 | DimonSever000_Angina.description |
+| I0353 | DimonSever000_Pneumonia.label |
+| I0354 | DimonSever000_Pneumonia.description |
+| I0355 | DimonSever000_Pneumonia.stages.minor.label |
+| I0356 | DimonSever000_Pneumonia.stages.major.label |
+| I0357 | DimonSever000_Pneumonia.stages.extreme.label |
+| I0358 | DimonSever000_CommonCold.label |
+| I0359 | DimonSever000_CommonCold.description |
+| I0360 | DimonSever000_CommonCold.stages.minor.label |
+| I0361 | DimonSever000_CommonCold.stages.medium.label |
+| I0362 | DimonSever000_CommonCold.stages.major.label |
+| I0363 | DimonSever000_CommonCold.stages.severe.label |
 
 ### Verse.JobDef / Jobs_Enviro.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0383 | FleaPlague.reportString |
-| I3930 | Malaria.reportString |
+| I0390 | FleaPlague.reportString |
+| I3937 | Malaria.reportString |
 
 ### Verse.JobDef / Jobs_FishAndHarvest.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0384 | JobDef_FishAtFishingZone.reportString |
+| I0391 | JobDef_FishAtFishingZone.reportString |
 
 ### Verse.JobDef / Jobs_Hygiene.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0390 | DBHDrinkFromGround.reportString |
-| I0391 | DBHDrinkFromBasin.reportString |
-| I0392 | DBHPackWaterBottle.reportString |
-| I0393 | DBHStockpileWaterBottles.reportString |
-| I0394 | DBHAdministerFluids.reportString |
+| I0397 | DBHDrinkFromGround.reportString |
+| I0398 | DBHDrinkFromBasin.reportString |
+| I0399 | DBHPackWaterBottle.reportString |
+| I0400 | DBHStockpileWaterBottles.reportString |
+| I0401 | DBHAdministerFluids.reportString |
 
 ### Verse.JobDef / Jobs_Misc.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0395 | EquipSecondaryCombat.reportString |
+| I0402 | EquipSecondaryCombat.reportString |
 
 ### Verse.JobDef / Jobs_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0385 | ColorChanger.reportString |
-| I0386 | HSC.reportString |
+| I0392 | ColorChanger.reportString |
+| I0393 | HSC.reportString |
 
 ### Verse.JobDef / Jobs_TacticalComputer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0387 | GotoCellAndDraft.reportString |
-| I0388 | PlayTacticalComputer.reportString |
-| I0389 | PlayComputerTerminal.reportString |
+| I0394 | GotoCellAndDraft.reportString |
+| I0395 | PlayTacticalComputer.reportString |
+| I0396 | PlayComputerTerminal.reportString |
+
+### Verse.JobDef / LocalFullRussian.xml
+
+| № | Путь перевода |
+| --- | --- |
+| I0007 | SocialRelaxCommonSense.reportString |
 
 ### Verse.KeyBindingCategoryDef / KeyBindingCategories_Add_Architect.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0396 | Architect_OutsideFloors.label |
-| I0397 | Architect_OutsideFloors.description |
-| I0398 | Architect_Rugs.label |
-| I0399 | Architect_Rugs.description |
+| I0403 | Architect_OutsideFloors.label |
+| I0404 | Architect_OutsideFloors.description |
+| I0405 | Architect_Rugs.label |
+| I0406 | Architect_Rugs.description |
 
 ### Verse.KeyBindingDef / KeyBindings_Add_MainTab.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0400 | MainTab_Rimatomics.label |
-| I0401 | MainTab_MintMenus.label |
-| I0402 | MainTab_MintResearch.label |
-| I0403 | MainTab_MintDesignators.label |
-| I0404 | MainTab_kNumbersOverviewTab.label |
+| I0407 | MainTab_Rimatomics.label |
+| I0408 | MainTab_MintMenus.label |
+| I0409 | MainTab_MintResearch.label |
+| I0410 | MainTab_MintDesignators.label |
+| I0411 | MainTab_kNumbersOverviewTab.label |
+
+### Verse.MechWorkModeDef / LocalHskWorkModes.xml
+
+| № | Путь перевода |
+| --- | --- |
+| I0005 | WVC_RechargeAndShutdown.label |
+| I0006 | WVC_RechargeAndShutdown.description |
 
 ### Verse.MechWorkModeDef / MechWorkModeDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3690 | WVC_HiveMindResearching.label |
-| I3691 | WVC_HiveMindResearching.description |
-| I3692 | WVC_Scavenging.label |
-| I3693 | WVC_Scavenging.description |
-| I3694 | WVC_EscortIfEnemyWorkAndRecharge.label |
-| I3695 | WVC_EscortIfEnemyWorkAndRecharge.description |
-| I3696 | WVC_EscortIfDraftedOrDowned.label |
-| I3697 | WVC_EscortIfDraftedOrDowned.description |
+| I3697 | WVC_HiveMindResearching.label |
+| I3698 | WVC_HiveMindResearching.description |
+| I3699 | WVC_Scavenging.label |
+| I3700 | WVC_Scavenging.description |
+| I3701 | WVC_EscortIfEnemyWorkAndRecharge.label |
+| I3702 | WVC_EscortIfEnemyWorkAndRecharge.description |
+| I3703 | WVC_EscortIfDraftedOrDowned.label |
+| I3704 | WVC_EscortIfDraftedOrDowned.description |
 
 ### Verse.PawnKindDef / PawnKinds_CE.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0409 | MercenaryMachineGunner.label |
-| I0410 | TribalGrenadier.label |
-| I0411 | TribalGunner.label |
+| I0416 | MercenaryMachineGunner.label |
+| I0417 | TribalGrenadier.label |
+| I0418 | TribalGunner.label |
 
 ### Verse.PawnKindDef / PawnKinds_Mercenary.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0412 | MercenaryGunnerBase.label |
-| I0413 | MercenaryHeavyBase.label |
-| I0414 | MercenarySlasherBase.label |
-| I0415 | MercenarySniperBase.label |
+| I0419 | MercenaryGunnerBase.label |
+| I0420 | MercenaryHeavyBase.label |
+| I0421 | MercenarySlasherBase.label |
+| I0422 | MercenarySniperBase.label |
 
 ### Verse.PawnKindDef / PawnKinds_Player.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0416 | Survivor.label |
-| I0417 | Survivor.labelPlural |
+| I0423 | Survivor.label |
+| I0424 | Survivor.labelPlural |
 
 ### Verse.RecipeDef / 100x695mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0452 | MakeAmmo_100x695mmRCannonShell_HEAT.label |
-| I0453 | MakeAmmo_100x695mmRCannonShell_HEAT.description |
-| I0454 | MakeAmmo_100x695mmRCannonShell_HEAT.jobString |
-| I0455 | MakeAmmo_100x695mmRCannonShell_HE.label |
-| I0456 | MakeAmmo_100x695mmRCannonShell_HE.description |
-| I0457 | MakeAmmo_100x695mmRCannonShell_HE.jobString |
+| I0459 | MakeAmmo_100x695mmRCannonShell_HEAT.label |
+| I0460 | MakeAmmo_100x695mmRCannonShell_HEAT.description |
+| I0461 | MakeAmmo_100x695mmRCannonShell_HEAT.jobString |
+| I0462 | MakeAmmo_100x695mmRCannonShell_HE.label |
+| I0463 | MakeAmmo_100x695mmRCannonShell_HE.description |
+| I0464 | MakeAmmo_100x695mmRCannonShell_HE.jobString |
 
 ### Verse.RecipeDef / 12GaugeCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0458 | MakeAmmo_12GaugeCharged.label |
-| I0459 | MakeAmmo_12GaugeCharged.description |
-| I0460 | MakeAmmo_12GaugeCharged.jobString |
-| I0461 | MakeAmmo_12GaugeCharged_Slug.label |
-| I0462 | MakeAmmo_12GaugeCharged_Slug.description |
-| I0463 | MakeAmmo_12GaugeCharged_Slug.jobString |
-| I0464 | MakeAmmo_12GaugeCharged_Ion.label |
-| I0465 | MakeAmmo_12GaugeCharged_Ion.description |
-| I0466 | MakeAmmo_12GaugeCharged_Ion.jobString |
+| I0465 | MakeAmmo_12GaugeCharged.label |
+| I0466 | MakeAmmo_12GaugeCharged.description |
+| I0467 | MakeAmmo_12GaugeCharged.jobString |
+| I0468 | MakeAmmo_12GaugeCharged_Slug.label |
+| I0469 | MakeAmmo_12GaugeCharged_Slug.description |
+| I0470 | MakeAmmo_12GaugeCharged_Slug.jobString |
+| I0471 | MakeAmmo_12GaugeCharged_Ion.label |
+| I0472 | MakeAmmo_12GaugeCharged_Ion.description |
+| I0473 | MakeAmmo_12GaugeCharged_Ion.jobString |
 
 ### Verse.RecipeDef / 12mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0467 | MakeAmmo_12mmRailgun_Sabot.label |
-| I0468 | MakeAmmo_12mmRailgun_Sabot.description |
-| I0469 | MakeAmmo_12mmRailgun_Sabot.jobString |
+| I0474 | MakeAmmo_12mmRailgun_Sabot.label |
+| I0475 | MakeAmmo_12mmRailgun_Sabot.description |
+| I0476 | MakeAmmo_12mmRailgun_Sabot.jobString |
 
 ### Verse.RecipeDef / 130mmType63.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0470 | MakeAmmo_130mmType63_HE.label |
-| I0471 | MakeAmmo_130mmType63_HE.description |
-| I0472 | MakeAmmo_130mmType63_HE.jobString |
+| I0477 | MakeAmmo_130mmType63_HE.label |
+| I0478 | MakeAmmo_130mmType63_HE.description |
+| I0479 | MakeAmmo_130mmType63_HE.jobString |
 
 ### Verse.RecipeDef / 13mmGyrojet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0473 | MakeAmmo_13mmGyrojet_FMJ.label |
-| I0474 | MakeAmmo_13mmGyrojet_FMJ.description |
-| I0475 | MakeAmmo_13mmGyrojet_FMJ.jobString |
-| I0476 | MakeAmmo_13mmGyrojet_AP.label |
-| I0477 | MakeAmmo_13mmGyrojet_AP.description |
-| I0478 | MakeAmmo_13mmGyrojet_AP.jobString |
-| I0479 | MakeAmmo_13mmGyrojet_HP.label |
-| I0480 | MakeAmmo_13mmGyrojet_HP.description |
-| I0481 | MakeAmmo_13mmGyrojet_HP.jobString |
+| I0480 | MakeAmmo_13mmGyrojet_FMJ.label |
+| I0481 | MakeAmmo_13mmGyrojet_FMJ.description |
+| I0482 | MakeAmmo_13mmGyrojet_FMJ.jobString |
+| I0483 | MakeAmmo_13mmGyrojet_AP.label |
+| I0484 | MakeAmmo_13mmGyrojet_AP.description |
+| I0485 | MakeAmmo_13mmGyrojet_AP.jobString |
+| I0486 | MakeAmmo_13mmGyrojet_HP.label |
+| I0487 | MakeAmmo_13mmGyrojet_HP.description |
+| I0488 | MakeAmmo_13mmGyrojet_HP.jobString |
 
 ### Verse.RecipeDef / 20mmFliegerfaust.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0482 | MakeAmmo_20mmFliegerfaust_HE.label |
-| I0483 | MakeAmmo_20mmFliegerfaust_HE.description |
-| I0484 | MakeAmmo_20mmFliegerfaust_HE.jobString |
+| I0489 | MakeAmmo_20mmFliegerfaust_HE.label |
+| I0490 | MakeAmmo_20mmFliegerfaust_HE.description |
+| I0491 | MakeAmmo_20mmFliegerfaust_HE.jobString |
 
 ### Verse.RecipeDef / 20x42mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0485 | MakeAmmo_20x42mmGrenade_HE.label |
-| I0486 | MakeAmmo_20x42mmGrenade_HE.description |
-| I0487 | MakeAmmo_20x42mmGrenade_HE.jobString |
-| I0488 | MakeAmmo_20x42mmGrenade_EMP.label |
-| I0489 | MakeAmmo_20x42mmGrenade_EMP.description |
-| I0490 | MakeAmmo_20x42mmGrenade_EMP.jobString |
-| I0491 | MakeAmmo_20x42mmGrenade_Smoke.label |
-| I0492 | MakeAmmo_20x42mmGrenade_Smoke.description |
-| I0493 | MakeAmmo_20x42mmGrenade_Smoke.jobString |
+| I0492 | MakeAmmo_20x42mmGrenade_HE.label |
+| I0493 | MakeAmmo_20x42mmGrenade_HE.description |
+| I0494 | MakeAmmo_20x42mmGrenade_HE.jobString |
+| I0495 | MakeAmmo_20x42mmGrenade_EMP.label |
+| I0496 | MakeAmmo_20x42mmGrenade_EMP.description |
+| I0497 | MakeAmmo_20x42mmGrenade_EMP.jobString |
+| I0498 | MakeAmmo_20x42mmGrenade_Smoke.label |
+| I0499 | MakeAmmo_20x42mmGrenade_Smoke.description |
+| I0500 | MakeAmmo_20x42mmGrenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 25x40mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0494 | MakeAmmo_25x40mmGrenade_Smoke.label |
-| I0495 | MakeAmmo_25x40mmGrenade_Smoke.description |
-| I0496 | MakeAmmo_25x40mmGrenade_Smoke.jobString |
+| I0501 | MakeAmmo_25x40mmGrenade_Smoke.label |
+| I0502 | MakeAmmo_25x40mmGrenade_Smoke.description |
+| I0503 | MakeAmmo_25x40mmGrenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 28cmSpgr.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0497 | MakeAmmo_28cmSpgrShell_HE.label |
-| I0498 | MakeAmmo_28cmSpgrShell_HE.description |
-| I0499 | MakeAmmo_28cmSpgrShell_HE.jobString |
+| I0504 | MakeAmmo_28cmSpgrShell_HE.label |
+| I0505 | MakeAmmo_28cmSpgrShell_HE.description |
+| I0506 | MakeAmmo_28cmSpgrShell_HE.jobString |
 
 ### Verse.RecipeDef / 35x32mmSRGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0500 | MakeAmmo_35x32mmSRGrenade_HE.label |
-| I0501 | MakeAmmo_35x32mmSRGrenade_HE.description |
-| I0502 | MakeAmmo_35x32mmSRGrenade_HE.jobString |
-| I0503 | MakeAmmo_35x32mmSRGrenade_EMP.label |
-| I0504 | MakeAmmo_35x32mmSRGrenade_EMP.description |
-| I0505 | MakeAmmo_35x32mmSRGrenade_EMP.jobString |
-| I0506 | MakeAmmo_35x32mmSRGrenade_Smoke.label |
-| I0507 | MakeAmmo_35x32mmSRGrenade_Smoke.description |
-| I0508 | MakeAmmo_35x32mmSRGrenade_Smoke.jobString |
+| I0507 | MakeAmmo_35x32mmSRGrenade_HE.label |
+| I0508 | MakeAmmo_35x32mmSRGrenade_HE.description |
+| I0509 | MakeAmmo_35x32mmSRGrenade_HE.jobString |
+| I0510 | MakeAmmo_35x32mmSRGrenade_EMP.label |
+| I0511 | MakeAmmo_35x32mmSRGrenade_EMP.description |
+| I0512 | MakeAmmo_35x32mmSRGrenade_EMP.jobString |
+| I0513 | MakeAmmo_35x32mmSRGrenade_Smoke.label |
+| I0514 | MakeAmmo_35x32mmSRGrenade_Smoke.description |
+| I0515 | MakeAmmo_35x32mmSRGrenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 40x47mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0509 | MakeAmmo_40x47mmGrenade_HE.label |
-| I0510 | MakeAmmo_40x47mmGrenade_HE.description |
-| I0511 | MakeAmmo_40x47mmGrenade_HE.jobString |
-| I0512 | MakeAmmo_40x47mmGrenade_EMP.label |
-| I0513 | MakeAmmo_40x47mmGrenade_EMP.description |
-| I0514 | MakeAmmo_40x47mmGrenade_EMP.jobString |
-| I0515 | MakeAmmo_40x47mmGrenade_Smoke.label |
-| I0516 | MakeAmmo_40x47mmGrenade_Smoke.description |
-| I0517 | MakeAmmo_40x47mmGrenade_Smoke.jobString |
+| I0516 | MakeAmmo_40x47mmGrenade_HE.label |
+| I0517 | MakeAmmo_40x47mmGrenade_HE.description |
+| I0518 | MakeAmmo_40x47mmGrenade_HE.jobString |
+| I0519 | MakeAmmo_40x47mmGrenade_EMP.label |
+| I0520 | MakeAmmo_40x47mmGrenade_EMP.description |
+| I0521 | MakeAmmo_40x47mmGrenade_EMP.jobString |
+| I0522 | MakeAmmo_40x47mmGrenade_Smoke.label |
+| I0523 | MakeAmmo_40x47mmGrenade_Smoke.description |
+| I0524 | MakeAmmo_40x47mmGrenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 40x53mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0518 | MakeAmmo_40x53mmGrenade_HE.label |
-| I0519 | MakeAmmo_40x53mmGrenade_HE.description |
-| I0520 | MakeAmmo_40x53mmGrenade_HE.jobString |
-| I0521 | MakeAmmo_40x53mmGrenade_EMP.label |
-| I0522 | MakeAmmo_40x53mmGrenade_EMP.description |
-| I0523 | MakeAmmo_40x53mmGrenade_EMP.jobString |
-| I0524 | MakeAmmo_40x53mmGrenade_Smoke.label |
-| I0525 | MakeAmmo_40x53mmGrenade_Smoke.description |
-| I0526 | MakeAmmo_40x53mmGrenade_Smoke.jobString |
+| I0525 | MakeAmmo_40x53mmGrenade_HE.label |
+| I0526 | MakeAmmo_40x53mmGrenade_HE.description |
+| I0527 | MakeAmmo_40x53mmGrenade_HE.jobString |
+| I0528 | MakeAmmo_40x53mmGrenade_EMP.label |
+| I0529 | MakeAmmo_40x53mmGrenade_EMP.description |
+| I0530 | MakeAmmo_40x53mmGrenade_EMP.jobString |
+| I0531 | MakeAmmo_40x53mmGrenade_Smoke.label |
+| I0532 | MakeAmmo_40x53mmGrenade_Smoke.description |
+| I0533 | MakeAmmo_40x53mmGrenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 40x53mmVOG25Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0527 | MakeAmmo_40x53mmVOG25Grenade_HE.label |
-| I0528 | MakeAmmo_40x53mmVOG25Grenade_HE.description |
-| I0529 | MakeAmmo_40x53mmVOG25Grenade_HE.jobString |
-| I0530 | MakeAmmo_40x53mmVOG25Grenade_EMP.label |
-| I0531 | MakeAmmo_40x53mmVOG25Grenade_EMP.description |
-| I0532 | MakeAmmo_40x53mmVOG25Grenade_EMP.jobString |
-| I0533 | MakeAmmo_40x53mmVOG25Grenade_Smoke.label |
-| I0534 | MakeAmmo_40x53mmVOG25Grenade_Smoke.description |
-| I0535 | MakeAmmo_40x53mmVOG25Grenade_Smoke.jobString |
+| I0534 | MakeAmmo_40x53mmVOG25Grenade_HE.label |
+| I0535 | MakeAmmo_40x53mmVOG25Grenade_HE.description |
+| I0536 | MakeAmmo_40x53mmVOG25Grenade_HE.jobString |
+| I0537 | MakeAmmo_40x53mmVOG25Grenade_EMP.label |
+| I0538 | MakeAmmo_40x53mmVOG25Grenade_EMP.description |
+| I0539 | MakeAmmo_40x53mmVOG25Grenade_EMP.jobString |
+| I0540 | MakeAmmo_40x53mmVOG25Grenade_Smoke.label |
+| I0541 | MakeAmmo_40x53mmVOG25Grenade_Smoke.description |
+| I0542 | MakeAmmo_40x53mmVOG25Grenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 50mmGS50Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0536 | MakeAmmo_50mmGS50Grenade_HE.label |
-| I0537 | MakeAmmo_50mmGS50Grenade_HE.description |
-| I0538 | MakeAmmo_50mmGS50Grenade_HE.jobString |
-| I0539 | MakeAmmo_50mmGS50Grenade_EMP.label |
-| I0540 | MakeAmmo_50mmGS50Grenade_EMP.description |
-| I0541 | MakeAmmo_50mmGS50Grenade_EMP.jobString |
-| I0542 | MakeAmmo_50mmGS50Grenade_Smoke.label |
-| I0543 | MakeAmmo_50mmGS50Grenade_Smoke.description |
-| I0544 | MakeAmmo_50mmGS50Grenade_Smoke.jobString |
+| I0543 | MakeAmmo_50mmGS50Grenade_HE.label |
+| I0544 | MakeAmmo_50mmGS50Grenade_HE.description |
+| I0545 | MakeAmmo_50mmGS50Grenade_HE.jobString |
+| I0546 | MakeAmmo_50mmGS50Grenade_EMP.label |
+| I0547 | MakeAmmo_50mmGS50Grenade_EMP.description |
+| I0548 | MakeAmmo_50mmGS50Grenade_EMP.jobString |
+| I0549 | MakeAmmo_50mmGS50Grenade_Smoke.label |
+| I0550 | MakeAmmo_50mmGS50Grenade_Smoke.description |
+| I0551 | MakeAmmo_50mmGS50Grenade_Smoke.jobString |
 
 ### Verse.RecipeDef / 50mmType89Mortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0545 | MakeAmmo_50mmType89MortarShell_HE.label |
-| I0546 | MakeAmmo_50mmType89MortarShell_HE.description |
-| I0547 | MakeAmmo_50mmType89MortarShell_HE.jobString |
+| I0552 | MakeAmmo_50mmType89MortarShell_HE.label |
+| I0553 | MakeAmmo_50mmType89MortarShell_HE.description |
+| I0554 | MakeAmmo_50mmType89MortarShell_HE.jobString |
 
 ### Verse.RecipeDef / 60mmMortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0548 | MakeShell_60mmMortar_HE.label |
-| I0549 | MakeShell_60mmMortar_HE.description |
-| I0550 | MakeShell_60mmMortar_HE.jobString |
-| I0551 | MakeShell_60mmMortar_Incendiary.label |
-| I0552 | MakeShell_60mmMortar_Incendiary.description |
-| I0553 | MakeShell_60mmMortar_Incendiary.jobString |
-| I0554 | MakeShell_60mmMortar_EMP.label |
-| I0555 | MakeShell_60mmMortar_EMP.description |
-| I0556 | MakeShell_60mmMortar_EMP.jobString |
-| I0557 | MakeShell_60mmMortar_Firefoam.label |
-| I0558 | MakeShell_60mmMortar_Firefoam.description |
-| I0559 | MakeShell_60mmMortar_Firefoam.jobString |
-| I0560 | MakeShell_60mmMortar_Smoke.label |
-| I0561 | MakeShell_60mmMortar_Smoke.description |
-| I0562 | MakeShell_60mmMortar_Smoke.jobString |
+| I0555 | MakeShell_60mmMortar_HE.label |
+| I0556 | MakeShell_60mmMortar_HE.description |
+| I0557 | MakeShell_60mmMortar_HE.jobString |
+| I0558 | MakeShell_60mmMortar_Incendiary.label |
+| I0559 | MakeShell_60mmMortar_Incendiary.description |
+| I0560 | MakeShell_60mmMortar_Incendiary.jobString |
+| I0561 | MakeShell_60mmMortar_EMP.label |
+| I0562 | MakeShell_60mmMortar_EMP.description |
+| I0563 | MakeShell_60mmMortar_EMP.jobString |
+| I0564 | MakeShell_60mmMortar_Firefoam.label |
+| I0565 | MakeShell_60mmMortar_Firefoam.description |
+| I0566 | MakeShell_60mmMortar_Firefoam.jobString |
+| I0567 | MakeShell_60mmMortar_Smoke.label |
+| I0568 | MakeShell_60mmMortar_Smoke.description |
+| I0569 | MakeShell_60mmMortar_Smoke.jobString |
 
 ### Verse.RecipeDef / 6mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0563 | MakeAmmo_6mmRailgun_Sabot.label |
-| I0564 | MakeAmmo_6mmRailgun_Sabot.description |
-| I0565 | MakeAmmo_6mmRailgun_Sabot.jobString |
+| I0570 | MakeAmmo_6mmRailgun_Sabot.label |
+| I0571 | MakeAmmo_6mmRailgun_Sabot.description |
+| I0572 | MakeAmmo_6mmRailgun_Sabot.jobString |
 
 ### Verse.RecipeDef / 6x18mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0566 | MakeAmmo_6x18mmCharged.label |
-| I0567 | MakeAmmo_6x18mmCharged.description |
-| I0568 | MakeAmmo_6x18mmCharged.jobString |
-| I0569 | MakeAmmo_6x18mmCharged_AP.label |
-| I0570 | MakeAmmo_6x18mmCharged_AP.description |
-| I0571 | MakeAmmo_6x18mmCharged_AP.jobString |
-| I0572 | MakeAmmo_6x18mmCharged_Ion.label |
-| I0573 | MakeAmmo_6x18mmCharged_Ion.description |
-| I0574 | MakeAmmo_6x18mmCharged_Ion.jobString |
+| I0573 | MakeAmmo_6x18mmCharged.label |
+| I0574 | MakeAmmo_6x18mmCharged.description |
+| I0575 | MakeAmmo_6x18mmCharged.jobString |
+| I0576 | MakeAmmo_6x18mmCharged_AP.label |
+| I0577 | MakeAmmo_6x18mmCharged_AP.description |
+| I0578 | MakeAmmo_6x18mmCharged_AP.jobString |
+| I0579 | MakeAmmo_6x18mmCharged_Ion.label |
+| I0580 | MakeAmmo_6x18mmCharged_Ion.description |
+| I0581 | MakeAmmo_6x18mmCharged_Ion.jobString |
 
 ### Verse.RecipeDef / 70mmAPKWS.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0575 | MakeAmmo_70mmAPKWS_HEAT.label |
-| I0576 | MakeAmmo_70mmAPKWS_HEAT.description |
-| I0577 | MakeAmmo_70mmAPKWS_HEAT.jobString |
+| I0582 | MakeAmmo_70mmAPKWS_HEAT.label |
+| I0583 | MakeAmmo_70mmAPKWS_HEAT.description |
+| I0584 | MakeAmmo_70mmAPKWS_HEAT.jobString |
 
 ### Verse.RecipeDef / 762x385mmRCannon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0578 | MakeAmmo_762x385mmRCannonShell_HE.label |
-| I0579 | MakeAmmo_762x385mmRCannonShell_HE.description |
-| I0580 | MakeAmmo_762x385mmRCannonShell_HE.jobString |
-| I0581 | MakeAmmo_762x385mmRCannonShell_EMP.label |
-| I0582 | MakeAmmo_762x385mmRCannonShell_EMP.description |
-| I0583 | MakeAmmo_762x385mmRCannonShell_EMP.jobString |
+| I0585 | MakeAmmo_762x385mmRCannonShell_HE.label |
+| I0586 | MakeAmmo_762x385mmRCannonShell_HE.description |
+| I0587 | MakeAmmo_762x385mmRCannonShell_HE.jobString |
+| I0588 | MakeAmmo_762x385mmRCannonShell_EMP.label |
+| I0589 | MakeAmmo_762x385mmRCannonShell_EMP.description |
+| I0590 | MakeAmmo_762x385mmRCannonShell_EMP.jobString |
 
 ### Verse.RecipeDef / 83mmPIATGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0584 | MakeAmmo_83mmPIATGrenade_HEAT.label |
-| I0585 | MakeAmmo_83mmPIATGrenade_HEAT.description |
-| I0586 | MakeAmmo_83mmPIATGrenade_HEAT.jobString |
-| I0587 | MakeAmmo_83mmPIATGrenade_HE.label |
-| I0588 | MakeAmmo_83mmPIATGrenade_HE.description |
-| I0589 | MakeAmmo_83mmPIATGrenade_HE.jobString |
-| I0590 | MakeAmmo_83mmPIATGrenade_EMP.label |
-| I0591 | MakeAmmo_83mmPIATGrenade_EMP.description |
-| I0592 | MakeAmmo_83mmPIATGrenade_EMP.jobString |
+| I0591 | MakeAmmo_83mmPIATGrenade_HEAT.label |
+| I0592 | MakeAmmo_83mmPIATGrenade_HEAT.description |
+| I0593 | MakeAmmo_83mmPIATGrenade_HEAT.jobString |
+| I0594 | MakeAmmo_83mmPIATGrenade_HE.label |
+| I0595 | MakeAmmo_83mmPIATGrenade_HE.description |
+| I0596 | MakeAmmo_83mmPIATGrenade_HE.jobString |
+| I0597 | MakeAmmo_83mmPIATGrenade_EMP.label |
+| I0598 | MakeAmmo_83mmPIATGrenade_EMP.description |
+| I0599 | MakeAmmo_83mmPIATGrenade_EMP.jobString |
 
 ### Verse.RecipeDef / 83mmSMAW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0593 | MakeAmmo_83mmSMAW_HEAT.label |
-| I0594 | MakeAmmo_83mmSMAW_HEAT.description |
-| I0595 | MakeAmmo_83mmSMAW_HEAT.jobString |
-| I0596 | MakeAmmo_83mmSMAW_HE.label |
-| I0597 | MakeAmmo_83mmSMAW_HE.description |
-| I0598 | MakeAmmo_83mmSMAW_HE.jobString |
-| I0599 | MakeAmmo_83mmSMAW_Thermobaric.label |
-| I0600 | MakeAmmo_83mmSMAW_Thermobaric.description |
-| I0601 | MakeAmmo_83mmSMAW_Thermobaric.jobString |
+| I0600 | MakeAmmo_83mmSMAW_HEAT.label |
+| I0601 | MakeAmmo_83mmSMAW_HEAT.description |
+| I0602 | MakeAmmo_83mmSMAW_HEAT.jobString |
+| I0603 | MakeAmmo_83mmSMAW_HE.label |
+| I0604 | MakeAmmo_83mmSMAW_HE.description |
+| I0605 | MakeAmmo_83mmSMAW_HE.jobString |
+| I0606 | MakeAmmo_83mmSMAW_Thermobaric.label |
+| I0607 | MakeAmmo_83mmSMAW_Thermobaric.description |
+| I0608 | MakeAmmo_83mmSMAW_Thermobaric.jobString |
 
 ### Verse.RecipeDef / 84x246mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0602 | MakeAmmo_84x246mmR_HEAT.label |
-| I0603 | MakeAmmo_84x246mmR_HEAT.description |
-| I0604 | MakeAmmo_84x246mmR_HEAT.jobString |
-| I0605 | MakeAmmo_84x246mmR_HE.label |
-| I0606 | MakeAmmo_84x246mmR_HE.description |
-| I0607 | MakeAmmo_84x246mmR_HE.jobString |
+| I0609 | MakeAmmo_84x246mmR_HEAT.label |
+| I0610 | MakeAmmo_84x246mmR_HEAT.description |
+| I0611 | MakeAmmo_84x246mmR_HEAT.jobString |
+| I0612 | MakeAmmo_84x246mmR_HE.label |
+| I0613 | MakeAmmo_84x246mmR_HE.description |
+| I0614 | MakeAmmo_84x246mmR_HE.jobString |
 
 ### Verse.RecipeDef / 88mmRPzB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0608 | MakeAmmo_88mmRPzB_HEAT.label |
-| I0609 | MakeAmmo_88mmRPzB_HEAT.description |
-| I0610 | MakeAmmo_88mmRPzB_HEAT.jobString |
+| I0615 | MakeAmmo_88mmRPzB_HEAT.label |
+| I0616 | MakeAmmo_88mmRPzB_HEAT.description |
+| I0617 | MakeAmmo_88mmRPzB_HEAT.jobString |
 
 ### Verse.RecipeDef / 8mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0611 | MakeAmmo_8mmRailgun_Sabot.label |
-| I0612 | MakeAmmo_8mmRailgun_Sabot.description |
-| I0613 | MakeAmmo_8mmRailgun_Sabot.jobString |
+| I0618 | MakeAmmo_8mmRailgun_Sabot.label |
+| I0619 | MakeAmmo_8mmRailgun_Sabot.description |
+| I0620 | MakeAmmo_8mmRailgun_Sabot.jobString |
 
 ### Verse.RecipeDef / 8x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0614 | MakeAmmo_8x35mmCharged.label |
-| I0615 | MakeAmmo_8x35mmCharged.description |
-| I0616 | MakeAmmo_8x35mmCharged.jobString |
-| I0617 | MakeAmmo_8x35mmCharged_AP.label |
-| I0618 | MakeAmmo_8x35mmCharged_AP.description |
-| I0619 | MakeAmmo_8x35mmCharged_AP.jobString |
-| I0620 | MakeAmmo_8x35mmCharged_Ion.label |
-| I0621 | MakeAmmo_8x35mmCharged_Ion.description |
-| I0622 | MakeAmmo_8x35mmCharged_Ion.jobString |
+| I0621 | MakeAmmo_8x35mmCharged.label |
+| I0622 | MakeAmmo_8x35mmCharged.description |
+| I0623 | MakeAmmo_8x35mmCharged.jobString |
+| I0624 | MakeAmmo_8x35mmCharged_AP.label |
+| I0625 | MakeAmmo_8x35mmCharged_AP.description |
+| I0626 | MakeAmmo_8x35mmCharged_AP.jobString |
+| I0627 | MakeAmmo_8x35mmCharged_Ion.label |
+| I0628 | MakeAmmo_8x35mmCharged_Ion.description |
+| I0629 | MakeAmmo_8x35mmCharged_Ion.jobString |
 
 ### Verse.RecipeDef / CONN_CombatAdvancedBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1022 | ANN_InstallIndependentEye.label |
-| I1023 | ANN_InstallIndependentEye.description |
-| I1024 | ANN_InstallIndependentEye.jobString |
-| I1025 | ANN_InstallEnergyLink.label |
-| I1026 | ANN_InstallEnergyLink.description |
-| I1027 | ANN_InstallEnergyLink.jobString |
-| I1028 | ANN_InstallOuterBlade.label |
-| I1029 | ANN_InstallOuterBlade.description |
-| I1030 | ANN_InstallOuterBlade.jobString |
-| I1031 | InstallPowerArms.label |
-| I1032 | InstallPowerArms.description |
-| I1033 | InstallPowerArms.jobString |
-| I1034 | ANN_InstallShadowrunner.label |
-| I1035 | ANN_InstallShadowrunner.description |
-| I1036 | ANN_InstallShadowrunner.jobString |
-| I1037 | ANN_InstallExoskeletonArmor.label |
-| I1038 | ANN_InstallExoskeletonArmor.description |
-| I1039 | ANN_InstallExoskeletonArmor.jobString |
-| I1040 | ANN_InstallDermalplating.label |
-| I1041 | ANN_InstallDermalplating.description |
-| I1042 | ANN_InstallDermalplating.jobString |
-| I1043 | ANN_InstallLionheart.label |
-| I1044 | ANN_InstallLionheart.description |
-| I1045 | ANN_InstallLionheart.jobString |
+| I1029 | ANN_InstallIndependentEye.label |
+| I1030 | ANN_InstallIndependentEye.description |
+| I1031 | ANN_InstallIndependentEye.jobString |
+| I1032 | ANN_InstallEnergyLink.label |
+| I1033 | ANN_InstallEnergyLink.description |
+| I1034 | ANN_InstallEnergyLink.jobString |
+| I1035 | ANN_InstallOuterBlade.label |
+| I1036 | ANN_InstallOuterBlade.description |
+| I1037 | ANN_InstallOuterBlade.jobString |
+| I1038 | InstallPowerArms.label |
+| I1039 | InstallPowerArms.description |
+| I1040 | InstallPowerArms.jobString |
+| I1041 | ANN_InstallShadowrunner.label |
+| I1042 | ANN_InstallShadowrunner.description |
+| I1043 | ANN_InstallShadowrunner.jobString |
+| I1044 | ANN_InstallExoskeletonArmor.label |
+| I1045 | ANN_InstallExoskeletonArmor.description |
+| I1046 | ANN_InstallExoskeletonArmor.jobString |
+| I1047 | ANN_InstallDermalplating.label |
+| I1048 | ANN_InstallDermalplating.description |
+| I1049 | ANN_InstallDermalplating.jobString |
+| I1050 | ANN_InstallLionheart.label |
+| I1051 | ANN_InstallLionheart.description |
+| I1052 | ANN_InstallLionheart.jobString |
 
 ### Verse.RecipeDef / CONN_CombatBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1046 | ANN_InstallZoom.label |
-| I1047 | ANN_InstallZoom.description |
-| I1048 | ANN_InstallZoom.jobString |
-| I1049 | ANN_InstallEnergyFist.label |
-| I1050 | ANN_InstallEnergyFist.description |
-| I1051 | ANN_InstallEnergyFist.jobString |
-| I1052 | ANN_InstallElasticAchilles.label |
-| I1053 | ANN_InstallElasticAchilles.description |
-| I1054 | ANN_InstallElasticAchilles.jobString |
-| I1055 | ANN_InstallCyclopsVisor.label |
-| I1056 | ANN_InstallCyclopsVisor.description |
-| I1057 | ANN_InstallCyclopsVisor.jobString |
-| I1058 | ANN_InstallLaserDetection.label |
-| I1059 | ANN_InstallLaserDetection.description |
-| I1060 | ANN_InstallLaserDetection.jobString |
-| I1061 | ANN_InstallSensoricEarside.label |
-| I1062 | ANN_InstallSensoricEarside.description |
-| I1063 | ANN_InstallSensoricEarside.jobString |
+| I1053 | ANN_InstallZoom.label |
+| I1054 | ANN_InstallZoom.description |
+| I1055 | ANN_InstallZoom.jobString |
+| I1056 | ANN_InstallEnergyFist.label |
+| I1057 | ANN_InstallEnergyFist.description |
+| I1058 | ANN_InstallEnergyFist.jobString |
+| I1059 | ANN_InstallElasticAchilles.label |
+| I1060 | ANN_InstallElasticAchilles.description |
+| I1061 | ANN_InstallElasticAchilles.jobString |
+| I1062 | ANN_InstallCyclopsVisor.label |
+| I1063 | ANN_InstallCyclopsVisor.description |
+| I1064 | ANN_InstallCyclopsVisor.jobString |
+| I1065 | ANN_InstallLaserDetection.label |
+| I1066 | ANN_InstallLaserDetection.description |
+| I1067 | ANN_InstallLaserDetection.jobString |
+| I1068 | ANN_InstallSensoricEarside.label |
+| I1069 | ANN_InstallSensoricEarside.description |
+| I1070 | ANN_InstallSensoricEarside.jobString |
 
 ### Verse.RecipeDef / CONN_MindAlteringBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1064 | ANN_InstallBerserkerChip.label |
-| I1065 | ANN_InstallBerserkerChip.description |
-| I1066 | ANN_InstallBerserkerChip.jobString |
-| I1067 | ANN_InstallMindtwist.label |
-| I1068 | ANN_InstallMindtwist.description |
-| I1069 | ANN_InstallMindtwist.jobString |
-| I1070 | ANN_InstallMuseChip.label |
-| I1071 | ANN_InstallMuseChip.description |
-| I1072 | ANN_InstallMuseChip.jobString |
-| I1073 | ANN_InstallNeuroEnhancer.label |
-| I1074 | ANN_InstallNeuroEnhancer.description |
-| I1075 | ANN_InstallNeuroEnhancer.jobString |
-| I1076 | ANN_InstallCombatAI.label |
-| I1077 | ANN_InstallCombatAI.description |
-| I1078 | ANN_InstallCombatAI.jobString |
+| I1071 | ANN_InstallBerserkerChip.label |
+| I1072 | ANN_InstallBerserkerChip.description |
+| I1073 | ANN_InstallBerserkerChip.jobString |
+| I1074 | ANN_InstallMindtwist.label |
+| I1075 | ANN_InstallMindtwist.description |
+| I1076 | ANN_InstallMindtwist.jobString |
+| I1077 | ANN_InstallMuseChip.label |
+| I1078 | ANN_InstallMuseChip.description |
+| I1079 | ANN_InstallMuseChip.jobString |
+| I1080 | ANN_InstallNeuroEnhancer.label |
+| I1081 | ANN_InstallNeuroEnhancer.description |
+| I1082 | ANN_InstallNeuroEnhancer.jobString |
+| I1083 | ANN_InstallCombatAI.label |
+| I1084 | ANN_InstallCombatAI.description |
+| I1085 | ANN_InstallCombatAI.jobString |
 
 ### Verse.RecipeDef / CONN_ProductiveAdvancedBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1079 | ANN_InstallEnergeticLung.label |
-| I1080 | ANN_InstallEnergeticLung.description |
-| I1081 | ANN_InstallEnergeticLung.jobString |
-| I1082 | ANN_InstallEnergeticKidney.label |
-| I1083 | ANN_InstallEnergeticKidney.description |
-| I1084 | ANN_InstallEnergeticKidney.jobString |
-| I1085 | ANN_InstallEnergyCore.label |
-| I1086 | ANN_InstallEnergyCore.description |
-| I1087 | ANN_InstallEnergyCore.jobString |
-| I1088 | ANN_InstallAutonomicViruskiller.label |
-| I1089 | ANN_InstallAutonomicViruskiller.description |
-| I1090 | ANN_InstallAutonomicViruskiller.jobString |
-| I1091 | ANN_InstallAurum.label |
-| I1092 | ANN_InstallAurum.description |
-| I1093 | ANN_InstallAurum.jobString |
+| I1086 | ANN_InstallEnergeticLung.label |
+| I1087 | ANN_InstallEnergeticLung.description |
+| I1088 | ANN_InstallEnergeticLung.jobString |
+| I1089 | ANN_InstallEnergeticKidney.label |
+| I1090 | ANN_InstallEnergeticKidney.description |
+| I1091 | ANN_InstallEnergeticKidney.jobString |
+| I1092 | ANN_InstallEnergyCore.label |
+| I1093 | ANN_InstallEnergyCore.description |
+| I1094 | ANN_InstallEnergyCore.jobString |
+| I1095 | ANN_InstallAutonomicViruskiller.label |
+| I1096 | ANN_InstallAutonomicViruskiller.description |
+| I1097 | ANN_InstallAutonomicViruskiller.jobString |
+| I1098 | ANN_InstallAurum.label |
+| I1099 | ANN_InstallAurum.description |
+| I1100 | ANN_InstallAurum.jobString |
 
 ### Verse.RecipeDef / CONN_ProductiveBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1094 | ANN_InstallBlackPearl.label |
-| I1095 | ANN_InstallBlackPearl.description |
-| I1096 | ANN_InstallBlackPearl.jobString |
-| I1097 | ANN_InstallHoverFeet.label |
-| I1098 | ANN_InstallHoverFeet.description |
-| I1099 | ANN_InstallHoverFeet.jobString |
-| I1100 | ANN_InstallGreenthumb.label |
-| I1101 | ANN_InstallGreenthumb.description |
-| I1102 | ANN_InstallGreenthumb.jobString |
-| I1103 | ANN_InstallCompressionJaw.label |
-| I1104 | ANN_InstallCompressionJaw.description |
-| I1105 | ANN_InstallCompressionJaw.jobString |
-| I1106 | ANN_InstallCompressionStomach.label |
-| I1107 | ANN_InstallCompressionStomach.description |
-| I1108 | ANN_InstallCompressionStomach.jobString |
-| I1109 | ANN_InstallFlashLight.label |
-| I1110 | ANN_InstallFlashLight.description |
-| I1111 | ANN_InstallFlashLight.jobString |
-| I1112 | ANN_InstallMusclewire.label |
-| I1113 | ANN_InstallMusclewire.description |
-| I1114 | ANN_InstallMusclewire.jobString |
+| I1101 | ANN_InstallBlackPearl.label |
+| I1102 | ANN_InstallBlackPearl.description |
+| I1103 | ANN_InstallBlackPearl.jobString |
+| I1104 | ANN_InstallHoverFeet.label |
+| I1105 | ANN_InstallHoverFeet.description |
+| I1106 | ANN_InstallHoverFeet.jobString |
+| I1107 | ANN_InstallGreenthumb.label |
+| I1108 | ANN_InstallGreenthumb.description |
+| I1109 | ANN_InstallGreenthumb.jobString |
+| I1110 | ANN_InstallCompressionJaw.label |
+| I1111 | ANN_InstallCompressionJaw.description |
+| I1112 | ANN_InstallCompressionJaw.jobString |
+| I1113 | ANN_InstallCompressionStomach.label |
+| I1114 | ANN_InstallCompressionStomach.description |
+| I1115 | ANN_InstallCompressionStomach.jobString |
+| I1116 | ANN_InstallFlashLight.label |
+| I1117 | ANN_InstallFlashLight.description |
+| I1118 | ANN_InstallFlashLight.jobString |
+| I1119 | ANN_InstallMusclewire.label |
+| I1120 | ANN_InstallMusclewire.description |
+| I1121 | ANN_InstallMusclewire.jobString |
 
 ### Verse.RecipeDef / CrossbowBolts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0623 | MakeAmmo_CrossbowBolt_Stone.label |
-| I0624 | MakeAmmo_CrossbowBolt_Stone.description |
-| I0625 | MakeAmmo_CrossbowBolt_Stone.jobString |
-| I0626 | MakeAmmo_CrossbowBolt_Steel.label |
-| I0627 | MakeAmmo_CrossbowBolt_Steel.description |
-| I0628 | MakeAmmo_CrossbowBolt_Steel.jobString |
-| I0629 | MakeAmmo_CrossbowBolt_Plasteel.label |
-| I0630 | MakeAmmo_CrossbowBolt_Plasteel.description |
-| I0631 | MakeAmmo_CrossbowBolt_Plasteel.jobString |
-| I0632 | MakeAmmo_CrossbowBolt_Venom.label |
-| I0633 | MakeAmmo_CrossbowBolt_Venom.description |
-| I0634 | MakeAmmo_CrossbowBolt_Venom.jobString |
-| I0635 | MakeAmmo_CrossbowBolt_Flame.label |
-| I0636 | MakeAmmo_CrossbowBolt_Flame.description |
-| I0637 | MakeAmmo_CrossbowBolt_Flame.jobString |
+| I0630 | MakeAmmo_CrossbowBolt_Stone.label |
+| I0631 | MakeAmmo_CrossbowBolt_Stone.description |
+| I0632 | MakeAmmo_CrossbowBolt_Stone.jobString |
+| I0633 | MakeAmmo_CrossbowBolt_Steel.label |
+| I0634 | MakeAmmo_CrossbowBolt_Steel.description |
+| I0635 | MakeAmmo_CrossbowBolt_Steel.jobString |
+| I0636 | MakeAmmo_CrossbowBolt_Plasteel.label |
+| I0637 | MakeAmmo_CrossbowBolt_Plasteel.description |
+| I0638 | MakeAmmo_CrossbowBolt_Plasteel.jobString |
+| I0639 | MakeAmmo_CrossbowBolt_Venom.label |
+| I0640 | MakeAmmo_CrossbowBolt_Venom.description |
+| I0641 | MakeAmmo_CrossbowBolt_Venom.jobString |
+| I0642 | MakeAmmo_CrossbowBolt_Flame.label |
+| I0643 | MakeAmmo_CrossbowBolt_Flame.description |
+| I0644 | MakeAmmo_CrossbowBolt_Flame.jobString |
 
 ### Verse.RecipeDef / GreatArrows.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0638 | MakeAmmo_GreatArrow_Stone.label |
-| I0639 | MakeAmmo_GreatArrow_Stone.description |
-| I0640 | MakeAmmo_GreatArrow_Stone.jobString |
-| I0641 | MakeAmmo_GreatArrow_Steel.label |
-| I0642 | MakeAmmo_GreatArrow_Steel.description |
-| I0643 | MakeAmmo_GreatArrow_Steel.jobString |
-| I0644 | MakeAmmo_GreatArrow_Plasteel.label |
-| I0645 | MakeAmmo_GreatArrow_Plasteel.description |
-| I0646 | MakeAmmo_GreatArrow_Plasteel.jobString |
-| I0647 | MakeAmmo_GreatArrow_Venom.label |
-| I0648 | MakeAmmo_GreatArrow_Venom.description |
-| I0649 | MakeAmmo_GreatArrow_Venom.jobString |
-| I0650 | MakeAmmo_GreatArrow_Flame.label |
-| I0651 | MakeAmmo_GreatArrow_Flame.description |
-| I0652 | MakeAmmo_GreatArrow_Flame.jobString |
+| I0645 | MakeAmmo_GreatArrow_Stone.label |
+| I0646 | MakeAmmo_GreatArrow_Stone.description |
+| I0647 | MakeAmmo_GreatArrow_Stone.jobString |
+| I0648 | MakeAmmo_GreatArrow_Steel.label |
+| I0649 | MakeAmmo_GreatArrow_Steel.description |
+| I0650 | MakeAmmo_GreatArrow_Steel.jobString |
+| I0651 | MakeAmmo_GreatArrow_Plasteel.label |
+| I0652 | MakeAmmo_GreatArrow_Plasteel.description |
+| I0653 | MakeAmmo_GreatArrow_Plasteel.jobString |
+| I0654 | MakeAmmo_GreatArrow_Venom.label |
+| I0655 | MakeAmmo_GreatArrow_Venom.description |
+| I0656 | MakeAmmo_GreatArrow_Venom.jobString |
+| I0657 | MakeAmmo_GreatArrow_Flame.label |
+| I0658 | MakeAmmo_GreatArrow_Flame.description |
+| I0659 | MakeAmmo_GreatArrow_Flame.jobString |
 
 ### Verse.RecipeDef / ImpliedDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0418 | Make_MedicineIndustrial.label |
-| I0419 | Make_MedicineIndustrial.description |
-| I0420 | Make_MedicineIndustrial.jobString |
+| I0425 | Make_MedicineIndustrial.label |
+| I0426 | Make_MedicineIndustrial.description |
+| I0427 | Make_MedicineIndustrial.jobString |
 
 ### Verse.RecipeDef / LocalWoodenWeaponRecycling.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3972 | HSKWWR_SimpleFirewood.label |
-| I3973 | HSKWWR_SimpleFirewood.description |
-| I3974 | HSKWWR_SimpleFirewood.jobString |
-| I3975 | HSKWWR_SimpleCharcoal.label |
-| I3976 | HSKWWR_SimpleCharcoal.description |
-| I3977 | HSKWWR_SimpleCharcoal.jobString |
-| I3978 | HSKWWR_GreatbowFirewood.label |
-| I3979 | HSKWWR_GreatbowFirewood.description |
-| I3980 | HSKWWR_GreatbowFirewood.jobString |
-| I3981 | HSKWWR_GreatbowCharcoal.label |
-| I3982 | HSKWWR_GreatbowCharcoal.description |
-| I3983 | HSKWWR_GreatbowCharcoal.jobString |
-| I3984 | HSKWWR_CrossbowFirewood.label |
-| I3985 | HSKWWR_CrossbowFirewood.description |
-| I3986 | HSKWWR_CrossbowFirewood.jobString |
-| I3987 | HSKWWR_CrossbowCharcoal.label |
-| I3988 | HSKWWR_CrossbowCharcoal.description |
-| I3989 | HSKWWR_CrossbowCharcoal.jobString |
+| I3979 | HSKWWR_SimpleFirewood.label |
+| I3980 | HSKWWR_SimpleFirewood.description |
+| I3981 | HSKWWR_SimpleFirewood.jobString |
+| I3982 | HSKWWR_SimpleCharcoal.label |
+| I3983 | HSKWWR_SimpleCharcoal.description |
+| I3984 | HSKWWR_SimpleCharcoal.jobString |
+| I3985 | HSKWWR_GreatbowFirewood.label |
+| I3986 | HSKWWR_GreatbowFirewood.description |
+| I3987 | HSKWWR_GreatbowFirewood.jobString |
+| I3988 | HSKWWR_GreatbowCharcoal.label |
+| I3989 | HSKWWR_GreatbowCharcoal.description |
+| I3990 | HSKWWR_GreatbowCharcoal.jobString |
+| I3991 | HSKWWR_CrossbowFirewood.label |
+| I3992 | HSKWWR_CrossbowFirewood.description |
+| I3993 | HSKWWR_CrossbowFirewood.jobString |
+| I3994 | HSKWWR_CrossbowCharcoal.label |
+| I3995 | HSKWWR_CrossbowCharcoal.description |
+| I3996 | HSKWWR_CrossbowCharcoal.jobString |
 
 ### Verse.RecipeDef / M6.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0653 | MakeAmmo_M6_HEAT.label |
-| I0654 | MakeAmmo_M6_HEAT.description |
-| I0655 | MakeAmmo_M6_HEAT.jobString |
+| I0660 | MakeAmmo_M6_HEAT.label |
+| I0661 | MakeAmmo_M6_HEAT.description |
+| I0662 | MakeAmmo_M6_HEAT.jobString |
 
 ### Verse.RecipeDef / M6A1.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0656 | MakeAmmo_M6A1_HEAT.label |
-| I0657 | MakeAmmo_M6A1_HEAT.description |
-| I0658 | MakeAmmo_M6A1_HEAT.jobString |
+| I0663 | MakeAmmo_M6A1_HEAT.label |
+| I0664 | MakeAmmo_M6A1_HEAT.description |
+| I0665 | MakeAmmo_M6A1_HEAT.jobString |
 
 ### Verse.RecipeDef / M6A3.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0659 | MakeAmmo_M6A3_HEAT.label |
-| I0660 | MakeAmmo_M6A3_HEAT.description |
-| I0661 | MakeAmmo_M6A3_HEAT.jobString |
-| I0662 | MakeAmmo_M6A3_Incendiary.label |
-| I0663 | MakeAmmo_M6A3_Incendiary.description |
-| I0664 | MakeAmmo_M6A3_Incendiary.jobString |
+| I0666 | MakeAmmo_M6A3_HEAT.label |
+| I0667 | MakeAmmo_M6A3_HEAT.description |
+| I0668 | MakeAmmo_M6A3_HEAT.jobString |
+| I0669 | MakeAmmo_M6A3_Incendiary.label |
+| I0670 | MakeAmmo_M6A3_Incendiary.description |
+| I0671 | MakeAmmo_M6A3_Incendiary.jobString |
 
 ### Verse.RecipeDef / M74.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0665 | MakeAmmo_M74_Incendiary.label |
-| I0666 | MakeAmmo_M74_Incendiary.description |
-| I0667 | MakeAmmo_M74_Incendiary.jobString |
+| I0672 | MakeAmmo_M74_Incendiary.label |
+| I0673 | MakeAmmo_M74_Incendiary.description |
+| I0674 | MakeAmmo_M74_Incendiary.jobString |
 
 ### Verse.RecipeDef / MusketBall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0668 | MakeAmmo_MusketBall.label |
-| I0669 | MakeAmmo_MusketBall.description |
-| I0670 | MakeAmmo_MusketBall.jobString |
+| I0675 | MakeAmmo_MusketBall.label |
+| I0676 | MakeAmmo_MusketBall.description |
+| I0677 | MakeAmmo_MusketBall.jobString |
 
 ### Verse.RecipeDef / PlasmaCellHeavy.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0671 | MakeAmmo_PlasmaCellHeavy.label |
-| I0672 | MakeAmmo_PlasmaCellHeavy.description |
-| I0673 | MakeAmmo_PlasmaCellHeavy.jobString |
+| I0678 | MakeAmmo_PlasmaCellHeavy.label |
+| I0679 | MakeAmmo_PlasmaCellHeavy.description |
+| I0680 | MakeAmmo_PlasmaCellHeavy.jobString |
 
 ### Verse.RecipeDef / PlasmaCellPistol.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0674 | MakeAmmo_PlasmaCellPistol.label |
-| I0675 | MakeAmmo_PlasmaCellPistol.description |
-| I0676 | MakeAmmo_PlasmaCellPistol.jobString |
+| I0681 | MakeAmmo_PlasmaCellPistol.label |
+| I0682 | MakeAmmo_PlasmaCellPistol.description |
+| I0683 | MakeAmmo_PlasmaCellPistol.jobString |
 
 ### Verse.RecipeDef / PlasmaCellRifle.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0677 | MakeAmmo_PlasmaCellRifle.label |
-| I0678 | MakeAmmo_PlasmaCellRifle.description |
-| I0679 | MakeAmmo_PlasmaCellRifle.jobString |
+| I0684 | MakeAmmo_PlasmaCellRifle.label |
+| I0685 | MakeAmmo_PlasmaCellRifle.description |
+| I0686 | MakeAmmo_PlasmaCellRifle.jobString |
 
 ### Verse.RecipeDef / RPG32.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0710 | MakeAmmo_RPG32Rocket_HEAT.label |
-| I0711 | MakeAmmo_RPG32Rocket_HEAT.description |
-| I0712 | MakeAmmo_RPG32Rocket_HEAT.jobString |
-| I0713 | MakeAmmo_RPG32Rocket_Thermobaric.label |
-| I0714 | MakeAmmo_RPG32Rocket_Thermobaric.description |
-| I0715 | MakeAmmo_RPG32Rocket_Thermobaric.jobString |
+| I0717 | MakeAmmo_RPG32Rocket_HEAT.label |
+| I0718 | MakeAmmo_RPG32Rocket_HEAT.description |
+| I0719 | MakeAmmo_RPG32Rocket_HEAT.jobString |
+| I0720 | MakeAmmo_RPG32Rocket_Thermobaric.label |
+| I0721 | MakeAmmo_RPG32Rocket_Thermobaric.description |
+| I0722 | MakeAmmo_RPG32Rocket_Thermobaric.jobString |
 
 ### Verse.RecipeDef / Recipe_Gems.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1235 | MakeCutGems_Hand.label |
-| I1236 | MakeCutGems_Hand.description |
-| I1237 | MakeCutGems_Hand.jobString |
-| I1238 | MakeCutGems_Electric.label |
-| I1239 | MakeCutGems_Electric.description |
-| I1240 | MakeCutGems_Electric.jobString |
+| I1242 | MakeCutGems_Hand.label |
+| I1243 | MakeCutGems_Hand.description |
+| I1244 | MakeCutGems_Hand.jobString |
+| I1245 | MakeCutGems_Electric.label |
+| I1246 | MakeCutGems_Electric.description |
+| I1247 | MakeCutGems_Electric.jobString |
 
 ### Verse.RecipeDef / Recipes_1_Skullduggery.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0725 | Make_Hat_NorbalSkullCap.label |
-| I0726 | Make_Hat_NorbalSkullCap.description |
-| I0727 | Make_Hat_NorbalSkullCap.jobString |
-| I0728 | Make_GreenyArt.label |
-| I0729 | Make_GreenyArt.description |
-| I0730 | Make_GreenyArt.jobString |
+| I0732 | Make_Hat_NorbalSkullCap.label |
+| I0733 | Make_Hat_NorbalSkullCap.description |
+| I0734 | Make_Hat_NorbalSkullCap.jobString |
+| I0735 | Make_GreenyArt.label |
+| I0736 | Make_GreenyArt.description |
+| I0737 | Make_GreenyArt.jobString |
 
 ### Verse.RecipeDef / Recipes_Add_Make.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1115 | Make_ANN_Zoom.label |
-| I1116 | Make_ANN_Zoom.description |
-| I1117 | Make_ANN_Zoom.jobString |
-| I1118 | Make_ANN_BlackPearl.label |
-| I1119 | Make_ANN_BlackPearl.description |
-| I1120 | Make_ANN_BlackPearl.jobString |
-| I1121 | Make_ANN_IndependentEye.label |
-| I1122 | Make_ANN_IndependentEye.description |
-| I1123 | Make_ANN_IndependentEye.jobString |
-| I1124 | Make_ANN_HoverFeet.label |
-| I1125 | Make_ANN_HoverFeet.description |
-| I1126 | Make_ANN_HoverFeet.jobString |
-| I1127 | Make_ANN_Greenthumb.label |
-| I1128 | Make_ANN_Greenthumb.description |
-| I1129 | Make_ANN_Greenthumb.jobString |
-| I1130 | Make_ANN_CompressionJaw.label |
-| I1131 | Make_ANN_CompressionJaw.description |
-| I1132 | Make_ANN_CompressionJaw.jobString |
-| I1133 | Make_ANN_CompressionStomach.label |
-| I1134 | Make_ANN_CompressionStomach.description |
-| I1135 | Make_ANN_CompressionStomach.jobString |
-| I1136 | Make_ANN_EnergeticLung.label |
-| I1137 | Make_ANN_EnergeticLung.description |
-| I1138 | Make_ANN_EnergeticLung.jobString |
-| I1139 | Make_ANN_EnergeticKidney.label |
-| I1140 | Make_ANN_EnergeticKidney.description |
-| I1141 | Make_ANN_EnergeticKidney.jobString |
-| I1142 | Make_ANN_EnergyCore.label |
-| I1143 | Make_ANN_EnergyCore.description |
-| I1144 | Make_ANN_EnergyCore.jobString |
-| I1145 | Make_ANN_EnergyLink.label |
-| I1146 | Make_ANN_EnergyLink.description |
-| I1147 | Make_ANN_EnergyLink.jobString |
-| I1148 | Make_ANN_EnergyFist.label |
-| I1149 | Make_ANN_EnergyFist.description |
-| I1150 | Make_ANN_EnergyFist.jobString |
-| I1151 | Make_ANN_OuterBlade.label |
-| I1152 | Make_ANN_OuterBlade.description |
-| I1153 | Make_ANN_OuterBlade.jobString |
-| I1154 | Make_ANN_PowerArms.label |
-| I1155 | Make_ANN_PowerArms.description |
-| I1156 | Make_ANN_PowerArms.jobString |
-| I1157 | Make_ANN_BerserkerChip.label |
-| I1158 | Make_ANN_BerserkerChip.description |
-| I1159 | Make_ANN_BerserkerChip.jobString |
-| I1160 | Make_ANN_Mindtwist.label |
-| I1161 | Make_ANN_Mindtwist.description |
-| I1162 | Make_ANN_Mindtwist.jobString |
-| I1163 | Make_ANN_Autonomicviruskiller.label |
-| I1164 | Make_ANN_Autonomicviruskiller.description |
-| I1165 | Make_ANN_Autonomicviruskiller.jobString |
-| I1166 | Make_ANN_MuseChip.label |
-| I1167 | Make_ANN_MuseChip.description |
-| I1168 | Make_ANN_MuseChip.jobString |
-| I1169 | Make_ANN_NeuroEnhancer.label |
-| I1170 | Make_ANN_NeuroEnhancer.description |
-| I1171 | Make_ANN_NeuroEnhancer.jobString |
-| I1172 | Make_ANN_FlashLight.label |
-| I1173 | Make_ANN_FlashLight.description |
-| I1174 | Make_ANN_FlashLight.jobString |
-| I1175 | Make_ANN_LaserDetection.label |
-| I1176 | Make_ANN_LaserDetection.description |
-| I1177 | Make_ANN_LaserDetection.jobString |
-| I1178 | Make_ANN_SensoricEarside.label |
-| I1179 | Make_ANN_SensoricEarside.description |
-| I1180 | Make_ANN_SensoricEarside.jobString |
-| I1181 | Make_ANN_CombatAI.label |
-| I1182 | Make_ANN_CombatAI.description |
-| I1183 | Make_ANN_CombatAI.jobString |
-| I1184 | Make_ANN_CyclopsVisor.label |
-| I1185 | Make_ANN_CyclopsVisor.description |
-| I1186 | Make_ANN_CyclopsVisor.jobString |
-| I1187 | Make_ANN_Shadowrunner.label |
-| I1188 | Make_ANN_Shadowrunner.description |
-| I1189 | Make_ANN_Shadowrunner.jobString |
-| I1190 | Make_ANN_Musclewire.label |
-| I1191 | Make_ANN_Musclewire.description |
-| I1192 | Make_ANN_Musclewire.jobString |
-| I1193 | Make_ANN_Dermalplating.label |
-| I1194 | Make_ANN_Dermalplating.description |
-| I1195 | Make_ANN_Dermalplating.jobString |
-| I1196 | Make_ANN_Exoskeleton.label |
-| I1197 | Make_ANN_Exoskeleton.description |
-| I1198 | Make_ANN_Exoskeleton.jobString |
-| I1199 | Make_ANN_Lionheart.label |
-| I1200 | Make_ANN_Lionheart.description |
-| I1201 | Make_ANN_Lionheart.jobString |
-| I1202 | Make_ANN_Aurum.label |
-| I1203 | Make_ANN_Aurum.description |
-| I1204 | Make_ANN_Aurum.jobString |
-| I1205 | Make_ANN_AureanCornea.label |
-| I1206 | Make_ANN_AureanCornea.description |
-| I1207 | Make_ANN_AureanCornea.jobString |
-| I1208 | Make_ANN_Synchronizer.label |
-| I1209 | Make_ANN_Synchronizer.description |
-| I1210 | Make_ANN_Synchronizer.jobString |
-| I1211 | Make_ANN_ElasticAchilles.label |
-| I1212 | Make_ANN_ElasticAchilles.description |
-| I1213 | Make_ANN_ElasticAchilles.jobString |
-| I1214 | Make_ANN_NeuromodBooster.label |
-| I1215 | Make_ANN_NeuromodBooster.description |
-| I1216 | Make_ANN_NeuromodBooster.jobString |
-| I1217 | Make_ANN_Brainwash.label |
-| I1218 | Make_ANN_Brainwash.description |
-| I1219 | Make_ANN_Brainwash.jobString |
-| I1220 | Make_ANN_PassionGiver.label |
-| I1221 | Make_ANN_PassionGiver.description |
-| I1222 | Make_ANN_PassionGiver.jobString |
-| I1223 | Make_ANN_MindClearer.label |
-| I1224 | Make_ANN_MindClearer.description |
-| I1225 | Make_ANN_MindClearer.jobString |
-| I1226 | Make_ANN_Reconditioner.label |
-| I1227 | Make_ANN_Reconditioner.description |
-| I1228 | Make_ANN_Reconditioner.jobString |
-| I1229 | Make_UraniumPellets.label |
-| I1230 | Make_UraniumPellets.description |
-| I1231 | Make_UraniumPellets.jobString |
-| I1232 | Make_ReactorConductors.label |
-| I1233 | Make_ReactorConductors.description |
-| I1234 | Make_ReactorConductors.jobString |
+| I1122 | Make_ANN_Zoom.label |
+| I1123 | Make_ANN_Zoom.description |
+| I1124 | Make_ANN_Zoom.jobString |
+| I1125 | Make_ANN_BlackPearl.label |
+| I1126 | Make_ANN_BlackPearl.description |
+| I1127 | Make_ANN_BlackPearl.jobString |
+| I1128 | Make_ANN_IndependentEye.label |
+| I1129 | Make_ANN_IndependentEye.description |
+| I1130 | Make_ANN_IndependentEye.jobString |
+| I1131 | Make_ANN_HoverFeet.label |
+| I1132 | Make_ANN_HoverFeet.description |
+| I1133 | Make_ANN_HoverFeet.jobString |
+| I1134 | Make_ANN_Greenthumb.label |
+| I1135 | Make_ANN_Greenthumb.description |
+| I1136 | Make_ANN_Greenthumb.jobString |
+| I1137 | Make_ANN_CompressionJaw.label |
+| I1138 | Make_ANN_CompressionJaw.description |
+| I1139 | Make_ANN_CompressionJaw.jobString |
+| I1140 | Make_ANN_CompressionStomach.label |
+| I1141 | Make_ANN_CompressionStomach.description |
+| I1142 | Make_ANN_CompressionStomach.jobString |
+| I1143 | Make_ANN_EnergeticLung.label |
+| I1144 | Make_ANN_EnergeticLung.description |
+| I1145 | Make_ANN_EnergeticLung.jobString |
+| I1146 | Make_ANN_EnergeticKidney.label |
+| I1147 | Make_ANN_EnergeticKidney.description |
+| I1148 | Make_ANN_EnergeticKidney.jobString |
+| I1149 | Make_ANN_EnergyCore.label |
+| I1150 | Make_ANN_EnergyCore.description |
+| I1151 | Make_ANN_EnergyCore.jobString |
+| I1152 | Make_ANN_EnergyLink.label |
+| I1153 | Make_ANN_EnergyLink.description |
+| I1154 | Make_ANN_EnergyLink.jobString |
+| I1155 | Make_ANN_EnergyFist.label |
+| I1156 | Make_ANN_EnergyFist.description |
+| I1157 | Make_ANN_EnergyFist.jobString |
+| I1158 | Make_ANN_OuterBlade.label |
+| I1159 | Make_ANN_OuterBlade.description |
+| I1160 | Make_ANN_OuterBlade.jobString |
+| I1161 | Make_ANN_PowerArms.label |
+| I1162 | Make_ANN_PowerArms.description |
+| I1163 | Make_ANN_PowerArms.jobString |
+| I1164 | Make_ANN_BerserkerChip.label |
+| I1165 | Make_ANN_BerserkerChip.description |
+| I1166 | Make_ANN_BerserkerChip.jobString |
+| I1167 | Make_ANN_Mindtwist.label |
+| I1168 | Make_ANN_Mindtwist.description |
+| I1169 | Make_ANN_Mindtwist.jobString |
+| I1170 | Make_ANN_Autonomicviruskiller.label |
+| I1171 | Make_ANN_Autonomicviruskiller.description |
+| I1172 | Make_ANN_Autonomicviruskiller.jobString |
+| I1173 | Make_ANN_MuseChip.label |
+| I1174 | Make_ANN_MuseChip.description |
+| I1175 | Make_ANN_MuseChip.jobString |
+| I1176 | Make_ANN_NeuroEnhancer.label |
+| I1177 | Make_ANN_NeuroEnhancer.description |
+| I1178 | Make_ANN_NeuroEnhancer.jobString |
+| I1179 | Make_ANN_FlashLight.label |
+| I1180 | Make_ANN_FlashLight.description |
+| I1181 | Make_ANN_FlashLight.jobString |
+| I1182 | Make_ANN_LaserDetection.label |
+| I1183 | Make_ANN_LaserDetection.description |
+| I1184 | Make_ANN_LaserDetection.jobString |
+| I1185 | Make_ANN_SensoricEarside.label |
+| I1186 | Make_ANN_SensoricEarside.description |
+| I1187 | Make_ANN_SensoricEarside.jobString |
+| I1188 | Make_ANN_CombatAI.label |
+| I1189 | Make_ANN_CombatAI.description |
+| I1190 | Make_ANN_CombatAI.jobString |
+| I1191 | Make_ANN_CyclopsVisor.label |
+| I1192 | Make_ANN_CyclopsVisor.description |
+| I1193 | Make_ANN_CyclopsVisor.jobString |
+| I1194 | Make_ANN_Shadowrunner.label |
+| I1195 | Make_ANN_Shadowrunner.description |
+| I1196 | Make_ANN_Shadowrunner.jobString |
+| I1197 | Make_ANN_Musclewire.label |
+| I1198 | Make_ANN_Musclewire.description |
+| I1199 | Make_ANN_Musclewire.jobString |
+| I1200 | Make_ANN_Dermalplating.label |
+| I1201 | Make_ANN_Dermalplating.description |
+| I1202 | Make_ANN_Dermalplating.jobString |
+| I1203 | Make_ANN_Exoskeleton.label |
+| I1204 | Make_ANN_Exoskeleton.description |
+| I1205 | Make_ANN_Exoskeleton.jobString |
+| I1206 | Make_ANN_Lionheart.label |
+| I1207 | Make_ANN_Lionheart.description |
+| I1208 | Make_ANN_Lionheart.jobString |
+| I1209 | Make_ANN_Aurum.label |
+| I1210 | Make_ANN_Aurum.description |
+| I1211 | Make_ANN_Aurum.jobString |
+| I1212 | Make_ANN_AureanCornea.label |
+| I1213 | Make_ANN_AureanCornea.description |
+| I1214 | Make_ANN_AureanCornea.jobString |
+| I1215 | Make_ANN_Synchronizer.label |
+| I1216 | Make_ANN_Synchronizer.description |
+| I1217 | Make_ANN_Synchronizer.jobString |
+| I1218 | Make_ANN_ElasticAchilles.label |
+| I1219 | Make_ANN_ElasticAchilles.description |
+| I1220 | Make_ANN_ElasticAchilles.jobString |
+| I1221 | Make_ANN_NeuromodBooster.label |
+| I1222 | Make_ANN_NeuromodBooster.description |
+| I1223 | Make_ANN_NeuromodBooster.jobString |
+| I1224 | Make_ANN_Brainwash.label |
+| I1225 | Make_ANN_Brainwash.description |
+| I1226 | Make_ANN_Brainwash.jobString |
+| I1227 | Make_ANN_PassionGiver.label |
+| I1228 | Make_ANN_PassionGiver.description |
+| I1229 | Make_ANN_PassionGiver.jobString |
+| I1230 | Make_ANN_MindClearer.label |
+| I1231 | Make_ANN_MindClearer.description |
+| I1232 | Make_ANN_MindClearer.jobString |
+| I1233 | Make_ANN_Reconditioner.label |
+| I1234 | Make_ANN_Reconditioner.description |
+| I1235 | Make_ANN_Reconditioner.jobString |
+| I1236 | Make_UraniumPellets.label |
+| I1237 | Make_UraniumPellets.description |
+| I1238 | Make_UraniumPellets.jobString |
+| I1239 | Make_ReactorConductors.label |
+| I1240 | Make_ReactorConductors.description |
+| I1241 | Make_ReactorConductors.jobString |
 
 ### Verse.RecipeDef / Recipes_Ammo_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0731 | MakeAmmo_15x65mmDiffusingCharged.description |
-| I0732 | MakeAmmo_15x65mmDiffusingCharged.label |
+| I0738 | MakeAmmo_15x65mmDiffusingCharged.description |
+| I0739 | MakeAmmo_15x65mmDiffusingCharged.label |
 
 ### Verse.RecipeDef / Recipes_Apparel.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0683 | Make_Apparel_BallisticShield.label |
-| I0684 | Make_Apparel_BallisticShield.description |
-| I0685 | Make_Apparel_BallisticShield.jobString |
+| I0690 | Make_Apparel_BallisticShield.label |
+| I0691 | Make_Apparel_BallisticShield.description |
+| I0692 | Make_Apparel_BallisticShield.jobString |
 
 ### Verse.RecipeDef / Recipes_Apparel_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0680 | Make_Apparel_TribalBackpack.label |
-| I0681 | Make_Apparel_TribalBackpack.description |
-| I0682 | Make_Apparel_TribalBackpack.jobString |
-| I0733 | Make_Gloves_SniperTwo.label |
-| I0734 | Make_Gloves_SniperTwo.description |
-| I0735 | Make_Gloves_SniperTwo.jobString |
-| I0736 | Make_Apparel_TacVest.label |
-| I0737 | Make_Apparel_TacVest.description |
-| I0738 | Make_Apparel_TacVest.jobString |
-| I0739 | Make_Apparel_Backpack.label |
-| I0740 | Make_Apparel_Backpack.description |
-| I0741 | Make_Apparel_Backpack.jobString |
-| I0742 | Make_BallisticShield.label |
-| I0743 | Make_BallisticShield.description |
-| I0744 | Make_BallisticShield.jobString |
-| I0745 | Make_Apparel_MiningHelmet.label |
-| I0746 | Make_Apparel_MiningHelmet.description |
-| I0747 | Make_Apparel_MiningHelmet.jobString |
+| I0687 | Make_Apparel_TribalBackpack.label |
+| I0688 | Make_Apparel_TribalBackpack.description |
+| I0689 | Make_Apparel_TribalBackpack.jobString |
+| I0740 | Make_Gloves_SniperTwo.label |
+| I0741 | Make_Gloves_SniperTwo.description |
+| I0742 | Make_Gloves_SniperTwo.jobString |
+| I0743 | Make_Apparel_TacVest.label |
+| I0744 | Make_Apparel_TacVest.description |
+| I0745 | Make_Apparel_TacVest.jobString |
+| I0746 | Make_Apparel_Backpack.label |
+| I0747 | Make_Apparel_Backpack.description |
+| I0748 | Make_Apparel_Backpack.jobString |
+| I0749 | Make_BallisticShield.label |
+| I0750 | Make_BallisticShield.description |
+| I0751 | Make_BallisticShield.jobString |
+| I0752 | Make_Apparel_MiningHelmet.label |
+| I0753 | Make_Apparel_MiningHelmet.description |
+| I0754 | Make_Apparel_MiningHelmet.jobString |
 
 ### Verse.RecipeDef / Recipes_Apparel_SK_TableTailor.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0748 | Make_Bottoms_Trousers.label |
-| I0749 | Make_Bottoms_Trousers.description |
-| I0750 | Make_Bottoms_Trousers.jobString |
+| I0755 | Make_Bottoms_Trousers.label |
+| I0756 | Make_Bottoms_Trousers.description |
+| I0757 | Make_Bottoms_Trousers.jobString |
 
 ### Verse.RecipeDef / Recipes_Cremation.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0751 | BurnApparelCampfire.label |
-| I0752 | BurnApparelCampfire.description |
-| I0753 | BurnApparelCampfire.jobString |
-| I0754 | BurnThingsCampfire.label |
-| I0755 | BurnThingsCampfire.description |
-| I0756 | BurnThingsCampfire.jobString |
+| I0758 | BurnApparelCampfire.label |
+| I0759 | BurnApparelCampfire.description |
+| I0760 | BurnApparelCampfire.jobString |
+| I0761 | BurnThingsCampfire.label |
+| I0762 | BurnThingsCampfire.description |
+| I0763 | BurnThingsCampfire.jobString |
 
 ### Verse.RecipeDef / Recipes_DragsInstall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0757 | Administer_rum.label |
-| I0758 | Administer_rum.jobString |
-| I0759 | Administer_strawberrywine.label |
-| I0760 | Administer_strawberrywine.jobString |
-| I0761 | Administer_saki.label |
-| I0762 | Administer_saki.jobString |
-| I0763 | Administer_vodka.label |
-| I0764 | Administer_vodka.jobString |
-| I0765 | Administer_tequila.label |
-| I0766 | Administer_tequila.jobString |
-| I0767 | Administer_whisky.label |
-| I0768 | Administer_whisky.jobString |
-| I0769 | Administer_cider.label |
-| I0770 | Administer_cider.jobString |
-| I0771 | Administer_Wine.label |
-| I0772 | Administer_Wine.jobString |
+| I0764 | Administer_rum.label |
+| I0765 | Administer_rum.jobString |
+| I0766 | Administer_strawberrywine.label |
+| I0767 | Administer_strawberrywine.jobString |
+| I0768 | Administer_saki.label |
+| I0769 | Administer_saki.jobString |
+| I0770 | Administer_vodka.label |
+| I0771 | Administer_vodka.jobString |
+| I0772 | Administer_tequila.label |
+| I0773 | Administer_tequila.jobString |
+| I0774 | Administer_whisky.label |
+| I0775 | Administer_whisky.jobString |
+| I0776 | Administer_cider.label |
+| I0777 | Administer_cider.jobString |
+| I0778 | Administer_Wine.label |
+| I0779 | Administer_Wine.jobString |
 
 ### Verse.RecipeDef / Recipes_Drugs_Mead.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1244 | MakeMead.label |
-| I1245 | MakeMead.description |
-| I1246 | MakeMead.jobString |
+| I1251 | MakeMead.label |
+| I1252 | MakeMead.description |
+| I1253 | MakeMead.jobString |
 
 ### Verse.RecipeDef / Recipes_FishIndustry.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0773 | SupplyMashgonEggs.label |
-| I0774 | SupplyMashgonEggs.description |
-| I0775 | SupplyMashgonEggs.jobString |
-| I0776 | SupplyBluebladeEggs.label |
-| I0777 | SupplyBluebladeEggs.description |
-| I0778 | SupplyBluebladeEggs.jobString |
-| I0779 | SupplyTailteethEggs.label |
-| I0780 | SupplyTailteethEggs.description |
-| I0781 | SupplyTailteethEggs.jobString |
+| I0780 | SupplyMashgonEggs.label |
+| I0781 | SupplyMashgonEggs.description |
+| I0782 | SupplyMashgonEggs.jobString |
+| I0783 | SupplyBluebladeEggs.label |
+| I0784 | SupplyBluebladeEggs.description |
+| I0785 | SupplyBluebladeEggs.jobString |
+| I0786 | SupplyTailteethEggs.label |
+| I0787 | SupplyTailteethEggs.description |
+| I0788 | SupplyTailteethEggs.jobString |
 
 ### Verse.RecipeDef / Recipes_HandGrenades.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0686 | MakeFragGrenade.label |
-| I0687 | MakeFragGrenade.description |
-| I0688 | MakeFragGrenade.jobString |
-| I0689 | MakeMolotovCocktail.label |
-| I0690 | MakeMolotovCocktail.description |
-| I0691 | MakeMolotovCocktail.jobString |
-| I0692 | MakeEMPGrenade.label |
-| I0693 | MakeEMPGrenade.description |
-| I0694 | MakeEMPGrenade.jobString |
-| I0695 | MakeFlashbangGrenade.label |
-| I0696 | MakeFlashbangGrenade.description |
-| I0697 | MakeFlashbangGrenade.jobString |
+| I0693 | MakeFragGrenade.label |
+| I0694 | MakeFragGrenade.description |
+| I0695 | MakeFragGrenade.jobString |
+| I0696 | MakeMolotovCocktail.label |
+| I0697 | MakeMolotovCocktail.description |
+| I0698 | MakeMolotovCocktail.jobString |
+| I0699 | MakeEMPGrenade.label |
+| I0700 | MakeEMPGrenade.description |
+| I0701 | MakeEMPGrenade.jobString |
+| I0702 | MakeFlashbangGrenade.label |
+| I0703 | MakeFlashbangGrenade.description |
+| I0704 | MakeFlashbangGrenade.jobString |
 
 ### Verse.RecipeDef / Recipes_Matter.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0782 | ConvertToWolframite.label |
-| I0783 | ConvertToWolframite.description |
-| I0784 | ConvertToWolframite.jobString |
+| I0789 | ConvertToWolframite.label |
+| I0790 | ConvertToWolframite.description |
+| I0791 | ConvertToWolframite.jobString |
 
 ### Verse.RecipeDef / Recipes_Meals.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0424 | CookMealFine_Meat.label |
-| I0425 | CookMealFine_Meat.description |
-| I0426 | CookMealFine_Meat.jobString |
-| I0427 | CookMealFine_Veg.label |
-| I0428 | CookMealFine_Veg.description |
-| I0429 | CookMealFine_Veg.ingredients.0.filter.customSummary |
-| I0430 | CookMealFine_Veg.jobString |
-| I0431 | CookMealFineBulk_Meat.label |
-| I0432 | CookMealFineBulk_Meat.description |
-| I0433 | CookMealFineBulk_Meat.jobString |
-| I0434 | CookMealFineBulk_Veg.label |
-| I0435 | CookMealFineBulk_Veg.description |
-| I0436 | CookMealFineBulk_Veg.ingredients.0.filter.customSummary |
-| I0437 | CookMealFineBulk_Veg.jobString |
-| I0438 | CookMealLavish_Meat.label |
-| I0439 | CookMealLavish_Meat.description |
-| I0440 | CookMealLavish_Meat.jobString |
-| I0441 | CookMealLavish_Veg.label |
-| I0442 | CookMealLavish_Veg.description |
-| I0443 | CookMealLavish_Veg.ingredients.0.filter.customSummary |
-| I0444 | CookMealLavish_Veg.jobString |
-| I0445 | CookMealLavishBulk_Meat.label |
-| I0446 | CookMealLavishBulk_Meat.description |
-| I0447 | CookMealLavishBulk_Meat.jobString |
-| I0448 | CookMealLavishBulk_Veg.label |
-| I0449 | CookMealLavishBulk_Veg.description |
-| I0450 | CookMealLavishBulk_Veg.ingredients.0.filter.customSummary |
-| I0451 | CookMealLavishBulk_Veg.jobString |
-| I0785 | MakeFriedMushrooms.label |
-| I0786 | MakeFriedMushrooms.description |
-| I0787 | MakeFriedMushrooms.jobString |
-| I0788 | MakeFriedMushroomsBulk.label |
-| I0789 | MakeFriedMushroomsBulk.description |
-| I0790 | MakeFriedMushroomsBulk.jobString |
-| I0791 | CookMealLuxury.label |
-| I0792 | CookMealLuxury.description |
-| I0793 | CookMealLuxury.jobString |
-| I0794 | CookMealLuxury_Bulk.label |
-| I0795 | CookMealLuxury_Bulk.description |
-| I0796 | CookMealLuxury_Bulk.jobString |
-| I0797 | BakePotato.label |
-| I0798 | BakePotato.description |
-| I0799 | BakePotato.jobString |
-| I0800 | MakeChocoMilk_Bulk.label |
-| I0801 | MakeChocoMilk_Bulk.description |
-| I0802 | MakeChocoMilk_Bulk.jobString |
-| I0803 | MakeStewMushrooms.label |
-| I0804 | MakeStewMushrooms.description |
-| I0805 | MakeStewMushrooms.jobString |
-| I0806 | MakeStewMushrooms_Bulk.label |
-| I0807 | MakeStewMushrooms_Bulk.description |
-| I0808 | MakeStewMushrooms_Bulk.jobString |
-| I0809 | MakeSaladwMushrooms.label |
-| I0810 | MakeSaladwMushrooms.description |
-| I0811 | MakeSaladwMushrooms.jobString |
-| I0812 | MakeSaladwMushrooms_Bulk.label |
-| I0813 | MakeSaladwMushrooms_Bulk.description |
-| I0814 | MakeSaladwMushrooms_Bulk.jobString |
-| I0815 | MakeRoastwMushrooms.label |
-| I0816 | MakeRoastwMushrooms.description |
-| I0817 | MakeRoastwMushrooms.jobString |
-| I0818 | MakeRoastwMushrooms_Bulk.label |
-| I0819 | MakeRoastwMushrooms_Bulk.description |
-| I0820 | MakeRoastwMushrooms_Bulk.jobString |
-| I0821 | Make_Bandagekit.label |
-| I0822 | Make_Bandagekit.description |
-| I0823 | Make_Bandagekit.jobString |
-| I0824 | Make_Herbmedicine.label |
-| I0825 | Make_Herbmedicine.description |
-| I0826 | Make_Herbmedicine.jobString |
-| I0827 | Make_Neutroamine.label |
-| I0828 | Make_Neutroamine.description |
-| I0829 | Make_Neutroamine.jobString |
-| I0830 | EmptyCrate_Patreonbrew.label |
-| I0831 | EmptyCrate_Patreonbrew.description |
-| I0832 | EmptyCrate_Patreonbrew.jobString |
+| I0431 | CookMealFine_Meat.label |
+| I0432 | CookMealFine_Meat.description |
+| I0433 | CookMealFine_Meat.jobString |
+| I0434 | CookMealFine_Veg.label |
+| I0435 | CookMealFine_Veg.description |
+| I0436 | CookMealFine_Veg.ingredients.0.filter.customSummary |
+| I0437 | CookMealFine_Veg.jobString |
+| I0438 | CookMealFineBulk_Meat.label |
+| I0439 | CookMealFineBulk_Meat.description |
+| I0440 | CookMealFineBulk_Meat.jobString |
+| I0441 | CookMealFineBulk_Veg.label |
+| I0442 | CookMealFineBulk_Veg.description |
+| I0443 | CookMealFineBulk_Veg.ingredients.0.filter.customSummary |
+| I0444 | CookMealFineBulk_Veg.jobString |
+| I0445 | CookMealLavish_Meat.label |
+| I0446 | CookMealLavish_Meat.description |
+| I0447 | CookMealLavish_Meat.jobString |
+| I0448 | CookMealLavish_Veg.label |
+| I0449 | CookMealLavish_Veg.description |
+| I0450 | CookMealLavish_Veg.ingredients.0.filter.customSummary |
+| I0451 | CookMealLavish_Veg.jobString |
+| I0452 | CookMealLavishBulk_Meat.label |
+| I0453 | CookMealLavishBulk_Meat.description |
+| I0454 | CookMealLavishBulk_Meat.jobString |
+| I0455 | CookMealLavishBulk_Veg.label |
+| I0456 | CookMealLavishBulk_Veg.description |
+| I0457 | CookMealLavishBulk_Veg.ingredients.0.filter.customSummary |
+| I0458 | CookMealLavishBulk_Veg.jobString |
+| I0792 | MakeFriedMushrooms.label |
+| I0793 | MakeFriedMushrooms.description |
+| I0794 | MakeFriedMushrooms.jobString |
+| I0795 | MakeFriedMushroomsBulk.label |
+| I0796 | MakeFriedMushroomsBulk.description |
+| I0797 | MakeFriedMushroomsBulk.jobString |
+| I0798 | CookMealLuxury.label |
+| I0799 | CookMealLuxury.description |
+| I0800 | CookMealLuxury.jobString |
+| I0801 | CookMealLuxury_Bulk.label |
+| I0802 | CookMealLuxury_Bulk.description |
+| I0803 | CookMealLuxury_Bulk.jobString |
+| I0804 | BakePotato.label |
+| I0805 | BakePotato.description |
+| I0806 | BakePotato.jobString |
+| I0807 | MakeChocoMilk_Bulk.label |
+| I0808 | MakeChocoMilk_Bulk.description |
+| I0809 | MakeChocoMilk_Bulk.jobString |
+| I0810 | MakeStewMushrooms.label |
+| I0811 | MakeStewMushrooms.description |
+| I0812 | MakeStewMushrooms.jobString |
+| I0813 | MakeStewMushrooms_Bulk.label |
+| I0814 | MakeStewMushrooms_Bulk.description |
+| I0815 | MakeStewMushrooms_Bulk.jobString |
+| I0816 | MakeSaladwMushrooms.label |
+| I0817 | MakeSaladwMushrooms.description |
+| I0818 | MakeSaladwMushrooms.jobString |
+| I0819 | MakeSaladwMushrooms_Bulk.label |
+| I0820 | MakeSaladwMushrooms_Bulk.description |
+| I0821 | MakeSaladwMushrooms_Bulk.jobString |
+| I0822 | MakeRoastwMushrooms.label |
+| I0823 | MakeRoastwMushrooms.description |
+| I0824 | MakeRoastwMushrooms.jobString |
+| I0825 | MakeRoastwMushrooms_Bulk.label |
+| I0826 | MakeRoastwMushrooms_Bulk.description |
+| I0827 | MakeRoastwMushrooms_Bulk.jobString |
+| I0828 | Make_Bandagekit.label |
+| I0829 | Make_Bandagekit.description |
+| I0830 | Make_Bandagekit.jobString |
+| I0831 | Make_Herbmedicine.label |
+| I0832 | Make_Herbmedicine.description |
+| I0833 | Make_Herbmedicine.jobString |
+| I0834 | Make_Neutroamine.label |
+| I0835 | Make_Neutroamine.description |
+| I0836 | Make_Neutroamine.jobString |
+| I0837 | EmptyCrate_Patreonbrew.label |
+| I0838 | EmptyCrate_Patreonbrew.description |
+| I0839 | EmptyCrate_Patreonbrew.jobString |
 
 ### Verse.RecipeDef / Recipes_Orassan_Surgery.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0833 | CreatePlasteelClaws.label |
-| I0834 | CreatePlasteelClaws.description |
-| I0835 | CreatePlasteelClaws.jobString |
-| I0836 | CreateBionicTail.label |
-| I0837 | CreateBionicTail.description |
-| I0838 | CreateBionicTail.jobString |
-| I0839 | CreateCyberneticTail.label |
-| I0840 | CreateCyberneticTail.description |
-| I0841 | CreateCyberneticTail.jobString |
+| I0840 | CreatePlasteelClaws.label |
+| I0841 | CreatePlasteelClaws.description |
+| I0842 | CreatePlasteelClaws.jobString |
+| I0843 | CreateBionicTail.label |
+| I0844 | CreateBionicTail.description |
+| I0845 | CreateBionicTail.jobString |
+| I0846 | CreateCyberneticTail.label |
+| I0847 | CreateCyberneticTail.description |
+| I0848 | CreateCyberneticTail.jobString |
 
 ### Verse.RecipeDef / Recipes_Plants_CoreSK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1253 | ExtractSeedWildHealroot.label |
-| I1254 | ExtractSeedWildHealroot.description |
-| I1255 | ExtractSeedWildHealroot.jobString |
+| I1260 | ExtractSeedWildHealroot.label |
+| I1261 | ExtractSeedWildHealroot.description |
+| I1262 | ExtractSeedWildHealroot.jobString |
 
 ### Verse.RecipeDef / Recipes_Production.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0842 | MakeScytherBlade.label |
-| I0843 | MakeScytherBlade.description |
-| I0844 | MakeScytherBlade.jobString |
-| I0845 | makelifesupport.label |
-| I0846 | makelifesupport.description |
-| I0847 | makelifesupport.jobString |
-| I0848 | MakePainting.label |
-| I0849 | MakePainting.description |
-| I0850 | MakePainting.jobString |
-| I1241 | Make_CleanClothes.label |
-| I1242 | Make_CleanClothes.description |
-| I1243 | Make_CleanClothes.jobString |
+| I0849 | MakeScytherBlade.label |
+| I0850 | MakeScytherBlade.description |
+| I0851 | MakeScytherBlade.jobString |
+| I0852 | makelifesupport.label |
+| I0853 | makelifesupport.description |
+| I0854 | makelifesupport.jobString |
+| I0855 | MakePainting.label |
+| I0856 | MakePainting.description |
+| I0857 | MakePainting.jobString |
+| I1248 | Make_CleanClothes.label |
+| I1249 | Make_CleanClothes.description |
+| I1250 | Make_CleanClothes.jobString |
 
 ### Verse.RecipeDef / Recipes_ProstheticsCraft.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0851 | CreateGlassEye.label |
-| I0852 | CreateGlassEye.description |
-| I0853 | CreateGlassEye.jobString |
-| I0854 | CreatePegLeg.label |
-| I0855 | CreatePegLeg.description |
-| I0856 | CreatePegLeg.jobString |
-| I0857 | CreateHookHand.label |
-| I0858 | CreateHookHand.description |
-| I0859 | CreateHookHand.jobString |
-| I0860 | CreateDenture.label |
-| I0861 | CreateDenture.description |
-| I0862 | CreateDenture.jobString |
-| I0863 | CreateWoodenFoot.label |
-| I0864 | CreateWoodenFoot.description |
-| I0865 | CreateWoodenFoot.jobString |
-| I0866 | CreateBrainStimulator.label |
-| I0867 | CreateBrainStimulator.description |
-| I0868 | CreateBrainStimulator.jobString |
-| I0869 | CreateAIChip.label |
-| I0870 | CreateAIChip.description |
-| I0871 | CreateAIChip.jobString |
-| I0872 | CreateBionicLung.label |
-| I0873 | CreateBionicLung.description |
-| I0874 | CreateBionicLung.jobString |
-| I0875 | CreateBionicStomach.label |
-| I0876 | CreateBionicStomach.description |
-| I0877 | CreateBionicStomach.jobString |
-| I0878 | CreateBionicLiver.label |
-| I0879 | CreateBionicLiver.description |
-| I0880 | CreateBionicLiver.jobString |
-| I0881 | CreateBionicKidney.label |
-| I0882 | CreateBionicKidney.description |
-| I0883 | CreateBionicKidney.jobString |
-| I0884 | CreateBionicHeart.label |
-| I0885 | CreateBionicHeart.description |
-| I0886 | CreateBionicHeart.jobString |
-| I0887 | CreateSyntheticSkin.label |
-| I0888 | CreateSyntheticSkin.description |
-| I0889 | CreateSyntheticSkin.jobString |
-| I0890 | CreateBionicEye.label |
-| I0891 | CreateBionicEye.description |
-| I0892 | CreateBionicEye.jobString |
-| I0893 | CreateBionicArm.label |
-| I0894 | CreateBionicArm.description |
-| I0895 | CreateBionicArm.jobString |
-| I0896 | CreateBionicHand.label |
-| I0897 | CreateBionicHand.description |
-| I0898 | CreateBionicHand.jobString |
-| I0899 | CreateBionicFoot.label |
-| I0900 | CreateBionicFoot.description |
-| I0901 | CreateBionicFoot.jobString |
-| I0902 | CreateBionicLeg.label |
-| I0903 | CreateBionicLeg.description |
-| I0904 | CreateBionicLeg.jobString |
-| I0905 | CreateBionicEar.label |
-| I0906 | CreateBionicEar.description |
-| I0907 | CreateBionicEar.jobString |
-| I0908 | CreateBionicJaw.label |
-| I0909 | CreateBionicJaw.description |
-| I0910 | CreateBionicJaw.jobString |
-| I0911 | CreateBionicSpine.label |
-| I0912 | CreateBionicSpine.description |
-| I0913 | CreateBionicSpine.jobString |
-| I0914 | CreateBionicRibcage.label |
-| I0915 | CreateBionicRibcage.description |
-| I0916 | CreateBionicRibcage.jobString |
-| I0917 | CreateExoskeleton.label |
-| I0918 | CreateExoskeleton.description |
-| I0919 | CreateExoskeleton.jobString |
-| I0920 | CreateGTBionicEye.label |
-| I0921 | CreateGTBionicEye.description |
-| I0922 | CreateGTBionicEye.jobString |
-| I0923 | CreateGTBionicArm.label |
-| I0924 | CreateGTBionicArm.description |
-| I0925 | CreateGTBionicArm.jobString |
-| I0926 | CreateGTBionicHand.label |
-| I0927 | CreateGTBionicHand.description |
-| I0928 | CreateGTBionicHand.jobString |
-| I0929 | CreateGTBionicFoot.label |
-| I0930 | CreateGTBionicFoot.description |
-| I0931 | CreateGTBionicFoot.jobString |
-| I0932 | CreateGTBionicLeg.label |
-| I0933 | CreateGTBionicLeg.description |
-| I0934 | CreateGTBionicLeg.jobString |
-| I0935 | CreateGTBionicJaw.label |
-| I0936 | CreateGTBionicJaw.description |
-| I0937 | CreateGTBionicJaw.jobString |
-| I0938 | CreateGTBionicEar.label |
-| I0939 | CreateGTBionicEar.description |
-| I0940 | CreateGTBionicEar.jobString |
-| I0941 | CreateGTBionicSpine.label |
-| I0942 | CreateGTBionicSpine.description |
-| I0943 | CreateGTBionicSpine.jobString |
-| I0944 | CreateGTLung.label |
-| I0945 | CreateGTLung.description |
-| I0946 | CreateGTLung.jobString |
-| I0947 | CreateGTStomach.label |
-| I0948 | CreateGTStomach.description |
-| I0949 | CreateGTStomach.jobString |
-| I0950 | CreateGTLiver.label |
-| I0951 | CreateGTLiver.description |
-| I0952 | CreateGTLiver.jobString |
-| I0953 | CreateGTKidney.label |
-| I0954 | CreateGTKidney.description |
-| I0955 | CreateGTKidney.jobString |
-| I0956 | CreateGTHeart.label |
-| I0957 | CreateGTHeart.description |
-| I0958 | CreateGTHeart.jobString |
-| I0959 | CreatePowerClaw.label |
-| I0960 | CreatePowerClaw.description |
-| I0961 | CreatePowerClaw.jobString |
+| I0858 | CreateGlassEye.label |
+| I0859 | CreateGlassEye.description |
+| I0860 | CreateGlassEye.jobString |
+| I0861 | CreatePegLeg.label |
+| I0862 | CreatePegLeg.description |
+| I0863 | CreatePegLeg.jobString |
+| I0864 | CreateHookHand.label |
+| I0865 | CreateHookHand.description |
+| I0866 | CreateHookHand.jobString |
+| I0867 | CreateDenture.label |
+| I0868 | CreateDenture.description |
+| I0869 | CreateDenture.jobString |
+| I0870 | CreateWoodenFoot.label |
+| I0871 | CreateWoodenFoot.description |
+| I0872 | CreateWoodenFoot.jobString |
+| I0873 | CreateBrainStimulator.label |
+| I0874 | CreateBrainStimulator.description |
+| I0875 | CreateBrainStimulator.jobString |
+| I0876 | CreateAIChip.label |
+| I0877 | CreateAIChip.description |
+| I0878 | CreateAIChip.jobString |
+| I0879 | CreateBionicLung.label |
+| I0880 | CreateBionicLung.description |
+| I0881 | CreateBionicLung.jobString |
+| I0882 | CreateBionicStomach.label |
+| I0883 | CreateBionicStomach.description |
+| I0884 | CreateBionicStomach.jobString |
+| I0885 | CreateBionicLiver.label |
+| I0886 | CreateBionicLiver.description |
+| I0887 | CreateBionicLiver.jobString |
+| I0888 | CreateBionicKidney.label |
+| I0889 | CreateBionicKidney.description |
+| I0890 | CreateBionicKidney.jobString |
+| I0891 | CreateBionicHeart.label |
+| I0892 | CreateBionicHeart.description |
+| I0893 | CreateBionicHeart.jobString |
+| I0894 | CreateSyntheticSkin.label |
+| I0895 | CreateSyntheticSkin.description |
+| I0896 | CreateSyntheticSkin.jobString |
+| I0897 | CreateBionicEye.label |
+| I0898 | CreateBionicEye.description |
+| I0899 | CreateBionicEye.jobString |
+| I0900 | CreateBionicArm.label |
+| I0901 | CreateBionicArm.description |
+| I0902 | CreateBionicArm.jobString |
+| I0903 | CreateBionicHand.label |
+| I0904 | CreateBionicHand.description |
+| I0905 | CreateBionicHand.jobString |
+| I0906 | CreateBionicFoot.label |
+| I0907 | CreateBionicFoot.description |
+| I0908 | CreateBionicFoot.jobString |
+| I0909 | CreateBionicLeg.label |
+| I0910 | CreateBionicLeg.description |
+| I0911 | CreateBionicLeg.jobString |
+| I0912 | CreateBionicEar.label |
+| I0913 | CreateBionicEar.description |
+| I0914 | CreateBionicEar.jobString |
+| I0915 | CreateBionicJaw.label |
+| I0916 | CreateBionicJaw.description |
+| I0917 | CreateBionicJaw.jobString |
+| I0918 | CreateBionicSpine.label |
+| I0919 | CreateBionicSpine.description |
+| I0920 | CreateBionicSpine.jobString |
+| I0921 | CreateBionicRibcage.label |
+| I0922 | CreateBionicRibcage.description |
+| I0923 | CreateBionicRibcage.jobString |
+| I0924 | CreateExoskeleton.label |
+| I0925 | CreateExoskeleton.description |
+| I0926 | CreateExoskeleton.jobString |
+| I0927 | CreateGTBionicEye.label |
+| I0928 | CreateGTBionicEye.description |
+| I0929 | CreateGTBionicEye.jobString |
+| I0930 | CreateGTBionicArm.label |
+| I0931 | CreateGTBionicArm.description |
+| I0932 | CreateGTBionicArm.jobString |
+| I0933 | CreateGTBionicHand.label |
+| I0934 | CreateGTBionicHand.description |
+| I0935 | CreateGTBionicHand.jobString |
+| I0936 | CreateGTBionicFoot.label |
+| I0937 | CreateGTBionicFoot.description |
+| I0938 | CreateGTBionicFoot.jobString |
+| I0939 | CreateGTBionicLeg.label |
+| I0940 | CreateGTBionicLeg.description |
+| I0941 | CreateGTBionicLeg.jobString |
+| I0942 | CreateGTBionicJaw.label |
+| I0943 | CreateGTBionicJaw.description |
+| I0944 | CreateGTBionicJaw.jobString |
+| I0945 | CreateGTBionicEar.label |
+| I0946 | CreateGTBionicEar.description |
+| I0947 | CreateGTBionicEar.jobString |
+| I0948 | CreateGTBionicSpine.label |
+| I0949 | CreateGTBionicSpine.description |
+| I0950 | CreateGTBionicSpine.jobString |
+| I0951 | CreateGTLung.label |
+| I0952 | CreateGTLung.description |
+| I0953 | CreateGTLung.jobString |
+| I0954 | CreateGTStomach.label |
+| I0955 | CreateGTStomach.description |
+| I0956 | CreateGTStomach.jobString |
+| I0957 | CreateGTLiver.label |
+| I0958 | CreateGTLiver.description |
+| I0959 | CreateGTLiver.jobString |
+| I0960 | CreateGTKidney.label |
+| I0961 | CreateGTKidney.description |
+| I0962 | CreateGTKidney.jobString |
+| I0963 | CreateGTHeart.label |
+| I0964 | CreateGTHeart.description |
+| I0965 | CreateGTHeart.jobString |
+| I0966 | CreatePowerClaw.label |
+| I0967 | CreatePowerClaw.description |
+| I0968 | CreatePowerClaw.jobString |
 
 ### Verse.RecipeDef / Recipes_ProstheticsInstall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0962 | HealScars.label |
-| I0963 | HealScars.description |
-| I0964 | HealScars.jobString |
-| I0965 | InstallBionicRibcage.label |
-| I0966 | InstallBionicRibcage.description |
-| I0967 | InstallBionicRibcage.jobString |
+| I0969 | HealScars.label |
+| I0970 | HealScars.description |
+| I0971 | HealScars.jobString |
+| I0972 | InstallBionicRibcage.label |
+| I0973 | InstallBionicRibcage.description |
+| I0974 | InstallBionicRibcage.jobString |
 
 ### Verse.RecipeDef / Recipes_Turrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0698 | Make_Turret_M240B.label |
-| I0699 | Make_Turret_M240B.description |
-| I0700 | Make_Turret_M240B.jobString |
-| I0701 | Make_Turret_KPV.label |
-| I0702 | Make_Turret_KPV.description |
-| I0703 | Make_Turret_KPV.jobString |
-| I0704 | Make_Turret_AGSThirty.label |
-| I0705 | Make_Turret_AGSThirty.description |
-| I0706 | Make_Turret_AGSThirty.jobString |
-| I0707 | Make_Turret_Flak.label |
-| I0708 | Make_Turret_Flak.description |
-| I0709 | Make_Turret_Flak.jobString |
+| I0705 | Make_Turret_M240B.label |
+| I0706 | Make_Turret_M240B.description |
+| I0707 | Make_Turret_M240B.jobString |
+| I0708 | Make_Turret_KPV.label |
+| I0709 | Make_Turret_KPV.description |
+| I0710 | Make_Turret_KPV.jobString |
+| I0711 | Make_Turret_AGSThirty.label |
+| I0712 | Make_Turret_AGSThirty.description |
+| I0713 | Make_Turret_AGSThirty.jobString |
+| I0714 | Make_Turret_Flak.label |
+| I0715 | Make_Turret_Flak.description |
+| I0716 | Make_Turret_Flak.jobString |
 
 ### Verse.RecipeDef / Recipes_Turrets_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0968 | BuildChain_Crate.label |
-| I0969 | BuildChain_Crate.description |
-| I0970 | BuildChain_Crate.jobString |
+| I0975 | BuildChain_Crate.label |
+| I0976 | BuildChain_Crate.description |
+| I0977 | BuildChain_Crate.jobString |
 
 ### Verse.RecipeDef / Recipes_Turrets_SK_Make.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0971 | Make_Turret_ChainGun.label |
-| I0972 | Make_Turret_ChainGun.description |
-| I0973 | Make_Turret_ChainGun.jobString |
-| I0974 | Make_Turret_AGS30GrenadeLauncher.label |
-| I0975 | Make_Turret_AGS30GrenadeLauncher.description |
-| I0976 | Make_Turret_AGS30GrenadeLauncher.jobString |
+| I0978 | Make_Turret_ChainGun.label |
+| I0979 | Make_Turret_ChainGun.description |
+| I0980 | Make_Turret_ChainGun.jobString |
+| I0981 | Make_Turret_AGS30GrenadeLauncher.label |
+| I0982 | Make_Turret_AGS30GrenadeLauncher.description |
+| I0983 | Make_Turret_AGS30GrenadeLauncher.jobString |
 
 ### Verse.RecipeDef / Recipes_Unmake_Ammo.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1247 | UnmakeAmmo_VilePreindustrial.label |
-| I1248 | UnmakeAmmo_VilePreindustrial.description |
-| I1249 | UnmakeAmmo_VilePreindustrial.jobString |
+| I1254 | UnmakeAmmo_VilePreindustrial.label |
+| I1255 | UnmakeAmmo_VilePreindustrial.description |
+| I1256 | UnmakeAmmo_VilePreindustrial.jobString |
 
 ### Verse.RecipeDef / Recipes_Weapons_HMC.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1250 | Build_Laser_Pistol_HMC.label |
-| I1251 | Build_Laser_Pistol_HMC.description |
-| I1252 | Build_Laser_Pistol_HMC.jobString |
+| I1257 | Build_Laser_Pistol_HMC.label |
+| I1258 | Build_Laser_Pistol_HMC.description |
+| I1259 | Build_Laser_Pistol_HMC.jobString |
 
 ### Verse.RecipeDef / Recipes_Weapons_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0421 | Make_Pila.label |
-| I0422 | Make_Pila.description |
-| I0423 | Make_Pila.jobString |
-| I0977 | BuildP226Gun.label |
-| I0978 | BuildP226Gun.description |
-| I0979 | BuildP226Gun.jobString |
-| I0980 | BuildDesertEagle.label |
-| I0981 | BuildDesertEagle.description |
-| I0982 | BuildDesertEagle.jobString |
-| I0983 | BuildMagnum.label |
-| I0984 | BuildMagnum.description |
-| I0985 | BuildMagnum.jobString |
-| I0986 | BuildPCnine.label |
-| I0987 | BuildPCnine.description |
-| I0988 | BuildPCnine.jobString |
-| I0989 | BuildAKS74U.label |
-| I0990 | BuildAKS74U.description |
-| I0991 | BuildAKS74U.jobString |
-| I0992 | BuildMosinBoltRifle.label |
-| I0993 | BuildMosinBoltRifle.description |
-| I0994 | BuildMosinBoltRifle.jobString |
-| I0995 | BuildDragunovSVU.label |
-| I0996 | BuildDragunovSVU.description |
-| I0997 | BuildDragunovSVU.jobString |
-| I0998 | BuildVintorez.label |
-| I0999 | BuildVintorez.description |
-| I1000 | BuildVintorez.jobString |
-| I1001 | BuildAWP.label |
-| I1002 | BuildAWP.description |
-| I1003 | BuildAWP.jobString |
-| I1004 | BuildHurricane.label |
-| I1005 | BuildHurricane.description |
-| I1006 | BuildHurricane.jobString |
-| I1007 | BuildPredator.label |
-| I1008 | BuildPredator.description |
-| I1009 | BuildPredator.jobString |
-| I1010 | BuildPhalanx.label |
-| I1011 | BuildPhalanx.description |
-| I1012 | BuildPhalanx.jobString |
-| I1013 | BuildHarrier.label |
-| I1014 | BuildHarrier.description |
-| I1015 | BuildHarrier.jobString |
-| I1016 | BuildAvengerA.label |
-| I1017 | BuildAvengerA.description |
-| I1018 | BuildAvengerA.jobString |
-| I1019 | BuildRailgunMKI.label |
-| I1020 | BuildRailgunMKI.description |
-| I1021 | BuildRailgunMKI.jobString |
-| I3933 | FlamethrowerRM.label |
-| I3934 | FlamethrowerRM.description |
-| I3935 | FlamethrowerRM.jobString |
+| I0428 | Make_Pila.label |
+| I0429 | Make_Pila.description |
+| I0430 | Make_Pila.jobString |
+| I0984 | BuildP226Gun.label |
+| I0985 | BuildP226Gun.description |
+| I0986 | BuildP226Gun.jobString |
+| I0987 | BuildDesertEagle.label |
+| I0988 | BuildDesertEagle.description |
+| I0989 | BuildDesertEagle.jobString |
+| I0990 | BuildMagnum.label |
+| I0991 | BuildMagnum.description |
+| I0992 | BuildMagnum.jobString |
+| I0993 | BuildPCnine.label |
+| I0994 | BuildPCnine.description |
+| I0995 | BuildPCnine.jobString |
+| I0996 | BuildAKS74U.label |
+| I0997 | BuildAKS74U.description |
+| I0998 | BuildAKS74U.jobString |
+| I0999 | BuildMosinBoltRifle.label |
+| I1000 | BuildMosinBoltRifle.description |
+| I1001 | BuildMosinBoltRifle.jobString |
+| I1002 | BuildDragunovSVU.label |
+| I1003 | BuildDragunovSVU.description |
+| I1004 | BuildDragunovSVU.jobString |
+| I1005 | BuildVintorez.label |
+| I1006 | BuildVintorez.description |
+| I1007 | BuildVintorez.jobString |
+| I1008 | BuildAWP.label |
+| I1009 | BuildAWP.description |
+| I1010 | BuildAWP.jobString |
+| I1011 | BuildHurricane.label |
+| I1012 | BuildHurricane.description |
+| I1013 | BuildHurricane.jobString |
+| I1014 | BuildPredator.label |
+| I1015 | BuildPredator.description |
+| I1016 | BuildPredator.jobString |
+| I1017 | BuildPhalanx.label |
+| I1018 | BuildPhalanx.description |
+| I1019 | BuildPhalanx.jobString |
+| I1020 | BuildHarrier.label |
+| I1021 | BuildHarrier.description |
+| I1022 | BuildHarrier.jobString |
+| I1023 | BuildAvengerA.label |
+| I1024 | BuildAvengerA.description |
+| I1025 | BuildAvengerA.jobString |
+| I1026 | BuildRailgunMKI.label |
+| I1027 | BuildRailgunMKI.description |
+| I1028 | BuildRailgunMKI.jobString |
+| I3940 | FlamethrowerRM.label |
+| I3941 | FlamethrowerRM.description |
+| I3942 | FlamethrowerRM.jobString |
 
 ### Verse.RecipeDef / SlingBullet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0716 | MakeAmmo_SlingBullet_Stone.label |
-| I0717 | MakeAmmo_SlingBullet_Stone.description |
-| I0718 | MakeAmmo_SlingBullet_Stone.jobString |
-| I0719 | MakeAmmo_SlingBullet_Steel.label |
-| I0720 | MakeAmmo_SlingBullet_Steel.description |
-| I0721 | MakeAmmo_SlingBullet_Steel.jobString |
+| I0723 | MakeAmmo_SlingBullet_Stone.label |
+| I0724 | MakeAmmo_SlingBullet_Stone.description |
+| I0725 | MakeAmmo_SlingBullet_Stone.jobString |
+| I0726 | MakeAmmo_SlingBullet_Steel.label |
+| I0727 | MakeAmmo_SlingBullet_Steel.description |
+| I0728 | MakeAmmo_SlingBullet_Steel.jobString |
 
 ### Verse.RecipeDef / TomahawkLAM.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I0722 | MakeAmmo_TomahawkLAM.label |
-| I0723 | MakeAmmo_TomahawkLAM.description |
-| I0724 | MakeAmmo_TomahawkLAM.jobString |
+| I0729 | MakeAmmo_TomahawkLAM.label |
+| I0730 | MakeAmmo_TomahawkLAM.description |
+| I0731 | MakeAmmo_TomahawkLAM.jobString |
 
 ### Verse.ResearchProjectDef / BackupPower.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1346 | BackupPower.label |
-| I1347 | BackupPower.description |
+| I1353 | BackupPower.label |
+| I1354 | BackupPower.description |
 
 ### Verse.ResearchProjectDef / RBPResearchProjects.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1348 | RBPClassicalPainting.label |
-| I1349 | RBPClassicalPainting.description |
-| I1350 | RBPModernPainting.label |
-| I1351 | RBPModernPainting.description |
+| I1355 | RBPClassicalPainting.label |
+| I1356 | RBPClassicalPainting.description |
+| I1357 | RBPModernPainting.label |
+| I1358 | RBPModernPainting.description |
 
 ### Verse.ResearchProjectDef / ResearchProjectDefs_WorkModes.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1352 | WVC_WorkModes_HiveMindResearch.label |
-| I1353 | WVC_WorkModes_HiveMindResearch.description |
-| I1354 | WVC_WorkModes_Scavenging.label |
-| I1355 | WVC_WorkModes_Scavenging.description |
+| I1359 | WVC_WorkModes_HiveMindResearch.label |
+| I1360 | WVC_WorkModes_HiveMindResearch.description |
+| I1361 | WVC_WorkModes_Scavenging.label |
+| I1362 | WVC_WorkModes_Scavenging.description |
 
 ### Verse.ResearchProjectDef / ResearchProjects_2_Electricity.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1256 | FoamTurret.label |
-| I1257 | FoamTurret.description |
-| I1258 | FoamTurret.generalRules.rulesStrings |
+| I1263 | FoamTurret.label |
+| I1264 | FoamTurret.description |
+| I1265 | FoamTurret.generalRules.rulesStrings |
 
 ### Verse.ResearchProjectDef / ResearchProjects_4_MultiAnalyzer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1259 | RocketswarmLauncher.label |
-| I1260 | RocketswarmLauncher.description |
-| I1261 | RocketswarmLauncher.generalRules.rulesStrings |
+| I1266 | RocketswarmLauncher.label |
+| I1267 | RocketswarmLauncher.description |
+| I1268 | RocketswarmLauncher.generalRules.rulesStrings |
 
 ### Verse.ResearchProjectDef / ResearchProjects_Hygiene.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1320 | Plumbing.label |
-| I1321 | Plumbing.description |
-| I1322 | Irrigation.label |
-| I1323 | Irrigation.description |
-| I1324 | PoweredHeating.label |
-| I1325 | PoweredHeating.description |
-| I1326 | WaterFiltration.label |
-| I1327 | WaterFiltration.description |
-| I1328 | AdvancedToilets.label |
-| I1329 | AdvancedToilets.description |
-| I1330 | AdvancedShowers.label |
-| I1331 | AdvancedShowers.description |
-| I1332 | DeepWells.label |
-| I1333 | DeepWells.description |
-| I1334 | LargeWaterPumps.label |
-| I1335 | LargeWaterPumps.description |
-| I1336 | HotTubs.label |
-| I1337 | HotTubs.description |
-| I1338 | SepticTanks.label |
-| I1339 | SepticTanks.description |
-| I1340 | MultiSplitAirCon.label |
-| I1341 | MultiSplitAirCon.description |
-| I1342 | FireSuppression.label |
-| I1343 | FireSuppression.description |
-| I1344 | WashingMachines.label |
-| I1345 | WashingMachines.description |
-| I3945 | SewageTreatment.label |
-| I3946 | SewageTreatment.description |
+| I1327 | Plumbing.label |
+| I1328 | Plumbing.description |
+| I1329 | Irrigation.label |
+| I1330 | Irrigation.description |
+| I1331 | PoweredHeating.label |
+| I1332 | PoweredHeating.description |
+| I1333 | WaterFiltration.label |
+| I1334 | WaterFiltration.description |
+| I1335 | AdvancedToilets.label |
+| I1336 | AdvancedToilets.description |
+| I1337 | AdvancedShowers.label |
+| I1338 | AdvancedShowers.description |
+| I1339 | DeepWells.label |
+| I1340 | DeepWells.description |
+| I1341 | LargeWaterPumps.label |
+| I1342 | LargeWaterPumps.description |
+| I1343 | HotTubs.label |
+| I1344 | HotTubs.description |
+| I1345 | SepticTanks.label |
+| I1346 | SepticTanks.description |
+| I1347 | MultiSplitAirCon.label |
+| I1348 | MultiSplitAirCon.description |
+| I1349 | FireSuppression.label |
+| I1350 | FireSuppression.description |
+| I1351 | WashingMachines.label |
+| I1352 | WashingMachines.description |
+| I3952 | SewageTreatment.label |
+| I3953 | SewageTreatment.description |
 
 ### Verse.ResearchProjectDef / ResearchProjects_Misc.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3936 | SecurityDoor.label |
-| I3937 | SecurityDoor.description |
-| I3938 | SecurityDoor.generalRules.rulesStrings |
+| I3943 | SecurityDoor.label |
+| I3944 | SecurityDoor.description |
+| I3945 | SecurityDoor.generalRules.rulesStrings |
 
 ### Verse.ResearchProjectDef / ResearchProjects_Tier4_Misc.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1262 | CE_Launchers.label |
-| I1263 | CE_Launchers.description |
-| I1264 | CE_AdvancedLaunchers.label |
-| I1265 | CE_AdvancedLaunchers.description |
-| I1266 | CE_AdvancedAmmo.label |
-| I1267 | CE_AdvancedAmmo.description |
+| I1269 | CE_Launchers.label |
+| I1270 | CE_Launchers.description |
+| I1271 | CE_AdvancedLaunchers.label |
+| I1272 | CE_AdvancedLaunchers.description |
+| I1273 | CE_AdvancedAmmo.label |
+| I1274 | CE_AdvancedAmmo.description |
 
 ### Verse.ResearchProjectDef / ResearchProjects_Turrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1268 | CE_TurretHeavyWeapons.label |
-| I1269 | CE_TurretHeavyWeapons.description |
-| I1270 | CE_ChargeTurret.label |
-| I1271 | CE_ChargeTurret.description |
-| I1272 | CE_HeavyTurret.label |
-| I1273 | CE_HeavyTurret.description |
+| I1275 | CE_TurretHeavyWeapons.label |
+| I1276 | CE_TurretHeavyWeapons.description |
+| I1277 | CE_ChargeTurret.label |
+| I1278 | CE_ChargeTurret.description |
+| I1279 | CE_HeavyTurret.label |
+| I1280 | CE_HeavyTurret.description |
 
 ### Verse.ResearchProjectDef / Research_Androids.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1302 | ChJAndroidPortableChemfuelGenerator.label |
-| I1303 | ChJAndroidPortableChemfuelGenerator.description |
-| I1304 | ChJAndroidDroidBatteries.label |
-| I1305 | ChJAndroidDroidBatteries.description |
-| I1306 | ChJBattleDroid.label |
-| I1307 | ChJBattleDroid.description |
-| I1308 | ChJAndroidUpgrade_Hub.label |
-| I1309 | ChJAndroidUpgrade_Hub.description |
-| I1310 | ChJAndroidUpgrade_Physique.label |
-| I1311 | ChJAndroidUpgrade_Physique.description |
-| I1312 | ChJAndroidUpgrade_Skin.label |
-| I1313 | ChJAndroidUpgrade_Skin.description |
-| I1314 | ChJAndroidUpgrade_Utility.label |
-| I1315 | ChJAndroidUpgrade_Utility.description |
-| I1316 | ChJAndroidUpgrade_Proficency.label |
-| I1317 | ChJAndroidUpgrade_Proficency.description |
-| I1318 | ChJAndroidUpgrade_Archotech.label |
-| I1319 | ChJAndroidUpgrade_Archotech.description |
-| I3939 | AndroidRepairKit.label |
-| I3940 | AndroidRepairKit.description |
-| I3941 | ChJDroidPrinter.label |
-| I3942 | ChJDroidPrinter.description |
-| I3943 | ChJAndroidPrinter.label |
-| I3944 | ChJAndroidPrinter.description |
+| I1309 | ChJAndroidPortableChemfuelGenerator.label |
+| I1310 | ChJAndroidPortableChemfuelGenerator.description |
+| I1311 | ChJAndroidDroidBatteries.label |
+| I1312 | ChJAndroidDroidBatteries.description |
+| I1313 | ChJBattleDroid.label |
+| I1314 | ChJBattleDroid.description |
+| I1315 | ChJAndroidUpgrade_Hub.label |
+| I1316 | ChJAndroidUpgrade_Hub.description |
+| I1317 | ChJAndroidUpgrade_Physique.label |
+| I1318 | ChJAndroidUpgrade_Physique.description |
+| I1319 | ChJAndroidUpgrade_Skin.label |
+| I1320 | ChJAndroidUpgrade_Skin.description |
+| I1321 | ChJAndroidUpgrade_Utility.label |
+| I1322 | ChJAndroidUpgrade_Utility.description |
+| I1323 | ChJAndroidUpgrade_Proficency.label |
+| I1324 | ChJAndroidUpgrade_Proficency.description |
+| I1325 | ChJAndroidUpgrade_Archotech.label |
+| I1326 | ChJAndroidUpgrade_Archotech.description |
+| I3946 | AndroidRepairKit.label |
+| I3947 | AndroidRepairKit.description |
+| I3948 | ChJDroidPrinter.label |
+| I3949 | ChJDroidPrinter.description |
+| I3950 | ChJAndroidPrinter.label |
+| I3951 | ChJAndroidPrinter.description |
 
 ### Verse.ResearchProjectDef / Research_Animal.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1274 | Fish_A1.label |
-| I1275 | Fish_A1.description |
-| I1276 | Animal_B1.label |
-| I1277 | Animal_B1.description |
-| I1278 | Animal_C2.label |
-| I1279 | Animal_C2.description |
-| I1280 | Animal_D1.label |
-| I1281 | Animal_D1.description |
+| I1281 | Fish_A1.label |
+| I1282 | Fish_A1.description |
+| I1283 | Animal_B1.label |
+| I1284 | Animal_B1.description |
+| I1285 | Animal_C2.label |
+| I1286 | Animal_C2.description |
+| I1287 | Animal_D1.label |
+| I1288 | Animal_D1.description |
 
 ### Verse.ResearchProjectDef / Research_Apparel.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1282 | Ratkin_Apparel_B1.label |
-| I1283 | Ratkin_Apparel_B1.description |
-| I1284 | Ratkin_Apparel_B2.label |
-| I1285 | Ratkin_Apparel_B2.description |
-| I1286 | Ratkin_Armor_B1.label |
-| I1287 | Ratkin_Armor_B1.description |
-| I1288 | Ratkin_Apparel_C1.label |
-| I1289 | Ratkin_Apparel_C1.description |
-| I1290 | Ratkin_Armor_D1.label |
-| I1291 | Ratkin_Armor_D1.description |
+| I1289 | Ratkin_Apparel_B1.label |
+| I1290 | Ratkin_Apparel_B1.description |
+| I1291 | Ratkin_Apparel_B2.label |
+| I1292 | Ratkin_Apparel_B2.description |
+| I1293 | Ratkin_Armor_B1.label |
+| I1294 | Ratkin_Armor_B1.description |
+| I1295 | Ratkin_Apparel_C1.label |
+| I1296 | Ratkin_Apparel_C1.description |
+| I1297 | Ratkin_Armor_D1.label |
+| I1298 | Ratkin_Armor_D1.description |
 
 ### Verse.ResearchProjectDef / Research_Buildings.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1292 | Assembly_C1.label |
-| I1293 | Assembly_C1.description |
-| I1294 | Ice_Stuff_A1.label |
-| I1295 | Ice_Stuff_A1.description |
-| I1296 | Ice_Stuff_A2.label |
-| I1297 | Ice_Stuff_A2.description |
-| I1298 | Ice_Stuff_A3.label |
-| I1299 | Ice_Stuff_A3.description |
+| I1299 | Assembly_C1.label |
+| I1300 | Assembly_C1.description |
+| I1301 | Ice_Stuff_A1.label |
+| I1302 | Ice_Stuff_A1.description |
+| I1303 | Ice_Stuff_A2.label |
+| I1304 | Ice_Stuff_A2.description |
+| I1305 | Ice_Stuff_A3.label |
+| I1306 | Ice_Stuff_A3.description |
 
 ### Verse.ResearchProjectDef / Research_Medicine.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1300 | Contraceptions_C1.label |
-| I1301 | Contraceptions_C1.description |
+| I1307 | Contraceptions_C1.label |
+| I1308 | Contraceptions_C1.description |
 
 ### Verse.SpecialThingFilterDef / SpecialThingFilters.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1364 | SurvivalTools_AllowSmeltable.label |
-| I1365 | SurvivalTools_AllowNonSmeltable.label |
+| I1371 | SurvivalTools_AllowSmeltable.label |
+| I1372 | SurvivalTools_AllowNonSmeltable.label |
 
 ### Verse.TerrainDef / Terrain_Add.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1376 | Claystone_Rough.label |
-| I1377 | Claystone_Rough.description |
-| I1378 | Claystone_RoughHewn.label |
-| I1379 | Claystone_RoughHewn.description |
-| I1380 | Claystone_Smooth.label |
-| I1381 | Claystone_Smooth.description |
+| I1383 | Claystone_Rough.label |
+| I1384 | Claystone_Rough.description |
+| I1385 | Claystone_RoughHewn.label |
+| I1386 | Claystone_RoughHewn.description |
+| I1387 | Claystone_Smooth.label |
+| I1388 | Claystone_Smooth.description |
 
 ### Verse.TerrainDef / Terrain_Floors_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1370 | PlateBasalt.label |
-| I1371 | PlateBasalt.description |
-| I3947 | CheckCarpet.label |
-| I3948 | CheckCarpet.description |
+| I1377 | PlateBasalt.label |
+| I1378 | PlateBasalt.description |
+| I3954 | CheckCarpet.label |
+| I3955 | CheckCarpet.description |
 
 ### Verse.TerrainDef / Terrain_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1372 | Pile.label |
-| I1373 | Pile.description |
-| I1374 | EbbPile.label |
-| I1375 | EbbPile.description |
+| I1379 | Pile.label |
+| I1380 | Pile.description |
+| I1381 | EbbPile.label |
+| I1382 | EbbPile.description |
 
 ### Verse.ThingCategoryDef / 100x695mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1382 | Ammo100x695mmRCannonShells.label |
+| I1389 | Ammo100x695mmRCannonShells.label |
 
 ### Verse.ThingCategoryDef / 10mmAuto.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1383 | Ammo10mmAuto.label |
+| I1390 | Ammo10mmAuto.label |
 
 ### Verse.ThingCategoryDef / 127x55mmAR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1384 | Ammo127x55mm.label |
+| I1391 | Ammo127x55mm.label |
 
 ### Verse.ThingCategoryDef / 12GaugeCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1385 | Ammo12GaugeCharged.label |
+| I1392 | Ammo12GaugeCharged.label |
 
 ### Verse.ThingCategoryDef / 12mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1386 | Ammo12mmRailgun.label |
+| I1393 | Ammo12mmRailgun.label |
 
 ### Verse.ThingCategoryDef / 13.2x92mmSRTuF.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1387 | Ammo132x92mmSRTuF.label |
+| I1394 | Ammo132x92mmSRTuF.label |
 
 ### Verse.ThingCategoryDef / 130mmType63.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1388 | Ammo130mmType63.label |
+| I1395 | Ammo130mmType63.label |
 
 ### Verse.ThingCategoryDef / 13mmGyrojet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1389 | Ammo13mmGyrojet.label |
+| I1396 | Ammo13mmGyrojet.label |
 
 ### Verse.ThingCategoryDef / 15.2x169mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1390 | Ammo152x169mm.label |
+| I1397 | Ammo152x169mm.label |
 
 ### Verse.ThingCategoryDef / 2-Bore.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1391 | Ammo2Bore.label |
+| I1398 | Ammo2Bore.label |
 
 ### Verse.ThingCategoryDef / 20Gauge.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1392 | Ammo20Gauge.label |
+| I1399 | Ammo20Gauge.label |
 
 ### Verse.ThingCategoryDef / 20mmFliegerfaust.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1393 | Ammo20mmFliegerfaust.label |
+| I1400 | Ammo20mmFliegerfaust.label |
 
 ### Verse.ThingCategoryDef / 20x102mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1394 | Ammo20x102mmNATO.label |
+| I1401 | Ammo20x102mmNATO.label |
 
 ### Verse.ThingCategoryDef / 20x110mmHispano.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1395 | Ammo20x110mmHispano.label |
+| I1402 | Ammo20x110mmHispano.label |
 
 ### Verse.ThingCategoryDef / 20x128mmOerlikon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1396 | Ammo20x128mmOerlikon.label |
+| I1403 | Ammo20x128mmOerlikon.label |
 
 ### Verse.ThingCategoryDef / 20x138mmB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1397 | Ammo20x138mmB.label |
+| I1404 | Ammo20x138mmB.label |
 
 ### Verse.ThingCategoryDef / 20x42mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1398 | Ammo20x42mmGrenades.label |
+| I1405 | Ammo20x42mmGrenades.label |
 
 ### Verse.ThingCategoryDef / 20x82mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1399 | Ammo20x82mmMauser.label |
+| I1406 | Ammo20x82mmMauser.label |
 
 ### Verse.ThingCategoryDef / 20x99mmShVAK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1400 | Ammo20x99mmRShVAK.label |
+| I1407 | Ammo20x99mmRShVAK.label |
 
 ### Verse.ThingCategoryDef / 22LR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1401 | Ammo22LR.label |
+| I1408 | Ammo22LR.label |
 
 ### Verse.ThingCategoryDef / 22Short.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1402 | Ammo22Short.label |
+| I1409 | Ammo22Short.label |
 
 ### Verse.ThingCategoryDef / 23x75mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1403 | Ammo23x75mmR.label |
+| I1410 | Ammo23x75mmR.label |
 
 ### Verse.ThingCategoryDef / 25ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1404 | Ammo25ACP.label |
+| I1411 | Ammo25ACP.label |
 
 ### Verse.ThingCategoryDef / 25x137mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1405 | Ammo25x137mmNATO.label |
+| I1412 | Ammo25x137mmNATO.label |
 
 ### Verse.ThingCategoryDef / 25x59mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1406 | Ammo25x59mmGrenades.label |
+| I1413 | Ammo25x59mmGrenades.label |
 
 ### Verse.ThingCategoryDef / 28cmSpgr.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1407 | Ammo28cmSpgrShells.label |
+| I1414 | Ammo28cmSpgrShells.label |
 
 ### Verse.ThingCategoryDef / 3006Springfield.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1408 | Ammo3006Springfield.label |
+| I1415 | Ammo3006Springfield.label |
 
 ### Verse.ThingCategoryDef / 300AACBlackout.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1409 | Ammo300AACBlackout.label |
+| I1416 | Ammo300AACBlackout.label |
 
 ### Verse.ThingCategoryDef / 300WinchesterMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1410 | Ammo300WinchesterMagnum.label |
+| I1417 | Ammo300WinchesterMagnum.label |
 
 ### Verse.ThingCategoryDef / 30Carbine.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1411 | Ammo30Carbine.label |
+| I1418 | Ammo30Carbine.label |
 
 ### Verse.ThingCategoryDef / 30x173mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1412 | Ammo30x173mmNATO.label |
+| I1419 | Ammo30x173mmNATO.label |
 
 ### Verse.ThingCategoryDef / 32ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1413 | Ammo32ACP.label |
+| I1420 | Ammo32ACP.label |
 
 ### Verse.ThingCategoryDef / 338LapuaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1414 | Ammo338Lapua.label |
+| I1421 | Ammo338Lapua.label |
 
 ### Verse.ThingCategoryDef / 338NormaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1415 | Ammo338Norma.label |
+| I1422 | Ammo338Norma.label |
 
 ### Verse.ThingCategoryDef / 357Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1416 | Ammo357Magnum.label |
+| I1423 | Ammo357Magnum.label |
 
 ### Verse.ThingCategoryDef / 357SIG.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1417 | Ammo357SIG.label |
+| I1424 | Ammo357SIG.label |
 
 ### Verse.ThingCategoryDef / 35x32mmSRGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1418 | Ammo35x32mmSRGrenades.label |
+| I1425 | Ammo35x32mmSRGrenades.label |
 
 ### Verse.ThingCategoryDef / 380ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1419 | Ammo380ACP.label |
+| I1426 | Ammo380ACP.label |
 
 ### Verse.ThingCategoryDef / 38ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1420 | Ammo38ACP.label |
+| I1427 | Ammo38ACP.label |
 
 ### Verse.ThingCategoryDef / 38Special.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1421 | Ammo38Special.label |
+| I1428 | Ammo38Special.label |
 
 ### Verse.ThingCategoryDef / 408CheyenneTactical.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1422 | Ammo408CheyenneTactical.label |
+| I1429 | Ammo408CheyenneTactical.label |
 
 ### Verse.ThingCategoryDef / 40SW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1423 | Ammo40SW.label |
+| I1430 | Ammo40SW.label |
 
 ### Verse.ThingCategoryDef / 40x365mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1424 | Ammo40x365mmBofors.label |
+| I1431 | Ammo40x365mmBofors.label |
 
 ### Verse.ThingCategoryDef / 40x47mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1425 | Ammo40x47mmGrenades.label |
+| I1432 | Ammo40x47mmGrenades.label |
 
 ### Verse.ThingCategoryDef / 40x53mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1426 | Ammo40x53mmGrenades.label |
+| I1433 | Ammo40x53mmGrenades.label |
 
 ### Verse.ThingCategoryDef / 40x53mmVOG25Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1427 | Ammo40x53mmVOG25Grenades.label |
+| I1434 | Ammo40x53mmVOG25Grenades.label |
 
 ### Verse.ThingCategoryDef / 410Bore.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1428 | Ammo410Bore.label |
+| I1435 | Ammo410Bore.label |
 
 ### Verse.ThingCategoryDef / 41Rimfire.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1429 | Ammo41Rimfire.label |
+| I1436 | Ammo41Rimfire.label |
 
 ### Verse.ThingCategoryDef / 44-40Winchester.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1430 | Ammo44-40Winchester.label |
+| I1437 | Ammo44-40Winchester.label |
 
 ### Verse.ThingCategoryDef / 44Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1431 | Ammo44Magnum.label |
+| I1438 | Ammo44Magnum.label |
 
 ### Verse.ThingCategoryDef / 454Casull.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1432 | Ammo454Casull.label |
+| I1439 | Ammo454Casull.label |
 
 ### Verse.ThingCategoryDef / 455Webley.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1433 | Ammo455Webley.label |
+| I1440 | Ammo455Webley.label |
 
 ### Verse.ThingCategoryDef / 4570Gov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1434 | Ammo4570Gov.label |
+| I1441 | Ammo4570Gov.label |
 
 ### Verse.ThingCategoryDef / 45Colt.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1435 | Ammo45Colt.label |
+| I1442 | Ammo45Colt.label |
 
 ### Verse.ThingCategoryDef / 46x30mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1436 | Ammo46x30mm.label |
+| I1443 | Ammo46x30mm.label |
 
 ### Verse.ThingCategoryDef / 470NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1437 | Ammo470NitroExpress.label |
+| I1444 | Ammo470NitroExpress.label |
 
 ### Verse.ThingCategoryDef / 500SWMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1438 | Ammo500SWMagnum.label |
+| I1445 | Ammo500SWMagnum.label |
 
 ### Verse.ThingCategoryDef / 50AE.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1439 | Ammo50AE.label |
+| I1446 | Ammo50AE.label |
 
 ### Verse.ThingCategoryDef / 50mmGS50Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1440 | Ammo50mmGS50Grenades.label |
+| I1447 | Ammo50mmGS50Grenades.label |
 
 ### Verse.ThingCategoryDef / 50mmType89Mortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1441 | Ammo50mmType89MortarShells.label |
+| I1448 | Ammo50mmType89MortarShells.label |
 
 ### Verse.ThingCategoryDef / 55Boys.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1442 | Ammo55Boys.label |
+| I1449 | Ammo55Boys.label |
 
 ### Verse.ThingCategoryDef / 56-56Spencer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1443 | Ammo5656Spencer.label |
+| I1450 | Ammo5656Spencer.label |
 
 ### Verse.ThingCategoryDef / 57x483mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1444 | Ammo57x483mmBofors.label |
+| I1451 | Ammo57x483mmBofors.label |
 
 ### Verse.ThingCategoryDef / 58x21mmDAP92.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1445 | Ammo58x21mmDAP92.label |
+| I1452 | Ammo58x21mmDAP92.label |
 
 ### Verse.ThingCategoryDef / 58x42mmDBP10.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1446 | Ammo58x42mmDBP10.label |
+| I1453 | Ammo58x42mmDBP10.label |
 
 ### Verse.ThingCategoryDef / 5x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1447 | Ammo5x35mmCharged.label |
+| I1454 | Ammo5x35mmCharged.label |
 
 ### Verse.ThingCategoryDef / 600NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1448 | Ammo600NitroExpress.label |
+| I1455 | Ammo600NitroExpress.label |
 
 ### Verse.ThingCategoryDef / 60mmMortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1449 | Ammo60mmMortarShells.label |
+| I1456 | Ammo60mmMortarShells.label |
 
 ### Verse.ThingCategoryDef / 60x225mmGammaShell.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1450 | Ammo60x225mmGammaShell.label |
+| I1457 | Ammo60x225mmGammaShell.label |
 
 ### Verse.ThingCategoryDef / 65x50mmSRArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1451 | Ammo65x50mmSRArisaka.label |
+| I1458 | Ammo65x50mmSRArisaka.label |
 
 ### Verse.ThingCategoryDef / 6mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1452 | Ammo6mmRailgun.label |
+| I1459 | Ammo6mmRailgun.label |
 
 ### Verse.ThingCategoryDef / 6x18mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1453 | Ammo6x18mmCharged.label |
+| I1460 | Ammo6x18mmCharged.label |
 
 ### Verse.ThingCategoryDef / 7.92x57mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1454 | Ammo792x57mmMauser.label |
+| I1461 | Ammo792x57mmMauser.label |
 
 ### Verse.ThingCategoryDef / 7.92x94mm Patronen.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1455 | Ammo792x94mmPatronen.label |
+| I1462 | Ammo792x94mmPatronen.label |
 
 ### Verse.ThingCategoryDef / 70mmAPKWS.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1456 | Ammo70mmAPKWS.label |
+| I1463 | Ammo70mmAPKWS.label |
 
 ### Verse.ThingCategoryDef / 70mmMechanoidGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1457 | Ammo70mmMechanoidGrenades.label |
+| I1464 | Ammo70mmMechanoidGrenades.label |
 
 ### Verse.ThingCategoryDef / 75x54mmFrench.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1458 | Ammo75x54mmFrench.label |
+| I1465 | Ammo75x54mmFrench.label |
 
 ### Verse.ThingCategoryDef / 762x25mmTokarev.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1459 | Ammo762x25mmTokarev.label |
+| I1466 | Ammo762x25mmTokarev.label |
 
 ### Verse.ThingCategoryDef / 762x385mmRCannon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1460 | Ammo762x385mmRCannonShells.label |
+| I1467 | Ammo762x385mmRCannonShells.label |
 
 ### Verse.ThingCategoryDef / 762x38mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1461 | Ammo762x38mmR.label |
+| I1468 | Ammo762x38mmR.label |
 
 ### Verse.ThingCategoryDef / 763x25mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1462 | Ammo763x25mmMauser.label |
+| I1469 | Ammo763x25mmMauser.label |
 
 ### Verse.ThingCategoryDef / 765x20mmLongue.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1463 | Ammo765x20mmLongue.label |
+| I1470 | Ammo765x20mmLongue.label |
 
 ### Verse.ThingCategoryDef / 77x58mmArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1464 | Ammo77x58mmArisaka.label |
+| I1471 | Ammo77x58mmArisaka.label |
 
 ### Verse.ThingCategoryDef / 792x33mmKurz.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1465 | Ammo792x33mmKurz.label |
+| I1472 | Ammo792x33mmKurz.label |
 
 ### Verse.ThingCategoryDef / 83mmPIATGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1466 | Ammo83mmPIATGrenades.label |
+| I1473 | Ammo83mmPIATGrenades.label |
 
 ### Verse.ThingCategoryDef / 83mmSMAW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1467 | Ammo83mmSMAW.label |
+| I1474 | Ammo83mmSMAW.label |
 
 ### Verse.ThingCategoryDef / 84x246mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1468 | Ammo84x246mmR.label |
+| I1475 | Ammo84x246mmR.label |
 
 ### Verse.ThingCategoryDef / 88mmRPzB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1469 | Ammo88mmRPzBRockets.label |
+| I1476 | Ammo88mmRPzBRockets.label |
 
 ### Verse.ThingCategoryDef / 8mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1470 | Ammo8mmRailgun.label |
+| I1477 | Ammo8mmRailgun.label |
 
 ### Verse.ThingCategoryDef / 8x22mmNambu.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1471 | Ammo8x22mmNambu.label |
+| I1478 | Ammo8x22mmNambu.label |
 
 ### Verse.ThingCategoryDef / 8x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1472 | Ammo8x35mmCharged.label |
+| I1479 | Ammo8x35mmCharged.label |
 
 ### Verse.ThingCategoryDef / 8x50mmRLebel.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1473 | Ammo8x50mmRLebel.label |
+| I1480 | Ammo8x50mmRLebel.label |
 
 ### Verse.ThingCategoryDef / 950JDJ.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1474 | Ammo950JDJ.label |
+| I1481 | Ammo950JDJ.label |
 
 ### Verse.ThingCategoryDef / 9x18mmMakarov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1475 | Ammo9x18mmMakarov.label |
+| I1482 | Ammo9x18mmMakarov.label |
 
 ### Verse.ThingCategoryDef / 9x21mmGyurza.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1476 | Ammo9x21mmGyurza.label |
+| I1483 | Ammo9x21mmGyurza.label |
 
 ### Verse.ThingCategoryDef / Categories_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1494 | Resources.label |
-| I1495 | Canware.label |
-| I1496 | MedKitCat.label |
+| I1501 | Resources.label |
+| I1502 | Canware.label |
+| I1503 | MedKitCat.label |
 
 ### Verse.ThingCategoryDef / CrossbowBolts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1477 | AmmoCrossbowBolts.label |
+| I1484 | AmmoCrossbowBolts.label |
 
 ### Verse.ThingCategoryDef / FN57x28mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1478 | AmmoFN57x28mm.label |
+| I1485 | AmmoFN57x28mm.label |
 
 ### Verse.ThingCategoryDef / GreatArrows.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1479 | AmmoGreatArrows.label |
+| I1486 | AmmoGreatArrows.label |
 
 ### Verse.ThingCategoryDef / M6.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1480 | AmmoM6Rockets.label |
+| I1487 | AmmoM6Rockets.label |
 
 ### Verse.ThingCategoryDef / M6A1.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1481 | AmmoM6A1Rockets.label |
+| I1488 | AmmoM6A1Rockets.label |
 
 ### Verse.ThingCategoryDef / M6A3.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1482 | AmmoM6A3Rockets.label |
+| I1489 | AmmoM6A3Rockets.label |
 
 ### Verse.ThingCategoryDef / M74.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1483 | AmmoM74Rockets.label |
+| I1490 | AmmoM74Rockets.label |
 
 ### Verse.ThingCategoryDef / MusketBall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1484 | AmmoMusketBall.label |
+| I1491 | AmmoMusketBall.label |
 
 ### Verse.ThingCategoryDef / PlasmaCellHeavy.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1485 | AmmoPlasmaCellHeavy.label |
+| I1492 | AmmoPlasmaCellHeavy.label |
 
 ### Verse.ThingCategoryDef / PlasmaCellPistol.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1486 | AmmoPlasmaCellPistol.label |
+| I1493 | AmmoPlasmaCellPistol.label |
 
 ### Verse.ThingCategoryDef / PlasmaCellRifle.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1487 | AmmoPlasmaCellRifle.label |
+| I1494 | AmmoPlasmaCellRifle.label |
 
 ### Verse.ThingCategoryDef / RPG32.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1488 | AmmoRPG32Rockets.label |
+| I1495 | AmmoRPG32Rockets.label |
 
 ### Verse.ThingCategoryDef / SPG9.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1491 | AmmoSPG9Grenades.label |
+| I1498 | AmmoSPG9Grenades.label |
 
 ### Verse.ThingCategoryDef / SlingBullet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1490 | AmmoSlingBullet.label |
+| I1497 | AmmoSlingBullet.label |
 
 ### Verse.ThingCategoryDef / ThingCategories_Rockets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1489 | AmmoRPOGrenades.label |
+| I1496 | AmmoRPOGrenades.label |
 
 ### Verse.ThingCategoryDef / ThingCategories_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1492 | Ammo30x165mm.label |
-| I1493 | Ammo155mmCannonShells.label |
+| I1499 | Ammo30x165mm.label |
+| I1500 | Ammo155mmCannonShells.label |
 
 ### Verse.ThingDef / 100x695mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1574 | Ammo_100x695mmRCannonShell_HEAT.label |
-| I1575 | Ammo_100x695mmRCannonShell_HEAT.description |
-| I1576 | Ammo_100x695mmRCannonShell_HE.label |
-| I1577 | Ammo_100x695mmRCannonShell_HE.description |
-| I1578 | Bullet_100x695mmRCannonShell_HEAT.label |
-| I1579 | Bullet_100x695mmRCannonShell_HE.label |
+| I1581 | Ammo_100x695mmRCannonShell_HEAT.label |
+| I1582 | Ammo_100x695mmRCannonShell_HEAT.description |
+| I1583 | Ammo_100x695mmRCannonShell_HE.label |
+| I1584 | Ammo_100x695mmRCannonShell_HE.description |
+| I1585 | Bullet_100x695mmRCannonShell_HEAT.label |
+| I1586 | Bullet_100x695mmRCannonShell_HE.label |
 
 ### Verse.ThingDef / 10mmAuto.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1580 | Ammo_10mmAuto_FMJ.label |
-| I1581 | Ammo_10mmAuto_FMJ.description |
-| I1582 | Ammo_10mmAuto_AP.label |
-| I1583 | Ammo_10mmAuto_AP.description |
-| I1584 | Ammo_10mmAuto_HP.label |
-| I1585 | Ammo_10mmAuto_HP.description |
-| I1586 | Bullet_10mmAuto_FMJ.label |
-| I1587 | Bullet_10mmAuto_AP.label |
-| I1588 | Bullet_10mmAuto_HP.label |
+| I1587 | Ammo_10mmAuto_FMJ.label |
+| I1588 | Ammo_10mmAuto_FMJ.description |
+| I1589 | Ammo_10mmAuto_AP.label |
+| I1590 | Ammo_10mmAuto_AP.description |
+| I1591 | Ammo_10mmAuto_HP.label |
+| I1592 | Ammo_10mmAuto_HP.description |
+| I1593 | Bullet_10mmAuto_FMJ.label |
+| I1594 | Bullet_10mmAuto_AP.label |
+| I1595 | Bullet_10mmAuto_HP.label |
 
 ### Verse.ThingDef / 127mmJavelinMissile.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1589 | Bullet_127mmJavelinMissile.label |
+| I1596 | Bullet_127mmJavelinMissile.label |
 
 ### Verse.ThingDef / 127x55mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1590 | Ammo_127x55mm_FMJ.label |
-| I1591 | Ammo_127x55mm_FMJ.description |
-| I1592 | Ammo_127x55mm_AP.label |
-| I1593 | Ammo_127x55mm_AP.description |
-| I1594 | Ammo_127x55mm_HP.label |
-| I1595 | Ammo_127x55mm_HP.description |
-| I1596 | Ammo_127x55mm_Incendiary.label |
-| I1597 | Ammo_127x55mm_Incendiary.description |
-| I1598 | Ammo_127x55mm_HE.label |
-| I1599 | Ammo_127x55mm_HE.description |
-| I1600 | Ammo_127x55mm_Sabot.label |
-| I1601 | Ammo_127x55mm_Sabot.description |
-| I1602 | Bullet_127x55mm_FMJ.label |
-| I1603 | Bullet_127x55mm_AP.label |
-| I1604 | Bullet_127x55mm_HP.label |
-| I1605 | Bullet_127x55mm_Incendiary.label |
-| I1606 | Bullet_127x55mm_HE.label |
-| I1607 | Bullet_127x55mm_Sabot.label |
+| I1597 | Ammo_127x55mm_FMJ.label |
+| I1598 | Ammo_127x55mm_FMJ.description |
+| I1599 | Ammo_127x55mm_AP.label |
+| I1600 | Ammo_127x55mm_AP.description |
+| I1601 | Ammo_127x55mm_HP.label |
+| I1602 | Ammo_127x55mm_HP.description |
+| I1603 | Ammo_127x55mm_Incendiary.label |
+| I1604 | Ammo_127x55mm_Incendiary.description |
+| I1605 | Ammo_127x55mm_HE.label |
+| I1606 | Ammo_127x55mm_HE.description |
+| I1607 | Ammo_127x55mm_Sabot.label |
+| I1608 | Ammo_127x55mm_Sabot.description |
+| I1609 | Bullet_127x55mm_FMJ.label |
+| I1610 | Bullet_127x55mm_AP.label |
+| I1611 | Bullet_127x55mm_HP.label |
+| I1612 | Bullet_127x55mm_Incendiary.label |
+| I1613 | Bullet_127x55mm_HE.label |
+| I1614 | Bullet_127x55mm_Sabot.label |
 
 ### Verse.ThingDef / 12GaugeCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1608 | Ammo_12GaugeCharged.label |
-| I1609 | Ammo_12GaugeCharged.description |
-| I1610 | Ammo_12GaugeCharged_Slug.label |
-| I1611 | Ammo_12GaugeCharged_Slug.description |
-| I1612 | Ammo_12GaugeCharged_Ion.label |
-| I1613 | Ammo_12GaugeCharged_Ion.description |
-| I1614 | Bullet_12GaugeCharged.label |
-| I1615 | Bullet_12GaugeCharged_Slug.label |
-| I1616 | Bullet_12GaugeCharged_Ion.label |
+| I1615 | Ammo_12GaugeCharged.label |
+| I1616 | Ammo_12GaugeCharged.description |
+| I1617 | Ammo_12GaugeCharged_Slug.label |
+| I1618 | Ammo_12GaugeCharged_Slug.description |
+| I1619 | Ammo_12GaugeCharged_Ion.label |
+| I1620 | Ammo_12GaugeCharged_Ion.description |
+| I1621 | Bullet_12GaugeCharged.label |
+| I1622 | Bullet_12GaugeCharged_Slug.label |
+| I1623 | Bullet_12GaugeCharged_Ion.label |
 
 ### Verse.ThingDef / 12mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1617 | Ammo_12mmRailgun_Sabot.label |
-| I1618 | Ammo_12mmRailgun_Sabot.description |
-| I1619 | Bullet_12mmRailgun_Sabot.label |
+| I1624 | Ammo_12mmRailgun_Sabot.label |
+| I1625 | Ammo_12mmRailgun_Sabot.description |
+| I1626 | Bullet_12mmRailgun_Sabot.label |
 
 ### Verse.ThingDef / 13.2x92mmSRTuF.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1620 | Ammo_132x92mmSRTuF_FMJ.label |
-| I1621 | Ammo_132x92mmSRTuF_FMJ.description |
-| I1622 | Ammo_132x92mmSRTuF_Incendiary.label |
-| I1623 | Ammo_132x92mmSRTuF_Incendiary.description |
-| I1624 | Ammo_132x92mmSRTuF_HE.label |
-| I1625 | Ammo_132x92mmSRTuF_HE.description |
-| I1626 | Ammo_132x92mmSRTuF_Sabot.label |
-| I1627 | Ammo_132x92mmSRTuF_Sabot.description |
-| I1628 | Bullet_132x92mmSRTuF_FMJ.label |
-| I1629 | Bullet_132x92mmSRTuF_Incendiary.label |
-| I1630 | Bullet_132x92mmSRTuF_HE.label |
-| I1631 | Bullet_132x92mmSRTuF_Sabot.label |
+| I1627 | Ammo_132x92mmSRTuF_FMJ.label |
+| I1628 | Ammo_132x92mmSRTuF_FMJ.description |
+| I1629 | Ammo_132x92mmSRTuF_Incendiary.label |
+| I1630 | Ammo_132x92mmSRTuF_Incendiary.description |
+| I1631 | Ammo_132x92mmSRTuF_HE.label |
+| I1632 | Ammo_132x92mmSRTuF_HE.description |
+| I1633 | Ammo_132x92mmSRTuF_Sabot.label |
+| I1634 | Ammo_132x92mmSRTuF_Sabot.description |
+| I1635 | Bullet_132x92mmSRTuF_FMJ.label |
+| I1636 | Bullet_132x92mmSRTuF_Incendiary.label |
+| I1637 | Bullet_132x92mmSRTuF_HE.label |
+| I1638 | Bullet_132x92mmSRTuF_Sabot.label |
 
 ### Verse.ThingDef / 130mmType63.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1632 | Ammo_130mmType63_HE.label |
-| I1633 | Ammo_130mmType63_HE.description |
-| I1634 | Bullet_130mmType63_HE.label |
+| I1639 | Ammo_130mmType63_HE.label |
+| I1640 | Ammo_130mmType63_HE.description |
+| I1641 | Bullet_130mmType63_HE.label |
 
 ### Verse.ThingDef / 13mmGyrojet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1635 | Ammo_13mmGyrojet_FMJ.label |
-| I1636 | Ammo_13mmGyrojet_FMJ.description |
-| I1637 | Ammo_13mmGyrojet_AP.label |
-| I1638 | Ammo_13mmGyrojet_AP.description |
-| I1639 | Ammo_13mmGyrojet_HP.label |
-| I1640 | Ammo_13mmGyrojet_HP.description |
-| I1641 | Bullet_13mmGyrojet_FMJ.label |
-| I1642 | Bullet_13mmGyrojet_AP.label |
-| I1643 | Bullet_13mmGyrojet_HP.label |
+| I1642 | Ammo_13mmGyrojet_FMJ.label |
+| I1643 | Ammo_13mmGyrojet_FMJ.description |
+| I1644 | Ammo_13mmGyrojet_AP.label |
+| I1645 | Ammo_13mmGyrojet_AP.description |
+| I1646 | Ammo_13mmGyrojet_HP.label |
+| I1647 | Ammo_13mmGyrojet_HP.description |
+| I1648 | Bullet_13mmGyrojet_FMJ.label |
+| I1649 | Bullet_13mmGyrojet_AP.label |
+| I1650 | Bullet_13mmGyrojet_HP.label |
 
 ### Verse.ThingDef / 14.5x114mmSoviet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1644 | Ammo_145x114mm_Sabot.label |
-| I1645 | Ammo_145x114mm_Sabot.description |
-| I1646 | Bullet_145x114mm_Sabot.label |
+| I1651 | Ammo_145x114mm_Sabot.label |
+| I1652 | Ammo_145x114mm_Sabot.description |
+| I1653 | Bullet_145x114mm_Sabot.label |
 
 ### Verse.ThingDef / 15.2x169mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1647 | Ammo_152x169mm_FMJ.label |
-| I1648 | Ammo_152x169mm_FMJ.description |
-| I1649 | Ammo_152x169mm_Incendiary.label |
-| I1650 | Ammo_152x169mm_Incendiary.description |
-| I1651 | Ammo_152x169mm_HE.label |
-| I1652 | Ammo_152x169mm_HE.description |
-| I1653 | Ammo_152x169mm_Sabot.label |
-| I1654 | Ammo_152x169mm_Sabot.description |
-| I1655 | Bullet_152x169mm_FMJ.label |
-| I1656 | Bullet_152x169mm_Incendiary.label |
-| I1657 | Bullet_152x169mm_HE.label |
-| I1658 | Bullet_152x169mm_Sabot.label |
+| I1654 | Ammo_152x169mm_FMJ.label |
+| I1655 | Ammo_152x169mm_FMJ.description |
+| I1656 | Ammo_152x169mm_Incendiary.label |
+| I1657 | Ammo_152x169mm_Incendiary.description |
+| I1658 | Ammo_152x169mm_HE.label |
+| I1659 | Ammo_152x169mm_HE.description |
+| I1660 | Ammo_152x169mm_Sabot.label |
+| I1661 | Ammo_152x169mm_Sabot.description |
+| I1662 | Bullet_152x169mm_FMJ.label |
+| I1663 | Bullet_152x169mm_Incendiary.label |
+| I1664 | Bullet_152x169mm_HE.label |
+| I1665 | Bullet_152x169mm_Sabot.label |
 
 ### Verse.ThingDef / 150mmMBTLAWMissile.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1659 | Bullet_150mmMBTLAWMissile.label |
+| I1666 | Bullet_150mmMBTLAWMissile.label |
 
 ### Verse.ThingDef / 2-Bore.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1660 | Ammo_2Bore_FMJ.label |
-| I1661 | Ammo_2Bore_FMJ.description |
-| I1662 | Ammo_2Bore_Incendiary.label |
-| I1663 | Ammo_2Bore_Incendiary.description |
-| I1664 | Ammo_2Bore_HE.label |
-| I1665 | Ammo_2Bore_HE.description |
-| I1666 | Ammo_2Bore_Sabot.label |
-| I1667 | Ammo_2Bore_Sabot.description |
-| I1668 | Bullet_2Bore_FMJ.label |
-| I1669 | Bullet_2Bore_Incendiary.label |
-| I1670 | Bullet_2Bore_HE.label |
-| I1671 | Bullet_2Bore_Sabot.label |
+| I1667 | Ammo_2Bore_FMJ.label |
+| I1668 | Ammo_2Bore_FMJ.description |
+| I1669 | Ammo_2Bore_Incendiary.label |
+| I1670 | Ammo_2Bore_Incendiary.description |
+| I1671 | Ammo_2Bore_HE.label |
+| I1672 | Ammo_2Bore_HE.description |
+| I1673 | Ammo_2Bore_Sabot.label |
+| I1674 | Ammo_2Bore_Sabot.description |
+| I1675 | Bullet_2Bore_FMJ.label |
+| I1676 | Bullet_2Bore_Incendiary.label |
+| I1677 | Bullet_2Bore_HE.label |
+| I1678 | Bullet_2Bore_Sabot.label |
 
 ### Verse.ThingDef / 20Gauge.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1672 | Ammo_20Gauge_Buck.label |
-| I1673 | Ammo_20Gauge_Buck.description |
-| I1674 | Ammo_20Gauge_Slug.label |
-| I1675 | Ammo_20Gauge_Slug.description |
-| I1676 | Ammo_20Gauge_Beanbag.label |
-| I1677 | Ammo_20Gauge_Beanbag.description |
-| I1678 | Ammo_20Gauge_ElectroSlug.label |
-| I1679 | Ammo_20Gauge_ElectroSlug.description |
-| I1680 | Bullet_20Gauge_Buck.label |
-| I1681 | Bullet_20Gauge_Slug.label |
-| I1682 | Bullet_20Gauge_Beanbag.label |
-| I1683 | Bullet_20Gauge_ElectroSlug.label |
+| I1679 | Ammo_20Gauge_Buck.label |
+| I1680 | Ammo_20Gauge_Buck.description |
+| I1681 | Ammo_20Gauge_Slug.label |
+| I1682 | Ammo_20Gauge_Slug.description |
+| I1683 | Ammo_20Gauge_Beanbag.label |
+| I1684 | Ammo_20Gauge_Beanbag.description |
+| I1685 | Ammo_20Gauge_ElectroSlug.label |
+| I1686 | Ammo_20Gauge_ElectroSlug.description |
+| I1687 | Bullet_20Gauge_Buck.label |
+| I1688 | Bullet_20Gauge_Slug.label |
+| I1689 | Bullet_20Gauge_Beanbag.label |
+| I1690 | Bullet_20Gauge_ElectroSlug.label |
 
 ### Verse.ThingDef / 20mmFliegerfaust.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1684 | Ammo_20mmFliegerfaust_HE.label |
-| I1685 | Ammo_20mmFliegerfaust_HE.description |
-| I1686 | Bullet_20mmFliegerfaust_HE.label |
+| I1691 | Ammo_20mmFliegerfaust_HE.label |
+| I1692 | Ammo_20mmFliegerfaust_HE.description |
+| I1693 | Bullet_20mmFliegerfaust_HE.label |
 
 ### Verse.ThingDef / 20x102mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1687 | Ammo_20x102mmNATO_FMJ.label |
-| I1688 | Ammo_20x102mmNATO_FMJ.description |
-| I1689 | Ammo_20x102mmNATO_Incendiary.label |
-| I1690 | Ammo_20x102mmNATO_Incendiary.description |
-| I1691 | Ammo_20x102mmNATO_HE.label |
-| I1692 | Ammo_20x102mmNATO_HE.description |
-| I1693 | Ammo_20x102mmNATO_Sabot.label |
-| I1694 | Ammo_20x102mmNATO_Sabot.description |
-| I1695 | Bullet_20x102mmNATO_FMJ.label |
-| I1696 | Bullet_20x102mmNATO_Incendiary.label |
-| I1697 | Bullet_20x102mmNATO_HE.label |
-| I1698 | Bullet_20x102mmNATO_Sabot.label |
+| I1694 | Ammo_20x102mmNATO_FMJ.label |
+| I1695 | Ammo_20x102mmNATO_FMJ.description |
+| I1696 | Ammo_20x102mmNATO_Incendiary.label |
+| I1697 | Ammo_20x102mmNATO_Incendiary.description |
+| I1698 | Ammo_20x102mmNATO_HE.label |
+| I1699 | Ammo_20x102mmNATO_HE.description |
+| I1700 | Ammo_20x102mmNATO_Sabot.label |
+| I1701 | Ammo_20x102mmNATO_Sabot.description |
+| I1702 | Bullet_20x102mmNATO_FMJ.label |
+| I1703 | Bullet_20x102mmNATO_Incendiary.label |
+| I1704 | Bullet_20x102mmNATO_HE.label |
+| I1705 | Bullet_20x102mmNATO_Sabot.label |
 
 ### Verse.ThingDef / 20x110mmHispano.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1699 | Ammo_20x110mmHispano_FMJ.label |
-| I1700 | Ammo_20x110mmHispano_FMJ.description |
-| I1701 | Ammo_20x110mmHispano_Incendiary.label |
-| I1702 | Ammo_20x110mmHispano_Incendiary.description |
-| I1703 | Ammo_20x110mmHispano_HE.label |
-| I1704 | Ammo_20x110mmHispano_HE.description |
-| I1705 | Ammo_20x110mmHispano_Sabot.label |
-| I1706 | Ammo_20x110mmHispano_Sabot.description |
-| I1707 | Bullet_20x110mmHispano_FMJ.label |
-| I1708 | Bullet_20x110mmHispano_Incendiary.label |
-| I1709 | Bullet_20x110mmHispano_HE.label |
-| I1710 | Bullet_20x110mmHispano_Sabot.label |
+| I1706 | Ammo_20x110mmHispano_FMJ.label |
+| I1707 | Ammo_20x110mmHispano_FMJ.description |
+| I1708 | Ammo_20x110mmHispano_Incendiary.label |
+| I1709 | Ammo_20x110mmHispano_Incendiary.description |
+| I1710 | Ammo_20x110mmHispano_HE.label |
+| I1711 | Ammo_20x110mmHispano_HE.description |
+| I1712 | Ammo_20x110mmHispano_Sabot.label |
+| I1713 | Ammo_20x110mmHispano_Sabot.description |
+| I1714 | Bullet_20x110mmHispano_FMJ.label |
+| I1715 | Bullet_20x110mmHispano_Incendiary.label |
+| I1716 | Bullet_20x110mmHispano_HE.label |
+| I1717 | Bullet_20x110mmHispano_Sabot.label |
 
 ### Verse.ThingDef / 20x128mmOerlikon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1711 | Ammo_20x128mmOerlikon_FMJ.label |
-| I1712 | Ammo_20x128mmOerlikon_FMJ.description |
-| I1713 | Ammo_20x128mmOerlikon_Incendiary.label |
-| I1714 | Ammo_20x128mmOerlikon_Incendiary.description |
-| I1715 | Ammo_20x128mmOerlikon_HE.label |
-| I1716 | Ammo_20x128mmOerlikon_HE.description |
-| I1717 | Ammo_20x128mmOerlikon_Sabot.label |
-| I1718 | Ammo_20x128mmOerlikon_Sabot.description |
-| I1719 | Bullet_20x128mmOerlikon_FMJ.label |
-| I1720 | Bullet_20x128mmOerlikon_Incendiary.label |
-| I1721 | Bullet_20x128mmOerlikon_HE.label |
-| I1722 | Bullet_20x128mmOerlikon_Sabot.label |
+| I1718 | Ammo_20x128mmOerlikon_FMJ.label |
+| I1719 | Ammo_20x128mmOerlikon_FMJ.description |
+| I1720 | Ammo_20x128mmOerlikon_Incendiary.label |
+| I1721 | Ammo_20x128mmOerlikon_Incendiary.description |
+| I1722 | Ammo_20x128mmOerlikon_HE.label |
+| I1723 | Ammo_20x128mmOerlikon_HE.description |
+| I1724 | Ammo_20x128mmOerlikon_Sabot.label |
+| I1725 | Ammo_20x128mmOerlikon_Sabot.description |
+| I1726 | Bullet_20x128mmOerlikon_FMJ.label |
+| I1727 | Bullet_20x128mmOerlikon_Incendiary.label |
+| I1728 | Bullet_20x128mmOerlikon_HE.label |
+| I1729 | Bullet_20x128mmOerlikon_Sabot.label |
 
 ### Verse.ThingDef / 20x138mmB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1723 | Ammo_20x138mmB_FMJ.label |
-| I1724 | Ammo_20x138mmB_FMJ.description |
-| I1725 | Ammo_20x138mmB_Incendiary.label |
-| I1726 | Ammo_20x138mmB_Incendiary.description |
-| I1727 | Ammo_20x138mmB_HE.label |
-| I1728 | Ammo_20x138mmB_HE.description |
-| I1729 | Ammo_20x138mmB_Sabot.label |
-| I1730 | Ammo_20x138mmB_Sabot.description |
-| I1731 | Bullet_20x138mmB_FMJ.label |
-| I1732 | Bullet_20x138mmB_Incendiary.label |
-| I1733 | Bullet_20x138mmB_HE.label |
-| I1734 | Bullet_20x138mmB_Sabot.label |
+| I1730 | Ammo_20x138mmB_FMJ.label |
+| I1731 | Ammo_20x138mmB_FMJ.description |
+| I1732 | Ammo_20x138mmB_Incendiary.label |
+| I1733 | Ammo_20x138mmB_Incendiary.description |
+| I1734 | Ammo_20x138mmB_HE.label |
+| I1735 | Ammo_20x138mmB_HE.description |
+| I1736 | Ammo_20x138mmB_Sabot.label |
+| I1737 | Ammo_20x138mmB_Sabot.description |
+| I1738 | Bullet_20x138mmB_FMJ.label |
+| I1739 | Bullet_20x138mmB_Incendiary.label |
+| I1740 | Bullet_20x138mmB_HE.label |
+| I1741 | Bullet_20x138mmB_Sabot.label |
 
 ### Verse.ThingDef / 20x42mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1735 | Ammo_20x42mmGrenade_HE.label |
-| I1736 | Ammo_20x42mmGrenade_HE.description |
-| I1737 | Ammo_20x42mmGrenade_EMP.label |
-| I1738 | Ammo_20x42mmGrenade_EMP.description |
-| I1739 | Ammo_20x42mmGrenade_Smoke.label |
-| I1740 | Ammo_20x42mmGrenade_Smoke.description |
-| I1741 | Bullet_20x42mmGrenade_HE.label |
-| I1742 | Bullet_20x42mmGrenade_EMP.label |
-| I1743 | Bullet_20x42mmGrenade_Smoke.label |
+| I1742 | Ammo_20x42mmGrenade_HE.label |
+| I1743 | Ammo_20x42mmGrenade_HE.description |
+| I1744 | Ammo_20x42mmGrenade_EMP.label |
+| I1745 | Ammo_20x42mmGrenade_EMP.description |
+| I1746 | Ammo_20x42mmGrenade_Smoke.label |
+| I1747 | Ammo_20x42mmGrenade_Smoke.description |
+| I1748 | Bullet_20x42mmGrenade_HE.label |
+| I1749 | Bullet_20x42mmGrenade_EMP.label |
+| I1750 | Bullet_20x42mmGrenade_Smoke.label |
 
 ### Verse.ThingDef / 20x82mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1744 | Ammo_20x82mmMauser_FMJ.label |
-| I1745 | Ammo_20x82mmMauser_FMJ.description |
-| I1746 | Ammo_20x82mmMauser_Incendiary.label |
-| I1747 | Ammo_20x82mmMauser_Incendiary.description |
-| I1748 | Ammo_20x82mmMauser_HE.label |
-| I1749 | Ammo_20x82mmMauser_HE.description |
-| I1750 | Ammo_20x82mmMauser_Sabot.label |
-| I1751 | Ammo_20x82mmMauser_Sabot.description |
-| I1752 | Bullet_20x82mmMauser_FMJ.label |
-| I1753 | Bullet_20x82mmMauser_Incendiary.label |
-| I1754 | Bullet_20x82mmMauser_HE.label |
-| I1755 | Bullet_20x82mmMauser_Sabot.label |
+| I1751 | Ammo_20x82mmMauser_FMJ.label |
+| I1752 | Ammo_20x82mmMauser_FMJ.description |
+| I1753 | Ammo_20x82mmMauser_Incendiary.label |
+| I1754 | Ammo_20x82mmMauser_Incendiary.description |
+| I1755 | Ammo_20x82mmMauser_HE.label |
+| I1756 | Ammo_20x82mmMauser_HE.description |
+| I1757 | Ammo_20x82mmMauser_Sabot.label |
+| I1758 | Ammo_20x82mmMauser_Sabot.description |
+| I1759 | Bullet_20x82mmMauser_FMJ.label |
+| I1760 | Bullet_20x82mmMauser_Incendiary.label |
+| I1761 | Bullet_20x82mmMauser_HE.label |
+| I1762 | Bullet_20x82mmMauser_Sabot.label |
 
 ### Verse.ThingDef / 20x99mmShVAK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1756 | Ammo_20x99mmRShVAK_FMJ.label |
-| I1757 | Ammo_20x99mmRShVAK_FMJ.description |
-| I1758 | Ammo_20x99mmRShVAK_Incendiary.label |
-| I1759 | Ammo_20x99mmRShVAK_Incendiary.description |
-| I1760 | Ammo_20x99mmRShVAK_HE.label |
-| I1761 | Ammo_20x99mmRShVAK_HE.description |
-| I1762 | Ammo_20x99mmRShVAK_Sabot.label |
-| I1763 | Ammo_20x99mmRShVAK_Sabot.description |
-| I1764 | Bullet_20x99mmRShVAK_FMJ.label |
-| I1765 | Bullet_20x99mmRShVAK_Incendiary.label |
-| I1766 | Bullet_20x99mmRShVAK_HE.label |
-| I1767 | Bullet_20x99mmRShVAK_Sabot.label |
+| I1763 | Ammo_20x99mmRShVAK_FMJ.label |
+| I1764 | Ammo_20x99mmRShVAK_FMJ.description |
+| I1765 | Ammo_20x99mmRShVAK_Incendiary.label |
+| I1766 | Ammo_20x99mmRShVAK_Incendiary.description |
+| I1767 | Ammo_20x99mmRShVAK_HE.label |
+| I1768 | Ammo_20x99mmRShVAK_HE.description |
+| I1769 | Ammo_20x99mmRShVAK_Sabot.label |
+| I1770 | Ammo_20x99mmRShVAK_Sabot.description |
+| I1771 | Bullet_20x99mmRShVAK_FMJ.label |
+| I1772 | Bullet_20x99mmRShVAK_Incendiary.label |
+| I1773 | Bullet_20x99mmRShVAK_HE.label |
+| I1774 | Bullet_20x99mmRShVAK_Sabot.label |
 
 ### Verse.ThingDef / 22LR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1768 | Ammo_22LR_FMJ.label |
-| I1769 | Ammo_22LR_FMJ.description |
-| I1770 | Ammo_22LR_AP.label |
-| I1771 | Ammo_22LR_AP.description |
-| I1772 | Ammo_22LR_HP.label |
-| I1773 | Ammo_22LR_HP.description |
-| I1774 | Bullet_22LR_FMJ.label |
-| I1775 | Bullet_22LR_AP.label |
-| I1776 | Bullet_22LR_HP.label |
+| I1775 | Ammo_22LR_FMJ.label |
+| I1776 | Ammo_22LR_FMJ.description |
+| I1777 | Ammo_22LR_AP.label |
+| I1778 | Ammo_22LR_AP.description |
+| I1779 | Ammo_22LR_HP.label |
+| I1780 | Ammo_22LR_HP.description |
+| I1781 | Bullet_22LR_FMJ.label |
+| I1782 | Bullet_22LR_AP.label |
+| I1783 | Bullet_22LR_HP.label |
 
 ### Verse.ThingDef / 22Short.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1777 | Ammo_22Short_FMJ.label |
-| I1778 | Ammo_22Short_FMJ.description |
-| I1779 | Ammo_22Short_AP.label |
-| I1780 | Ammo_22Short_AP.description |
-| I1781 | Ammo_22Short_HP.label |
-| I1782 | Ammo_22Short_HP.description |
-| I1783 | Bullet_22Short_FMJ.label |
-| I1784 | Bullet_22Short_AP.label |
-| I1785 | Bullet_22Short_HP.label |
+| I1784 | Ammo_22Short_FMJ.label |
+| I1785 | Ammo_22Short_FMJ.description |
+| I1786 | Ammo_22Short_AP.label |
+| I1787 | Ammo_22Short_AP.description |
+| I1788 | Ammo_22Short_HP.label |
+| I1789 | Ammo_22Short_HP.description |
+| I1790 | Bullet_22Short_FMJ.label |
+| I1791 | Bullet_22Short_AP.label |
+| I1792 | Bullet_22Short_HP.label |
 
 ### Verse.ThingDef / 23x75mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1786 | Ammo_23x75mmR_Buck.label |
-| I1787 | Ammo_23x75mmR_Buck.description |
-| I1788 | Ammo_23x75mmR_Slug.label |
-| I1789 | Ammo_23x75mmR_Slug.description |
-| I1790 | Ammo_23x75mmR_Beanbag.label |
-| I1791 | Ammo_23x75mmR_Beanbag.description |
-| I1792 | Ammo_23x75mmR_ElectroSlug.label |
-| I1793 | Ammo_23x75mmR_ElectroSlug.description |
-| I1794 | Bullet_23x75mmR_Buck.label |
-| I1795 | Bullet_23x75mmR_Slug.label |
-| I1796 | Bullet_23x75mmR_Beanbag.label |
-| I1797 | Bullet_23x75mmR_ElectroSlug.label |
+| I1793 | Ammo_23x75mmR_Buck.label |
+| I1794 | Ammo_23x75mmR_Buck.description |
+| I1795 | Ammo_23x75mmR_Slug.label |
+| I1796 | Ammo_23x75mmR_Slug.description |
+| I1797 | Ammo_23x75mmR_Beanbag.label |
+| I1798 | Ammo_23x75mmR_Beanbag.description |
+| I1799 | Ammo_23x75mmR_ElectroSlug.label |
+| I1800 | Ammo_23x75mmR_ElectroSlug.description |
+| I1801 | Bullet_23x75mmR_Buck.label |
+| I1802 | Bullet_23x75mmR_Slug.label |
+| I1803 | Bullet_23x75mmR_Beanbag.label |
+| I1804 | Bullet_23x75mmR_ElectroSlug.label |
 
 ### Verse.ThingDef / 25ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1798 | Ammo_25ACP_FMJ.label |
-| I1799 | Ammo_25ACP_FMJ.description |
-| I1800 | Ammo_25ACP_AP.label |
-| I1801 | Ammo_25ACP_AP.description |
-| I1802 | Ammo_25ACP_HP.label |
-| I1803 | Ammo_25ACP_HP.description |
-| I1804 | Bullet_25ACP_FMJ.label |
-| I1805 | Bullet_25ACP_AP.label |
-| I1806 | Bullet_25ACP_HP.label |
+| I1805 | Ammo_25ACP_FMJ.label |
+| I1806 | Ammo_25ACP_FMJ.description |
+| I1807 | Ammo_25ACP_AP.label |
+| I1808 | Ammo_25ACP_AP.description |
+| I1809 | Ammo_25ACP_HP.label |
+| I1810 | Ammo_25ACP_HP.description |
+| I1811 | Bullet_25ACP_FMJ.label |
+| I1812 | Bullet_25ACP_AP.label |
+| I1813 | Bullet_25ACP_HP.label |
 
 ### Verse.ThingDef / 25x137mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1807 | Ammo_25x137mmNATO_FMJ.label |
-| I1808 | Ammo_25x137mmNATO_FMJ.description |
-| I1809 | Ammo_25x137mmNATO_Incendiary.label |
-| I1810 | Ammo_25x137mmNATO_Incendiary.description |
-| I1811 | Ammo_25x137mmNATO_HE.label |
-| I1812 | Ammo_25x137mmNATO_HE.description |
-| I1813 | Ammo_25x137mmNATO_Sabot.label |
-| I1814 | Ammo_25x137mmNATO_Sabot.description |
-| I1815 | Bullet_25x137mmNATO_FMJ.label |
-| I1816 | Bullet_25x137mmNATO_Incendiary.label |
-| I1817 | Bullet_25x137mmNATO_HE.label |
-| I1818 | Bullet_25x137mmNATO_Sabot.label |
+| I1814 | Ammo_25x137mmNATO_FMJ.label |
+| I1815 | Ammo_25x137mmNATO_FMJ.description |
+| I1816 | Ammo_25x137mmNATO_Incendiary.label |
+| I1817 | Ammo_25x137mmNATO_Incendiary.description |
+| I1818 | Ammo_25x137mmNATO_HE.label |
+| I1819 | Ammo_25x137mmNATO_HE.description |
+| I1820 | Ammo_25x137mmNATO_Sabot.label |
+| I1821 | Ammo_25x137mmNATO_Sabot.description |
+| I1822 | Bullet_25x137mmNATO_FMJ.label |
+| I1823 | Bullet_25x137mmNATO_Incendiary.label |
+| I1824 | Bullet_25x137mmNATO_HE.label |
+| I1825 | Bullet_25x137mmNATO_Sabot.label |
 
 ### Verse.ThingDef / 25x40mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1819 | Ammo_25x40mmGrenade_Smoke.label |
-| I1820 | Ammo_25x40mmGrenade_Smoke.description |
-| I1821 | Bullet_25x40mmGrenade_Smoke.label |
+| I1826 | Ammo_25x40mmGrenade_Smoke.label |
+| I1827 | Ammo_25x40mmGrenade_Smoke.description |
+| I1828 | Bullet_25x40mmGrenade_Smoke.label |
 
 ### Verse.ThingDef / 25x59mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1822 | Ammo_25x59mmGrenade_HEAT.label |
-| I1823 | Ammo_25x59mmGrenade_HEAT.description |
-| I1824 | Ammo_25x59mmGrenade_HE.label |
-| I1825 | Ammo_25x59mmGrenade_HE.description |
-| I1826 | Ammo_25x59mmGrenade_EMP.label |
-| I1827 | Ammo_25x59mmGrenade_EMP.description |
-| I1828 | Ammo_25x59mmGrenade_Smoke.label |
-| I1829 | Ammo_25x59mmGrenade_Smoke.description |
-| I1830 | Bullet_25x59mmGrenade_HEAT.label |
-| I1831 | Bullet_25x59mmGrenade_HE.label |
-| I1832 | Bullet_25x59mmGrenade_EMP.label |
-| I1833 | Bullet_25x59mmGrenade_Smoke.label |
+| I1829 | Ammo_25x59mmGrenade_HEAT.label |
+| I1830 | Ammo_25x59mmGrenade_HEAT.description |
+| I1831 | Ammo_25x59mmGrenade_HE.label |
+| I1832 | Ammo_25x59mmGrenade_HE.description |
+| I1833 | Ammo_25x59mmGrenade_EMP.label |
+| I1834 | Ammo_25x59mmGrenade_EMP.description |
+| I1835 | Ammo_25x59mmGrenade_Smoke.label |
+| I1836 | Ammo_25x59mmGrenade_Smoke.description |
+| I1837 | Bullet_25x59mmGrenade_HEAT.label |
+| I1838 | Bullet_25x59mmGrenade_HE.label |
+| I1839 | Bullet_25x59mmGrenade_EMP.label |
+| I1840 | Bullet_25x59mmGrenade_Smoke.label |
 
 ### Verse.ThingDef / 28cmSpgr.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1834 | Ammo_28cmSpgrShell_HE.label |
-| I1835 | Ammo_28cmSpgrShell_HE.description |
-| I1836 | Bullet_28cmSpgrShell_HE.label |
+| I1841 | Ammo_28cmSpgrShell_HE.label |
+| I1842 | Ammo_28cmSpgrShell_HE.description |
+| I1843 | Bullet_28cmSpgrShell_HE.label |
 
 ### Verse.ThingDef / 3006Springfield.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1837 | Ammo_3006Springfield_FMJ.label |
-| I1838 | Ammo_3006Springfield_FMJ.description |
-| I1839 | Ammo_3006Springfield_AP.label |
-| I1840 | Ammo_3006Springfield_AP.description |
-| I1841 | Ammo_3006Springfield_HP.label |
-| I1842 | Ammo_3006Springfield_HP.description |
-| I1843 | Ammo_3006Springfield_Incendiary.label |
-| I1844 | Ammo_3006Springfield_Incendiary.description |
-| I1845 | Ammo_3006Springfield_HE.label |
-| I1846 | Ammo_3006Springfield_HE.description |
-| I1847 | Ammo_3006Springfield_Sabot.label |
-| I1848 | Ammo_3006Springfield_Sabot.description |
-| I1849 | Bullet_3006Springfield_FMJ.label |
-| I1850 | Bullet_3006Springfield_AP.label |
-| I1851 | Bullet_3006Springfield_HP.label |
-| I1852 | Bullet_3006Springfield_Incendiary.label |
-| I1853 | Bullet_3006Springfield_HE.label |
-| I1854 | Bullet_3006Springfield_Sabot.label |
+| I1844 | Ammo_3006Springfield_FMJ.label |
+| I1845 | Ammo_3006Springfield_FMJ.description |
+| I1846 | Ammo_3006Springfield_AP.label |
+| I1847 | Ammo_3006Springfield_AP.description |
+| I1848 | Ammo_3006Springfield_HP.label |
+| I1849 | Ammo_3006Springfield_HP.description |
+| I1850 | Ammo_3006Springfield_Incendiary.label |
+| I1851 | Ammo_3006Springfield_Incendiary.description |
+| I1852 | Ammo_3006Springfield_HE.label |
+| I1853 | Ammo_3006Springfield_HE.description |
+| I1854 | Ammo_3006Springfield_Sabot.label |
+| I1855 | Ammo_3006Springfield_Sabot.description |
+| I1856 | Bullet_3006Springfield_FMJ.label |
+| I1857 | Bullet_3006Springfield_AP.label |
+| I1858 | Bullet_3006Springfield_HP.label |
+| I1859 | Bullet_3006Springfield_Incendiary.label |
+| I1860 | Bullet_3006Springfield_HE.label |
+| I1861 | Bullet_3006Springfield_Sabot.label |
 
 ### Verse.ThingDef / 300AACBlackout.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1855 | Ammo_300AACBlackout_FMJ.label |
-| I1856 | Ammo_300AACBlackout_FMJ.description |
-| I1857 | Ammo_300AACBlackout_AP.label |
-| I1858 | Ammo_300AACBlackout_AP.description |
-| I1859 | Ammo_300AACBlackout_HP.label |
-| I1860 | Ammo_300AACBlackout_HP.description |
-| I1861 | Ammo_300AACBlackout_Incendiary.label |
-| I1862 | Ammo_300AACBlackout_Incendiary.description |
-| I1863 | Ammo_300AACBlackout_HE.label |
-| I1864 | Ammo_300AACBlackout_HE.description |
-| I1865 | Ammo_300AACBlackout_Sabot.label |
-| I1866 | Ammo_300AACBlackout_Sabot.description |
-| I1867 | Bullet_300AACBlackout_FMJ.label |
-| I1868 | Bullet_300AACBlackout_AP.label |
-| I1869 | Bullet_300AACBlackout_HP.label |
-| I1870 | Bullet_300AACBlackout_Incendiary.label |
-| I1871 | Bullet_300AACBlackout_HE.label |
-| I1872 | Bullet_300AACBlackout_Sabot.label |
+| I1862 | Ammo_300AACBlackout_FMJ.label |
+| I1863 | Ammo_300AACBlackout_FMJ.description |
+| I1864 | Ammo_300AACBlackout_AP.label |
+| I1865 | Ammo_300AACBlackout_AP.description |
+| I1866 | Ammo_300AACBlackout_HP.label |
+| I1867 | Ammo_300AACBlackout_HP.description |
+| I1868 | Ammo_300AACBlackout_Incendiary.label |
+| I1869 | Ammo_300AACBlackout_Incendiary.description |
+| I1870 | Ammo_300AACBlackout_HE.label |
+| I1871 | Ammo_300AACBlackout_HE.description |
+| I1872 | Ammo_300AACBlackout_Sabot.label |
+| I1873 | Ammo_300AACBlackout_Sabot.description |
+| I1874 | Bullet_300AACBlackout_FMJ.label |
+| I1875 | Bullet_300AACBlackout_AP.label |
+| I1876 | Bullet_300AACBlackout_HP.label |
+| I1877 | Bullet_300AACBlackout_Incendiary.label |
+| I1878 | Bullet_300AACBlackout_HE.label |
+| I1879 | Bullet_300AACBlackout_Sabot.label |
 
 ### Verse.ThingDef / 300WinchesterMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1873 | Ammo_300WinchesterMagnum_FMJ.label |
-| I1874 | Ammo_300WinchesterMagnum_FMJ.description |
-| I1875 | Ammo_300WinchesterMagnum_Incendiary.label |
-| I1876 | Ammo_300WinchesterMagnum_Incendiary.description |
-| I1877 | Ammo_300WinchesterMagnum_HE.label |
-| I1878 | Ammo_300WinchesterMagnum_HE.description |
-| I1879 | Ammo_300WinchesterMagnum_Sabot.label |
-| I1880 | Ammo_300WinchesterMagnum_Sabot.description |
-| I1881 | Bullet_300WinchesterMagnum_FMJ.label |
-| I1882 | Bullet_300WinchesterMagnum_Incendiary.label |
-| I1883 | Bullet_300WinchesterMagnum_HE.label |
-| I1884 | Bullet_300WinchesterMagnum_Sabot.label |
+| I1880 | Ammo_300WinchesterMagnum_FMJ.label |
+| I1881 | Ammo_300WinchesterMagnum_FMJ.description |
+| I1882 | Ammo_300WinchesterMagnum_Incendiary.label |
+| I1883 | Ammo_300WinchesterMagnum_Incendiary.description |
+| I1884 | Ammo_300WinchesterMagnum_HE.label |
+| I1885 | Ammo_300WinchesterMagnum_HE.description |
+| I1886 | Ammo_300WinchesterMagnum_Sabot.label |
+| I1887 | Ammo_300WinchesterMagnum_Sabot.description |
+| I1888 | Bullet_300WinchesterMagnum_FMJ.label |
+| I1889 | Bullet_300WinchesterMagnum_Incendiary.label |
+| I1890 | Bullet_300WinchesterMagnum_HE.label |
+| I1891 | Bullet_300WinchesterMagnum_Sabot.label |
 
 ### Verse.ThingDef / 303British.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1885 | Ammo_303British_Incendiary.label |
-| I1886 | Ammo_303British_Incendiary.description |
-| I1887 | Ammo_303British_HE.label |
-| I1888 | Ammo_303British_HE.description |
-| I1889 | Ammo_303British_Sabot.label |
-| I1890 | Ammo_303British_Sabot.description |
-| I1891 | Bullet_303British_Incendiary.label |
-| I1892 | Bullet_303British_HE.label |
-| I1893 | Bullet_303British_Sabot.label |
+| I1892 | Ammo_303British_Incendiary.label |
+| I1893 | Ammo_303British_Incendiary.description |
+| I1894 | Ammo_303British_HE.label |
+| I1895 | Ammo_303British_HE.description |
+| I1896 | Ammo_303British_Sabot.label |
+| I1897 | Ammo_303British_Sabot.description |
+| I1898 | Bullet_303British_Incendiary.label |
+| I1899 | Bullet_303British_HE.label |
+| I1900 | Bullet_303British_Sabot.label |
 
 ### Verse.ThingDef / 30Carbine.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1894 | Ammo_30Carbine_FMJ.label |
-| I1895 | Ammo_30Carbine_FMJ.description |
-| I1896 | Ammo_30Carbine_AP.label |
-| I1897 | Ammo_30Carbine_AP.description |
-| I1898 | Ammo_30Carbine_HP.label |
-| I1899 | Ammo_30Carbine_HP.description |
-| I1900 | Ammo_30Carbine_Incendiary.label |
-| I1901 | Ammo_30Carbine_Incendiary.description |
-| I1902 | Ammo_30Carbine_HE.label |
-| I1903 | Ammo_30Carbine_HE.description |
-| I1904 | Ammo_30Carbine_Sabot.label |
-| I1905 | Ammo_30Carbine_Sabot.description |
-| I1906 | Bullet_30Carbine_FMJ.label |
-| I1907 | Bullet_30Carbine_AP.label |
-| I1908 | Bullet_30Carbine_HP.label |
-| I1909 | Bullet_30Carbine_Incendiary.label |
-| I1910 | Bullet_30Carbine_HE.label |
-| I1911 | Bullet_30Carbine_Sabot.label |
+| I1901 | Ammo_30Carbine_FMJ.label |
+| I1902 | Ammo_30Carbine_FMJ.description |
+| I1903 | Ammo_30Carbine_AP.label |
+| I1904 | Ammo_30Carbine_AP.description |
+| I1905 | Ammo_30Carbine_HP.label |
+| I1906 | Ammo_30Carbine_HP.description |
+| I1907 | Ammo_30Carbine_Incendiary.label |
+| I1908 | Ammo_30Carbine_Incendiary.description |
+| I1909 | Ammo_30Carbine_HE.label |
+| I1910 | Ammo_30Carbine_HE.description |
+| I1911 | Ammo_30Carbine_Sabot.label |
+| I1912 | Ammo_30Carbine_Sabot.description |
+| I1913 | Bullet_30Carbine_FMJ.label |
+| I1914 | Bullet_30Carbine_AP.label |
+| I1915 | Bullet_30Carbine_HP.label |
+| I1916 | Bullet_30Carbine_Incendiary.label |
+| I1917 | Bullet_30Carbine_HE.label |
+| I1918 | Bullet_30Carbine_Sabot.label |
 
 ### Verse.ThingDef / 30x173mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1912 | Ammo_30x173mmNATO_FMJ.label |
-| I1913 | Ammo_30x173mmNATO_FMJ.description |
-| I1914 | Ammo_30x173mmNATO_Incendiary.label |
-| I1915 | Ammo_30x173mmNATO_Incendiary.description |
-| I1916 | Ammo_30x173mmNATO_HE.label |
-| I1917 | Ammo_30x173mmNATO_HE.description |
-| I1918 | Ammo_30x173mmNATO_Sabot.label |
-| I1919 | Ammo_30x173mmNATO_Sabot.description |
-| I1920 | Bullet_30x173mmNATO_FMJ.label |
-| I1921 | Bullet_30x173mmNATO_Incendiary.label |
-| I1922 | Bullet_30x173mmNATO_HE.label |
-| I1923 | Bullet_30x173mmNATO_Sabot.label |
+| I1919 | Ammo_30x173mmNATO_FMJ.label |
+| I1920 | Ammo_30x173mmNATO_FMJ.description |
+| I1921 | Ammo_30x173mmNATO_Incendiary.label |
+| I1922 | Ammo_30x173mmNATO_Incendiary.description |
+| I1923 | Ammo_30x173mmNATO_HE.label |
+| I1924 | Ammo_30x173mmNATO_HE.description |
+| I1925 | Ammo_30x173mmNATO_Sabot.label |
+| I1926 | Ammo_30x173mmNATO_Sabot.description |
+| I1927 | Bullet_30x173mmNATO_FMJ.label |
+| I1928 | Bullet_30x173mmNATO_Incendiary.label |
+| I1929 | Bullet_30x173mmNATO_HE.label |
+| I1930 | Bullet_30x173mmNATO_Sabot.label |
 
 ### Verse.ThingDef / 32ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1924 | Ammo_32ACP_FMJ.label |
-| I1925 | Ammo_32ACP_FMJ.description |
-| I1926 | Ammo_32ACP_AP.label |
-| I1927 | Ammo_32ACP_AP.description |
-| I1928 | Ammo_32ACP_HP.label |
-| I1929 | Ammo_32ACP_HP.description |
-| I1930 | Bullet_32ACP_FMJ.label |
-| I1931 | Bullet_32ACP_AP.label |
-| I1932 | Bullet_32ACP_HP.label |
+| I1931 | Ammo_32ACP_FMJ.label |
+| I1932 | Ammo_32ACP_FMJ.description |
+| I1933 | Ammo_32ACP_AP.label |
+| I1934 | Ammo_32ACP_AP.description |
+| I1935 | Ammo_32ACP_HP.label |
+| I1936 | Ammo_32ACP_HP.description |
+| I1937 | Bullet_32ACP_FMJ.label |
+| I1938 | Bullet_32ACP_AP.label |
+| I1939 | Bullet_32ACP_HP.label |
 
 ### Verse.ThingDef / 338LapuaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1933 | Ammo_338Lapua_FMJ.label |
-| I1934 | Ammo_338Lapua_FMJ.description |
-| I1935 | Ammo_338Lapua_Incendiary.label |
-| I1936 | Ammo_338Lapua_Incendiary.description |
-| I1937 | Ammo_338Lapua_HE.label |
-| I1938 | Ammo_338Lapua_HE.description |
-| I1939 | Ammo_338Lapua_Sabot.label |
-| I1940 | Ammo_338Lapua_Sabot.description |
-| I1941 | Bullet_338Lapua_FMJ.label |
-| I1942 | Bullet_338Lapua_Incendiary.label |
-| I1943 | Bullet_338Lapua_HE.label |
-| I1944 | Bullet_338Lapua_Sabot.label |
+| I1940 | Ammo_338Lapua_FMJ.label |
+| I1941 | Ammo_338Lapua_FMJ.description |
+| I1942 | Ammo_338Lapua_Incendiary.label |
+| I1943 | Ammo_338Lapua_Incendiary.description |
+| I1944 | Ammo_338Lapua_HE.label |
+| I1945 | Ammo_338Lapua_HE.description |
+| I1946 | Ammo_338Lapua_Sabot.label |
+| I1947 | Ammo_338Lapua_Sabot.description |
+| I1948 | Bullet_338Lapua_FMJ.label |
+| I1949 | Bullet_338Lapua_Incendiary.label |
+| I1950 | Bullet_338Lapua_HE.label |
+| I1951 | Bullet_338Lapua_Sabot.label |
 
 ### Verse.ThingDef / 338NormaMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1945 | Ammo_338Norma_FMJ.label |
-| I1946 | Ammo_338Norma_FMJ.description |
-| I1947 | Ammo_338Norma_Incendiary.label |
-| I1948 | Ammo_338Norma_Incendiary.description |
-| I1949 | Ammo_338Norma_HE.label |
-| I1950 | Ammo_338Norma_HE.description |
-| I1951 | Ammo_338Norma_Sabot.label |
-| I1952 | Ammo_338Norma_Sabot.description |
-| I1953 | Bullet_338Norma_FMJ.label |
-| I1954 | Bullet_338Norma_Incendiary.label |
-| I1955 | Bullet_338Norma_HE.label |
-| I1956 | Bullet_338Norma_Sabot.label |
+| I1952 | Ammo_338Norma_FMJ.label |
+| I1953 | Ammo_338Norma_FMJ.description |
+| I1954 | Ammo_338Norma_Incendiary.label |
+| I1955 | Ammo_338Norma_Incendiary.description |
+| I1956 | Ammo_338Norma_HE.label |
+| I1957 | Ammo_338Norma_HE.description |
+| I1958 | Ammo_338Norma_Sabot.label |
+| I1959 | Ammo_338Norma_Sabot.description |
+| I1960 | Bullet_338Norma_FMJ.label |
+| I1961 | Bullet_338Norma_Incendiary.label |
+| I1962 | Bullet_338Norma_HE.label |
+| I1963 | Bullet_338Norma_Sabot.label |
 
 ### Verse.ThingDef / 357Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1957 | Ammo_357Magnum_FMJ.label |
-| I1958 | Ammo_357Magnum_FMJ.description |
-| I1959 | Ammo_357Magnum_AP.label |
-| I1960 | Ammo_357Magnum_AP.description |
-| I1961 | Ammo_357Magnum_HP.label |
-| I1962 | Ammo_357Magnum_HP.description |
-| I1963 | Bullet_357Magnum_FMJ.label |
-| I1964 | Bullet_357Magnum_AP.label |
-| I1965 | Bullet_357Magnum_HP.label |
+| I1964 | Ammo_357Magnum_FMJ.label |
+| I1965 | Ammo_357Magnum_FMJ.description |
+| I1966 | Ammo_357Magnum_AP.label |
+| I1967 | Ammo_357Magnum_AP.description |
+| I1968 | Ammo_357Magnum_HP.label |
+| I1969 | Ammo_357Magnum_HP.description |
+| I1970 | Bullet_357Magnum_FMJ.label |
+| I1971 | Bullet_357Magnum_AP.label |
+| I1972 | Bullet_357Magnum_HP.label |
 
 ### Verse.ThingDef / 357SIG.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1966 | Ammo_357SIG_FMJ.label |
-| I1967 | Ammo_357SIG_FMJ.description |
-| I1968 | Ammo_357SIG_AP.label |
-| I1969 | Ammo_357SIG_AP.description |
-| I1970 | Ammo_357SIG_HP.label |
-| I1971 | Ammo_357SIG_HP.description |
-| I1972 | Bullet_357SIG_FMJ.label |
-| I1973 | Bullet_357SIG_AP.label |
-| I1974 | Bullet_357SIG_HP.label |
+| I1973 | Ammo_357SIG_FMJ.label |
+| I1974 | Ammo_357SIG_FMJ.description |
+| I1975 | Ammo_357SIG_AP.label |
+| I1976 | Ammo_357SIG_AP.description |
+| I1977 | Ammo_357SIG_HP.label |
+| I1978 | Ammo_357SIG_HP.description |
+| I1979 | Bullet_357SIG_FMJ.label |
+| I1980 | Bullet_357SIG_AP.label |
+| I1981 | Bullet_357SIG_HP.label |
 
 ### Verse.ThingDef / 35x32mmSRGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1975 | Ammo_35x32mmSRGrenade_HE.label |
-| I1976 | Ammo_35x32mmSRGrenade_HE.description |
-| I1977 | Ammo_35x32mmSRGrenade_EMP.label |
-| I1978 | Ammo_35x32mmSRGrenade_EMP.description |
-| I1979 | Ammo_35x32mmSRGrenade_Smoke.label |
-| I1980 | Ammo_35x32mmSRGrenade_Smoke.description |
-| I1981 | Bullet_35x32mmSRGrenade_HE.label |
-| I1982 | Bullet_35x32mmSRGrenade_EMP.label |
-| I1983 | Bullet_35x32mmSRGrenade_Smoke.label |
+| I1982 | Ammo_35x32mmSRGrenade_HE.label |
+| I1983 | Ammo_35x32mmSRGrenade_HE.description |
+| I1984 | Ammo_35x32mmSRGrenade_EMP.label |
+| I1985 | Ammo_35x32mmSRGrenade_EMP.description |
+| I1986 | Ammo_35x32mmSRGrenade_Smoke.label |
+| I1987 | Ammo_35x32mmSRGrenade_Smoke.description |
+| I1988 | Bullet_35x32mmSRGrenade_HE.label |
+| I1989 | Bullet_35x32mmSRGrenade_EMP.label |
+| I1990 | Bullet_35x32mmSRGrenade_Smoke.label |
 
 ### Verse.ThingDef / 380ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1984 | Ammo_380ACP_FMJ.label |
-| I1985 | Ammo_380ACP_FMJ.description |
-| I1986 | Ammo_380ACP_AP.label |
-| I1987 | Ammo_380ACP_AP.description |
-| I1988 | Ammo_380ACP_HP.label |
-| I1989 | Ammo_380ACP_HP.description |
-| I1990 | Bullet_380ACP_FMJ.label |
-| I1991 | Bullet_380ACP_AP.label |
-| I1992 | Bullet_380ACP_HP.label |
+| I1991 | Ammo_380ACP_FMJ.label |
+| I1992 | Ammo_380ACP_FMJ.description |
+| I1993 | Ammo_380ACP_AP.label |
+| I1994 | Ammo_380ACP_AP.description |
+| I1995 | Ammo_380ACP_HP.label |
+| I1996 | Ammo_380ACP_HP.description |
+| I1997 | Bullet_380ACP_FMJ.label |
+| I1998 | Bullet_380ACP_AP.label |
+| I1999 | Bullet_380ACP_HP.label |
 
 ### Verse.ThingDef / 38ACP.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1993 | Ammo_38ACP_FMJ.label |
-| I1994 | Ammo_38ACP_FMJ.description |
-| I1995 | Ammo_38ACP_AP.label |
-| I1996 | Ammo_38ACP_AP.description |
-| I1997 | Ammo_38ACP_HP.label |
-| I1998 | Ammo_38ACP_HP.description |
-| I1999 | Bullet_38ACP_FMJ.label |
-| I2000 | Bullet_38ACP_AP.label |
-| I2001 | Bullet_38ACP_HP.label |
+| I2000 | Ammo_38ACP_FMJ.label |
+| I2001 | Ammo_38ACP_FMJ.description |
+| I2002 | Ammo_38ACP_AP.label |
+| I2003 | Ammo_38ACP_AP.description |
+| I2004 | Ammo_38ACP_HP.label |
+| I2005 | Ammo_38ACP_HP.description |
+| I2006 | Bullet_38ACP_FMJ.label |
+| I2007 | Bullet_38ACP_AP.label |
+| I2008 | Bullet_38ACP_HP.label |
 
 ### Verse.ThingDef / 38Special.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2002 | Ammo_38Special_FMJ.label |
-| I2003 | Ammo_38Special_FMJ.description |
-| I2004 | Ammo_38Special_AP.label |
-| I2005 | Ammo_38Special_AP.description |
-| I2006 | Ammo_38Special_HP.label |
-| I2007 | Ammo_38Special_HP.description |
-| I2008 | Bullet_38Special_FMJ.label |
-| I2009 | Bullet_38Special_AP.label |
-| I2010 | Bullet_38Special_HP.label |
+| I2009 | Ammo_38Special_FMJ.label |
+| I2010 | Ammo_38Special_FMJ.description |
+| I2011 | Ammo_38Special_AP.label |
+| I2012 | Ammo_38Special_AP.description |
+| I2013 | Ammo_38Special_HP.label |
+| I2014 | Ammo_38Special_HP.description |
+| I2015 | Bullet_38Special_FMJ.label |
+| I2016 | Bullet_38Special_AP.label |
+| I2017 | Bullet_38Special_HP.label |
 
 ### Verse.ThingDef / 408CheyenneTactical.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2011 | Ammo_408CheyenneTactical_FMJ.label |
-| I2012 | Ammo_408CheyenneTactical_FMJ.description |
-| I2013 | Ammo_408CheyenneTactical_Incendiary.label |
-| I2014 | Ammo_408CheyenneTactical_Incendiary.description |
-| I2015 | Ammo_408CheyenneTactical_HE.label |
-| I2016 | Ammo_408CheyenneTactical_HE.description |
-| I2017 | Ammo_408CheyenneTactical_Sabot.label |
-| I2018 | Ammo_408CheyenneTactical_Sabot.description |
-| I2019 | Bullet_408CheyenneTactical_FMJ.label |
-| I2020 | Bullet_408CheyenneTactical_Incendiary.label |
-| I2021 | Bullet_408CheyenneTactical_HE.label |
-| I2022 | Bullet_408CheyenneTactical_Sabot.label |
+| I2018 | Ammo_408CheyenneTactical_FMJ.label |
+| I2019 | Ammo_408CheyenneTactical_FMJ.description |
+| I2020 | Ammo_408CheyenneTactical_Incendiary.label |
+| I2021 | Ammo_408CheyenneTactical_Incendiary.description |
+| I2022 | Ammo_408CheyenneTactical_HE.label |
+| I2023 | Ammo_408CheyenneTactical_HE.description |
+| I2024 | Ammo_408CheyenneTactical_Sabot.label |
+| I2025 | Ammo_408CheyenneTactical_Sabot.description |
+| I2026 | Bullet_408CheyenneTactical_FMJ.label |
+| I2027 | Bullet_408CheyenneTactical_Incendiary.label |
+| I2028 | Bullet_408CheyenneTactical_HE.label |
+| I2029 | Bullet_408CheyenneTactical_Sabot.label |
 
 ### Verse.ThingDef / 40SW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2023 | Ammo_40SW_FMJ.label |
-| I2024 | Ammo_40SW_FMJ.description |
-| I2025 | Ammo_40SW_AP.label |
-| I2026 | Ammo_40SW_AP.description |
-| I2027 | Ammo_40SW_HP.label |
-| I2028 | Ammo_40SW_HP.description |
-| I2029 | Bullet_40SW_FMJ.label |
-| I2030 | Bullet_40SW_AP.label |
-| I2031 | Bullet_40SW_HP.label |
+| I2030 | Ammo_40SW_FMJ.label |
+| I2031 | Ammo_40SW_FMJ.description |
+| I2032 | Ammo_40SW_AP.label |
+| I2033 | Ammo_40SW_AP.description |
+| I2034 | Ammo_40SW_HP.label |
+| I2035 | Ammo_40SW_HP.description |
+| I2036 | Bullet_40SW_FMJ.label |
+| I2037 | Bullet_40SW_AP.label |
+| I2038 | Bullet_40SW_HP.label |
 
 ### Verse.ThingDef / 40x365mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2032 | Ammo_40x365mmBofors_HE.label |
-| I2033 | Ammo_40x365mmBofors_HE.description |
-| I2034 | Ammo_40x365mmBofors_AP.label |
-| I2035 | Ammo_40x365mmBofors_AP.description |
-| I2036 | Bullet_40x365mmBofors_HE.label |
-| I2037 | Bullet_40x365mmBofors_AP.label |
+| I2039 | Ammo_40x365mmBofors_HE.label |
+| I2040 | Ammo_40x365mmBofors_HE.description |
+| I2041 | Ammo_40x365mmBofors_AP.label |
+| I2042 | Ammo_40x365mmBofors_AP.description |
+| I2043 | Bullet_40x365mmBofors_HE.label |
+| I2044 | Bullet_40x365mmBofors_AP.label |
 
 ### Verse.ThingDef / 40x47mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2038 | Ammo_40x47mmGrenade_HE.label |
-| I2039 | Ammo_40x47mmGrenade_HE.description |
-| I2040 | Ammo_40x47mmGrenade_EMP.label |
-| I2041 | Ammo_40x47mmGrenade_EMP.description |
-| I2042 | Ammo_40x47mmGrenade_Smoke.label |
-| I2043 | Ammo_40x47mmGrenade_Smoke.description |
-| I2044 | Bullet_40x47mmGrenade_HE.label |
-| I2045 | Bullet_40x47mmGrenade_EMP.label |
-| I2046 | Bullet_40x47mmGrenade_Smoke.label |
+| I2045 | Ammo_40x47mmGrenade_HE.label |
+| I2046 | Ammo_40x47mmGrenade_HE.description |
+| I2047 | Ammo_40x47mmGrenade_EMP.label |
+| I2048 | Ammo_40x47mmGrenade_EMP.description |
+| I2049 | Ammo_40x47mmGrenade_Smoke.label |
+| I2050 | Ammo_40x47mmGrenade_Smoke.description |
+| I2051 | Bullet_40x47mmGrenade_HE.label |
+| I2052 | Bullet_40x47mmGrenade_EMP.label |
+| I2053 | Bullet_40x47mmGrenade_Smoke.label |
 
 ### Verse.ThingDef / 40x53mmGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2047 | Ammo_40x53mmGrenade_HE.label |
-| I2048 | Ammo_40x53mmGrenade_HE.description |
-| I2049 | Ammo_40x53mmGrenade_EMP.label |
-| I2050 | Ammo_40x53mmGrenade_EMP.description |
-| I2051 | Ammo_40x53mmGrenade_Smoke.label |
-| I2052 | Ammo_40x53mmGrenade_Smoke.description |
-| I2053 | Bullet_40x53mmGrenade_HE.label |
-| I2054 | Bullet_40x53mmGrenade_EMP.label |
-| I2055 | Bullet_40x53mmGrenade_Smoke.label |
+| I2054 | Ammo_40x53mmGrenade_HE.label |
+| I2055 | Ammo_40x53mmGrenade_HE.description |
+| I2056 | Ammo_40x53mmGrenade_EMP.label |
+| I2057 | Ammo_40x53mmGrenade_EMP.description |
+| I2058 | Ammo_40x53mmGrenade_Smoke.label |
+| I2059 | Ammo_40x53mmGrenade_Smoke.description |
+| I2060 | Bullet_40x53mmGrenade_HE.label |
+| I2061 | Bullet_40x53mmGrenade_EMP.label |
+| I2062 | Bullet_40x53mmGrenade_Smoke.label |
 
 ### Verse.ThingDef / 40x53mmVOG25Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2056 | Ammo_40x53mmVOG25Grenade_HE.label |
-| I2057 | Ammo_40x53mmVOG25Grenade_HE.description |
-| I2058 | Ammo_40x53mmVOG25Grenade_EMP.label |
-| I2059 | Ammo_40x53mmVOG25Grenade_EMP.description |
-| I2060 | Ammo_40x53mmVOG25Grenade_Smoke.label |
-| I2061 | Ammo_40x53mmVOG25Grenade_Smoke.description |
-| I2062 | Bullet_40x53mmVOG25Grenade_HE.label |
-| I2063 | Bullet_40x53mmVOG25Grenade_EMP.label |
-| I2064 | Bullet_40x53mmVOG25Grenade_Smoke.label |
+| I2063 | Ammo_40x53mmVOG25Grenade_HE.label |
+| I2064 | Ammo_40x53mmVOG25Grenade_HE.description |
+| I2065 | Ammo_40x53mmVOG25Grenade_EMP.label |
+| I2066 | Ammo_40x53mmVOG25Grenade_EMP.description |
+| I2067 | Ammo_40x53mmVOG25Grenade_Smoke.label |
+| I2068 | Ammo_40x53mmVOG25Grenade_Smoke.description |
+| I2069 | Bullet_40x53mmVOG25Grenade_HE.label |
+| I2070 | Bullet_40x53mmVOG25Grenade_EMP.label |
+| I2071 | Bullet_40x53mmVOG25Grenade_Smoke.label |
 
 ### Verse.ThingDef / 410Bore.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2065 | Ammo_410Bore_Buck.label |
-| I2066 | Ammo_410Bore_Buck.description |
-| I2067 | Bullet_410Bore_Buck.label |
+| I2072 | Ammo_410Bore_Buck.label |
+| I2073 | Ammo_410Bore_Buck.description |
+| I2074 | Bullet_410Bore_Buck.label |
 
 ### Verse.ThingDef / 41Rimfire.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2068 | Ammo_41Rimfire_FMJ.label |
-| I2069 | Ammo_41Rimfire_FMJ.description |
-| I2070 | Ammo_41Rimfire_AP.label |
-| I2071 | Ammo_41Rimfire_AP.description |
-| I2072 | Ammo_41Rimfire_HP.label |
-| I2073 | Ammo_41Rimfire_HP.description |
-| I2074 | Bullet_41Rimfire_FMJ.label |
-| I2075 | Bullet_41Rimfire_AP.label |
-| I2076 | Bullet_41Rimfire_HP.label |
+| I2075 | Ammo_41Rimfire_FMJ.label |
+| I2076 | Ammo_41Rimfire_FMJ.description |
+| I2077 | Ammo_41Rimfire_AP.label |
+| I2078 | Ammo_41Rimfire_AP.description |
+| I2079 | Ammo_41Rimfire_HP.label |
+| I2080 | Ammo_41Rimfire_HP.description |
+| I2081 | Bullet_41Rimfire_FMJ.label |
+| I2082 | Bullet_41Rimfire_AP.label |
+| I2083 | Bullet_41Rimfire_HP.label |
 
 ### Verse.ThingDef / 44-40Winchester.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2077 | Ammo_44-40Winchester_FMJ.label |
-| I2078 | Ammo_44-40Winchester_FMJ.description |
-| I2079 | Ammo_44-40Winchester_AP.label |
-| I2080 | Ammo_44-40Winchester_AP.description |
-| I2081 | Ammo_44-40Winchester_HP.label |
-| I2082 | Ammo_44-40Winchester_HP.description |
-| I2083 | Ammo_44-40Winchester_Incendiary.label |
-| I2084 | Ammo_44-40Winchester_Incendiary.description |
-| I2085 | Ammo_44-40Winchester_HE.label |
-| I2086 | Ammo_44-40Winchester_HE.description |
-| I2087 | Ammo_44-40Winchester_Sabot.label |
-| I2088 | Ammo_44-40Winchester_Sabot.description |
-| I2089 | Bullet_44-40Winchester_FMJ.label |
-| I2090 | Bullet_44-40Winchester_AP.label |
-| I2091 | Bullet_44-40Winchester_HP.label |
-| I2092 | Bullet_44-40Winchester_Incendiary.label |
-| I2093 | Bullet_44-40Winchester_HE.label |
-| I2094 | Bullet_44-40Winchester_Sabot.label |
+| I2084 | Ammo_44-40Winchester_FMJ.label |
+| I2085 | Ammo_44-40Winchester_FMJ.description |
+| I2086 | Ammo_44-40Winchester_AP.label |
+| I2087 | Ammo_44-40Winchester_AP.description |
+| I2088 | Ammo_44-40Winchester_HP.label |
+| I2089 | Ammo_44-40Winchester_HP.description |
+| I2090 | Ammo_44-40Winchester_Incendiary.label |
+| I2091 | Ammo_44-40Winchester_Incendiary.description |
+| I2092 | Ammo_44-40Winchester_HE.label |
+| I2093 | Ammo_44-40Winchester_HE.description |
+| I2094 | Ammo_44-40Winchester_Sabot.label |
+| I2095 | Ammo_44-40Winchester_Sabot.description |
+| I2096 | Bullet_44-40Winchester_FMJ.label |
+| I2097 | Bullet_44-40Winchester_AP.label |
+| I2098 | Bullet_44-40Winchester_HP.label |
+| I2099 | Bullet_44-40Winchester_Incendiary.label |
+| I2100 | Bullet_44-40Winchester_HE.label |
+| I2101 | Bullet_44-40Winchester_Sabot.label |
 
 ### Verse.ThingDef / 44Magnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2095 | Ammo_44Magnum_FMJ.label |
-| I2096 | Ammo_44Magnum_FMJ.description |
-| I2097 | Ammo_44Magnum_AP.label |
-| I2098 | Ammo_44Magnum_AP.description |
-| I2099 | Ammo_44Magnum_HP.label |
-| I2100 | Ammo_44Magnum_HP.description |
-| I2101 | Bullet_44Magnum_FMJ.label |
-| I2102 | Bullet_44Magnum_AP.label |
-| I2103 | Bullet_44Magnum_HP.label |
+| I2102 | Ammo_44Magnum_FMJ.label |
+| I2103 | Ammo_44Magnum_FMJ.description |
+| I2104 | Ammo_44Magnum_AP.label |
+| I2105 | Ammo_44Magnum_AP.description |
+| I2106 | Ammo_44Magnum_HP.label |
+| I2107 | Ammo_44Magnum_HP.description |
+| I2108 | Bullet_44Magnum_FMJ.label |
+| I2109 | Bullet_44Magnum_AP.label |
+| I2110 | Bullet_44Magnum_HP.label |
 
 ### Verse.ThingDef / 454Casull.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2104 | Ammo_454Casull_FMJ.label |
-| I2105 | Ammo_454Casull_FMJ.description |
-| I2106 | Ammo_454Casull_AP.label |
-| I2107 | Ammo_454Casull_AP.description |
-| I2108 | Ammo_454Casull_HP.label |
-| I2109 | Ammo_454Casull_HP.description |
-| I2110 | Bullet_454Casull_FMJ.label |
-| I2111 | Bullet_454Casull_AP.label |
-| I2112 | Bullet_454Casull_HP.label |
+| I2111 | Ammo_454Casull_FMJ.label |
+| I2112 | Ammo_454Casull_FMJ.description |
+| I2113 | Ammo_454Casull_AP.label |
+| I2114 | Ammo_454Casull_AP.description |
+| I2115 | Ammo_454Casull_HP.label |
+| I2116 | Ammo_454Casull_HP.description |
+| I2117 | Bullet_454Casull_FMJ.label |
+| I2118 | Bullet_454Casull_AP.label |
+| I2119 | Bullet_454Casull_HP.label |
 
 ### Verse.ThingDef / 455Webley.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2113 | Ammo_455Webley_FMJ.label |
-| I2114 | Ammo_455Webley_FMJ.description |
-| I2115 | Ammo_455Webley_AP.label |
-| I2116 | Ammo_455Webley_AP.description |
-| I2117 | Ammo_455Webley_HP.label |
-| I2118 | Ammo_455Webley_HP.description |
-| I2119 | Bullet_455Webley_FMJ.label |
-| I2120 | Bullet_455Webley_AP.label |
-| I2121 | Bullet_455Webley_HP.label |
+| I2120 | Ammo_455Webley_FMJ.label |
+| I2121 | Ammo_455Webley_FMJ.description |
+| I2122 | Ammo_455Webley_AP.label |
+| I2123 | Ammo_455Webley_AP.description |
+| I2124 | Ammo_455Webley_HP.label |
+| I2125 | Ammo_455Webley_HP.description |
+| I2126 | Bullet_455Webley_FMJ.label |
+| I2127 | Bullet_455Webley_AP.label |
+| I2128 | Bullet_455Webley_HP.label |
 
 ### Verse.ThingDef / 4570Gov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2122 | Ammo_4570Gov_FMJ.label |
-| I2123 | Ammo_4570Gov_FMJ.description |
-| I2124 | Ammo_4570Gov_AP.label |
-| I2125 | Ammo_4570Gov_AP.description |
-| I2126 | Ammo_4570Gov_HP.label |
-| I2127 | Ammo_4570Gov_HP.description |
-| I2128 | Ammo_4570Gov_Incendiary.label |
-| I2129 | Ammo_4570Gov_Incendiary.description |
-| I2130 | Ammo_4570Gov_HE.label |
-| I2131 | Ammo_4570Gov_HE.description |
-| I2132 | Ammo_4570Gov_Sabot.label |
-| I2133 | Ammo_4570Gov_Sabot.description |
-| I2134 | Bullet_4570Gov_FMJ.label |
-| I2135 | Bullet_4570Gov_AP.label |
-| I2136 | Bullet_4570Gov_HP.label |
-| I2137 | Bullet_4570Gov_Incendiary.label |
-| I2138 | Bullet_4570Gov_HE.label |
-| I2139 | Bullet_4570Gov_Sabot.label |
+| I2129 | Ammo_4570Gov_FMJ.label |
+| I2130 | Ammo_4570Gov_FMJ.description |
+| I2131 | Ammo_4570Gov_AP.label |
+| I2132 | Ammo_4570Gov_AP.description |
+| I2133 | Ammo_4570Gov_HP.label |
+| I2134 | Ammo_4570Gov_HP.description |
+| I2135 | Ammo_4570Gov_Incendiary.label |
+| I2136 | Ammo_4570Gov_Incendiary.description |
+| I2137 | Ammo_4570Gov_HE.label |
+| I2138 | Ammo_4570Gov_HE.description |
+| I2139 | Ammo_4570Gov_Sabot.label |
+| I2140 | Ammo_4570Gov_Sabot.description |
+| I2141 | Bullet_4570Gov_FMJ.label |
+| I2142 | Bullet_4570Gov_AP.label |
+| I2143 | Bullet_4570Gov_HP.label |
+| I2144 | Bullet_4570Gov_Incendiary.label |
+| I2145 | Bullet_4570Gov_HE.label |
+| I2146 | Bullet_4570Gov_Sabot.label |
 
 ### Verse.ThingDef / 45Colt.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2140 | Ammo_45Colt_FMJ.label |
-| I2141 | Ammo_45Colt_FMJ.description |
-| I2142 | Ammo_45Colt_AP.label |
-| I2143 | Ammo_45Colt_AP.description |
-| I2144 | Ammo_45Colt_HP.label |
-| I2145 | Ammo_45Colt_HP.description |
-| I2146 | Bullet_45Colt_FMJ.label |
-| I2147 | Bullet_45Colt_AP.label |
-| I2148 | Bullet_45Colt_HP.label |
+| I2147 | Ammo_45Colt_FMJ.label |
+| I2148 | Ammo_45Colt_FMJ.description |
+| I2149 | Ammo_45Colt_AP.label |
+| I2150 | Ammo_45Colt_AP.description |
+| I2151 | Ammo_45Colt_HP.label |
+| I2152 | Ammo_45Colt_HP.description |
+| I2153 | Bullet_45Colt_FMJ.label |
+| I2154 | Bullet_45Colt_AP.label |
+| I2155 | Bullet_45Colt_HP.label |
 
 ### Verse.ThingDef / 46x30mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2149 | Ammo_46x30mm_FMJ.label |
-| I2150 | Ammo_46x30mm_FMJ.description |
-| I2151 | Ammo_46x30mm_AP.label |
-| I2152 | Ammo_46x30mm_AP.description |
-| I2153 | Ammo_46x30mm_HP.label |
-| I2154 | Ammo_46x30mm_HP.description |
-| I2155 | Bullet_46x30mm_FMJ.label |
-| I2156 | Bullet_46x30mm_AP.label |
-| I2157 | Bullet_46x30mm_HP.label |
+| I2156 | Ammo_46x30mm_FMJ.label |
+| I2157 | Ammo_46x30mm_FMJ.description |
+| I2158 | Ammo_46x30mm_AP.label |
+| I2159 | Ammo_46x30mm_AP.description |
+| I2160 | Ammo_46x30mm_HP.label |
+| I2161 | Ammo_46x30mm_HP.description |
+| I2162 | Bullet_46x30mm_FMJ.label |
+| I2163 | Bullet_46x30mm_AP.label |
+| I2164 | Bullet_46x30mm_HP.label |
 
 ### Verse.ThingDef / 470NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2158 | Ammo_470NitroExpress_FMJ.label |
-| I2159 | Ammo_470NitroExpress_FMJ.description |
-| I2160 | Ammo_470NitroExpress_Incendiary.label |
-| I2161 | Ammo_470NitroExpress_Incendiary.description |
-| I2162 | Ammo_470NitroExpress_HE.label |
-| I2163 | Ammo_470NitroExpress_HE.description |
-| I2164 | Ammo_470NitroExpress_Sabot.label |
-| I2165 | Ammo_470NitroExpress_Sabot.description |
-| I2166 | Bullet_470NitroExpress_FMJ.label |
-| I2167 | Bullet_470NitroExpress_Incendiary.label |
-| I2168 | Bullet_470NitroExpress_HE.label |
-| I2169 | Bullet_470NitroExpress_Sabot.label |
+| I2165 | Ammo_470NitroExpress_FMJ.label |
+| I2166 | Ammo_470NitroExpress_FMJ.description |
+| I2167 | Ammo_470NitroExpress_Incendiary.label |
+| I2168 | Ammo_470NitroExpress_Incendiary.description |
+| I2169 | Ammo_470NitroExpress_HE.label |
+| I2170 | Ammo_470NitroExpress_HE.description |
+| I2171 | Ammo_470NitroExpress_Sabot.label |
+| I2172 | Ammo_470NitroExpress_Sabot.description |
+| I2173 | Bullet_470NitroExpress_FMJ.label |
+| I2174 | Bullet_470NitroExpress_Incendiary.label |
+| I2175 | Bullet_470NitroExpress_HE.label |
+| I2176 | Bullet_470NitroExpress_Sabot.label |
 
 ### Verse.ThingDef / 473x33mmCaseless.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2170 | Ammo_473x33mmCaseless_Incendiary.label |
-| I2171 | Ammo_473x33mmCaseless_Incendiary.description |
-| I2172 | Ammo_473x33mmCaseless_HE.label |
-| I2173 | Ammo_473x33mmCaseless_HE.description |
-| I2174 | Ammo_473x33mmCaseless_Sabot.label |
-| I2175 | Ammo_473x33mmCaseless_Sabot.description |
-| I2176 | Bullet_473x33mmCaseless_Incendiary.label |
-| I2177 | Bullet_473x33mmCaseless_HE.label |
-| I2178 | Bullet_473x33mmCaseless_Sabot.label |
+| I2177 | Ammo_473x33mmCaseless_Incendiary.label |
+| I2178 | Ammo_473x33mmCaseless_Incendiary.description |
+| I2179 | Ammo_473x33mmCaseless_HE.label |
+| I2180 | Ammo_473x33mmCaseless_HE.description |
+| I2181 | Ammo_473x33mmCaseless_Sabot.label |
+| I2182 | Ammo_473x33mmCaseless_Sabot.description |
+| I2183 | Bullet_473x33mmCaseless_Incendiary.label |
+| I2184 | Bullet_473x33mmCaseless_HE.label |
+| I2185 | Bullet_473x33mmCaseless_Sabot.label |
 
 ### Verse.ThingDef / 500SWMagnum.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2179 | Ammo_500SWMagnum_FMJ.label |
-| I2180 | Ammo_500SWMagnum_FMJ.description |
-| I2181 | Ammo_500SWMagnum_AP.label |
-| I2182 | Ammo_500SWMagnum_AP.description |
-| I2183 | Ammo_500SWMagnum_HP.label |
-| I2184 | Ammo_500SWMagnum_HP.description |
-| I2185 | Bullet_500SWMagnum_FMJ.label |
-| I2186 | Bullet_500SWMagnum_AP.label |
-| I2187 | Bullet_500SWMagnum_HP.label |
+| I2186 | Ammo_500SWMagnum_FMJ.label |
+| I2187 | Ammo_500SWMagnum_FMJ.description |
+| I2188 | Ammo_500SWMagnum_AP.label |
+| I2189 | Ammo_500SWMagnum_AP.description |
+| I2190 | Ammo_500SWMagnum_HP.label |
+| I2191 | Ammo_500SWMagnum_HP.description |
+| I2192 | Bullet_500SWMagnum_FMJ.label |
+| I2193 | Bullet_500SWMagnum_AP.label |
+| I2194 | Bullet_500SWMagnum_HP.label |
 
 ### Verse.ThingDef / 50AE.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2188 | Ammo_50AE_FMJ.label |
-| I2189 | Ammo_50AE_FMJ.description |
-| I2190 | Ammo_50AE_AP.label |
-| I2191 | Ammo_50AE_AP.description |
-| I2192 | Ammo_50AE_HP.label |
-| I2193 | Ammo_50AE_HP.description |
-| I2194 | Bullet_50AE_FMJ.label |
-| I2195 | Bullet_50AE_AP.label |
-| I2196 | Bullet_50AE_HP.label |
+| I2195 | Ammo_50AE_FMJ.label |
+| I2196 | Ammo_50AE_FMJ.description |
+| I2197 | Ammo_50AE_AP.label |
+| I2198 | Ammo_50AE_AP.description |
+| I2199 | Ammo_50AE_HP.label |
+| I2200 | Ammo_50AE_HP.description |
+| I2201 | Bullet_50AE_FMJ.label |
+| I2202 | Bullet_50AE_AP.label |
+| I2203 | Bullet_50AE_HP.label |
 
 ### Verse.ThingDef / 50mmGS50Grenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2197 | Ammo_50mmGS50Grenade_HE.label |
-| I2198 | Ammo_50mmGS50Grenade_HE.description |
-| I2199 | Ammo_50mmGS50Grenade_EMP.label |
-| I2200 | Ammo_50mmGS50Grenade_EMP.description |
-| I2201 | Ammo_50mmGS50Grenade_Smoke.label |
-| I2202 | Ammo_50mmGS50Grenade_Smoke.description |
-| I2203 | Bullet_50mmGS50Grenade_HE.label |
-| I2204 | Bullet_50mmGS50Grenade_EMP.label |
-| I2205 | Bullet_50mmGS50Grenade_Smoke.label |
+| I2204 | Ammo_50mmGS50Grenade_HE.label |
+| I2205 | Ammo_50mmGS50Grenade_HE.description |
+| I2206 | Ammo_50mmGS50Grenade_EMP.label |
+| I2207 | Ammo_50mmGS50Grenade_EMP.description |
+| I2208 | Ammo_50mmGS50Grenade_Smoke.label |
+| I2209 | Ammo_50mmGS50Grenade_Smoke.description |
+| I2210 | Bullet_50mmGS50Grenade_HE.label |
+| I2211 | Bullet_50mmGS50Grenade_EMP.label |
+| I2212 | Bullet_50mmGS50Grenade_Smoke.label |
 
 ### Verse.ThingDef / 50mmType89Mortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2206 | Ammo_50mmType89MortarShell_HE.label |
-| I2207 | Ammo_50mmType89MortarShell_HE.description |
-| I2208 | Bullet_50mmType89MortarShell_HE.label |
+| I2213 | Ammo_50mmType89MortarShell_HE.label |
+| I2214 | Ammo_50mmType89MortarShell_HE.description |
+| I2215 | Bullet_50mmType89MortarShell_HE.label |
 
 ### Verse.ThingDef / 545x39mmSoviet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2209 | Ammo_545x39mmSoviet_Incendiary.label |
-| I2210 | Ammo_545x39mmSoviet_Incendiary.description |
-| I2211 | Ammo_545x39mmSoviet_HE.label |
-| I2212 | Ammo_545x39mmSoviet_HE.description |
-| I2213 | Ammo_545x39mmSoviet_Sabot.label |
-| I2214 | Ammo_545x39mmSoviet_Sabot.description |
-| I2215 | Bullet_545x39mmSoviet_Incendiary.label |
-| I2216 | Bullet_545x39mmSoviet_HE.label |
-| I2217 | Bullet_545x39mmSoviet_Sabot.label |
+| I2216 | Ammo_545x39mmSoviet_Incendiary.label |
+| I2217 | Ammo_545x39mmSoviet_Incendiary.description |
+| I2218 | Ammo_545x39mmSoviet_HE.label |
+| I2219 | Ammo_545x39mmSoviet_HE.description |
+| I2220 | Ammo_545x39mmSoviet_Sabot.label |
+| I2221 | Ammo_545x39mmSoviet_Sabot.description |
+| I2222 | Bullet_545x39mmSoviet_Incendiary.label |
+| I2223 | Bullet_545x39mmSoviet_HE.label |
+| I2224 | Bullet_545x39mmSoviet_Sabot.label |
 
 ### Verse.ThingDef / 556x45mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2218 | Ammo_556x45mmNATO_Incendiary.label |
-| I2219 | Ammo_556x45mmNATO_Incendiary.description |
-| I2220 | Ammo_556x45mmNATO_HE.label |
-| I2221 | Ammo_556x45mmNATO_HE.description |
-| I2222 | Ammo_556x45mmNATO_Sabot.label |
-| I2223 | Ammo_556x45mmNATO_Sabot.description |
-| I2224 | Bullet_556x45mmNATO_Incendiary.label |
-| I2225 | Bullet_556x45mmNATO_HE.label |
-| I2226 | Bullet_556x45mmNATO_Sabot.label |
+| I2225 | Ammo_556x45mmNATO_Incendiary.label |
+| I2226 | Ammo_556x45mmNATO_Incendiary.description |
+| I2227 | Ammo_556x45mmNATO_HE.label |
+| I2228 | Ammo_556x45mmNATO_HE.description |
+| I2229 | Ammo_556x45mmNATO_Sabot.label |
+| I2230 | Ammo_556x45mmNATO_Sabot.description |
+| I2231 | Bullet_556x45mmNATO_Incendiary.label |
+| I2232 | Bullet_556x45mmNATO_HE.label |
+| I2233 | Bullet_556x45mmNATO_Sabot.label |
 
 ### Verse.ThingDef / 55Boys.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2227 | Ammo_55Boys_FMJ.label |
-| I2228 | Ammo_55Boys_FMJ.description |
-| I2229 | Ammo_55Boys_Incendiary.label |
-| I2230 | Ammo_55Boys_Incendiary.description |
-| I2231 | Ammo_55Boys_HE.label |
-| I2232 | Ammo_55Boys_HE.description |
-| I2233 | Ammo_55Boys_Sabot.label |
-| I2234 | Ammo_55Boys_Sabot.description |
-| I2235 | Bullet_55Boys_FMJ.label |
-| I2236 | Bullet_55Boys_Incendiary.label |
-| I2237 | Bullet_55Boys_HE.label |
-| I2238 | Bullet_55Boys_Sabot.label |
+| I2234 | Ammo_55Boys_FMJ.label |
+| I2235 | Ammo_55Boys_FMJ.description |
+| I2236 | Ammo_55Boys_Incendiary.label |
+| I2237 | Ammo_55Boys_Incendiary.description |
+| I2238 | Ammo_55Boys_HE.label |
+| I2239 | Ammo_55Boys_HE.description |
+| I2240 | Ammo_55Boys_Sabot.label |
+| I2241 | Ammo_55Boys_Sabot.description |
+| I2242 | Bullet_55Boys_FMJ.label |
+| I2243 | Bullet_55Boys_Incendiary.label |
+| I2244 | Bullet_55Boys_HE.label |
+| I2245 | Bullet_55Boys_Sabot.label |
 
 ### Verse.ThingDef / 56-56Spencer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2239 | Ammo_5656Spencer_FMJ.label |
-| I2240 | Ammo_5656Spencer_FMJ.description |
-| I2241 | Ammo_5656Spencer_AP.label |
-| I2242 | Ammo_5656Spencer_AP.description |
-| I2243 | Ammo_5656Spencer_HP.label |
-| I2244 | Ammo_5656Spencer_HP.description |
-| I2245 | Ammo_5656Spencer_Incendiary.label |
-| I2246 | Ammo_5656Spencer_Incendiary.description |
-| I2247 | Ammo_5656Spencer_HE.label |
-| I2248 | Ammo_5656Spencer_HE.description |
-| I2249 | Ammo_5656Spencer_Sabot.label |
-| I2250 | Ammo_5656Spencer_Sabot.description |
-| I2251 | Bullet_5656Spencer_FMJ.label |
-| I2252 | Bullet_5656Spencer_AP.label |
-| I2253 | Bullet_5656Spencer_HP.label |
-| I2254 | Bullet_5656Spencer_Incendiary.label |
-| I2255 | Bullet_5656Spencer_HE.label |
-| I2256 | Bullet_5656Spencer_Sabot.label |
+| I2246 | Ammo_5656Spencer_FMJ.label |
+| I2247 | Ammo_5656Spencer_FMJ.description |
+| I2248 | Ammo_5656Spencer_AP.label |
+| I2249 | Ammo_5656Spencer_AP.description |
+| I2250 | Ammo_5656Spencer_HP.label |
+| I2251 | Ammo_5656Spencer_HP.description |
+| I2252 | Ammo_5656Spencer_Incendiary.label |
+| I2253 | Ammo_5656Spencer_Incendiary.description |
+| I2254 | Ammo_5656Spencer_HE.label |
+| I2255 | Ammo_5656Spencer_HE.description |
+| I2256 | Ammo_5656Spencer_Sabot.label |
+| I2257 | Ammo_5656Spencer_Sabot.description |
+| I2258 | Bullet_5656Spencer_FMJ.label |
+| I2259 | Bullet_5656Spencer_AP.label |
+| I2260 | Bullet_5656Spencer_HP.label |
+| I2261 | Bullet_5656Spencer_Incendiary.label |
+| I2262 | Bullet_5656Spencer_HE.label |
+| I2263 | Bullet_5656Spencer_Sabot.label |
 
 ### Verse.ThingDef / 57x483mmBofors.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2257 | Ammo_57x483mmBofors_HE.label |
-| I2258 | Ammo_57x483mmBofors_HE.description |
-| I2259 | Bullet_57x483mmBofors_HE.label |
+| I2264 | Ammo_57x483mmBofors_HE.label |
+| I2265 | Ammo_57x483mmBofors_HE.description |
+| I2266 | Bullet_57x483mmBofors_HE.label |
 
 ### Verse.ThingDef / 58x21mmDAP92.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2260 | Ammo_58x21mmDAP92_FMJ.label |
-| I2261 | Ammo_58x21mmDAP92_FMJ.description |
-| I2262 | Ammo_58x21mmDAP92_AP.label |
-| I2263 | Ammo_58x21mmDAP92_AP.description |
-| I2264 | Ammo_58x21mmDAP92_HP.label |
-| I2265 | Ammo_58x21mmDAP92_HP.description |
-| I2266 | Bullet_58x21mmDAP92_FMJ.label |
-| I2267 | Bullet_58x21mmDAP92_AP.label |
-| I2268 | Bullet_58x21mmDAP92_HP.label |
+| I2267 | Ammo_58x21mmDAP92_FMJ.label |
+| I2268 | Ammo_58x21mmDAP92_FMJ.description |
+| I2269 | Ammo_58x21mmDAP92_AP.label |
+| I2270 | Ammo_58x21mmDAP92_AP.description |
+| I2271 | Ammo_58x21mmDAP92_HP.label |
+| I2272 | Ammo_58x21mmDAP92_HP.description |
+| I2273 | Bullet_58x21mmDAP92_FMJ.label |
+| I2274 | Bullet_58x21mmDAP92_AP.label |
+| I2275 | Bullet_58x21mmDAP92_HP.label |
 
 ### Verse.ThingDef / 58x42mmDBP10.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2269 | Ammo_58x42mmDBP10_FMJ.label |
-| I2270 | Ammo_58x42mmDBP10_FMJ.description |
-| I2271 | Ammo_58x42mmDBP10_AP.label |
-| I2272 | Ammo_58x42mmDBP10_AP.description |
-| I2273 | Ammo_58x42mmDBP10_HP.label |
-| I2274 | Ammo_58x42mmDBP10_HP.description |
-| I2275 | Ammo_58x42mmDBP10_Incendiary.label |
-| I2276 | Ammo_58x42mmDBP10_Incendiary.description |
-| I2277 | Ammo_58x42mmDBP10_HE.label |
-| I2278 | Ammo_58x42mmDBP10_HE.description |
-| I2279 | Ammo_58x42mmDBP10_Sabot.label |
-| I2280 | Ammo_58x42mmDBP10_Sabot.description |
-| I2281 | Bullet_58x42mmDBP10_FMJ.label |
-| I2282 | Bullet_58x42mmDBP10_AP.label |
-| I2283 | Bullet_58x42mmDBP10_HP.label |
-| I2284 | Bullet_58x42mmDBP10_Incendiary.label |
-| I2285 | Bullet_58x42mmDBP10_HE.label |
-| I2286 | Bullet_58x42mmDBP10_Sabot.label |
+| I2276 | Ammo_58x42mmDBP10_FMJ.label |
+| I2277 | Ammo_58x42mmDBP10_FMJ.description |
+| I2278 | Ammo_58x42mmDBP10_AP.label |
+| I2279 | Ammo_58x42mmDBP10_AP.description |
+| I2280 | Ammo_58x42mmDBP10_HP.label |
+| I2281 | Ammo_58x42mmDBP10_HP.description |
+| I2282 | Ammo_58x42mmDBP10_Incendiary.label |
+| I2283 | Ammo_58x42mmDBP10_Incendiary.description |
+| I2284 | Ammo_58x42mmDBP10_HE.label |
+| I2285 | Ammo_58x42mmDBP10_HE.description |
+| I2286 | Ammo_58x42mmDBP10_Sabot.label |
+| I2287 | Ammo_58x42mmDBP10_Sabot.description |
+| I2288 | Bullet_58x42mmDBP10_FMJ.label |
+| I2289 | Bullet_58x42mmDBP10_AP.label |
+| I2290 | Bullet_58x42mmDBP10_HP.label |
+| I2291 | Bullet_58x42mmDBP10_Incendiary.label |
+| I2292 | Bullet_58x42mmDBP10_HE.label |
+| I2293 | Bullet_58x42mmDBP10_Sabot.label |
 
 ### Verse.ThingDef / 5x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2287 | Ammo_5x35mmCharged.label |
-| I2288 | Ammo_5x35mmCharged.description |
-| I2289 | Bullet_5x35mmCharged.label |
+| I2294 | Ammo_5x35mmCharged.label |
+| I2295 | Ammo_5x35mmCharged.description |
+| I2296 | Bullet_5x35mmCharged.label |
 
 ### Verse.ThingDef / 600NitroExpress.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2290 | Ammo_600NitroExpress_FMJ.label |
-| I2291 | Ammo_600NitroExpress_FMJ.description |
-| I2292 | Ammo_600NitroExpress_Incendiary.label |
-| I2293 | Ammo_600NitroExpress_Incendiary.description |
-| I2294 | Ammo_600NitroExpress_HE.label |
-| I2295 | Ammo_600NitroExpress_HE.description |
-| I2296 | Ammo_600NitroExpress_Sabot.label |
-| I2297 | Ammo_600NitroExpress_Sabot.description |
-| I2298 | Bullet_600NitroExpress_FMJ.label |
-| I2299 | Bullet_600NitroExpress_Incendiary.label |
-| I2300 | Bullet_600NitroExpress_HE.label |
-| I2301 | Bullet_600NitroExpress_Sabot.label |
+| I2297 | Ammo_600NitroExpress_FMJ.label |
+| I2298 | Ammo_600NitroExpress_FMJ.description |
+| I2299 | Ammo_600NitroExpress_Incendiary.label |
+| I2300 | Ammo_600NitroExpress_Incendiary.description |
+| I2301 | Ammo_600NitroExpress_HE.label |
+| I2302 | Ammo_600NitroExpress_HE.description |
+| I2303 | Ammo_600NitroExpress_Sabot.label |
+| I2304 | Ammo_600NitroExpress_Sabot.description |
+| I2305 | Bullet_600NitroExpress_FMJ.label |
+| I2306 | Bullet_600NitroExpress_Incendiary.label |
+| I2307 | Bullet_600NitroExpress_HE.label |
+| I2308 | Bullet_600NitroExpress_Sabot.label |
 
 ### Verse.ThingDef / 60mmMortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2302 | Shell_60mmMortar_HE.label |
-| I2303 | Shell_60mmMortar_HE.description |
-| I2304 | Shell_60mmMortar_Incendiary.label |
-| I2305 | Shell_60mmMortar_Incendiary.description |
-| I2306 | Shell_60mmMortar_EMP.label |
-| I2307 | Shell_60mmMortar_EMP.description |
-| I2308 | Shell_60mmMortar_Firefoam.label |
-| I2309 | Shell_60mmMortar_Firefoam.description |
-| I2310 | Shell_60mmMortar_Smoke.label |
-| I2311 | Shell_60mmMortar_Smoke.description |
-| I2312 | Bullet_60mmMortarShell_HE.label |
-| I2313 | Bullet_60mmMortarShell_Incendiary.label |
-| I2314 | Bullet_60mmMortarShell_EMP.label |
-| I2315 | Bullet_60mmMortarShell_Firefoam.label |
-| I2316 | Bullet_60mmMortarShell_60mmMortar_Smoke.label |
+| I2309 | Shell_60mmMortar_HE.label |
+| I2310 | Shell_60mmMortar_HE.description |
+| I2311 | Shell_60mmMortar_Incendiary.label |
+| I2312 | Shell_60mmMortar_Incendiary.description |
+| I2313 | Shell_60mmMortar_EMP.label |
+| I2314 | Shell_60mmMortar_EMP.description |
+| I2315 | Shell_60mmMortar_Firefoam.label |
+| I2316 | Shell_60mmMortar_Firefoam.description |
+| I2317 | Shell_60mmMortar_Smoke.label |
+| I2318 | Shell_60mmMortar_Smoke.description |
+| I2319 | Bullet_60mmMortarShell_HE.label |
+| I2320 | Bullet_60mmMortarShell_Incendiary.label |
+| I2321 | Bullet_60mmMortarShell_EMP.label |
+| I2322 | Bullet_60mmMortarShell_Firefoam.label |
+| I2323 | Bullet_60mmMortarShell_60mmMortar_Smoke.label |
 
 ### Verse.ThingDef / 60x225mmGammaShell.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2317 | Ammo_60x225mmGamma_Standard.label |
-| I2318 | Ammo_60x225mmGamma_Standard.description |
-| I2319 | Bullet_60x225mmGamma_Standard.label |
+| I2324 | Ammo_60x225mmGamma_Standard.label |
+| I2325 | Ammo_60x225mmGamma_Standard.description |
+| I2326 | Bullet_60x225mmGamma_Standard.label |
 
 ### Verse.ThingDef / 65x50mmSRArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2320 | Ammo_65x50mmSRArisaka_FMJ.label |
-| I2321 | Ammo_65x50mmSRArisaka_FMJ.description |
-| I2322 | Ammo_65x50mmSRArisaka_AP.label |
-| I2323 | Ammo_65x50mmSRArisaka_AP.description |
-| I2324 | Ammo_65x50mmSRArisaka_HP.label |
-| I2325 | Ammo_65x50mmSRArisaka_HP.description |
-| I2326 | Ammo_65x50mmSRArisaka_Incendiary.label |
-| I2327 | Ammo_65x50mmSRArisaka_Incendiary.description |
-| I2328 | Ammo_65x50mmSRArisaka_HE.label |
-| I2329 | Ammo_65x50mmSRArisaka_HE.description |
-| I2330 | Ammo_65x50mmSRArisaka_Sabot.label |
-| I2331 | Ammo_65x50mmSRArisaka_Sabot.description |
-| I2332 | Bullet_65x50mmSRArisaka_FMJ.label |
-| I2333 | Bullet_65x50mmSRArisaka_AP.label |
-| I2334 | Bullet_65x50mmSRArisaka_HP.label |
-| I2335 | Bullet_65x50mmSRArisaka_Incendiary.label |
-| I2336 | Bullet_65x50mmSRArisaka_HE.label |
-| I2337 | Bullet_65x50mmSRArisaka_Sabot.label |
+| I2327 | Ammo_65x50mmSRArisaka_FMJ.label |
+| I2328 | Ammo_65x50mmSRArisaka_FMJ.description |
+| I2329 | Ammo_65x50mmSRArisaka_AP.label |
+| I2330 | Ammo_65x50mmSRArisaka_AP.description |
+| I2331 | Ammo_65x50mmSRArisaka_HP.label |
+| I2332 | Ammo_65x50mmSRArisaka_HP.description |
+| I2333 | Ammo_65x50mmSRArisaka_Incendiary.label |
+| I2334 | Ammo_65x50mmSRArisaka_Incendiary.description |
+| I2335 | Ammo_65x50mmSRArisaka_HE.label |
+| I2336 | Ammo_65x50mmSRArisaka_HE.description |
+| I2337 | Ammo_65x50mmSRArisaka_Sabot.label |
+| I2338 | Ammo_65x50mmSRArisaka_Sabot.description |
+| I2339 | Bullet_65x50mmSRArisaka_FMJ.label |
+| I2340 | Bullet_65x50mmSRArisaka_AP.label |
+| I2341 | Bullet_65x50mmSRArisaka_HP.label |
+| I2342 | Bullet_65x50mmSRArisaka_Incendiary.label |
+| I2343 | Bullet_65x50mmSRArisaka_HE.label |
+| I2344 | Bullet_65x50mmSRArisaka_Sabot.label |
 
 ### Verse.ThingDef / 6mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2338 | Ammo_6mmRailgun_Sabot.label |
-| I2339 | Ammo_6mmRailgun_Sabot.description |
-| I2340 | Bullet_6mmRailgun_Sabot.label |
+| I2345 | Ammo_6mmRailgun_Sabot.label |
+| I2346 | Ammo_6mmRailgun_Sabot.description |
+| I2347 | Bullet_6mmRailgun_Sabot.label |
 
 ### Verse.ThingDef / 6x18mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2341 | Ammo_6x18mmCharged.label |
-| I2342 | Ammo_6x18mmCharged.description |
-| I2343 | Ammo_6x18mmCharged_AP.label |
-| I2344 | Ammo_6x18mmCharged_AP.description |
-| I2345 | Ammo_6x18mmCharged_Ion.label |
-| I2346 | Ammo_6x18mmCharged_Ion.description |
-| I2347 | Bullet_6x18mmCharged.label |
-| I2348 | Bullet_6x18mmCharged_AP.label |
-| I2349 | Bullet_6x18mmCharged_Ion.label |
+| I2348 | Ammo_6x18mmCharged.label |
+| I2349 | Ammo_6x18mmCharged.description |
+| I2350 | Ammo_6x18mmCharged_AP.label |
+| I2351 | Ammo_6x18mmCharged_AP.description |
+| I2352 | Ammo_6x18mmCharged_Ion.label |
+| I2353 | Ammo_6x18mmCharged_Ion.description |
+| I2354 | Bullet_6x18mmCharged.label |
+| I2355 | Bullet_6x18mmCharged_AP.label |
+| I2356 | Bullet_6x18mmCharged_Ion.label |
 
 ### Verse.ThingDef / 7.92x57mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2350 | Ammo_792x57mmMauser_FMJ.label |
-| I2351 | Ammo_792x57mmMauser_FMJ.description |
-| I2352 | Ammo_792x57mmMauser_AP.label |
-| I2353 | Ammo_792x57mmMauser_AP.description |
-| I2354 | Ammo_792x57mmMauser_HP.label |
-| I2355 | Ammo_792x57mmMauser_HP.description |
-| I2356 | Ammo_792x57mmMauser_Incendiary.label |
-| I2357 | Ammo_792x57mmMauser_Incendiary.description |
-| I2358 | Ammo_792x57mmMauser_HE.label |
-| I2359 | Ammo_792x57mmMauser_HE.description |
-| I2360 | Ammo_792x57mmMauser_Sabot.label |
-| I2361 | Ammo_792x57mmMauser_Sabot.description |
-| I2362 | Bullet_792x57mmMauser_FMJ.label |
-| I2363 | Bullet_792x57mmMauser_AP.label |
-| I2364 | Bullet_792x57mmMauser_HP.label |
-| I2365 | Bullet_792x57mmMauser_Incendiary.label |
-| I2366 | Bullet_792x57mmMauser_HE.label |
-| I2367 | Bullet_792x57mmMauser_Sabot.label |
+| I2357 | Ammo_792x57mmMauser_FMJ.label |
+| I2358 | Ammo_792x57mmMauser_FMJ.description |
+| I2359 | Ammo_792x57mmMauser_AP.label |
+| I2360 | Ammo_792x57mmMauser_AP.description |
+| I2361 | Ammo_792x57mmMauser_HP.label |
+| I2362 | Ammo_792x57mmMauser_HP.description |
+| I2363 | Ammo_792x57mmMauser_Incendiary.label |
+| I2364 | Ammo_792x57mmMauser_Incendiary.description |
+| I2365 | Ammo_792x57mmMauser_HE.label |
+| I2366 | Ammo_792x57mmMauser_HE.description |
+| I2367 | Ammo_792x57mmMauser_Sabot.label |
+| I2368 | Ammo_792x57mmMauser_Sabot.description |
+| I2369 | Bullet_792x57mmMauser_FMJ.label |
+| I2370 | Bullet_792x57mmMauser_AP.label |
+| I2371 | Bullet_792x57mmMauser_HP.label |
+| I2372 | Bullet_792x57mmMauser_Incendiary.label |
+| I2373 | Bullet_792x57mmMauser_HE.label |
+| I2374 | Bullet_792x57mmMauser_Sabot.label |
 
 ### Verse.ThingDef / 7.92x94mm Patronen.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2368 | Ammo_792x94mmPatronen_FMJ.label |
-| I2369 | Ammo_792x94mmPatronen_FMJ.description |
-| I2370 | Ammo_792x94mmPatronen_Incendiary.label |
-| I2371 | Ammo_792x94mmPatronen_Incendiary.description |
-| I2372 | Ammo_792x94mmPatronen_HE.label |
-| I2373 | Ammo_792x94mmPatronen_HE.description |
-| I2374 | Ammo_792x94mmPatronen_Sabot.label |
-| I2375 | Ammo_792x94mmPatronen_Sabot.description |
-| I2376 | Bullet_792x94mmPatronen_FMJ.label |
-| I2377 | Bullet_792x94mmPatronen_Incendiary.label |
-| I2378 | Bullet_792x94mmPatronen_HE.label |
-| I2379 | Bullet_792x94mmPatronen_Sabot.label |
+| I2375 | Ammo_792x94mmPatronen_FMJ.label |
+| I2376 | Ammo_792x94mmPatronen_FMJ.description |
+| I2377 | Ammo_792x94mmPatronen_Incendiary.label |
+| I2378 | Ammo_792x94mmPatronen_Incendiary.description |
+| I2379 | Ammo_792x94mmPatronen_HE.label |
+| I2380 | Ammo_792x94mmPatronen_HE.description |
+| I2381 | Ammo_792x94mmPatronen_Sabot.label |
+| I2382 | Ammo_792x94mmPatronen_Sabot.description |
+| I2383 | Bullet_792x94mmPatronen_FMJ.label |
+| I2384 | Bullet_792x94mmPatronen_Incendiary.label |
+| I2385 | Bullet_792x94mmPatronen_HE.label |
+| I2386 | Bullet_792x94mmPatronen_Sabot.label |
 
 ### Verse.ThingDef / 70mmAPKWS.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2380 | Ammo_70mmAPKWS_HEAT.label |
-| I2381 | Ammo_70mmAPKWS_HEAT.description |
-| I2382 | Bullet_70mmAPKWS_HEAT.label |
+| I2387 | Ammo_70mmAPKWS_HEAT.label |
+| I2388 | Ammo_70mmAPKWS_HEAT.description |
+| I2389 | Bullet_70mmAPKWS_HEAT.label |
 
 ### Verse.ThingDef / 70mmMechanoidGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2383 | Ammo_70mmMechanoidGrenade_HE.label |
-| I2384 | Ammo_70mmMechanoidGrenade_HE.description |
-| I2385 | Ammo_70mmMechanoidGrenade_EMP.label |
-| I2386 | Ammo_70mmMechanoidGrenade_EMP.description |
-| I2387 | Bullet_70mmMechanoidGrenade_HE.label |
-| I2388 | Bullet_70mmMechanoidGrenade_EMP.label |
+| I2390 | Ammo_70mmMechanoidGrenade_HE.label |
+| I2391 | Ammo_70mmMechanoidGrenade_HE.description |
+| I2392 | Ammo_70mmMechanoidGrenade_EMP.label |
+| I2393 | Ammo_70mmMechanoidGrenade_EMP.description |
+| I2394 | Bullet_70mmMechanoidGrenade_HE.label |
+| I2395 | Bullet_70mmMechanoidGrenade_EMP.label |
 
 ### Verse.ThingDef / 75x54mmFrench.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2389 | Ammo_75x54mmFrench_FMJ.label |
-| I2390 | Ammo_75x54mmFrench_FMJ.description |
-| I2391 | Ammo_75x54mmFrench_AP.label |
-| I2392 | Ammo_75x54mmFrench_AP.description |
-| I2393 | Ammo_75x54mmFrench_HP.label |
-| I2394 | Ammo_75x54mmFrench_HP.description |
-| I2395 | Ammo_75x54mmFrench_Incendiary.label |
-| I2396 | Ammo_75x54mmFrench_Incendiary.description |
-| I2397 | Ammo_75x54mmFrench_HE.label |
-| I2398 | Ammo_75x54mmFrench_HE.description |
-| I2399 | Ammo_75x54mmFrench_Sabot.label |
-| I2400 | Ammo_75x54mmFrench_Sabot.description |
-| I2401 | Bullet_75x54mmFrench_FMJ.label |
-| I2402 | Bullet_75x54mmFrench_AP.label |
-| I2403 | Bullet_75x54mmFrench_HP.label |
-| I2404 | Bullet_75x54mmFrench_Incendiary.label |
-| I2405 | Bullet_75x54mmFrench_HE.label |
-| I2406 | Bullet_75x54mmFrench_Sabot.label |
+| I2396 | Ammo_75x54mmFrench_FMJ.label |
+| I2397 | Ammo_75x54mmFrench_FMJ.description |
+| I2398 | Ammo_75x54mmFrench_AP.label |
+| I2399 | Ammo_75x54mmFrench_AP.description |
+| I2400 | Ammo_75x54mmFrench_HP.label |
+| I2401 | Ammo_75x54mmFrench_HP.description |
+| I2402 | Ammo_75x54mmFrench_Incendiary.label |
+| I2403 | Ammo_75x54mmFrench_Incendiary.description |
+| I2404 | Ammo_75x54mmFrench_HE.label |
+| I2405 | Ammo_75x54mmFrench_HE.description |
+| I2406 | Ammo_75x54mmFrench_Sabot.label |
+| I2407 | Ammo_75x54mmFrench_Sabot.description |
+| I2408 | Bullet_75x54mmFrench_FMJ.label |
+| I2409 | Bullet_75x54mmFrench_AP.label |
+| I2410 | Bullet_75x54mmFrench_HP.label |
+| I2411 | Bullet_75x54mmFrench_Incendiary.label |
+| I2412 | Bullet_75x54mmFrench_HE.label |
+| I2413 | Bullet_75x54mmFrench_Sabot.label |
 
 ### Verse.ThingDef / 762x25mmTokarev.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2407 | Ammo_762x25mmTokarev_FMJ.label |
-| I2408 | Ammo_762x25mmTokarev_FMJ.description |
-| I2409 | Ammo_762x25mmTokarev_AP.label |
-| I2410 | Ammo_762x25mmTokarev_AP.description |
-| I2411 | Ammo_762x25mmTokarev_HP.label |
-| I2412 | Ammo_762x25mmTokarev_HP.description |
-| I2413 | Bullet_762x25mmTokarev_FMJ.label |
-| I2414 | Bullet_762x25mmTokarev_AP.label |
-| I2415 | Bullet_762x25mmTokarev_HP.label |
+| I2414 | Ammo_762x25mmTokarev_FMJ.label |
+| I2415 | Ammo_762x25mmTokarev_FMJ.description |
+| I2416 | Ammo_762x25mmTokarev_AP.label |
+| I2417 | Ammo_762x25mmTokarev_AP.description |
+| I2418 | Ammo_762x25mmTokarev_HP.label |
+| I2419 | Ammo_762x25mmTokarev_HP.description |
+| I2420 | Bullet_762x25mmTokarev_FMJ.label |
+| I2421 | Bullet_762x25mmTokarev_AP.label |
+| I2422 | Bullet_762x25mmTokarev_HP.label |
 
 ### Verse.ThingDef / 762x385mmRCannon.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2416 | Ammo_762x385mmRCannonShell_HE.label |
-| I2417 | Ammo_762x385mmRCannonShell_HE.description |
-| I2418 | Ammo_762x385mmRCannonShell_EMP.label |
-| I2419 | Ammo_762x385mmRCannonShell_EMP.description |
-| I2420 | Bullet_762x385mmRCannonShell_HE.label |
-| I2421 | Bullet_762x385mmRCannonShell_EMP.label |
+| I2423 | Ammo_762x385mmRCannonShell_HE.label |
+| I2424 | Ammo_762x385mmRCannonShell_HE.description |
+| I2425 | Ammo_762x385mmRCannonShell_EMP.label |
+| I2426 | Ammo_762x385mmRCannonShell_EMP.description |
+| I2427 | Bullet_762x385mmRCannonShell_HE.label |
+| I2428 | Bullet_762x385mmRCannonShell_EMP.label |
 
 ### Verse.ThingDef / 762x38mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2422 | Ammo_762x38mmR_FMJ.label |
-| I2423 | Ammo_762x38mmR_FMJ.description |
-| I2424 | Ammo_762x38mmR_AP.label |
-| I2425 | Ammo_762x38mmR_AP.description |
-| I2426 | Ammo_762x38mmR_HP.label |
-| I2427 | Ammo_762x38mmR_HP.description |
-| I2428 | Bullet_762x38mmR_FMJ.label |
-| I2429 | Bullet_762x38mmR_AP.label |
-| I2430 | Bullet_762x38mmR_HP.label |
+| I2429 | Ammo_762x38mmR_FMJ.label |
+| I2430 | Ammo_762x38mmR_FMJ.description |
+| I2431 | Ammo_762x38mmR_AP.label |
+| I2432 | Ammo_762x38mmR_AP.description |
+| I2433 | Ammo_762x38mmR_HP.label |
+| I2434 | Ammo_762x38mmR_HP.description |
+| I2435 | Bullet_762x38mmR_FMJ.label |
+| I2436 | Bullet_762x38mmR_AP.label |
+| I2437 | Bullet_762x38mmR_HP.label |
 
 ### Verse.ThingDef / 762x39mmSoviet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2431 | Ammo_762x39mmSoviet_Incendiary.label |
-| I2432 | Ammo_762x39mmSoviet_Incendiary.description |
-| I2433 | Ammo_762x39mmSoviet_HE.label |
-| I2434 | Ammo_762x39mmSoviet_HE.description |
-| I2435 | Ammo_762x39mmSoviet_Sabot.label |
-| I2436 | Ammo_762x39mmSoviet_Sabot.description |
-| I2437 | Bullet_762x39mmSoviet_Incendiary.label |
-| I2438 | Bullet_762x39mmSoviet_HE.label |
-| I2439 | Bullet_762x39mmSoviet_Sabot.label |
+| I2438 | Ammo_762x39mmSoviet_Incendiary.label |
+| I2439 | Ammo_762x39mmSoviet_Incendiary.description |
+| I2440 | Ammo_762x39mmSoviet_HE.label |
+| I2441 | Ammo_762x39mmSoviet_HE.description |
+| I2442 | Ammo_762x39mmSoviet_Sabot.label |
+| I2443 | Ammo_762x39mmSoviet_Sabot.description |
+| I2444 | Bullet_762x39mmSoviet_Incendiary.label |
+| I2445 | Bullet_762x39mmSoviet_HE.label |
+| I2446 | Bullet_762x39mmSoviet_Sabot.label |
 
 ### Verse.ThingDef / 762x51mmNATO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2440 | Ammo_762x51mmNATO_Incendiary.label |
-| I2441 | Ammo_762x51mmNATO_Incendiary.description |
-| I2442 | Ammo_762x51mmNATO_HE.label |
-| I2443 | Ammo_762x51mmNATO_HE.description |
-| I2444 | Ammo_762x51mmNATO_Sabot.label |
-| I2445 | Ammo_762x51mmNATO_Sabot.description |
-| I2446 | Bullet_762x51mmNATO_Incendiary.label |
-| I2447 | Bullet_762x51mmNATO_HE.label |
-| I2448 | Bullet_762x51mmNATO_Sabot.label |
+| I2447 | Ammo_762x51mmNATO_Incendiary.label |
+| I2448 | Ammo_762x51mmNATO_Incendiary.description |
+| I2449 | Ammo_762x51mmNATO_HE.label |
+| I2450 | Ammo_762x51mmNATO_HE.description |
+| I2451 | Ammo_762x51mmNATO_Sabot.label |
+| I2452 | Ammo_762x51mmNATO_Sabot.description |
+| I2453 | Bullet_762x51mmNATO_Incendiary.label |
+| I2454 | Bullet_762x51mmNATO_HE.label |
+| I2455 | Bullet_762x51mmNATO_Sabot.label |
 
 ### Verse.ThingDef / 762x54mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2449 | Ammo_762x54mmR_Incendiary.label |
-| I2450 | Ammo_762x54mmR_Incendiary.description |
-| I2451 | Ammo_762x54mmR_HE.label |
-| I2452 | Ammo_762x54mmR_HE.description |
-| I2453 | Ammo_762x54mmR_Sabot.label |
-| I2454 | Ammo_762x54mmR_Sabot.description |
-| I2455 | Bullet_762x54mmR_Incendiary.label |
-| I2456 | Bullet_762x54mmR_HE.label |
-| I2457 | Bullet_762x54mmR_Sabot.label |
+| I2456 | Ammo_762x54mmR_Incendiary.label |
+| I2457 | Ammo_762x54mmR_Incendiary.description |
+| I2458 | Ammo_762x54mmR_HE.label |
+| I2459 | Ammo_762x54mmR_HE.description |
+| I2460 | Ammo_762x54mmR_Sabot.label |
+| I2461 | Ammo_762x54mmR_Sabot.description |
+| I2462 | Bullet_762x54mmR_Incendiary.label |
+| I2463 | Bullet_762x54mmR_HE.label |
+| I2464 | Bullet_762x54mmR_Sabot.label |
 
 ### Verse.ThingDef / 763x25mmMauser.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2458 | Ammo_763x25mmMauser_FMJ.label |
-| I2459 | Ammo_763x25mmMauser_FMJ.description |
-| I2460 | Ammo_763x25mmMauser_AP.label |
-| I2461 | Ammo_763x25mmMauser_AP.description |
-| I2462 | Ammo_763x25mmMauser_HP.label |
-| I2463 | Ammo_763x25mmMauser_HP.description |
-| I2464 | Bullet_763x25mmMauser_FMJ.label |
-| I2465 | Bullet_763x25mmMauser_AP.label |
-| I2466 | Bullet_763x25mmMauser_HP.label |
+| I2465 | Ammo_763x25mmMauser_FMJ.label |
+| I2466 | Ammo_763x25mmMauser_FMJ.description |
+| I2467 | Ammo_763x25mmMauser_AP.label |
+| I2468 | Ammo_763x25mmMauser_AP.description |
+| I2469 | Ammo_763x25mmMauser_HP.label |
+| I2470 | Ammo_763x25mmMauser_HP.description |
+| I2471 | Bullet_763x25mmMauser_FMJ.label |
+| I2472 | Bullet_763x25mmMauser_AP.label |
+| I2473 | Bullet_763x25mmMauser_HP.label |
 
 ### Verse.ThingDef / 765x20mmLongue.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2467 | Ammo_765x20mmLongue_FMJ.label |
-| I2468 | Ammo_765x20mmLongue_FMJ.description |
-| I2469 | Ammo_765x20mmLongue_AP.label |
-| I2470 | Ammo_765x20mmLongue_AP.description |
-| I2471 | Ammo_765x20mmLongue_HP.label |
-| I2472 | Ammo_765x20mmLongue_HP.description |
-| I2473 | Bullet_765x20mmLongue_FMJ.label |
-| I2474 | Bullet_765x20mmLongue_AP.label |
-| I2475 | Bullet_765x20mmLongue_HP.label |
+| I2474 | Ammo_765x20mmLongue_FMJ.label |
+| I2475 | Ammo_765x20mmLongue_FMJ.description |
+| I2476 | Ammo_765x20mmLongue_AP.label |
+| I2477 | Ammo_765x20mmLongue_AP.description |
+| I2478 | Ammo_765x20mmLongue_HP.label |
+| I2479 | Ammo_765x20mmLongue_HP.description |
+| I2480 | Bullet_765x20mmLongue_FMJ.label |
+| I2481 | Bullet_765x20mmLongue_AP.label |
+| I2482 | Bullet_765x20mmLongue_HP.label |
 
 ### Verse.ThingDef / 77x58mmArisaka.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2476 | Ammo_77x58mmArisaka_FMJ.label |
-| I2477 | Ammo_77x58mmArisaka_FMJ.description |
-| I2478 | Ammo_77x58mmArisaka_AP.label |
-| I2479 | Ammo_77x58mmArisaka_AP.description |
-| I2480 | Ammo_77x58mmArisaka_HP.label |
-| I2481 | Ammo_77x58mmArisaka_HP.description |
-| I2482 | Ammo_77x58mmArisaka_Incendiary.label |
-| I2483 | Ammo_77x58mmArisaka_Incendiary.description |
-| I2484 | Ammo_77x58mmArisaka_HE.label |
-| I2485 | Ammo_77x58mmArisaka_HE.description |
-| I2486 | Ammo_77x58mmArisaka_Sabot.label |
-| I2487 | Ammo_77x58mmArisaka_Sabot.description |
-| I2488 | Bullet_77x58mmArisaka_FMJ.label |
-| I2489 | Bullet_77x58mmArisaka_AP.label |
-| I2490 | Bullet_77x58mmArisaka_HP.label |
-| I2491 | Bullet_77x58mmArisaka_Incendiary.label |
-| I2492 | Bullet_77x58mmArisaka_HE.label |
-| I2493 | Bullet_77x58mmArisaka_Sabot.label |
+| I2483 | Ammo_77x58mmArisaka_FMJ.label |
+| I2484 | Ammo_77x58mmArisaka_FMJ.description |
+| I2485 | Ammo_77x58mmArisaka_AP.label |
+| I2486 | Ammo_77x58mmArisaka_AP.description |
+| I2487 | Ammo_77x58mmArisaka_HP.label |
+| I2488 | Ammo_77x58mmArisaka_HP.description |
+| I2489 | Ammo_77x58mmArisaka_Incendiary.label |
+| I2490 | Ammo_77x58mmArisaka_Incendiary.description |
+| I2491 | Ammo_77x58mmArisaka_HE.label |
+| I2492 | Ammo_77x58mmArisaka_HE.description |
+| I2493 | Ammo_77x58mmArisaka_Sabot.label |
+| I2494 | Ammo_77x58mmArisaka_Sabot.description |
+| I2495 | Bullet_77x58mmArisaka_FMJ.label |
+| I2496 | Bullet_77x58mmArisaka_AP.label |
+| I2497 | Bullet_77x58mmArisaka_HP.label |
+| I2498 | Bullet_77x58mmArisaka_Incendiary.label |
+| I2499 | Bullet_77x58mmArisaka_HE.label |
+| I2500 | Bullet_77x58mmArisaka_Sabot.label |
 
 ### Verse.ThingDef / 792x33mmKurz.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2494 | Ammo_792x33mmKurz_FMJ.label |
-| I2495 | Ammo_792x33mmKurz_FMJ.description |
-| I2496 | Ammo_792x33mmKurz_AP.label |
-| I2497 | Ammo_792x33mmKurz_AP.description |
-| I2498 | Ammo_792x33mmKurz_HP.label |
-| I2499 | Ammo_792x33mmKurz_HP.description |
-| I2500 | Ammo_792x33mmKurz_Incendiary.label |
-| I2501 | Ammo_792x33mmKurz_Incendiary.description |
-| I2502 | Ammo_792x33mmKurz_HE.label |
-| I2503 | Ammo_792x33mmKurz_HE.description |
-| I2504 | Ammo_792x33mmKurz_Sabot.label |
-| I2505 | Ammo_792x33mmKurz_Sabot.description |
-| I2506 | Bullet_792x33mmKurz_FMJ.label |
-| I2507 | Bullet_792x33mmKurz_AP.label |
-| I2508 | Bullet_792x33mmKurz_HP.label |
-| I2509 | Bullet_792x33mmKurz_Incendiary.label |
-| I2510 | Bullet_792x33mmKurz_HE.label |
-| I2511 | Bullet_792x33mmKurz_Sabot.label |
+| I2501 | Ammo_792x33mmKurz_FMJ.label |
+| I2502 | Ammo_792x33mmKurz_FMJ.description |
+| I2503 | Ammo_792x33mmKurz_AP.label |
+| I2504 | Ammo_792x33mmKurz_AP.description |
+| I2505 | Ammo_792x33mmKurz_HP.label |
+| I2506 | Ammo_792x33mmKurz_HP.description |
+| I2507 | Ammo_792x33mmKurz_Incendiary.label |
+| I2508 | Ammo_792x33mmKurz_Incendiary.description |
+| I2509 | Ammo_792x33mmKurz_HE.label |
+| I2510 | Ammo_792x33mmKurz_HE.description |
+| I2511 | Ammo_792x33mmKurz_Sabot.label |
+| I2512 | Ammo_792x33mmKurz_Sabot.description |
+| I2513 | Bullet_792x33mmKurz_FMJ.label |
+| I2514 | Bullet_792x33mmKurz_AP.label |
+| I2515 | Bullet_792x33mmKurz_HP.label |
+| I2516 | Bullet_792x33mmKurz_Incendiary.label |
+| I2517 | Bullet_792x33mmKurz_HE.label |
+| I2518 | Bullet_792x33mmKurz_Sabot.label |
 
 ### Verse.ThingDef / 81mmMortar.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2512 | Shell_HighExplosive_HFused.label |
-| I2513 | Shell_HighExplosive_HFused.description |
-| I2514 | Shell_HighExplosive_HFused.modExtensions.0.genericLabel |
+| I2519 | Shell_HighExplosive_HFused.label |
+| I2520 | Shell_HighExplosive_HFused.description |
+| I2521 | Shell_HighExplosive_HFused.modExtensions.0.genericLabel |
 
 ### Verse.ThingDef / 83mmPIATGrenade.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2515 | Ammo_83mmPIATGrenade_HEAT.label |
-| I2516 | Ammo_83mmPIATGrenade_HEAT.description |
-| I2517 | Ammo_83mmPIATGrenade_HE.label |
-| I2518 | Ammo_83mmPIATGrenade_HE.description |
-| I2519 | Ammo_83mmPIATGrenade_EMP.label |
-| I2520 | Ammo_83mmPIATGrenade_EMP.description |
-| I2521 | Bullet_83mmPIATGrenade_HEAT.label |
-| I2522 | Bullet_83mmPIATGrenade_HE.label |
-| I2523 | Bullet_83mmPIATGrenade_EMP.label |
+| I2522 | Ammo_83mmPIATGrenade_HEAT.label |
+| I2523 | Ammo_83mmPIATGrenade_HEAT.description |
+| I2524 | Ammo_83mmPIATGrenade_HE.label |
+| I2525 | Ammo_83mmPIATGrenade_HE.description |
+| I2526 | Ammo_83mmPIATGrenade_EMP.label |
+| I2527 | Ammo_83mmPIATGrenade_EMP.description |
+| I2528 | Bullet_83mmPIATGrenade_HEAT.label |
+| I2529 | Bullet_83mmPIATGrenade_HE.label |
+| I2530 | Bullet_83mmPIATGrenade_EMP.label |
 
 ### Verse.ThingDef / 83mmSMAW.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2524 | Ammo_83mmSMAW_HEAT.label |
-| I2525 | Ammo_83mmSMAW_HEAT.description |
-| I2526 | Ammo_83mmSMAW_HE.label |
-| I2527 | Ammo_83mmSMAW_HE.description |
-| I2528 | Ammo_83mmSMAW_Thermobaric.label |
-| I2529 | Ammo_83mmSMAW_Thermobaric.description |
-| I2530 | Bullet_83mmSMAW_HEAT.label |
-| I2531 | Bullet_83mmSMAW_HE.label |
-| I2532 | Bullet_83mmSMAW_Thermobaric.label |
+| I2531 | Ammo_83mmSMAW_HEAT.label |
+| I2532 | Ammo_83mmSMAW_HEAT.description |
+| I2533 | Ammo_83mmSMAW_HE.label |
+| I2534 | Ammo_83mmSMAW_HE.description |
+| I2535 | Ammo_83mmSMAW_Thermobaric.label |
+| I2536 | Ammo_83mmSMAW_Thermobaric.description |
+| I2537 | Bullet_83mmSMAW_HEAT.label |
+| I2538 | Bullet_83mmSMAW_HE.label |
+| I2539 | Bullet_83mmSMAW_Thermobaric.label |
 
 ### Verse.ThingDef / 84mmAT4.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2533 | Bullet_84mmAT4_HEAT.label |
+| I2540 | Bullet_84mmAT4_HEAT.label |
 
 ### Verse.ThingDef / 84x246mmR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2534 | Ammo_84x246mmR_HEAT.label |
-| I2535 | Ammo_84x246mmR_HEAT.description |
-| I2536 | Ammo_84x246mmR_HE.label |
-| I2537 | Ammo_84x246mmR_HE.description |
-| I2538 | Bullet_84x246mmR_HEAT.label |
-| I2539 | Bullet_84x246mmR_HE.label |
+| I2541 | Ammo_84x246mmR_HEAT.label |
+| I2542 | Ammo_84x246mmR_HEAT.description |
+| I2543 | Ammo_84x246mmR_HE.label |
+| I2544 | Ammo_84x246mmR_HE.description |
+| I2545 | Bullet_84x246mmR_HEAT.label |
+| I2546 | Bullet_84x246mmR_HE.label |
 
 ### Verse.ThingDef / 88mmRPzB.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2540 | Ammo_88mmRPzB_HEAT.label |
-| I2541 | Ammo_88mmRPzB_HEAT.description |
-| I2542 | Bullet_88mmRPzB_HEAT.label |
+| I2547 | Ammo_88mmRPzB_HEAT.label |
+| I2548 | Ammo_88mmRPzB_HEAT.description |
+| I2549 | Bullet_88mmRPzB_HEAT.label |
 
 ### Verse.ThingDef / 8mmRailgun.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2543 | Ammo_8mmRailgun_Sabot.label |
-| I2544 | Ammo_8mmRailgun_Sabot.description |
-| I2545 | Bullet_8mmRailgun_Sabot.label |
+| I2550 | Ammo_8mmRailgun_Sabot.label |
+| I2551 | Ammo_8mmRailgun_Sabot.description |
+| I2552 | Bullet_8mmRailgun_Sabot.label |
 
 ### Verse.ThingDef / 8x22mmNambu.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2546 | Ammo_8x22mmNambu_FMJ.label |
-| I2547 | Ammo_8x22mmNambu_FMJ.description |
-| I2548 | Ammo_8x22mmNambu_AP.label |
-| I2549 | Ammo_8x22mmNambu_AP.description |
-| I2550 | Ammo_8x22mmNambu_HP.label |
-| I2551 | Ammo_8x22mmNambu_HP.description |
-| I2552 | Bullet_8x22mmNambu_FMJ.label |
-| I2553 | Bullet_8x22mmNambu_AP.label |
-| I2554 | Bullet_8x22mmNambu_HP.label |
+| I2553 | Ammo_8x22mmNambu_FMJ.label |
+| I2554 | Ammo_8x22mmNambu_FMJ.description |
+| I2555 | Ammo_8x22mmNambu_AP.label |
+| I2556 | Ammo_8x22mmNambu_AP.description |
+| I2557 | Ammo_8x22mmNambu_HP.label |
+| I2558 | Ammo_8x22mmNambu_HP.description |
+| I2559 | Bullet_8x22mmNambu_FMJ.label |
+| I2560 | Bullet_8x22mmNambu_AP.label |
+| I2561 | Bullet_8x22mmNambu_HP.label |
 
 ### Verse.ThingDef / 8x35mmCharged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2555 | Ammo_8x35mmCharged.label |
-| I2556 | Ammo_8x35mmCharged.description |
-| I2557 | Ammo_8x35mmCharged_AP.label |
-| I2558 | Ammo_8x35mmCharged_AP.description |
-| I2559 | Ammo_8x35mmCharged_Ion.label |
-| I2560 | Ammo_8x35mmCharged_Ion.description |
-| I2561 | Bullet_8x35mmCharged.label |
-| I2562 | Bullet_8x35mmCharged_AP.label |
-| I2563 | Bullet_8x35mmCharged_Ion.label |
+| I2562 | Ammo_8x35mmCharged.label |
+| I2563 | Ammo_8x35mmCharged.description |
+| I2564 | Ammo_8x35mmCharged_AP.label |
+| I2565 | Ammo_8x35mmCharged_AP.description |
+| I2566 | Ammo_8x35mmCharged_Ion.label |
+| I2567 | Ammo_8x35mmCharged_Ion.description |
+| I2568 | Bullet_8x35mmCharged.label |
+| I2569 | Bullet_8x35mmCharged_AP.label |
+| I2570 | Bullet_8x35mmCharged_Ion.label |
 
 ### Verse.ThingDef / 8x50mmRLebel.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2564 | Ammo_8x50mmRLebel_FMJ.label |
-| I2565 | Ammo_8x50mmRLebel_FMJ.description |
-| I2566 | Ammo_8x50mmRLebel_AP.label |
-| I2567 | Ammo_8x50mmRLebel_AP.description |
-| I2568 | Ammo_8x50mmRLebel_HP.label |
-| I2569 | Ammo_8x50mmRLebel_HP.description |
-| I2570 | Ammo_8x50mmRLebel_Incendiary.label |
-| I2571 | Ammo_8x50mmRLebel_Incendiary.description |
-| I2572 | Ammo_8x50mmRLebel_HE.label |
-| I2573 | Ammo_8x50mmRLebel_HE.description |
-| I2574 | Ammo_8x50mmRLebel_Sabot.label |
-| I2575 | Ammo_8x50mmRLebel_Sabot.description |
-| I2576 | Bullet_8x50mmRLebel_FMJ.label |
-| I2577 | Bullet_8x50mmRLebel_AP.label |
-| I2578 | Bullet_8x50mmRLebel_HP.label |
-| I2579 | Bullet_8x50mmRLebel_Incendiary.label |
-| I2580 | Bullet_8x50mmRLebel_HE.label |
-| I2581 | Bullet_8x50mmRLebel_Sabot.label |
+| I2571 | Ammo_8x50mmRLebel_FMJ.label |
+| I2572 | Ammo_8x50mmRLebel_FMJ.description |
+| I2573 | Ammo_8x50mmRLebel_AP.label |
+| I2574 | Ammo_8x50mmRLebel_AP.description |
+| I2575 | Ammo_8x50mmRLebel_HP.label |
+| I2576 | Ammo_8x50mmRLebel_HP.description |
+| I2577 | Ammo_8x50mmRLebel_Incendiary.label |
+| I2578 | Ammo_8x50mmRLebel_Incendiary.description |
+| I2579 | Ammo_8x50mmRLebel_HE.label |
+| I2580 | Ammo_8x50mmRLebel_HE.description |
+| I2581 | Ammo_8x50mmRLebel_Sabot.label |
+| I2582 | Ammo_8x50mmRLebel_Sabot.description |
+| I2583 | Bullet_8x50mmRLebel_FMJ.label |
+| I2584 | Bullet_8x50mmRLebel_AP.label |
+| I2585 | Bullet_8x50mmRLebel_HP.label |
+| I2586 | Bullet_8x50mmRLebel_Incendiary.label |
+| I2587 | Bullet_8x50mmRLebel_HE.label |
+| I2588 | Bullet_8x50mmRLebel_Sabot.label |
 
 ### Verse.ThingDef / 90mmMATADOR.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2582 | Bullet_90mmMATADOR.label |
+| I2589 | Bullet_90mmMATADOR.label |
 
 ### Verse.ThingDef / 950JDJ.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2583 | Ammo_950JDJ_FMJ.label |
-| I2584 | Ammo_950JDJ_FMJ.description |
-| I2585 | Ammo_50JDJ_Incendiary.label |
-| I2586 | Ammo_50JDJ_Incendiary.description |
-| I2587 | Ammo_50JDJ_HE.label |
-| I2588 | Ammo_50JDJ_HE.description |
-| I2589 | Ammo_50JDJ_Sabot.label |
-| I2590 | Ammo_50JDJ_Sabot.description |
-| I2591 | Bullet_950JDJ_FMJ.label |
-| I2592 | Bullet_50JDJ_Incendiary.label |
-| I2593 | Bullet_50JDJ_HE.label |
-| I2594 | Bullet_50JDJ_Sabot.label |
+| I2590 | Ammo_950JDJ_FMJ.label |
+| I2591 | Ammo_950JDJ_FMJ.description |
+| I2592 | Ammo_50JDJ_Incendiary.label |
+| I2593 | Ammo_50JDJ_Incendiary.description |
+| I2594 | Ammo_50JDJ_HE.label |
+| I2595 | Ammo_50JDJ_HE.description |
+| I2596 | Ammo_50JDJ_Sabot.label |
+| I2597 | Ammo_50JDJ_Sabot.description |
+| I2598 | Bullet_950JDJ_FMJ.label |
+| I2599 | Bullet_50JDJ_Incendiary.label |
+| I2600 | Bullet_50JDJ_HE.label |
+| I2601 | Bullet_50JDJ_Sabot.label |
 
 ### Verse.ThingDef / 9x18mmMakarov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2595 | Ammo_9x18mmMakarov_FMJ.label |
-| I2596 | Ammo_9x18mmMakarov_FMJ.description |
-| I2597 | Ammo_9x18mmMakarov_AP.label |
-| I2598 | Ammo_9x18mmMakarov_AP.description |
-| I2599 | Ammo_9x18mmMakarov_HP.label |
-| I2600 | Ammo_9x18mmMakarov_HP.description |
-| I2601 | Bullet_9x18mmMakarov_FMJ.label |
-| I2602 | Bullet_9x18mmMakarov_AP.label |
-| I2603 | Bullet_9x18mmMakarov_HP.label |
+| I2602 | Ammo_9x18mmMakarov_FMJ.label |
+| I2603 | Ammo_9x18mmMakarov_FMJ.description |
+| I2604 | Ammo_9x18mmMakarov_AP.label |
+| I2605 | Ammo_9x18mmMakarov_AP.description |
+| I2606 | Ammo_9x18mmMakarov_HP.label |
+| I2607 | Ammo_9x18mmMakarov_HP.description |
+| I2608 | Bullet_9x18mmMakarov_FMJ.label |
+| I2609 | Bullet_9x18mmMakarov_AP.label |
+| I2610 | Bullet_9x18mmMakarov_HP.label |
 
 ### Verse.ThingDef / 9x21mmGyurza.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2604 | Ammo_9x21mmGyurza_FMJ.label |
-| I2605 | Ammo_9x21mmGyurza_FMJ.description |
-| I2606 | Ammo_9x21mmGyurza_AP.label |
-| I2607 | Ammo_9x21mmGyurza_AP.description |
-| I2608 | Ammo_9x21mmGyurza_HP.label |
-| I2609 | Ammo_9x21mmGyurza_HP.description |
-| I2610 | Bullet_9x21mmGyurza_FMJ.label |
-| I2611 | Bullet_9x21mmGyurza_AP.label |
-| I2612 | Bullet_9x21mmGyurza_HP.label |
+| I2611 | Ammo_9x21mmGyurza_FMJ.label |
+| I2612 | Ammo_9x21mmGyurza_FMJ.description |
+| I2613 | Ammo_9x21mmGyurza_AP.label |
+| I2614 | Ammo_9x21mmGyurza_AP.description |
+| I2615 | Ammo_9x21mmGyurza_HP.label |
+| I2616 | Ammo_9x21mmGyurza_HP.description |
+| I2617 | Bullet_9x21mmGyurza_FMJ.label |
+| I2618 | Bullet_9x21mmGyurza_AP.label |
+| I2619 | Bullet_9x21mmGyurza_HP.label |
 
 ### Verse.ThingDef / 9x39mmSoviet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2613 | Ammo_9x39mmSoviet_HP.label |
-| I2614 | Ammo_9x39mmSoviet_HP.description |
-| I2615 | Ammo_9x39mmSoviet_Incendiary.label |
-| I2616 | Ammo_9x39mmSoviet_Incendiary.description |
-| I2617 | Ammo_9x39mmSoviet_HE.label |
-| I2618 | Ammo_9x39mmSoviet_HE.description |
-| I2619 | Ammo_9x39mmSoviet_Sabot.label |
-| I2620 | Ammo_9x39mmSoviet_Sabot.description |
-| I2621 | Bullet_9x39mmSoviet_HP.label |
-| I2622 | Bullet_9x39mmSoviet_Incendiary.label |
-| I2623 | Bullet_9x39mmSoviet_HE.label |
-| I2624 | Bullet_9x39mmSoviet_Sabot.label |
+| I2620 | Ammo_9x39mmSoviet_HP.label |
+| I2621 | Ammo_9x39mmSoviet_HP.description |
+| I2622 | Ammo_9x39mmSoviet_Incendiary.label |
+| I2623 | Ammo_9x39mmSoviet_Incendiary.description |
+| I2624 | Ammo_9x39mmSoviet_HE.label |
+| I2625 | Ammo_9x39mmSoviet_HE.description |
+| I2626 | Ammo_9x39mmSoviet_Sabot.label |
+| I2627 | Ammo_9x39mmSoviet_Sabot.description |
+| I2628 | Bullet_9x39mmSoviet_HP.label |
+| I2629 | Bullet_9x39mmSoviet_Incendiary.label |
+| I2630 | Bullet_9x39mmSoviet_HE.label |
+| I2631 | Bullet_9x39mmSoviet_Sabot.label |
 
 ### Verse.ThingDef / Ammo_HighCaliber.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2625 | Ammo_30x165mm_FMJ.label |
-| I2626 | Ammo_30x165mm_FMJ.description |
-| I2627 | Ammo_30x165mm_HE.label |
-| I2628 | Ammo_30x165mm_HE.description |
-| I2629 | Ammo_30x165mm_Incendiary.label |
-| I2630 | Ammo_30x165mm_Incendiary.description |
-| I2631 | Bullet_30x165mm_FMJ.label |
-| I2632 | Bullet_30x165mm_HE.label |
-| I2633 | Bullet_30x165mm_Incendiary.label |
+| I2632 | Ammo_30x165mm_FMJ.label |
+| I2633 | Ammo_30x165mm_FMJ.description |
+| I2634 | Ammo_30x165mm_HE.label |
+| I2635 | Ammo_30x165mm_HE.description |
+| I2636 | Ammo_30x165mm_Incendiary.label |
+| I2637 | Ammo_30x165mm_Incendiary.description |
+| I2638 | Bullet_30x165mm_FMJ.label |
+| I2639 | Bullet_30x165mm_HE.label |
+| I2640 | Bullet_30x165mm_Incendiary.label |
 
 ### Verse.ThingDef / Ammo_Pistols.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2634 | Ammo_40Rimfire.label |
-| I2635 | Ammo_40Rimfire.description |
-| I2636 | Bullet_40Rimfire.label |
+| I2641 | Ammo_40Rimfire.label |
+| I2642 | Ammo_40Rimfire.description |
+| I2643 | Bullet_40Rimfire.label |
 
 ### Verse.ThingDef / Ammo_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2784 | VenomDart.label |
+| I2791 | VenomDart.label |
 
 ### Verse.ThingDef / Apparel_Headgear.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2637 | CE_Apparel_PlateHelmet.label |
-| I2638 | CE_Apparel_PlateHelmet.description |
-| I2639 | CE_Apparel_GasMask.label |
-| I2640 | CE_Apparel_GasMask.description |
-| I2641 | CE_Apparel_ImprovGasMask.label |
-| I2642 | CE_Apparel_ImprovGasMask.description |
+| I2644 | CE_Apparel_PlateHelmet.label |
+| I2645 | CE_Apparel_PlateHelmet.description |
+| I2646 | CE_Apparel_GasMask.label |
+| I2647 | CE_Apparel_GasMask.description |
+| I2648 | CE_Apparel_ImprovGasMask.label |
+| I2649 | CE_Apparel_ImprovGasMask.description |
 
 ### Verse.ThingDef / Apparel_Maid.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3163 | ChjAndroidMaidOutfit.label |
-| I3164 | ChjAndroidMaidOutfit.description |
-| I3165 | ChjAndroidMaidBattleDress.label |
-| I3166 | ChjAndroidMaidBattleDress.description |
-| I3167 | ChjAndroidBattleMaidHat.label |
-| I3168 | ChjAndroidBattleMaidHat.description |
+| I3170 | ChjAndroidMaidOutfit.label |
+| I3171 | ChjAndroidMaidOutfit.description |
+| I3172 | ChjAndroidMaidBattleDress.label |
+| I3173 | ChjAndroidMaidBattleDress.description |
+| I3174 | ChjAndroidBattleMaidHat.label |
+| I3175 | ChjAndroidBattleMaidHat.description |
 
 ### Verse.ThingDef / Apparel_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2785 | LeatherArmour.label |
-| I2786 | LeatherArmour.description |
-| I2787 | Bottoms_Trousers.label |
-| I2788 | Bottoms_Trousers.description |
-| I2789 | Shield_Bone.description |
+| I2792 | LeatherArmour.label |
+| I2793 | LeatherArmour.description |
+| I2794 | Bottoms_Trousers.label |
+| I2795 | Bottoms_Trousers.description |
+| I2796 | Shield_Bone.description |
 
 ### Verse.ThingDef / Apparel_Shield.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2643 | CE_Apparel_MeleeShield.label |
-| I2644 | CE_Apparel_MeleeShield.description |
+| I2650 | CE_Apparel_MeleeShield.label |
+| I2651 | CE_Apparel_MeleeShield.description |
 
 ### Verse.ThingDef / Apparel_Various.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1559 | Proj_GrenadePhoenixFire.label |
-| I1560 | Proj_GrenadierGrenade.label |
-| I2645 | CE_Apparel_CompositeVest.label |
-| I2646 | CE_Apparel_CompositeVest.description |
+| I1566 | Proj_GrenadePhoenixFire.label |
+| I1567 | Proj_GrenadierGrenade.label |
+| I2652 | CE_Apparel_CompositeVest.label |
+| I2653 | CE_Apparel_CompositeVest.description |
 
 ### Verse.ThingDef / Arrows.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2647 | Ammo_Arrow_Plasteel.label |
-| I2648 | Ammo_Arrow_Plasteel.description |
-| I2649 | Projectile_Arrow_Plasteel.label |
-| I2650 | Projectile_StreamlinedArrow_Plasteel.label |
+| I2654 | Ammo_Arrow_Plasteel.label |
+| I2655 | Ammo_Arrow_Plasteel.description |
+| I2656 | Projectile_Arrow_Plasteel.label |
+| I2657 | Projectile_StreamlinedArrow_Plasteel.label |
 
 ### Verse.ThingDef / BeeAndHoney_ThingDefs_Mead.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3622 | Mead.label |
-| I3623 | Mead.description |
-| I3624 | Mead.tools.1.label |
+| I3629 | Mead.label |
+| I3630 | Mead.description |
+| I3631 | Mead.tools.1.label |
 
 ### Verse.ThingDef / BigMinerals.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3368 | BigGlowstoneCrystalTrophy_Blueprint_Install.label |
-| I3369 | BigColdstoneCrystalTrophy_Blueprint_Install.label |
-| I3370 | BigQuartzCrystalTrophy_Blueprint_Install.label |
-| I3371 | BigAmethystCrystalTrophy_Blueprint_Install.label |
+| I3375 | BigGlowstoneCrystalTrophy_Blueprint_Install.label |
+| I3376 | BigColdstoneCrystalTrophy_Blueprint_Install.label |
+| I3377 | BigQuartzCrystalTrophy_Blueprint_Install.label |
+| I3378 | BigAmethystCrystalTrophy_Blueprint_Install.label |
 
 ### Verse.ThingDef / BuildingsA_Pipes.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3169 | Filth_NapalmTrail_Blueprint.label |
-| I3170 | Filth_NapalmTrail_Frame.label |
-| I3171 | NapalmBomb_Blueprint.label |
-| I3172 | NapalmBomb_Frame.label |
-| I3173 | SparkGrid_Blueprint.label |
-| I3174 | SparkGrid_Frame.label |
-| I3175 | OilPipeline_Blueprint.label |
-| I3176 | OilPipeline_Frame.label |
-| I3177 | pipelineValve_Blueprint.label |
-| I3178 | pipelineValve_Blueprint_Install.label |
-| I3179 | pipelineValve_Frame.label |
-| I3383 | sewagePipe.label |
-| I3384 | sewagePipe.description |
-| I3385 | sewagePipeStuff_Blueprint.label |
-| I3386 | sewagePipeStuff_Frame.label |
-| I3387 | sewagePipeStuff_Frame.description |
-| I3388 | plumbingValve_Blueprint.label |
-| I3389 | plumbingValve_Blueprint_Install.label |
-| I3390 | plumbingValve_Frame.label |
-| I3391 | plumbingValve_Frame.description |
-| I3392 | airPipe_Blueprint.label |
-| I3393 | airPipe_Frame.label |
-| I3394 | airPipe_Frame.description |
+| I3176 | Filth_NapalmTrail_Blueprint.label |
+| I3177 | Filth_NapalmTrail_Frame.label |
+| I3178 | NapalmBomb_Blueprint.label |
+| I3179 | NapalmBomb_Frame.label |
+| I3180 | SparkGrid_Blueprint.label |
+| I3181 | SparkGrid_Frame.label |
+| I3182 | OilPipeline_Blueprint.label |
+| I3183 | OilPipeline_Frame.label |
+| I3184 | pipelineValve_Blueprint.label |
+| I3185 | pipelineValve_Blueprint_Install.label |
+| I3186 | pipelineValve_Frame.label |
+| I3390 | sewagePipe.label |
+| I3391 | sewagePipe.description |
+| I3392 | sewagePipeStuff_Blueprint.label |
+| I3393 | sewagePipeStuff_Frame.label |
+| I3394 | sewagePipeStuff_Frame.description |
+| I3395 | plumbingValve_Blueprint.label |
+| I3396 | plumbingValve_Blueprint_Install.label |
+| I3397 | plumbingValve_Frame.label |
+| I3398 | plumbingValve_Frame.description |
+| I3399 | airPipe_Blueprint.label |
+| I3400 | airPipe_Frame.label |
+| I3401 | airPipe_Frame.description |
 
 ### Verse.ThingDef / BuildingsB_Hygiene.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3395 | ToiletStallDoor_Blueprint.label |
-| I3396 | ToiletStallDoor_Frame.label |
-| I3397 | ToiletStallDoor_Frame.description |
-| I3398 | PitLatrine_Blueprint.label |
-| I3399 | PitLatrine_Blueprint_Install.label |
-| I3400 | PitLatrine_Frame.label |
-| I3401 | PitLatrine_Frame.description |
-| I3402 | PrimitiveWell_Blueprint.label |
-| I3403 | PrimitiveWell_Blueprint_Install.label |
-| I3404 | PrimitiveWell_Frame.label |
-| I3405 | PrimitiveWell_Frame.description |
-| I3406 | WashBucket_Blueprint.label |
-| I3407 | WashBucket_Blueprint_Install.label |
-| I3408 | WashBucket_Frame.label |
-| I3409 | WashBucket_Frame.description |
-| I3410 | WaterTrough.label |
-| I3411 | WaterTrough.description |
-| I3412 | WaterTrough_Blueprint.label |
-| I3413 | WaterTrough_Blueprint_Install.label |
-| I3414 | WaterTrough_Frame.label |
-| I3415 | WaterTrough_Frame.description |
-| I3416 | PetWaterBowl.label |
-| I3417 | PetWaterBowl.description |
-| I3418 | PetWaterBowl_Blueprint.label |
-| I3419 | PetWaterBowl_Blueprint_Install.label |
-| I3420 | PetWaterBowl_Frame.label |
-| I3421 | PetWaterBowl_Frame.description |
-| I3422 | LitterBox_Blueprint.label |
-| I3423 | LitterBox_Blueprint_Install.label |
-| I3424 | LitterBox_Frame.label |
-| I3425 | LitterBox_Frame.description |
-| I3426 | BurnPit_Blueprint.label |
-| I3427 | BurnPit_Frame.label |
-| I3428 | BurnPit_Frame.description |
-| I3429 | BasinStuff_Blueprint.label |
-| I3430 | BasinStuff_Blueprint_Install.label |
-| I3431 | BasinStuff_Frame.label |
-| I3432 | BasinStuff_Frame.description |
-| I3433 | Fountain_Blueprint.label |
-| I3434 | Fountain_Blueprint_Install.label |
-| I3435 | Fountain_Frame.label |
-| I3436 | Fountain_Frame.description |
-| I3437 | KitchenSink_Blueprint.label |
-| I3438 | KitchenSink_Blueprint_Install.label |
-| I3439 | KitchenSink_Frame.label |
-| I3440 | KitchenSink_Frame.description |
-| I3441 | ToiletStuff_Blueprint.label |
-| I3442 | ToiletStuff_Blueprint_Install.label |
-| I3443 | ToiletStuff_Frame.label |
-| I3444 | ToiletStuff_Frame.description |
-| I3445 | ToiletAdv_Blueprint.label |
-| I3446 | ToiletAdv.description |
-| I3447 | ToiletAdv_Blueprint_Install.label |
-| I3448 | ToiletAdv_Frame.label |
-| I3449 | ToiletAdv_Frame.description |
-| I3450 | ToiletAdvStuff_Blueprint.label |
-| I3451 | ToiletAdvStuff_Blueprint_Install.label |
-| I3452 | ToiletAdvStuff_Frame.label |
-| I3453 | ToiletAdvStuff_Frame.description |
-| I3454 | BathMat_Blueprint.label |
-| I3455 | BathMat_Blueprint_Install.label |
-| I3456 | BathMat_Frame.label |
-| I3457 | BathMat_Frame.description |
-| I3458 | BathtubStuff_Blueprint.label |
-| I3459 | BathtubStuff_Blueprint_Install.label |
-| I3460 | BathtubStuff_Frame.label |
-| I3461 | BathtubStuff_Frame.description |
-| I3462 | ShowerStuff_Blueprint.label |
-| I3463 | ShowerStuff_Blueprint_Install.label |
-| I3464 | ShowerStuff_Frame.label |
-| I3465 | ShowerStuff_Frame.description |
-| I3466 | ShowerSimple_Blueprint.label |
-| I3467 | ShowerSimple_Blueprint_Install.label |
-| I3468 | ShowerSimple_Frame.label |
-| I3469 | ShowerSimple_Frame.description |
-| I3470 | ShowerAdvStuff_Blueprint.label |
-| I3471 | ShowerAdvStuff_Blueprint_Install.label |
-| I3472 | ShowerAdvStuff_Frame.label |
-| I3473 | ShowerAdvStuff_Frame.description |
+| I3402 | ToiletStallDoor_Blueprint.label |
+| I3403 | ToiletStallDoor_Frame.label |
+| I3404 | ToiletStallDoor_Frame.description |
+| I3405 | PitLatrine_Blueprint.label |
+| I3406 | PitLatrine_Blueprint_Install.label |
+| I3407 | PitLatrine_Frame.label |
+| I3408 | PitLatrine_Frame.description |
+| I3409 | PrimitiveWell_Blueprint.label |
+| I3410 | PrimitiveWell_Blueprint_Install.label |
+| I3411 | PrimitiveWell_Frame.label |
+| I3412 | PrimitiveWell_Frame.description |
+| I3413 | WashBucket_Blueprint.label |
+| I3414 | WashBucket_Blueprint_Install.label |
+| I3415 | WashBucket_Frame.label |
+| I3416 | WashBucket_Frame.description |
+| I3417 | WaterTrough.label |
+| I3418 | WaterTrough.description |
+| I3419 | WaterTrough_Blueprint.label |
+| I3420 | WaterTrough_Blueprint_Install.label |
+| I3421 | WaterTrough_Frame.label |
+| I3422 | WaterTrough_Frame.description |
+| I3423 | PetWaterBowl.label |
+| I3424 | PetWaterBowl.description |
+| I3425 | PetWaterBowl_Blueprint.label |
+| I3426 | PetWaterBowl_Blueprint_Install.label |
+| I3427 | PetWaterBowl_Frame.label |
+| I3428 | PetWaterBowl_Frame.description |
+| I3429 | LitterBox_Blueprint.label |
+| I3430 | LitterBox_Blueprint_Install.label |
+| I3431 | LitterBox_Frame.label |
+| I3432 | LitterBox_Frame.description |
+| I3433 | BurnPit_Blueprint.label |
+| I3434 | BurnPit_Frame.label |
+| I3435 | BurnPit_Frame.description |
+| I3436 | BasinStuff_Blueprint.label |
+| I3437 | BasinStuff_Blueprint_Install.label |
+| I3438 | BasinStuff_Frame.label |
+| I3439 | BasinStuff_Frame.description |
+| I3440 | Fountain_Blueprint.label |
+| I3441 | Fountain_Blueprint_Install.label |
+| I3442 | Fountain_Frame.label |
+| I3443 | Fountain_Frame.description |
+| I3444 | KitchenSink_Blueprint.label |
+| I3445 | KitchenSink_Blueprint_Install.label |
+| I3446 | KitchenSink_Frame.label |
+| I3447 | KitchenSink_Frame.description |
+| I3448 | ToiletStuff_Blueprint.label |
+| I3449 | ToiletStuff_Blueprint_Install.label |
+| I3450 | ToiletStuff_Frame.label |
+| I3451 | ToiletStuff_Frame.description |
+| I3452 | ToiletAdv_Blueprint.label |
+| I3453 | ToiletAdv.description |
+| I3454 | ToiletAdv_Blueprint_Install.label |
+| I3455 | ToiletAdv_Frame.label |
+| I3456 | ToiletAdv_Frame.description |
+| I3457 | ToiletAdvStuff_Blueprint.label |
+| I3458 | ToiletAdvStuff_Blueprint_Install.label |
+| I3459 | ToiletAdvStuff_Frame.label |
+| I3460 | ToiletAdvStuff_Frame.description |
+| I3461 | BathMat_Blueprint.label |
+| I3462 | BathMat_Blueprint_Install.label |
+| I3463 | BathMat_Frame.label |
+| I3464 | BathMat_Frame.description |
+| I3465 | BathtubStuff_Blueprint.label |
+| I3466 | BathtubStuff_Blueprint_Install.label |
+| I3467 | BathtubStuff_Frame.label |
+| I3468 | BathtubStuff_Frame.description |
+| I3469 | ShowerStuff_Blueprint.label |
+| I3470 | ShowerStuff_Blueprint_Install.label |
+| I3471 | ShowerStuff_Frame.label |
+| I3472 | ShowerStuff_Frame.description |
+| I3473 | ShowerSimple_Blueprint.label |
+| I3474 | ShowerSimple_Blueprint_Install.label |
+| I3475 | ShowerSimple_Frame.label |
+| I3476 | ShowerSimple_Frame.description |
+| I3477 | ShowerAdvStuff_Blueprint.label |
+| I3478 | ShowerAdvStuff_Blueprint_Install.label |
+| I3479 | ShowerAdvStuff_Frame.label |
+| I3480 | ShowerAdvStuff_Frame.description |
 
 ### Verse.ThingDef / BuildingsB_Oil.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3180 | OilWell_Blueprint.label |
-| I3181 | OilWell_Frame.label |
-| I3182 | DeepOilWell_Blueprint.label |
-| I3183 | DeepOilWell_Frame.label |
-| I3184 | OilStorage_Blueprint.label |
-| I3185 | OilStorage_Frame.label |
-| I3186 | FuelStorage_Blueprint.label |
-| I3187 | FuelStorage_Frame.label |
-| I3188 | ResourceConsole_Blueprint.label |
-| I3189 | ResourceConsole_Frame.label |
-| I3190 | CrudeCracker_Blueprint.label |
-| I3191 | CrudeCracker_Frame.label |
-| I3192 | FuelPowerplant_Blueprint.label |
-| I3193 | FuelPowerplant_Frame.label |
-| I3194 | LargeFuelPowerplant_Blueprint.label |
-| I3195 | LargeFuelPowerplant_Frame.label |
+| I3187 | OilWell_Blueprint.label |
+| I3188 | OilWell_Frame.label |
+| I3189 | DeepOilWell_Blueprint.label |
+| I3190 | DeepOilWell_Frame.label |
+| I3191 | OilStorage_Blueprint.label |
+| I3192 | OilStorage_Frame.label |
+| I3193 | FuelStorage_Blueprint.label |
+| I3194 | FuelStorage_Frame.label |
+| I3195 | ResourceConsole_Blueprint.label |
+| I3196 | ResourceConsole_Frame.label |
+| I3197 | CrudeCracker_Blueprint.label |
+| I3198 | CrudeCracker_Frame.label |
+| I3199 | FuelPowerplant_Blueprint.label |
+| I3200 | FuelPowerplant_Frame.label |
+| I3201 | LargeFuelPowerplant_Blueprint.label |
+| I3202 | LargeFuelPowerplant_Frame.label |
 
 ### Verse.ThingDef / BuildingsB_Refining.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3196 | ChemfuelHopper_Blueprint.label |
-| I3197 | ChemfuelHopper_Blueprint_Install.label |
-| I3198 | ChemfuelHopper_Frame.label |
-| I3199 | ChemfuelHopper_Frame.description |
-| I3200 | ChemfuelSiphon_Blueprint.label |
-| I3201 | ChemfuelSiphon_Blueprint_Install.label |
-| I3202 | ChemfuelSiphon_Frame.label |
-| I3203 | ChemfuelSiphon_Frame.description |
-| I3204 | RefineryLoadingBay_Blueprint.label |
-| I3205 | RefineryLoadingBay_Blueprint_Install.label |
-| I3206 | RefineryLoadingBay_Frame.label |
-| I3207 | RefineryLoadingBay_Frame.description |
-| I3208 | PolymerRefiner_Blueprint.label |
-| I3209 | PolymerRefiner_Blueprint_Install.label |
-| I3210 | PolymerRefiner_Frame.label |
-| I3211 | PolymerRefiner_Frame.description |
-| I3212 | SynthreadRefiner_Blueprint.label |
-| I3213 | SynthreadRefiner_Blueprint_Install.label |
-| I3214 | SynthreadRefiner_Frame.label |
-| I3215 | SynthreadRefiner_Frame.description |
-| I3216 | HyperweaveRefiner_Blueprint.label |
-| I3217 | HyperweaveRefiner_Blueprint_Install.label |
-| I3218 | HyperweaveRefiner_Frame.label |
-| I3219 | HyperweaveRefiner_Frame.description |
-| I3220 | NeutroamineRefiner_Blueprint.label |
-| I3221 | NeutroamineRefiner_Blueprint_Install.label |
-| I3222 | NeutroamineRefiner_Frame.label |
-| I3223 | NeutroamineRefiner_Frame.description |
-| I3224 | ParaffinRefiner_Blueprint.label |
-| I3225 | ParaffinRefiner_Blueprint_Install.label |
-| I3226 | ParaffinRefiner_Frame.label |
-| I3227 | ParaffinRefiner_Frame.description |
-| I3228 | SulphateRefiner_Blueprint.label |
-| I3229 | SulphateRefiner_Blueprint_Install.label |
-| I3230 | SulphateRefiner_Frame.label |
-| I3231 | SulphateRefiner_Frame.description |
-| I3232 | SyntheticAmmoniaRefiner_Blueprint.label |
-| I3233 | SyntheticAmmoniaRefiner_Blueprint_Install.label |
-| I3234 | SyntheticAmmoniaRefiner_Frame.label |
-| I3235 | SyntheticAmmoniaRefiner_Frame.description |
-| I3236 | NapalmRefiner_Blueprint.label |
-| I3237 | NapalmRefiner_Blueprint_Install.label |
-| I3238 | NapalmRefiner_Frame.label |
-| I3239 | NapalmRefiner_Frame.description |
+| I3203 | ChemfuelHopper_Blueprint.label |
+| I3204 | ChemfuelHopper_Blueprint_Install.label |
+| I3205 | ChemfuelHopper_Frame.label |
+| I3206 | ChemfuelHopper_Frame.description |
+| I3207 | ChemfuelSiphon_Blueprint.label |
+| I3208 | ChemfuelSiphon_Blueprint_Install.label |
+| I3209 | ChemfuelSiphon_Frame.label |
+| I3210 | ChemfuelSiphon_Frame.description |
+| I3211 | RefineryLoadingBay_Blueprint.label |
+| I3212 | RefineryLoadingBay_Blueprint_Install.label |
+| I3213 | RefineryLoadingBay_Frame.label |
+| I3214 | RefineryLoadingBay_Frame.description |
+| I3215 | PolymerRefiner_Blueprint.label |
+| I3216 | PolymerRefiner_Blueprint_Install.label |
+| I3217 | PolymerRefiner_Frame.label |
+| I3218 | PolymerRefiner_Frame.description |
+| I3219 | SynthreadRefiner_Blueprint.label |
+| I3220 | SynthreadRefiner_Blueprint_Install.label |
+| I3221 | SynthreadRefiner_Frame.label |
+| I3222 | SynthreadRefiner_Frame.description |
+| I3223 | HyperweaveRefiner_Blueprint.label |
+| I3224 | HyperweaveRefiner_Blueprint_Install.label |
+| I3225 | HyperweaveRefiner_Frame.label |
+| I3226 | HyperweaveRefiner_Frame.description |
+| I3227 | NeutroamineRefiner_Blueprint.label |
+| I3228 | NeutroamineRefiner_Blueprint_Install.label |
+| I3229 | NeutroamineRefiner_Frame.label |
+| I3230 | NeutroamineRefiner_Frame.description |
+| I3231 | ParaffinRefiner_Blueprint.label |
+| I3232 | ParaffinRefiner_Blueprint_Install.label |
+| I3233 | ParaffinRefiner_Frame.label |
+| I3234 | ParaffinRefiner_Frame.description |
+| I3235 | SulphateRefiner_Blueprint.label |
+| I3236 | SulphateRefiner_Blueprint_Install.label |
+| I3237 | SulphateRefiner_Frame.label |
+| I3238 | SulphateRefiner_Frame.description |
+| I3239 | SyntheticAmmoniaRefiner_Blueprint.label |
+| I3240 | SyntheticAmmoniaRefiner_Blueprint_Install.label |
+| I3241 | SyntheticAmmoniaRefiner_Frame.label |
+| I3242 | SyntheticAmmoniaRefiner_Frame.description |
+| I3243 | NapalmRefiner_Blueprint.label |
+| I3244 | NapalmRefiner_Blueprint_Install.label |
+| I3245 | NapalmRefiner_Frame.label |
+| I3246 | NapalmRefiner_Frame.description |
 
 ### Verse.ThingDef / BuildingsC_Joy.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3474 | DBHSwimmingPool_Blueprint.label |
-| I3475 | DBHSwimmingPool_Frame.label |
-| I3476 | DBHSwimmingPool_Frame.description |
-| I3477 | HotTub_Blueprint.label |
-| I3478 | HotTub_Frame.label |
-| I3479 | HotTub_Frame.description |
-| I3480 | WashingMachine_Blueprint.label |
-| I3481 | WashingMachine_Frame.label |
-| I3482 | WashingMachine_Frame.description |
-| I3483 | DBHSaunaHeaterLog_Blueprint.label |
-| I3484 | DBHSaunaHeaterLog_Frame.label |
-| I3485 | DBHSaunaHeaterLog_Frame.description |
-| I3486 | DBHSaunaHeaterElec_Blueprint.label |
-| I3487 | DBHSaunaHeaterElec_Frame.label |
-| I3488 | DBHSaunaHeaterElec_Frame.description |
-| I3489 | DBHSaunaSeating_Blueprint.label |
-| I3490 | DBHSaunaSeating_Frame.label |
-| I3491 | DBHSaunaSeating_Frame.description |
+| I3481 | DBHSwimmingPool_Blueprint.label |
+| I3482 | DBHSwimmingPool_Frame.label |
+| I3483 | DBHSwimmingPool_Frame.description |
+| I3484 | HotTub_Blueprint.label |
+| I3485 | HotTub_Frame.label |
+| I3486 | HotTub_Frame.description |
+| I3487 | WashingMachine_Blueprint.label |
+| I3488 | WashingMachine_Frame.label |
+| I3489 | WashingMachine_Frame.description |
+| I3490 | DBHSaunaHeaterLog_Blueprint.label |
+| I3491 | DBHSaunaHeaterLog_Frame.label |
+| I3492 | DBHSaunaHeaterLog_Frame.description |
+| I3493 | DBHSaunaHeaterElec_Blueprint.label |
+| I3494 | DBHSaunaHeaterElec_Frame.label |
+| I3495 | DBHSaunaHeaterElec_Frame.description |
+| I3496 | DBHSaunaSeating_Blueprint.label |
+| I3497 | DBHSaunaSeating_Frame.label |
+| I3498 | DBHSaunaSeating_Frame.description |
 
 ### Verse.ThingDef / BuildingsD_WaterManagement.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3492 | WaterWellInlet_Blueprint.label |
-| I3493 | WaterWellInlet_Frame.label |
-| I3494 | WaterWellInlet_Frame.description |
-| I3495 | DeepWaterWellInlet_Blueprint.label |
-| I3496 | DeepWaterWellInlet_Frame.label |
-| I3497 | DeepWaterWellInlet_Frame.description |
-| I3498 | WaterButt_Blueprint.label |
-| I3499 | WaterButt_Blueprint_Install.label |
-| I3500 | WaterButt_Frame.label |
-| I3501 | WaterButt_Frame.description |
-| I3502 | WaterTowerS_Blueprint.label |
-| I3503 | WaterTowerS_Frame.label |
-| I3504 | WaterTowerS_Frame.description |
-| I3505 | WaterTowerL_Blueprint.label |
-| I3506 | WaterTowerL_Frame.label |
-| I3507 | WaterTowerL_Frame.description |
-| I3508 | WindPump_Blueprint.label |
-| I3509 | WindPump_Frame.label |
-| I3510 | WindPump_Frame.description |
-| I3511 | ElectricPump_Blueprint.label |
-| I3512 | ElectricPump_Frame.label |
-| I3513 | ElectricPump_Frame.description |
-| I3514 | PumpingStation_Blueprint.label |
-| I3515 | PumpingStation_Frame.label |
-| I3516 | PumpingStation_Frame.description |
-| I3517 | SewageOutlet_Blueprint.label |
-| I3518 | SewageOutlet_Frame.label |
-| I3519 | SewageOutlet_Frame.description |
-| I3520 | SewageSepticTank_Blueprint.label |
-| I3521 | SewageSepticTank_Frame.label |
-| I3522 | SewageSepticTank_Frame.description |
-| I3523 | SewageTreatment_Blueprint.label |
-| I3524 | SewageTreatment_Frame.label |
-| I3525 | SewageTreatment_Frame.description |
-| I3526 | WaterTreatment_Blueprint.label |
-| I3527 | WaterTreatment_Frame.label |
-| I3528 | WaterTreatment_Frame.description |
+| I3499 | WaterWellInlet_Blueprint.label |
+| I3500 | WaterWellInlet_Frame.label |
+| I3501 | WaterWellInlet_Frame.description |
+| I3502 | DeepWaterWellInlet_Blueprint.label |
+| I3503 | DeepWaterWellInlet_Frame.label |
+| I3504 | DeepWaterWellInlet_Frame.description |
+| I3505 | WaterButt_Blueprint.label |
+| I3506 | WaterButt_Blueprint_Install.label |
+| I3507 | WaterButt_Frame.label |
+| I3508 | WaterButt_Frame.description |
+| I3509 | WaterTowerS_Blueprint.label |
+| I3510 | WaterTowerS_Frame.label |
+| I3511 | WaterTowerS_Frame.description |
+| I3512 | WaterTowerL_Blueprint.label |
+| I3513 | WaterTowerL_Frame.label |
+| I3514 | WaterTowerL_Frame.description |
+| I3515 | WindPump_Blueprint.label |
+| I3516 | WindPump_Frame.label |
+| I3517 | WindPump_Frame.description |
+| I3518 | ElectricPump_Blueprint.label |
+| I3519 | ElectricPump_Frame.label |
+| I3520 | ElectricPump_Frame.description |
+| I3521 | PumpingStation_Blueprint.label |
+| I3522 | PumpingStation_Frame.label |
+| I3523 | PumpingStation_Frame.description |
+| I3524 | SewageOutlet_Blueprint.label |
+| I3525 | SewageOutlet_Frame.label |
+| I3526 | SewageOutlet_Frame.description |
+| I3527 | SewageSepticTank_Blueprint.label |
+| I3528 | SewageSepticTank_Frame.label |
+| I3529 | SewageSepticTank_Frame.description |
+| I3530 | SewageTreatment_Blueprint.label |
+| I3531 | SewageTreatment_Frame.label |
+| I3532 | SewageTreatment_Frame.description |
+| I3533 | WaterTreatment_Blueprint.label |
+| I3534 | WaterTreatment_Frame.label |
+| I3535 | WaterTreatment_Frame.description |
 
 ### Verse.ThingDef / BuildingsE_Heating.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3529 | Thermostat_Blueprint.label |
-| I3530 | Thermostat_Blueprint_Install.label |
-| I3531 | Thermostat_Frame.label |
-| I3532 | Thermostat_Frame.description |
-| I3533 | LogBoiler_Blueprint.label |
-| I3534 | LogBoiler_Blueprint_Install.label |
-| I3535 | LogBoiler_Frame.label |
-| I3536 | LogBoiler_Frame.description |
-| I3537 | GasBoiler_Blueprint.label |
-| I3538 | GasBoiler_Blueprint_Install.label |
-| I3539 | GasBoiler_Frame.label |
-| I3540 | GasBoiler_Frame.description |
-| I3541 | ElectricBoiler_Blueprint.label |
-| I3542 | ElectricBoiler_Blueprint_Install.label |
-| I3543 | ElectricBoiler_Frame.label |
-| I3544 | ElectricBoiler_Frame.description |
-| I3545 | SolarHeater_Blueprint.label |
-| I3546 | SolarHeater_Frame.label |
-| I3547 | SolarHeater_Frame.description |
-| I3548 | HotWaterTank_Blueprint.label |
-| I3549 | HotWaterTank_Blueprint_Install.label |
-| I3550 | HotWaterTank_Frame.label |
-| I3551 | HotWaterTank_Frame.description |
-| I3552 | Radiator.label |
-| I3553 | Radiator.description |
-| I3554 | Radiator_Blueprint_Install.label |
-| I3555 | RadiatorStuffed_Blueprint.label |
-| I3556 | RadiatorStuffed_Blueprint_Install.label |
-| I3557 | RadiatorStuffed_Frame.label |
-| I3558 | RadiatorStuffed_Frame.description |
-| I3559 | RadiatorLarge_Blueprint.label |
-| I3560 | RadiatorLarge_Blueprint_Install.label |
-| I3561 | RadiatorLarge_Frame.label |
-| I3562 | RadiatorLarge_Frame.description |
-| I3563 | RadiatorTowelRail_Blueprint.label |
-| I3564 | RadiatorTowelRail_Blueprint_Install.label |
-| I3565 | RadiatorTowelRail_Frame.label |
-| I3566 | RadiatorTowelRail_Frame.description |
-| I3567 | CeilingFan_Blueprint.label |
-| I3568 | CeilingFan_Blueprint_Install.label |
-| I3569 | CeilingFan_Frame.label |
-| I3570 | CeilingFan_Frame.description |
-| I3571 | CeilingFanS_Blueprint.label |
-| I3572 | CeilingFanS_Blueprint_Install.label |
-| I3573 | CeilingFanS_Frame.label |
-| I3574 | CeilingFanS_Frame.description |
-| I3575 | CeilingFanDarklight_Blueprint.label |
-| I3576 | CeilingFanDarklight_Blueprint_Install.label |
-| I3577 | CeilingFanDarklight_Frame.label |
-| I3578 | CeilingFanDarklight_Frame.description |
-| I3579 | CeilingFanSDarklight_Blueprint.label |
-| I3580 | CeilingFanSDarklight_Blueprint_Install.label |
-| I3581 | CeilingFanSDarklight_Frame.label |
-| I3582 | CeilingFanSDarklight_Frame.description |
-| I3583 | AirConOutdoorUnit_Blueprint.label |
-| I3584 | AirConOutdoorUnit_Blueprint_Install.label |
-| I3585 | AirConOutdoorUnit_Frame.label |
-| I3586 | AirConOutdoorUnit_Frame.description |
-| I3587 | AirconIndoorUnit_Blueprint.label |
-| I3588 | AirconIndoorUnit_Blueprint_Install.label |
-| I3589 | AirconIndoorUnit_Frame.label |
-| I3590 | AirconIndoorUnit_Frame.description |
-| I3591 | FreezerUnit_Blueprint.label |
-| I3592 | FreezerUnit_Blueprint_Install.label |
-| I3593 | FreezerUnit_Frame.label |
-| I3594 | FreezerUnit_Frame.description |
-| I3595 | GeothermHeater_Blueprint.label |
-| I3596 | GeothermHeater_Blueprint_Install.label |
-| I3597 | GeothermHeater_Frame.label |
-| I3598 | GeothermHeater_Frame.description |
+| I3536 | Thermostat_Blueprint.label |
+| I3537 | Thermostat_Blueprint_Install.label |
+| I3538 | Thermostat_Frame.label |
+| I3539 | Thermostat_Frame.description |
+| I3540 | LogBoiler_Blueprint.label |
+| I3541 | LogBoiler_Blueprint_Install.label |
+| I3542 | LogBoiler_Frame.label |
+| I3543 | LogBoiler_Frame.description |
+| I3544 | GasBoiler_Blueprint.label |
+| I3545 | GasBoiler_Blueprint_Install.label |
+| I3546 | GasBoiler_Frame.label |
+| I3547 | GasBoiler_Frame.description |
+| I3548 | ElectricBoiler_Blueprint.label |
+| I3549 | ElectricBoiler_Blueprint_Install.label |
+| I3550 | ElectricBoiler_Frame.label |
+| I3551 | ElectricBoiler_Frame.description |
+| I3552 | SolarHeater_Blueprint.label |
+| I3553 | SolarHeater_Frame.label |
+| I3554 | SolarHeater_Frame.description |
+| I3555 | HotWaterTank_Blueprint.label |
+| I3556 | HotWaterTank_Blueprint_Install.label |
+| I3557 | HotWaterTank_Frame.label |
+| I3558 | HotWaterTank_Frame.description |
+| I3559 | Radiator.label |
+| I3560 | Radiator.description |
+| I3561 | Radiator_Blueprint_Install.label |
+| I3562 | RadiatorStuffed_Blueprint.label |
+| I3563 | RadiatorStuffed_Blueprint_Install.label |
+| I3564 | RadiatorStuffed_Frame.label |
+| I3565 | RadiatorStuffed_Frame.description |
+| I3566 | RadiatorLarge_Blueprint.label |
+| I3567 | RadiatorLarge_Blueprint_Install.label |
+| I3568 | RadiatorLarge_Frame.label |
+| I3569 | RadiatorLarge_Frame.description |
+| I3570 | RadiatorTowelRail_Blueprint.label |
+| I3571 | RadiatorTowelRail_Blueprint_Install.label |
+| I3572 | RadiatorTowelRail_Frame.label |
+| I3573 | RadiatorTowelRail_Frame.description |
+| I3574 | CeilingFan_Blueprint.label |
+| I3575 | CeilingFan_Blueprint_Install.label |
+| I3576 | CeilingFan_Frame.label |
+| I3577 | CeilingFan_Frame.description |
+| I3578 | CeilingFanS_Blueprint.label |
+| I3579 | CeilingFanS_Blueprint_Install.label |
+| I3580 | CeilingFanS_Frame.label |
+| I3581 | CeilingFanS_Frame.description |
+| I3582 | CeilingFanDarklight_Blueprint.label |
+| I3583 | CeilingFanDarklight_Blueprint_Install.label |
+| I3584 | CeilingFanDarklight_Frame.label |
+| I3585 | CeilingFanDarklight_Frame.description |
+| I3586 | CeilingFanSDarklight_Blueprint.label |
+| I3587 | CeilingFanSDarklight_Blueprint_Install.label |
+| I3588 | CeilingFanSDarklight_Frame.label |
+| I3589 | CeilingFanSDarklight_Frame.description |
+| I3590 | AirConOutdoorUnit_Blueprint.label |
+| I3591 | AirConOutdoorUnit_Blueprint_Install.label |
+| I3592 | AirConOutdoorUnit_Frame.label |
+| I3593 | AirConOutdoorUnit_Frame.description |
+| I3594 | AirconIndoorUnit_Blueprint.label |
+| I3595 | AirconIndoorUnit_Blueprint_Install.label |
+| I3596 | AirconIndoorUnit_Frame.label |
+| I3597 | AirconIndoorUnit_Frame.description |
+| I3598 | FreezerUnit_Blueprint.label |
+| I3599 | FreezerUnit_Blueprint_Install.label |
+| I3600 | FreezerUnit_Frame.label |
+| I3601 | FreezerUnit_Frame.description |
+| I3602 | GeothermHeater_Blueprint.label |
+| I3603 | GeothermHeater_Blueprint_Install.label |
+| I3604 | GeothermHeater_Frame.label |
+| I3605 | GeothermHeater_Frame.description |
 
 ### Verse.ThingDef / BuildingsF_Irrigation.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3599 | IrrigationSprinkler_Blueprint.label |
-| I3600 | IrrigationSprinkler_Blueprint_Install.label |
-| I3601 | IrrigationSprinkler_Frame.label |
-| I3602 | IrrigationSprinkler_Frame.description |
-| I3603 | FireSprinkler_Blueprint.label |
-| I3604 | FireSprinkler_Blueprint_Install.label |
-| I3605 | FireSprinkler_Frame.label |
-| I3606 | FireSprinkler_Frame.description |
-| I3607 | BiosolidsComposter_Blueprint.label |
-| I3608 | BiosolidsComposter_Frame.label |
-| I3609 | BiosolidsComposter_Frame.description |
-| I3610 | BiosolidFertilizer.label |
-| I3611 | BiosolidFertilizer.description |
-| I3612 | BiosolidFertilizer_Blueprint.label |
-| I3613 | BiosolidFertilizer_Frame.label |
-| I3614 | BiosolidFertilizer_Frame.description |
+| I3606 | IrrigationSprinkler_Blueprint.label |
+| I3607 | IrrigationSprinkler_Blueprint_Install.label |
+| I3608 | IrrigationSprinkler_Frame.label |
+| I3609 | IrrigationSprinkler_Frame.description |
+| I3610 | FireSprinkler_Blueprint.label |
+| I3611 | FireSprinkler_Blueprint_Install.label |
+| I3612 | FireSprinkler_Frame.label |
+| I3613 | FireSprinkler_Frame.description |
+| I3614 | BiosolidsComposter_Blueprint.label |
+| I3615 | BiosolidsComposter_Frame.label |
+| I3616 | BiosolidsComposter_Frame.description |
+| I3617 | BiosolidFertilizer.label |
+| I3618 | BiosolidFertilizer.description |
+| I3619 | BiosolidFertilizer_Blueprint.label |
+| I3620 | BiosolidFertilizer_Frame.label |
+| I3621 | BiosolidFertilizer_Frame.description |
 
 ### Verse.ThingDef / Buildings_AJO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2818 | ReadingTable.label |
-| I2819 | ReadingTable.description |
-| I2820 | Painting.label |
-| I2821 | Painting.description |
-| I2822 | Easel.label |
-| I2823 | Easel.description |
+| I2825 | ReadingTable.label |
+| I2826 | ReadingTable.description |
+| I2827 | Painting.label |
+| I2828 | Painting.description |
+| I2829 | Easel.label |
+| I2830 | Easel.description |
 
 ### Verse.ThingDef / Buildings_A_Pipes.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3240 | coolingPipe_Blueprint.label |
-| I3241 | coolingPipe_Frame.label |
-| I3242 | coolingPipe_Frame.description |
-| I3243 | coolantValve_Blueprint.label |
-| I3244 | coolantValve_Frame.label |
-| I3245 | coolantValve_Frame.description |
-| I3246 | steamPipe_Blueprint.label |
-| I3247 | steamPipe_Frame.label |
-| I3248 | steamPipe_Frame.description |
-| I3249 | steamValve_Blueprint.label |
-| I3250 | steamValve_Frame.label |
-| I3251 | steamValve_Frame.description |
-| I3252 | waterPipe_Blueprint.label |
-| I3253 | waterPipe_Frame.label |
-| I3254 | waterPipe_Frame.description |
-| I3255 | waterValve_Blueprint.label |
-| I3256 | waterValve_Frame.label |
-| I3257 | waterValve_Frame.description |
-| I3258 | HighVoltage_Blueprint.label |
-| I3259 | HighVoltage_Frame.label |
-| I3260 | HighVoltage_Frame.description |
-| I3261 | controllerLoom_Blueprint.label |
-| I3262 | controllerLoom_Frame.label |
-| I3263 | controllerLoom_Frame.description |
+| I3247 | coolingPipe_Blueprint.label |
+| I3248 | coolingPipe_Frame.label |
+| I3249 | coolingPipe_Frame.description |
+| I3250 | coolantValve_Blueprint.label |
+| I3251 | coolantValve_Frame.label |
+| I3252 | coolantValve_Frame.description |
+| I3253 | steamPipe_Blueprint.label |
+| I3254 | steamPipe_Frame.label |
+| I3255 | steamPipe_Frame.description |
+| I3256 | steamValve_Blueprint.label |
+| I3257 | steamValve_Frame.label |
+| I3258 | steamValve_Frame.description |
+| I3259 | waterPipe_Blueprint.label |
+| I3260 | waterPipe_Frame.label |
+| I3261 | waterPipe_Frame.description |
+| I3262 | waterValve_Blueprint.label |
+| I3263 | waterValve_Frame.label |
+| I3264 | waterValve_Frame.description |
+| I3265 | HighVoltage_Blueprint.label |
+| I3266 | HighVoltage_Frame.label |
+| I3267 | HighVoltage_Frame.description |
+| I3268 | controllerLoom_Blueprint.label |
+| I3269 | controllerLoom_Frame.label |
+| I3270 | controllerLoom_Frame.description |
 
 ### Verse.ThingDef / Buildings_Accessories.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2790 | LongPlantPot.label |
-| I2791 | LongPlantPot.description |
-| I2792 | Storage_WoodenPalletSmall.label |
-| I2793 | Storage_WoodenPalletSmall.description |
-| I2794 | Storage_SkipBig.label |
-| I2795 | Storage_SkipBig.description |
-| I2796 | ClutterShelf.label |
-| I2797 | ClutterShelf.description |
-| I2798 | RefrigeratedTrayRack.label |
-| I2799 | RefrigeratedTrayRack.description |
-| I2800 | Storage_MedicineCabinet.label |
-| I2801 | Storage_MedicineCabinet.description |
-| I2802 | CeilingDarkLamp.label |
-| I2803 | CeilingDarkLamp.description |
-| I2804 | WallTorch.label |
-| I2805 | WallTorch.description |
-| I2806 | StandingDarkLampLEDnormal.label |
-| I2807 | StandingDarkLampLEDnormal.description |
-| I2808 | CeilingLEDDarkLamp.label |
-| I2809 | CeilingLEDDarkLamp.description |
-| I2810 | FloorLightSquare.label |
-| I2811 | FloorLightSquare.description |
-| I2812 | FloorLightSquare_Red.label |
-| I2813 | FloorLightSquare_Red.description |
-| I2814 | FloorLightSquare_Green.label |
-| I2815 | FloorLightSquare_Green.description |
-| I2816 | FloorLightSquare_Blue.label |
-| I2817 | FloorLightSquare_Blue.description |
+| I2797 | LongPlantPot.label |
+| I2798 | LongPlantPot.description |
+| I2799 | Storage_WoodenPalletSmall.label |
+| I2800 | Storage_WoodenPalletSmall.description |
+| I2801 | Storage_SkipBig.label |
+| I2802 | Storage_SkipBig.description |
+| I2803 | ClutterShelf.label |
+| I2804 | ClutterShelf.description |
+| I2805 | RefrigeratedTrayRack.label |
+| I2806 | RefrigeratedTrayRack.description |
+| I2807 | Storage_MedicineCabinet.label |
+| I2808 | Storage_MedicineCabinet.description |
+| I2809 | CeilingDarkLamp.label |
+| I2810 | CeilingDarkLamp.description |
+| I2811 | WallTorch.label |
+| I2812 | WallTorch.description |
+| I2813 | StandingDarkLampLEDnormal.label |
+| I2814 | StandingDarkLampLEDnormal.description |
+| I2815 | CeilingLEDDarkLamp.label |
+| I2816 | CeilingLEDDarkLamp.description |
+| I2817 | FloorLightSquare.label |
+| I2818 | FloorLightSquare.description |
+| I2819 | FloorLightSquare_Red.label |
+| I2820 | FloorLightSquare_Red.description |
+| I2821 | FloorLightSquare_Green.label |
+| I2822 | FloorLightSquare_Green.description |
+| I2823 | FloorLightSquare_Blue.label |
+| I2824 | FloorLightSquare_Blue.description |
 
 ### Verse.ThingDef / Buildings_ArtProps.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3625 | RBPCanvases.label |
-| I3626 | RBPCanvases.description |
-| I3627 | RBPPaintingProps.label |
-| I3628 | RBPPaintingProps.description |
-| I3629 | RBPPaintMat.label |
-| I3630 | RBPPaintMat.description |
-| I3631 | RBPPaintSpills.label |
-| I3632 | RBPPaintSpills.description |
-| I3633 | RBPPaintTins.label |
-| I3634 | RBPPaintTins.description |
+| I3632 | RBPCanvases.label |
+| I3633 | RBPCanvases.description |
+| I3634 | RBPPaintingProps.label |
+| I3635 | RBPPaintingProps.description |
+| I3636 | RBPPaintMat.label |
+| I3637 | RBPPaintMat.description |
+| I3638 | RBPPaintSpills.label |
+| I3639 | RBPPaintSpills.description |
+| I3640 | RBPPaintTins.label |
+| I3641 | RBPPaintTins.description |
 
 ### Verse.ThingDef / Buildings_B_Production.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3264 | NuclearResearchBench_Blueprint.label |
-| I3265 | NuclearResearchBench_Frame.label |
-| I3266 | NuclearResearchBench_Frame.description |
-| I3267 | TableRimatomicsMachining_Blueprint.label |
-| I3268 | TableRimatomicsMachining_Frame.label |
-| I3269 | TableRimatomicsMachining_Frame.description |
-| I3270 | ResearchReactor_Blueprint.label |
-| I3271 | ResearchReactor_Frame.label |
-| I3272 | ResearchReactor_Frame.description |
-| I3273 | WeaponsBench_Blueprint.label |
-| I3274 | WeaponsBench_Frame.label |
-| I3275 | WeaponsBench_Frame.description |
-| I3276 | PlutoniumProcessor_Blueprint.label |
-| I3277 | PlutoniumProcessor_Frame.label |
-| I3278 | PlutoniumProcessor_Frame.description |
+| I3271 | NuclearResearchBench_Blueprint.label |
+| I3272 | NuclearResearchBench_Frame.label |
+| I3273 | NuclearResearchBench_Frame.description |
+| I3274 | TableRimatomicsMachining_Blueprint.label |
+| I3275 | TableRimatomicsMachining_Frame.label |
+| I3276 | TableRimatomicsMachining_Frame.description |
+| I3277 | ResearchReactor_Blueprint.label |
+| I3278 | ResearchReactor_Frame.label |
+| I3279 | ResearchReactor_Frame.description |
+| I3280 | WeaponsBench_Blueprint.label |
+| I3281 | WeaponsBench_Frame.label |
+| I3282 | WeaponsBench_Frame.description |
+| I3283 | PlutoniumProcessor_Blueprint.label |
+| I3284 | PlutoniumProcessor_Frame.label |
+| I3285 | PlutoniumProcessor_Frame.description |
 
 ### Verse.ThingDef / Buildings_CE.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2651 | SeedPlantBlazebulb.label |
-| I2652 | SeedPlantBlazebulb.description |
+| I2658 | SeedPlantBlazebulb.label |
+| I2659 | SeedPlantBlazebulb.description |
 
 ### Verse.ThingDef / Buildings_C_Power.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3279 | RimatomicsRTG_Blueprint.label |
-| I3280 | RimatomicsRTG_Blueprint_Install.label |
-| I3281 | RimatomicsRTG_Frame.label |
-| I3282 | RimatomicsRTG_Frame.description |
-| I3283 | ReactorCoreA_Blueprint.label |
-| I3284 | ReactorCoreA_Frame.label |
-| I3285 | ReactorCoreA_Frame.description |
-| I3286 | ReactorCoreB_Blueprint.label |
-| I3287 | ReactorCoreB_Frame.label |
-| I3288 | ReactorCoreB_Frame.description |
-| I3289 | ReactorCoreC_Blueprint.label |
-| I3290 | ReactorCoreC_Frame.label |
-| I3291 | ReactorCoreC_Frame.description |
-| I3292 | Turbine_Blueprint.label |
-| I3293 | Turbine_Frame.label |
-| I3294 | Turbine_Frame.description |
-| I3295 | BigTurbine_Blueprint.label |
-| I3296 | BigTurbine_Frame.label |
-| I3297 | BigTurbine_Frame.description |
-| I3298 | CoolingRadiator_Blueprint.label |
-| I3299 | CoolingRadiator_Frame.label |
-| I3300 | CoolingRadiator_Frame.description |
-| I3301 | CoolingWater_Blueprint.label |
-| I3302 | CoolingWater_Frame.label |
-| I3303 | CoolingWater_Frame.description |
-| I3304 | CoolingTower_Blueprint.label |
-| I3305 | CoolingTower_Frame.label |
-| I3306 | CoolingTower_Frame.description |
-| I3307 | Transformer_Blueprint.label |
-| I3308 | Transformer_Frame.label |
-| I3309 | Transformer_Frame.description |
-| I3310 | ReactorControl_Blueprint.label |
-| I3311 | ReactorControl_Frame.label |
-| I3312 | ReactorControl_Frame.description |
-| I3313 | storagePool_Blueprint.label |
-| I3314 | storagePool_Frame.label |
-| I3315 | storagePool_Frame.description |
-| I3316 | RadiationDetector_Blueprint.label |
-| I3317 | RadiationDetector_Frame.label |
-| I3318 | RadiationDetector_Frame.description |
+| I3286 | RimatomicsRTG_Blueprint.label |
+| I3287 | RimatomicsRTG_Blueprint_Install.label |
+| I3288 | RimatomicsRTG_Frame.label |
+| I3289 | RimatomicsRTG_Frame.description |
+| I3290 | ReactorCoreA_Blueprint.label |
+| I3291 | ReactorCoreA_Frame.label |
+| I3292 | ReactorCoreA_Frame.description |
+| I3293 | ReactorCoreB_Blueprint.label |
+| I3294 | ReactorCoreB_Frame.label |
+| I3295 | ReactorCoreB_Frame.description |
+| I3296 | ReactorCoreC_Blueprint.label |
+| I3297 | ReactorCoreC_Frame.label |
+| I3298 | ReactorCoreC_Frame.description |
+| I3299 | Turbine_Blueprint.label |
+| I3300 | Turbine_Frame.label |
+| I3301 | Turbine_Frame.description |
+| I3302 | BigTurbine_Blueprint.label |
+| I3303 | BigTurbine_Frame.label |
+| I3304 | BigTurbine_Frame.description |
+| I3305 | CoolingRadiator_Blueprint.label |
+| I3306 | CoolingRadiator_Frame.label |
+| I3307 | CoolingRadiator_Frame.description |
+| I3308 | CoolingWater_Blueprint.label |
+| I3309 | CoolingWater_Frame.label |
+| I3310 | CoolingWater_Frame.description |
+| I3311 | CoolingTower_Blueprint.label |
+| I3312 | CoolingTower_Frame.label |
+| I3313 | CoolingTower_Frame.description |
+| I3314 | Transformer_Blueprint.label |
+| I3315 | Transformer_Frame.label |
+| I3316 | Transformer_Frame.description |
+| I3317 | ReactorControl_Blueprint.label |
+| I3318 | ReactorControl_Frame.label |
+| I3319 | ReactorControl_Frame.description |
+| I3320 | storagePool_Blueprint.label |
+| I3321 | storagePool_Frame.label |
+| I3322 | storagePool_Frame.description |
+| I3323 | RadiationDetector_Blueprint.label |
+| I3324 | RadiationDetector_Frame.label |
+| I3325 | RadiationDetector_Frame.description |
 
 ### Verse.ThingDef / Buildings_D_Env.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3319 | RadiationShielding_Blueprint.label |
-| I3320 | RadiationShielding_Frame.label |
-| I3321 | RadiationShielding_Frame.description |
-| I3322 | ReactorSacrophagus_Blueprint.label |
-| I3323 | ReactorSacrophagus_Frame.label |
-| I3324 | ReactorSacrophagus_Frame.description |
-| I3325 | ReactorSacrophagusB_Blueprint.label |
-| I3326 | ReactorSacrophagusB_Frame.label |
-| I3327 | ReactorSacrophagusB_Frame.description |
-| I3328 | ReactorSacrophagusC_Blueprint.label |
-| I3329 | ReactorSacrophagusC_Frame.label |
-| I3330 | ReactorSacrophagusC_Frame.description |
-| I3331 | DU_Blastdoor_Blueprint.label |
-| I3332 | DU_Blastdoor_Frame.label |
-| I3333 | DU_Blastdoor_Frame.description |
+| I3326 | RadiationShielding_Blueprint.label |
+| I3327 | RadiationShielding_Frame.label |
+| I3328 | RadiationShielding_Frame.description |
+| I3329 | ReactorSacrophagus_Blueprint.label |
+| I3330 | ReactorSacrophagus_Frame.label |
+| I3331 | ReactorSacrophagus_Frame.description |
+| I3332 | ReactorSacrophagusB_Blueprint.label |
+| I3333 | ReactorSacrophagusB_Frame.label |
+| I3334 | ReactorSacrophagusB_Frame.description |
+| I3335 | ReactorSacrophagusC_Blueprint.label |
+| I3336 | ReactorSacrophagusC_Frame.label |
+| I3337 | ReactorSacrophagusC_Frame.description |
+| I3338 | DU_Blastdoor_Blueprint.label |
+| I3339 | DU_Blastdoor_Frame.label |
+| I3340 | DU_Blastdoor_Frame.description |
 
 ### Verse.ThingDef / Buildings_Defences_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2824 | WallWire.label |
-| I2825 | WallWire.description |
-| I2826 | Moat.label |
-| I2827 | Moat.description |
-| I2828 | Razor_Wire_Trap.label |
-| I2829 | Razor_Wire_Trap.description |
+| I2831 | WallWire.label |
+| I2832 | WallWire.description |
+| I2833 | Moat.label |
+| I2834 | Moat.description |
+| I2835 | Razor_Wire_Trap.label |
+| I2836 | Razor_Wire_Trap.description |
 
 ### Verse.ThingDef / Buildings_Defenses.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2653 | CE_BarbedWire_Blueprint.label |
-| I2654 | CE_BarbedWire_Frame.label |
-| I2655 | CE_BarbedWire_Frame.description |
-| I2656 | CE_Embrasure_Blueprint.label |
-| I2657 | CE_Embrasure_Frame.label |
-| I2658 | CE_Embrasure_Frame.description |
+| I2660 | CE_BarbedWire_Blueprint.label |
+| I2661 | CE_BarbedWire_Frame.label |
+| I2662 | CE_BarbedWire_Frame.description |
+| I2663 | CE_Embrasure_Blueprint.label |
+| I2664 | CE_Embrasure_Frame.label |
+| I2665 | CE_Embrasure_Frame.description |
 
 ### Verse.ThingDef / Buildings_E_Weapons.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3334 | PPC_Blueprint.label |
-| I3335 | PPC_Frame.label |
-| I3336 | PPC_Frame.description |
-| I3337 | PPCWeaponsConsole_Blueprint.label |
-| I3338 | PPCWeaponsConsole_Frame.label |
-| I3339 | PPCWeaponsConsole_Frame.description |
-| I3340 | RadarDish_Blueprint.label |
-| I3341 | RadarDish_Frame.label |
-| I3342 | RadarDish_Frame.description |
-| I3343 | PPCADS_Blueprint.label |
-| I3344 | PPCADS_Frame.label |
-| I3345 | PPCADS_Frame.description |
-| I3346 | PPCTeslaCoil_Blueprint.label |
-| I3347 | PPCTeslaCoil_Frame.label |
-| I3348 | PPCTeslaCoil_Frame.description |
-| I3349 | PPCHEL_Blueprint.label |
-| I3350 | PPCHEL_Frame.label |
-| I3351 | PPCHEL_Frame.description |
-| I3352 | PPCRailgun_Blueprint.label |
-| I3353 | PPCRailgun_Frame.label |
-| I3354 | PPCRailgun_Frame.description |
-| I3355 | PPCObelisk_Blueprint.label |
-| I3356 | PPCObelisk_Frame.label |
-| I3357 | PPCObelisk_Frame.description |
-| I3358 | PPCMarauder_Blueprint.label |
-| I3359 | PPCMarauder_Frame.label |
-| I3360 | PPCMarauder_Frame.description |
-| I3361 | MissileSilo_Blueprint.label |
-| I3362 | MissileSilo_Frame.label |
-| I3363 | MissileSilo_Frame.description |
+| I3341 | PPC_Blueprint.label |
+| I3342 | PPC_Frame.label |
+| I3343 | PPC_Frame.description |
+| I3344 | PPCWeaponsConsole_Blueprint.label |
+| I3345 | PPCWeaponsConsole_Frame.label |
+| I3346 | PPCWeaponsConsole_Frame.description |
+| I3347 | RadarDish_Blueprint.label |
+| I3348 | RadarDish_Frame.label |
+| I3349 | RadarDish_Frame.description |
+| I3350 | PPCADS_Blueprint.label |
+| I3351 | PPCADS_Frame.label |
+| I3352 | PPCADS_Frame.description |
+| I3353 | PPCTeslaCoil_Blueprint.label |
+| I3354 | PPCTeslaCoil_Frame.label |
+| I3355 | PPCTeslaCoil_Frame.description |
+| I3356 | PPCHEL_Blueprint.label |
+| I3357 | PPCHEL_Frame.label |
+| I3358 | PPCHEL_Frame.description |
+| I3359 | PPCRailgun_Blueprint.label |
+| I3360 | PPCRailgun_Frame.label |
+| I3361 | PPCRailgun_Frame.description |
+| I3362 | PPCObelisk_Blueprint.label |
+| I3363 | PPCObelisk_Frame.label |
+| I3364 | PPCObelisk_Frame.description |
+| I3365 | PPCMarauder_Blueprint.label |
+| I3366 | PPCMarauder_Frame.label |
+| I3367 | PPCMarauder_Frame.description |
+| I3368 | MissileSilo_Blueprint.label |
+| I3369 | MissileSilo_Frame.label |
+| I3370 | MissileSilo_Frame.description |
 
 ### Verse.ThingDef / Buildings_FishIndustry.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2830 | FishingPier.label |
-| I2831 | FishingPier.description |
-| I2832 | AquacultureHopper.label |
-| I2833 | AquacultureHopper.description |
+| I2837 | FishingPier.label |
+| I2838 | FishingPier.description |
+| I2839 | AquacultureHopper.label |
+| I2840 | AquacultureHopper.description |
 
 ### Verse.ThingDef / Buildings_Furniture_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2834 | HideBed.label |
-| I2835 | HideBed.description |
-| I2836 | HideBedDouble.label |
-| I2837 | HideBedDouble.description |
-| I2838 | Storage_Locker.label |
-| I2839 | Storage_Locker.description |
+| I2841 | HideBed.label |
+| I2842 | HideBed.description |
+| I2843 | HideBedDouble.label |
+| I2844 | HideBedDouble.description |
+| I2845 | Storage_Locker.label |
+| I2846 | Storage_Locker.description |
 
 ### Verse.ThingDef / Buildings_G_HSK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3953 | SeparateU235.label |
-| I3954 | SeparateU235.description |
+| I3960 | SeparateU235.label |
+| I3961 | SeparateU235.description |
 
 ### Verse.ThingDef / Buildings_MassGrave.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2840 | MassGrave_Blueprint.label |
-| I2841 | MassGrave_Frame.label |
-| I2842 | MassGrave_Frame.description |
-| I2843 | MassGraveAlt_Blueprint.label |
-| I2844 | MassGraveAlt_Frame.label |
-| I2845 | MassGraveAlt_Frame.description |
+| I2847 | MassGrave_Blueprint.label |
+| I2848 | MassGrave_Frame.label |
+| I2849 | MassGrave_Frame.description |
+| I2850 | MassGraveAlt_Blueprint.label |
+| I2851 | MassGraveAlt_Frame.label |
+| I2852 | MassGraveAlt_Frame.description |
 
 ### Verse.ThingDef / Buildings_Misc_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2846 | HolyBasin_Blueprint.label |
-| I2847 | HolyBasin_Frame.label |
-| I2848 | HolyBasin_Frame.description |
+| I2853 | HolyBasin_Blueprint.label |
+| I2854 | HolyBasin_Frame.label |
+| I2855 | HolyBasin_Frame.description |
 
 ### Verse.ThingDef / Buildings_Nov.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2849 | GreenyArt.label |
-| I2850 | GreenyArt.description |
+| I2856 | GreenyArt.label |
+| I2857 | GreenyArt.description |
 
 ### Verse.ThingDef / Buildings_Production.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2659 | AmmoBench_Blueprint.label |
-| I2660 | AmmoBench_Blueprint_Install.label |
-| I2661 | AmmoBench_Frame.label |
-| I2662 | AmmoBench_Frame.description |
-| I2851 | ExtractorDebris.label |
-| I2852 | ExtractorDebris.description |
-| I2853 | ExtractorDebrisRare.label |
-| I2854 | ExtractorDebrisRare.description |
-| I2855 | OilExtractor.label |
-| I2856 | OilExtractor.description |
-| I2857 | Fissure.label |
-| I2858 | Fissure.description |
-| I2859 | FissureGenerator.label |
-| I2860 | FissureGenerator.description |
-| I2861 | OilRefinery.label |
-| I2862 | OilRefinery.description |
-| I2863 | OilFeeder.label |
-| I2864 | OilFeeder.description |
-| I2865 | GC.label |
-| I2866 | GC.description |
-| I2867 | CentrifugeFeeder.label |
-| I2868 | CentrifugeFeeder.description |
-| I3637 | PlantProcessingTable_Blueprint.label |
-| I3638 | PlantProcessingTable_Frame.label |
-| I3639 | PlantProcessingTable_Frame.description |
+| I2666 | AmmoBench_Blueprint.label |
+| I2667 | AmmoBench_Blueprint_Install.label |
+| I2668 | AmmoBench_Frame.label |
+| I2669 | AmmoBench_Frame.description |
+| I2858 | ExtractorDebris.label |
+| I2859 | ExtractorDebris.description |
+| I2860 | ExtractorDebrisRare.label |
+| I2861 | ExtractorDebrisRare.description |
+| I2862 | OilExtractor.label |
+| I2863 | OilExtractor.description |
+| I2864 | Fissure.label |
+| I2865 | Fissure.description |
+| I2866 | FissureGenerator.label |
+| I2867 | FissureGenerator.description |
+| I2868 | OilRefinery.label |
+| I2869 | OilRefinery.description |
+| I2870 | OilFeeder.label |
+| I2871 | OilFeeder.description |
+| I2872 | GC.label |
+| I2873 | GC.description |
+| I2874 | CentrifugeFeeder.label |
+| I2875 | CentrifugeFeeder.description |
+| I3644 | PlantProcessingTable_Blueprint.label |
+| I3645 | PlantProcessingTable_Frame.label |
+| I3646 | PlantProcessingTable_Frame.description |
 
 ### Verse.ThingDef / Buildings_Security_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2869 | Turret_ChainGun.label |
-| I2870 | Turret_ChainGun.description |
+| I2876 | Turret_ChainGun.label |
+| I2877 | Turret_ChainGun.description |
 
 ### Verse.ThingDef / Buildings_Security_Turrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1499 | Gun_AutocannonTurret.verbs.Verb_Shoot.label |
-| I1500 | Gun_RocketswarmLauncher.label |
-| I1501 | Gun_RocketswarmLauncher.description |
-| I1502 | Gun_RocketswarmLauncher.verbs.Verb_Shoot.label |
-| I1503 | Gun_TurretFoam.label |
-| I1504 | Gun_TurretFoam.description |
-| I1505 | Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label |
-| I1506 | Proj_Rocket.label |
-| I1507 | Turret_FoamTurret.label |
-| I1508 | Turret_FoamTurret.description |
-| I1509 | Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel |
-| I1510 | Turret_FoamTurret.comps.CompRefuelable.fuelLabel |
-| I1511 | Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage |
-| I1512 | Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString |
-| I1513 | Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString |
-| I1514 | Turret_RocketswarmLauncher.label |
-| I1515 | Turret_RocketswarmLauncher.description |
-| I1516 | Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel |
-| I1517 | Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel |
-| I1518 | Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage |
-| I1519 | Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString |
-| I1520 | Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString |
+| I1506 | Gun_AutocannonTurret.verbs.Verb_Shoot.label |
+| I1507 | Gun_RocketswarmLauncher.label |
+| I1508 | Gun_RocketswarmLauncher.description |
+| I1509 | Gun_RocketswarmLauncher.verbs.Verb_Shoot.label |
+| I1510 | Gun_TurretFoam.label |
+| I1511 | Gun_TurretFoam.description |
+| I1512 | Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label |
+| I1513 | Proj_Rocket.label |
+| I1514 | Turret_FoamTurret.label |
+| I1515 | Turret_FoamTurret.description |
+| I1516 | Turret_FoamTurret.comps.CompRefuelable.fuelGizmoLabel |
+| I1517 | Turret_FoamTurret.comps.CompRefuelable.fuelLabel |
+| I1518 | Turret_FoamTurret.comps.CompRefuelable.outOfFuelMessage |
+| I1519 | Turret_FoamTurret.comps.CompInteractableFoamTurret.jobString |
+| I1520 | Turret_FoamTurret.comps.CompInteractableFoamTurret.onCooldownString |
+| I1521 | Turret_RocketswarmLauncher.label |
+| I1522 | Turret_RocketswarmLauncher.description |
+| I1523 | Turret_RocketswarmLauncher.comps.CompRefuelable.fuelGizmoLabel |
+| I1524 | Turret_RocketswarmLauncher.comps.CompRefuelable.fuelLabel |
+| I1525 | Turret_RocketswarmLauncher.comps.CompRefuelable.outOfFuelMessage |
+| I1526 | Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.jobString |
+| I1527 | Turret_RocketswarmLauncher.comps.CompInteractableRocketswarmLauncher.onCooldownString |
 
 ### Verse.ThingDef / Buildings_Storages.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2871 | SK_BigShelf_Blueprint.label |
-| I2872 | SK_BigShelf_Blueprint_Install.label |
-| I2873 | SK_BigShelf_Frame.label |
-| I2874 | SK_BigShelf_Frame.description |
-| I2875 | SK_VeryBigShelf_Blueprint.label |
-| I2876 | SK_VeryBigShelf_Blueprint_Install.label |
-| I2877 | SK_VeryBigShelf_Frame.label |
-| I2878 | SK_VeryBigShelf_Frame.description |
-| I2879 | Basket_Blueprint.label |
-| I2880 | Basket_Blueprint_Install.label |
-| I2881 | Basket_Frame.label |
-| I2882 | Basket_Frame.description |
-| I2883 | Barrel_Blueprint.label |
-| I2884 | Barrel_Blueprint_Install.label |
-| I2885 | Barrel_Frame.label |
-| I2886 | Barrel_Frame.description |
-| I2887 | Chest_Blueprint.label |
-| I2888 | Chest_Blueprint_Install.label |
-| I2889 | Chest_Frame.label |
-| I2890 | Chest_Frame.description |
-| I2891 | IndustrialChest_Blueprint.label |
-| I2892 | IndustrialChest_Blueprint_Install.label |
-| I2893 | IndustrialChest_Frame.label |
-| I2894 | IndustrialChest_Frame.description |
-| I2895 | Pot_Blueprint.label |
-| I2896 | Pot_Blueprint_Install.label |
-| I2897 | Pot_Frame.label |
-| I2898 | Pot_Frame.description |
-| I2899 | LWM_Food_Basket.label |
-| I2900 | LWM_Food_Basket.description |
-| I2901 | LWM_Food_Basket_Blueprint.label |
-| I2902 | LWM_Food_Basket_Blueprint_Install.label |
-| I2903 | LWM_Food_Basket_Frame.label |
-| I2904 | LWM_Food_Basket_Frame.description |
-| I2905 | SK_Medicine_Cabinet_Blueprint.label |
-| I2906 | SK_Medicine_Cabinet_Blueprint_Install.label |
-| I2907 | SK_Medicine_Cabinet_Frame.label |
-| I2908 | SK_Medicine_Cabinet_Frame.description |
-| I2909 | SK_DeepStorage_Skip_Blueprint.label |
-| I2910 | SK_DeepStorage_Skip_Blueprint_Install.label |
-| I2911 | SK_DeepStorage_Skip_Frame.label |
-| I2912 | SK_DeepStorage_Skip_Frame.description |
-| I2913 | SK_Pallet_Blueprint.label |
-| I2914 | SK_Pallet_Blueprint_Install.label |
-| I2915 | SK_Pallet_Frame.label |
-| I2916 | SK_Pallet_Frame.description |
-| I2917 | PalletSmall_Blueprint.label |
-| I2918 | PalletSmall_Blueprint_Install.label |
-| I2919 | PalletSmall_Frame.label |
-| I2920 | PalletSmall_Frame.description |
-| I2921 | PalletRack_Blueprint.label |
-| I2922 | PalletRack_Blueprint_Install.label |
-| I2923 | PalletRack_Frame.label |
-| I2924 | PalletRack_Frame.description |
-| I2925 | LWM_Pallet_Covered.label |
-| I2926 | LWM_Pallet_Covered.description |
-| I2927 | LWM_Pallet_Covered_Blueprint.label |
-| I2928 | LWM_Pallet_Covered_Blueprint_Install.label |
-| I2929 | LWM_Pallet_Covered_Frame.label |
-| I2930 | LWM_Pallet_Covered_Frame.description |
-| I2931 | LWM_Clothing_Rack.label |
-| I2932 | LWM_Clothing_Rack.description |
-| I2933 | LWM_Clothing_Rack_Blueprint.label |
-| I2934 | LWM_Clothing_Rack_Blueprint_Install.label |
-| I2935 | LWM_Clothing_Rack_Frame.label |
-| I2936 | LWM_Clothing_Rack_Frame.description |
-| I2937 | LWM_MealRack.label |
-| I2938 | LWM_MealRack.description |
-| I2939 | LWM_MealRack_Blueprint.label |
-| I2940 | LWM_MealRack_Blueprint_Install.label |
-| I2941 | LWM_MealRack_Frame.label |
-| I2942 | LWM_MealRack_Frame.description |
-| I2943 | BinRack_Blueprint.label |
-| I2944 | BinRack_Blueprint_Install.label |
-| I2945 | BinRack_Frame.label |
-| I2946 | BinRack_Frame.description |
-| I2947 | DisplayCase_Blueprint.label |
-| I2948 | DisplayCase_Blueprint_Install.label |
-| I2949 | DisplayCase_Frame.label |
-| I2950 | DisplayCase_Frame.description |
-| I2951 | Shed_Blueprint.label |
-| I2952 | Shed_Blueprint_Install.label |
-| I2953 | Shed_Frame.label |
-| I2954 | Shed_Frame.description |
-| I2955 | Sack_Blueprint.label |
-| I2956 | Sack_Blueprint_Install.label |
-| I2957 | Sack_Frame.label |
-| I2958 | Sack_Frame.description |
-| I2959 | RootCellar_Blueprint.label |
-| I2960 | RootCellar_Blueprint_Install.label |
-| I2961 | RootCellar_Frame.label |
-| I2962 | RootCellar_Frame.description |
-| I2963 | BarShelf_Blueprint.label |
-| I2964 | BarShelf_Blueprint_Install.label |
-| I2965 | BarShelf_Frame.label |
-| I2966 | BarShelf_Frame.description |
-| I2967 | FoodDisplayCounter_Blueprint.label |
-| I2968 | FoodDisplayCounter_Blueprint_Install.label |
-| I2969 | FoodDisplayCounter_Frame.label |
-| I2970 | FoodDisplayCounter_Frame.description |
-| I2971 | Shelf_Blueprint.label |
-| I2972 | Shelf_Blueprint_Install.label |
-| I2973 | Shelf_Frame.label |
-| I2974 | Shelf_Frame.description |
-| I2975 | ShelfSmall_Blueprint.label |
-| I2976 | ShelfSmall_Blueprint_Install.label |
-| I2977 | ShelfSmall_Frame.label |
-| I2978 | ShelfSmall_Frame.description |
-| I2979 | SK_Meat_Hook_Blueprint.label |
-| I2980 | SK_Meat_Hook_Blueprint_Install.label |
-| I2981 | SK_Meat_Hook_Frame.label |
-| I2982 | SK_Meat_Hook_Frame.description |
-| I2983 | FabricHamperSingle_Blueprint.label |
-| I2984 | FabricHamperSingle_Blueprint_Install.label |
-| I2985 | FabricHamperSingle_Frame.label |
-| I2986 | FabricHamperSingle_Frame.description |
-| I2987 | SK_Hayloft_Blueprint.label |
-| I2988 | SK_Hayloft_Blueprint_Install.label |
-| I2989 | SK_Hayloft_Frame.label |
-| I2990 | SK_Hayloft_Frame.description |
-| I2991 | HayBale_Blueprint.label |
-| I2992 | HayBale_Blueprint_Install.label |
-| I2993 | HayBale_Frame.label |
-| I2994 | HayBale_Frame.description |
-| I2995 | SK_WeaponsCabinet_Blueprint.label |
-| I2996 | SK_WeaponsCabinet_Blueprint_Install.label |
-| I2997 | SK_WeaponsCabinet_Frame.label |
-| I2998 | SK_WeaponsCabinet_Frame.description |
-| I2999 | SK_WeaponsLocker_Blueprint.label |
-| I3000 | SK_WeaponsLocker_Blueprint_Install.label |
-| I3001 | SK_WeaponsLocker_Frame.label |
-| I3002 | SK_WeaponsLocker_Frame.description |
-| I3003 | TrayRackSingle_Blueprint.label |
-| I3004 | TrayRackSingle_Blueprint_Install.label |
-| I3005 | TrayRackSingle_Frame.label |
-| I3006 | TrayRackSingle_Frame.description |
-| I3007 | Storage_AmmoContainer_Blueprint.label |
-| I3008 | Storage_AmmoContainer_Blueprint_Install.label |
-| I3009 | Storage_AmmoContainer_Frame.label |
-| I3010 | Storage_AmmoContainer_Frame.description |
-| I3011 | Storage_ExplosiveContainer_Blueprint.label |
-| I3012 | Storage_ExplosiveContainer_Blueprint_Install.label |
-| I3013 | Storage_ExplosiveContainer_Frame.label |
-| I3014 | Storage_ExplosiveContainer_Frame.description |
-| I3015 | ClutterLockerA_Blueprint.label |
-| I3016 | ClutterLockerA_Blueprint_Install.label |
-| I3017 | ClutterLockerA_Frame.label |
-| I3018 | ClutterLockerA_Frame.description |
-| I3019 | TextileRack_Blueprint.label |
-| I3020 | TextileRack_Blueprint_Install.label |
-| I3021 | TextileRack_Frame.label |
-| I3022 | TextileRack_Frame.description |
-| I3023 | Commode_Blueprint.label |
-| I3024 | Commode_Blueprint_Install.label |
-| I3025 | Commode_Frame.label |
-| I3026 | Commode_Frame.description |
+| I2878 | SK_BigShelf_Blueprint.label |
+| I2879 | SK_BigShelf_Blueprint_Install.label |
+| I2880 | SK_BigShelf_Frame.label |
+| I2881 | SK_BigShelf_Frame.description |
+| I2882 | SK_VeryBigShelf_Blueprint.label |
+| I2883 | SK_VeryBigShelf_Blueprint_Install.label |
+| I2884 | SK_VeryBigShelf_Frame.label |
+| I2885 | SK_VeryBigShelf_Frame.description |
+| I2886 | Basket_Blueprint.label |
+| I2887 | Basket_Blueprint_Install.label |
+| I2888 | Basket_Frame.label |
+| I2889 | Basket_Frame.description |
+| I2890 | Barrel_Blueprint.label |
+| I2891 | Barrel_Blueprint_Install.label |
+| I2892 | Barrel_Frame.label |
+| I2893 | Barrel_Frame.description |
+| I2894 | Chest_Blueprint.label |
+| I2895 | Chest_Blueprint_Install.label |
+| I2896 | Chest_Frame.label |
+| I2897 | Chest_Frame.description |
+| I2898 | IndustrialChest_Blueprint.label |
+| I2899 | IndustrialChest_Blueprint_Install.label |
+| I2900 | IndustrialChest_Frame.label |
+| I2901 | IndustrialChest_Frame.description |
+| I2902 | Pot_Blueprint.label |
+| I2903 | Pot_Blueprint_Install.label |
+| I2904 | Pot_Frame.label |
+| I2905 | Pot_Frame.description |
+| I2906 | LWM_Food_Basket.label |
+| I2907 | LWM_Food_Basket.description |
+| I2908 | LWM_Food_Basket_Blueprint.label |
+| I2909 | LWM_Food_Basket_Blueprint_Install.label |
+| I2910 | LWM_Food_Basket_Frame.label |
+| I2911 | LWM_Food_Basket_Frame.description |
+| I2912 | SK_Medicine_Cabinet_Blueprint.label |
+| I2913 | SK_Medicine_Cabinet_Blueprint_Install.label |
+| I2914 | SK_Medicine_Cabinet_Frame.label |
+| I2915 | SK_Medicine_Cabinet_Frame.description |
+| I2916 | SK_DeepStorage_Skip_Blueprint.label |
+| I2917 | SK_DeepStorage_Skip_Blueprint_Install.label |
+| I2918 | SK_DeepStorage_Skip_Frame.label |
+| I2919 | SK_DeepStorage_Skip_Frame.description |
+| I2920 | SK_Pallet_Blueprint.label |
+| I2921 | SK_Pallet_Blueprint_Install.label |
+| I2922 | SK_Pallet_Frame.label |
+| I2923 | SK_Pallet_Frame.description |
+| I2924 | PalletSmall_Blueprint.label |
+| I2925 | PalletSmall_Blueprint_Install.label |
+| I2926 | PalletSmall_Frame.label |
+| I2927 | PalletSmall_Frame.description |
+| I2928 | PalletRack_Blueprint.label |
+| I2929 | PalletRack_Blueprint_Install.label |
+| I2930 | PalletRack_Frame.label |
+| I2931 | PalletRack_Frame.description |
+| I2932 | LWM_Pallet_Covered.label |
+| I2933 | LWM_Pallet_Covered.description |
+| I2934 | LWM_Pallet_Covered_Blueprint.label |
+| I2935 | LWM_Pallet_Covered_Blueprint_Install.label |
+| I2936 | LWM_Pallet_Covered_Frame.label |
+| I2937 | LWM_Pallet_Covered_Frame.description |
+| I2938 | LWM_Clothing_Rack.label |
+| I2939 | LWM_Clothing_Rack.description |
+| I2940 | LWM_Clothing_Rack_Blueprint.label |
+| I2941 | LWM_Clothing_Rack_Blueprint_Install.label |
+| I2942 | LWM_Clothing_Rack_Frame.label |
+| I2943 | LWM_Clothing_Rack_Frame.description |
+| I2944 | LWM_MealRack.label |
+| I2945 | LWM_MealRack.description |
+| I2946 | LWM_MealRack_Blueprint.label |
+| I2947 | LWM_MealRack_Blueprint_Install.label |
+| I2948 | LWM_MealRack_Frame.label |
+| I2949 | LWM_MealRack_Frame.description |
+| I2950 | BinRack_Blueprint.label |
+| I2951 | BinRack_Blueprint_Install.label |
+| I2952 | BinRack_Frame.label |
+| I2953 | BinRack_Frame.description |
+| I2954 | DisplayCase_Blueprint.label |
+| I2955 | DisplayCase_Blueprint_Install.label |
+| I2956 | DisplayCase_Frame.label |
+| I2957 | DisplayCase_Frame.description |
+| I2958 | Shed_Blueprint.label |
+| I2959 | Shed_Blueprint_Install.label |
+| I2960 | Shed_Frame.label |
+| I2961 | Shed_Frame.description |
+| I2962 | Sack_Blueprint.label |
+| I2963 | Sack_Blueprint_Install.label |
+| I2964 | Sack_Frame.label |
+| I2965 | Sack_Frame.description |
+| I2966 | RootCellar_Blueprint.label |
+| I2967 | RootCellar_Blueprint_Install.label |
+| I2968 | RootCellar_Frame.label |
+| I2969 | RootCellar_Frame.description |
+| I2970 | BarShelf_Blueprint.label |
+| I2971 | BarShelf_Blueprint_Install.label |
+| I2972 | BarShelf_Frame.label |
+| I2973 | BarShelf_Frame.description |
+| I2974 | FoodDisplayCounter_Blueprint.label |
+| I2975 | FoodDisplayCounter_Blueprint_Install.label |
+| I2976 | FoodDisplayCounter_Frame.label |
+| I2977 | FoodDisplayCounter_Frame.description |
+| I2978 | Shelf_Blueprint.label |
+| I2979 | Shelf_Blueprint_Install.label |
+| I2980 | Shelf_Frame.label |
+| I2981 | Shelf_Frame.description |
+| I2982 | ShelfSmall_Blueprint.label |
+| I2983 | ShelfSmall_Blueprint_Install.label |
+| I2984 | ShelfSmall_Frame.label |
+| I2985 | ShelfSmall_Frame.description |
+| I2986 | SK_Meat_Hook_Blueprint.label |
+| I2987 | SK_Meat_Hook_Blueprint_Install.label |
+| I2988 | SK_Meat_Hook_Frame.label |
+| I2989 | SK_Meat_Hook_Frame.description |
+| I2990 | FabricHamperSingle_Blueprint.label |
+| I2991 | FabricHamperSingle_Blueprint_Install.label |
+| I2992 | FabricHamperSingle_Frame.label |
+| I2993 | FabricHamperSingle_Frame.description |
+| I2994 | SK_Hayloft_Blueprint.label |
+| I2995 | SK_Hayloft_Blueprint_Install.label |
+| I2996 | SK_Hayloft_Frame.label |
+| I2997 | SK_Hayloft_Frame.description |
+| I2998 | HayBale_Blueprint.label |
+| I2999 | HayBale_Blueprint_Install.label |
+| I3000 | HayBale_Frame.label |
+| I3001 | HayBale_Frame.description |
+| I3002 | SK_WeaponsCabinet_Blueprint.label |
+| I3003 | SK_WeaponsCabinet_Blueprint_Install.label |
+| I3004 | SK_WeaponsCabinet_Frame.label |
+| I3005 | SK_WeaponsCabinet_Frame.description |
+| I3006 | SK_WeaponsLocker_Blueprint.label |
+| I3007 | SK_WeaponsLocker_Blueprint_Install.label |
+| I3008 | SK_WeaponsLocker_Frame.label |
+| I3009 | SK_WeaponsLocker_Frame.description |
+| I3010 | TrayRackSingle_Blueprint.label |
+| I3011 | TrayRackSingle_Blueprint_Install.label |
+| I3012 | TrayRackSingle_Frame.label |
+| I3013 | TrayRackSingle_Frame.description |
+| I3014 | Storage_AmmoContainer_Blueprint.label |
+| I3015 | Storage_AmmoContainer_Blueprint_Install.label |
+| I3016 | Storage_AmmoContainer_Frame.label |
+| I3017 | Storage_AmmoContainer_Frame.description |
+| I3018 | Storage_ExplosiveContainer_Blueprint.label |
+| I3019 | Storage_ExplosiveContainer_Blueprint_Install.label |
+| I3020 | Storage_ExplosiveContainer_Frame.label |
+| I3021 | Storage_ExplosiveContainer_Frame.description |
+| I3022 | ClutterLockerA_Blueprint.label |
+| I3023 | ClutterLockerA_Blueprint_Install.label |
+| I3024 | ClutterLockerA_Frame.label |
+| I3025 | ClutterLockerA_Frame.description |
+| I3026 | TextileRack_Blueprint.label |
+| I3027 | TextileRack_Blueprint_Install.label |
+| I3028 | TextileRack_Frame.label |
+| I3029 | TextileRack_Frame.description |
+| I3030 | Commode_Blueprint.label |
+| I3031 | Commode_Blueprint_Install.label |
+| I3032 | Commode_Frame.label |
+| I3033 | Commode_Frame.description |
 
 ### Verse.ThingDef / Buildings_Terraforming.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3027 | WaterShallow-WaterDeep.label |
-| I3028 | WaterShallow-WaterDeep.description |
+| I3034 | WaterShallow-WaterDeep.label |
+| I3035 | WaterShallow-WaterDeep.description |
 
 ### Verse.ThingDef / Buildings_Turrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2663 | Turret_Blaster_Blueprint.label |
-| I2664 | Turret_Blaster_Blueprint_Install.label |
-| I2665 | Turret_Blaster_Frame.label |
-| I2666 | Turret_Blaster_Frame.description |
-| I2667 | Turret_Heavy.label |
-| I2668 | Turret_Heavy.description |
-| I2669 | Turret_Heavy_Blueprint.label |
-| I2670 | Turret_Heavy_Blueprint_Install.label |
-| I2671 | Turret_Heavy_Frame.label |
-| I2672 | Turret_Heavy_Frame.description |
-| I2673 | Turret_M240B_Blueprint_Install.label |
-| I2674 | Turret_KPV_Blueprint_Install.label |
-| I2675 | Turret_AGSThirty_Blueprint_Install.label |
-| I2676 | Turret_Flak_Blueprint.label |
-| I2677 | Turret_Flak_Blueprint_Install.label |
-| I2678 | Turret_Flak_Frame.label |
-| I2679 | Turret_Flak_Frame.description |
+| I2670 | Turret_Blaster_Blueprint.label |
+| I2671 | Turret_Blaster_Blueprint_Install.label |
+| I2672 | Turret_Blaster_Frame.label |
+| I2673 | Turret_Blaster_Frame.description |
+| I2674 | Turret_Heavy.label |
+| I2675 | Turret_Heavy.description |
+| I2676 | Turret_Heavy_Blueprint.label |
+| I2677 | Turret_Heavy_Blueprint_Install.label |
+| I2678 | Turret_Heavy_Frame.label |
+| I2679 | Turret_Heavy_Frame.description |
+| I2680 | Turret_M240B_Blueprint_Install.label |
+| I2681 | Turret_KPV_Blueprint_Install.label |
+| I2682 | Turret_AGSThirty_Blueprint_Install.label |
+| I2683 | Turret_Flak_Blueprint.label |
+| I2684 | Turret_Flak_Blueprint_Install.label |
+| I2685 | Turret_Flak_Frame.label |
+| I2686 | Turret_Flak_Frame.description |
 
 ### Verse.ThingDef / CONN_CombatAdvancedBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3086 | ANN_IndependentEye.label |
-| I3087 | ANN_IndependentEye.description |
-| I3088 | ANN_EnergyLink.label |
-| I3089 | ANN_EnergyLink.description |
-| I3090 | ANN_OuterBlade.label |
-| I3091 | ANN_OuterBlade.description |
-| I3092 | ANN_PowerArms.label |
-| I3093 | ANN_PowerArms.description |
-| I3094 | ANN_Shadowrunner.label |
-| I3095 | ANN_Shadowrunner.description |
-| I3096 | ANN_Exoskeleton.label |
-| I3097 | ANN_Exoskeleton.description |
-| I3098 | ANN_Dermalplating.label |
-| I3099 | ANN_Dermalplating.description |
-| I3100 | ANN_Lionheart.label |
-| I3101 | ANN_Lionheart.description |
+| I3093 | ANN_IndependentEye.label |
+| I3094 | ANN_IndependentEye.description |
+| I3095 | ANN_EnergyLink.label |
+| I3096 | ANN_EnergyLink.description |
+| I3097 | ANN_OuterBlade.label |
+| I3098 | ANN_OuterBlade.description |
+| I3099 | ANN_PowerArms.label |
+| I3100 | ANN_PowerArms.description |
+| I3101 | ANN_Shadowrunner.label |
+| I3102 | ANN_Shadowrunner.description |
+| I3103 | ANN_Exoskeleton.label |
+| I3104 | ANN_Exoskeleton.description |
+| I3105 | ANN_Dermalplating.label |
+| I3106 | ANN_Dermalplating.description |
+| I3107 | ANN_Lionheart.label |
+| I3108 | ANN_Lionheart.description |
 
 ### Verse.ThingDef / CONN_CombatBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3102 | ANN_Zoom.label |
-| I3103 | ANN_Zoom.description |
-| I3104 | ANN_EnergyFist.label |
-| I3105 | ANN_EnergyFist.description |
-| I3106 | ANN_ElasticAchilles.label |
-| I3107 | ANN_ElasticAchilles.description |
-| I3108 | ANN_CyclopsVisor.label |
-| I3109 | ANN_CyclopsVisor.description |
-| I3110 | ANN_LaserDetection.label |
-| I3111 | ANN_LaserDetection.description |
-| I3112 | ANN_SensoricEarside.label |
-| I3113 | ANN_SensoricEarside.description |
+| I3109 | ANN_Zoom.label |
+| I3110 | ANN_Zoom.description |
+| I3111 | ANN_EnergyFist.label |
+| I3112 | ANN_EnergyFist.description |
+| I3113 | ANN_ElasticAchilles.label |
+| I3114 | ANN_ElasticAchilles.description |
+| I3115 | ANN_CyclopsVisor.label |
+| I3116 | ANN_CyclopsVisor.description |
+| I3117 | ANN_LaserDetection.label |
+| I3118 | ANN_LaserDetection.description |
+| I3119 | ANN_SensoricEarside.label |
+| I3120 | ANN_SensoricEarside.description |
 
 ### Verse.ThingDef / CONN_MindAlteringBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3114 | ANN_BerserkerChip.label |
-| I3115 | ANN_BerserkerChip.description |
-| I3116 | ANN_BodyPartsArtificialtwist.label |
-| I3117 | ANN_BodyPartsArtificialtwist.description |
-| I3118 | ANN_MuseChip.label |
-| I3119 | ANN_MuseChip.description |
-| I3120 | ANN_NeuroEnhancer.label |
-| I3121 | ANN_NeuroEnhancer.description |
-| I3122 | ANN_CombatAI.label |
-| I3123 | ANN_CombatAI.description |
+| I3121 | ANN_BerserkerChip.label |
+| I3122 | ANN_BerserkerChip.description |
+| I3123 | ANN_BodyPartsArtificialtwist.label |
+| I3124 | ANN_BodyPartsArtificialtwist.description |
+| I3125 | ANN_MuseChip.label |
+| I3126 | ANN_MuseChip.description |
+| I3127 | ANN_NeuroEnhancer.label |
+| I3128 | ANN_NeuroEnhancer.description |
+| I3129 | ANN_CombatAI.label |
+| I3130 | ANN_CombatAI.description |
 
 ### Verse.ThingDef / CONN_ProductiveAdvancedBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3124 | ANN_EnergeticLung.label |
-| I3125 | ANN_EnergeticLung.description |
-| I3126 | ANN_EnergeticKidney.label |
-| I3127 | ANN_EnergeticKidney.description |
-| I3128 | ANN_EnergyCore.label |
-| I3129 | ANN_EnergyCore.description |
-| I3130 | ANN_Autonomicviruskiller.label |
-| I3131 | ANN_Autonomicviruskiller.description |
-| I3132 | ANN_Aurum.label |
-| I3133 | ANN_Aurum.description |
+| I3131 | ANN_EnergeticLung.label |
+| I3132 | ANN_EnergeticLung.description |
+| I3133 | ANN_EnergeticKidney.label |
+| I3134 | ANN_EnergeticKidney.description |
+| I3135 | ANN_EnergyCore.label |
+| I3136 | ANN_EnergyCore.description |
+| I3137 | ANN_Autonomicviruskiller.label |
+| I3138 | ANN_Autonomicviruskiller.description |
+| I3139 | ANN_Aurum.label |
+| I3140 | ANN_Aurum.description |
 
 ### Verse.ThingDef / CONN_ProductiveBionics.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3134 | ANN_BlackPearl.label |
-| I3135 | ANN_BlackPearl.description |
-| I3136 | ANN_HoverFeet.label |
-| I3137 | ANN_HoverFeet.description |
-| I3138 | ANN_Greenthumb.label |
-| I3139 | ANN_Greenthumb.description |
-| I3140 | ANN_CompressionJaw.label |
-| I3141 | ANN_CompressionJaw.description |
-| I3142 | ANN_CompressionStomach.label |
-| I3143 | ANN_CompressionStomach.description |
-| I3144 | ANN_FlashLight.label |
-| I3145 | ANN_FlashLight.description |
-| I3146 | ANN_Musclewire.label |
-| I3147 | ANN_Musclewire.description |
+| I3141 | ANN_BlackPearl.label |
+| I3142 | ANN_BlackPearl.description |
+| I3143 | ANN_HoverFeet.label |
+| I3144 | ANN_HoverFeet.description |
+| I3145 | ANN_Greenthumb.label |
+| I3146 | ANN_Greenthumb.description |
+| I3147 | ANN_CompressionJaw.label |
+| I3148 | ANN_CompressionJaw.description |
+| I3149 | ANN_CompressionStomach.label |
+| I3150 | ANN_CompressionStomach.description |
+| I3151 | ANN_FlashLight.label |
+| I3152 | ANN_FlashLight.description |
+| I3153 | ANN_Musclewire.label |
+| I3154 | ANN_Musclewire.description |
 
 ### Verse.ThingDef / CrossbowBolts.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2680 | Ammo_CrossbowBolt_Stone.label |
-| I2681 | Ammo_CrossbowBolt_Stone.description |
-| I2682 | Ammo_CrossbowBolt_Steel.label |
-| I2683 | Ammo_CrossbowBolt_Steel.description |
-| I2684 | Ammo_CrossbowBolt_Plasteel.label |
-| I2685 | Ammo_CrossbowBolt_Plasteel.description |
-| I2686 | Ammo_CrossbowBolt_Venom.label |
-| I2687 | Ammo_CrossbowBolt_Venom.description |
-| I2688 | Ammo_CrossbowBolt_Flame.label |
-| I2689 | Ammo_CrossbowBolt_Flame.description |
-| I2690 | Projectile_CrossbowBolt_Stone.label |
-| I2691 | Projectile_CrossbowBolt_Steel.label |
-| I2692 | Projectile_CrossbowBolt_Plasteel.label |
-| I2693 | Projectile_CrossbowBolt_Venom.label |
-| I2694 | Projectile_CrossbowBolt_Flame.label |
+| I2687 | Ammo_CrossbowBolt_Stone.label |
+| I2688 | Ammo_CrossbowBolt_Stone.description |
+| I2689 | Ammo_CrossbowBolt_Steel.label |
+| I2690 | Ammo_CrossbowBolt_Steel.description |
+| I2691 | Ammo_CrossbowBolt_Plasteel.label |
+| I2692 | Ammo_CrossbowBolt_Plasteel.description |
+| I2693 | Ammo_CrossbowBolt_Venom.label |
+| I2694 | Ammo_CrossbowBolt_Venom.description |
+| I2695 | Ammo_CrossbowBolt_Flame.label |
+| I2696 | Ammo_CrossbowBolt_Flame.description |
+| I2697 | Projectile_CrossbowBolt_Stone.label |
+| I2698 | Projectile_CrossbowBolt_Steel.label |
+| I2699 | Projectile_CrossbowBolt_Plasteel.label |
+| I2700 | Projectile_CrossbowBolt_Venom.label |
+| I2701 | Projectile_CrossbowBolt_Flame.label |
 
 ### Verse.ThingDef / Events_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3029 | RPcounter.label |
-| I3030 | MDcounter.label |
+| I3036 | RPcounter.label |
+| I3037 | MDcounter.label |
 
 ### Verse.ThingDef / FN57x28mm.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2695 | Ammo_FN57x28mm_FMJ.label |
-| I2696 | Ammo_FN57x28mm_FMJ.description |
-| I2697 | Ammo_FN57x28mm_AP.label |
-| I2698 | Ammo_FN57x28mm_AP.description |
-| I2699 | Ammo_FN57x28mm_HP.label |
-| I2700 | Ammo_FN57x28mm_HP.description |
-| I2701 | Bullet_FN57x28mm_FMJ.label |
-| I2702 | Bullet_FN57x28mm_AP.label |
-| I2703 | Bullet_FN57x28mm_HP.label |
+| I2702 | Ammo_FN57x28mm_FMJ.label |
+| I2703 | Ammo_FN57x28mm_FMJ.description |
+| I2704 | Ammo_FN57x28mm_AP.label |
+| I2705 | Ammo_FN57x28mm_AP.description |
+| I2706 | Ammo_FN57x28mm_HP.label |
+| I2707 | Ammo_FN57x28mm_HP.description |
+| I2708 | Bullet_FN57x28mm_FMJ.label |
+| I2709 | Bullet_FN57x28mm_AP.label |
+| I2710 | Bullet_FN57x28mm_HP.label |
 
 ### Verse.ThingDef / Filth_Various.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1521 | Filth_RevenantBlood.label |
-| I3364 | RadioactiveDust.label |
-| I3365 | RadioactiveDust.description |
+| I1528 | Filth_RevenantBlood.label |
+| I3371 | RadioactiveDust.label |
+| I3372 | RadioactiveDust.description |
 
 ### Verse.ThingDef / Food_Meals.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3031 | FriedMushrooms.label |
-| I3032 | FriedMushrooms.description |
-| I3033 | MealLuxury.label |
-| I3034 | MealLuxury.description |
-| I3035 | StewMushrooms.label |
-| I3036 | StewMushrooms.description |
-| I3037 | SaladwMushrooms.label |
-| I3038 | SaladwMushrooms.description |
-| I3039 | RoastwMushrooms.label |
-| I3040 | RoastwMushrooms.description |
-| I3041 | BakedPotato.label |
-| I3042 | BakedPotato.description |
+| I3038 | FriedMushrooms.label |
+| I3039 | FriedMushrooms.description |
+| I3040 | MealLuxury.label |
+| I3041 | MealLuxury.description |
+| I3042 | StewMushrooms.label |
+| I3043 | StewMushrooms.description |
+| I3044 | SaladwMushrooms.label |
+| I3045 | SaladwMushrooms.description |
+| I3046 | RoastwMushrooms.label |
+| I3047 | RoastwMushrooms.description |
+| I3048 | BakedPotato.label |
+| I3049 | BakedPotato.description |
 
 ### Verse.ThingDef / Fossils.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3372 | MediumFossilTrophy_Blueprint_Install.label |
-| I3373 | LargeFossilTrophy_Blueprint_Install.label |
+| I3379 | MediumFossilTrophy_Blueprint_Install.label |
+| I3380 | LargeFossilTrophy_Blueprint_Install.label |
 
 ### Verse.ThingDef / GreatArrows.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2704 | Ammo_GreatArrow_Stone.label |
-| I2705 | Ammo_GreatArrow_Stone.description |
-| I2706 | Ammo_GreatArrow_Steel.label |
-| I2707 | Ammo_GreatArrow_Steel.description |
-| I2708 | Ammo_GreatArrow_Plasteel.label |
-| I2709 | Ammo_GreatArrow_Plasteel.description |
-| I2710 | Ammo_GreatArrow_Venom.label |
-| I2711 | Ammo_GreatArrow_Venom.description |
-| I2712 | Ammo_GreatArrow_Flame.label |
-| I2713 | Ammo_GreatArrow_Flame.description |
-| I2714 | Projectile_GreatArrow_Stone.label |
-| I2715 | Projectile_GreatArrow_Steel.label |
-| I2716 | Projectile_GreatArrow_Plasteel.label |
-| I2717 | Projectile_GreatArrow_Venom.label |
-| I2718 | Projectile_GreatArrow_Flame.label |
+| I2711 | Ammo_GreatArrow_Stone.label |
+| I2712 | Ammo_GreatArrow_Stone.description |
+| I2713 | Ammo_GreatArrow_Steel.label |
+| I2714 | Ammo_GreatArrow_Steel.description |
+| I2715 | Ammo_GreatArrow_Plasteel.label |
+| I2716 | Ammo_GreatArrow_Plasteel.description |
+| I2717 | Ammo_GreatArrow_Venom.label |
+| I2718 | Ammo_GreatArrow_Venom.description |
+| I2719 | Ammo_GreatArrow_Flame.label |
+| I2720 | Ammo_GreatArrow_Flame.description |
+| I2721 | Projectile_GreatArrow_Stone.label |
+| I2722 | Projectile_GreatArrow_Steel.label |
+| I2723 | Projectile_GreatArrow_Plasteel.label |
+| I2724 | Projectile_GreatArrow_Venom.label |
+| I2725 | Projectile_GreatArrow_Flame.label |
 
 ### Verse.ThingDef / ImpliedDefs.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1522 | Meat_Alpaca.label |
-| I1523 | Meat_Alphabeaver.label |
-| I1524 | Meat_Boomrat.label |
-| I1525 | Meat_Chicken.label |
-| I1526 | Meat_Cougar.label |
-| I1527 | Meat_Rat.label |
-| I1528 | Meat_Squirrel.label |
-| I1529 | Meat_YorkshireTerrier.label |
+| I1529 | Meat_Alpaca.label |
+| I1530 | Meat_Alphabeaver.label |
+| I1531 | Meat_Boomrat.label |
+| I1532 | Meat_Chicken.label |
+| I1533 | Meat_Cougar.label |
+| I1534 | Meat_Rat.label |
+| I1535 | Meat_Squirrel.label |
+| I1536 | Meat_YorkshireTerrier.label |
 
 ### Verse.ThingDef / Item_Resource_Blocks.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3374 | ZF_BlocksPeridotite.label |
-| I3375 | ZF_BlocksPeridotite.description |
-| I3376 | ZF_BlocksPeridotite.stuffProps.stuffAdjective |
+| I3381 | ZF_BlocksPeridotite.label |
+| I3382 | ZF_BlocksPeridotite.description |
+| I3383 | ZF_BlocksPeridotite.stuffProps.stuffAdjective |
 
 ### Verse.ThingDef / Item_Resource_Chunks.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3377 | ZF_ChunkPeridotite.label |
-| I3378 | ZF_ChunkPeridotite.description |
+| I3384 | ZF_ChunkPeridotite.label |
+| I3385 | ZF_ChunkPeridotite.description |
 
 ### Verse.ThingDef / Items_Exotic.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3148 | ANN_NeuromodBooster.label |
-| I3149 | ANN_NeuromodBooster.description |
-| I3150 | ANN_NeuromodBooster.comps.1.useLabel |
-| I3151 | ANN_Brainwash.label |
-| I3152 | ANN_Brainwash.description |
-| I3153 | ANN_Brainwash.comps.1.useLabel |
-| I3154 | ANN_PassionGiver.label |
-| I3155 | ANN_PassionGiver.description |
-| I3156 | ANN_PassionGiver.comps.1.useLabel |
-| I3157 | ANN_TraitGiver.label |
-| I3158 | ANN_TraitGiver.description |
-| I3159 | ANN_TraitGiver.comps.1.useLabel |
-| I3160 | ANN_Reconditioner.label |
-| I3161 | ANN_Reconditioner.description |
-| I3162 | ANN_Reconditioner.comps.1.useLabel |
+| I3155 | ANN_NeuromodBooster.label |
+| I3156 | ANN_NeuromodBooster.description |
+| I3157 | ANN_NeuromodBooster.comps.1.useLabel |
+| I3158 | ANN_Brainwash.label |
+| I3159 | ANN_Brainwash.description |
+| I3160 | ANN_Brainwash.comps.1.useLabel |
+| I3161 | ANN_PassionGiver.label |
+| I3162 | ANN_PassionGiver.description |
+| I3163 | ANN_PassionGiver.comps.1.useLabel |
+| I3164 | ANN_TraitGiver.label |
+| I3165 | ANN_TraitGiver.description |
+| I3166 | ANN_TraitGiver.comps.1.useLabel |
+| I3167 | ANN_Reconditioner.label |
+| I3168 | ANN_Reconditioner.description |
+| I3169 | ANN_Reconditioner.comps.1.useLabel |
 
 ### Verse.ThingDef / Items_Food.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1530 | MealFine_Meat.label |
-| I1531 | MealFine_Meat.description |
-| I1532 | MealFine_Veg.label |
-| I1533 | MealFine_Veg.description |
-| I1534 | MealLavish_Meat.label |
-| I1535 | MealLavish_Meat.description |
-| I1536 | MealLavish_Veg.label |
-| I1537 | MealLavish_Veg.description |
+| I1537 | MealFine_Meat.label |
+| I1538 | MealFine_Meat.description |
+| I1539 | MealFine_Veg.label |
+| I1540 | MealFine_Veg.description |
+| I1541 | MealLavish_Meat.label |
+| I1542 | MealLavish_Meat.description |
+| I1543 | MealLavish_Veg.label |
+| I1544 | MealLavish_Veg.description |
 
 ### Verse.ThingDef / Items_MinifiedTurrets.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3043 | MinifiedTurret_AGS30GrenadeLauncher.label |
+| I3050 | MinifiedTurret_AGS30GrenadeLauncher.label |
 
 ### Verse.ThingDef / Items_Resource_RAD_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3050 | HEU.label |
-| I3051 | HEU.description |
+| I3057 | HEU.label |
+| I3058 | HEU.description |
 
 ### Verse.ThingDef / Items_Resource_Stuff.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3615 | DBH_WaterBottle.label |
-| I3616 | DBH_WaterBottle.description |
-| I3617 | DBH_WaterBottle.ingestible.ingestCommandString |
-| I3618 | DBH_WaterBottle.ingestible.ingestReportString |
+| I3622 | DBH_WaterBottle.label |
+| I3623 | DBH_WaterBottle.description |
+| I3624 | DBH_WaterBottle.ingestible.ingestCommandString |
+| I3625 | DBH_WaterBottle.ingestible.ingestReportString |
 
 ### Verse.ThingDef / Items_Resource_Stuff_Leather.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1538 | Leather_Bear.label |
-| I1539 | Leather_Bear.description |
-| I1540 | Leather_Bear.stuffProps.stuffAdjective |
-| I1541 | Leather_Camel.label |
-| I1542 | Leather_Camel.description |
-| I1543 | Leather_Camel.stuffProps.stuffAdjective |
-| I1544 | Leather_GuineaPig.label |
-| I1545 | Leather_GuineaPig.description |
-| I1546 | Leather_GuineaPig.stuffProps.stuffAdjective |
+| I1545 | Leather_Bear.label |
+| I1546 | Leather_Bear.description |
+| I1547 | Leather_Bear.stuffProps.stuffAdjective |
+| I1548 | Leather_Camel.label |
+| I1549 | Leather_Camel.description |
+| I1550 | Leather_Camel.stuffProps.stuffAdjective |
+| I1551 | Leather_GuineaPig.label |
+| I1552 | Leather_GuineaPig.description |
+| I1553 | Leather_GuineaPig.stuffProps.stuffAdjective |
 
 ### Verse.ThingDef / Items_Resources_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3044 | CrudeOil.label |
-| I3045 | CrudeOil.description |
-| I3046 | Fuel.label |
-| I3047 | Fuel.description |
-| I3048 | PileOfBooks.label |
-| I3049 | PileOfBooks.description |
+| I3051 | CrudeOil.label |
+| I3052 | CrudeOil.description |
+| I3053 | Fuel.label |
+| I3054 | Fuel.description |
+| I3055 | PileOfBooks.label |
+| I3056 | PileOfBooks.description |
 
 ### Verse.ThingDef / Items_Unfinished.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3052 | UnfinishedProsthesis.label |
+| I3059 | UnfinishedProsthesis.label |
 
 ### Verse.ThingDef / Items_WeaponCrates.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3053 | Chain_Crate.label |
-| I3054 | Chain_Crate.description |
+| I3060 | Chain_Crate.label |
+| I3061 | Chain_Crate.description |
+
+### Verse.ThingDef / LocalHskSettlementThreats.xml
+
+| № | Путь перевода |
+| --- | --- |
+| I0002 | ST_FireBarrage.label |
+| I0003 | ST_ContrabandCrate.label |
+| I0004 | ST_ContrabandCrate.description |
 
 ### Verse.ThingDef / M6.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2719 | Ammo_M6_HEAT.label |
-| I2720 | Ammo_M6_HEAT.description |
-| I2721 | Bullet_M6_HEAT.label |
+| I2726 | Ammo_M6_HEAT.label |
+| I2727 | Ammo_M6_HEAT.description |
+| I2728 | Bullet_M6_HEAT.label |
 
 ### Verse.ThingDef / M6A1.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2722 | Ammo_M6A1_HEAT.label |
-| I2723 | Ammo_M6A1_HEAT.description |
-| I2724 | Bullet_M6A1_HEAT.label |
+| I2729 | Ammo_M6A1_HEAT.label |
+| I2730 | Ammo_M6A1_HEAT.description |
+| I2731 | Bullet_M6A1_HEAT.label |
 
 ### Verse.ThingDef / M6A3.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2725 | Ammo_M6A3_HEAT.label |
-| I2726 | Ammo_M6A3_HEAT.description |
-| I2727 | Ammo_M6A3_Incendiary.label |
-| I2728 | Ammo_M6A3_Incendiary.description |
-| I2729 | Bullet_M6A3_HEAT.label |
-| I2730 | Bullet_M6A3_Incendiary.label |
+| I2732 | Ammo_M6A3_HEAT.label |
+| I2733 | Ammo_M6A3_HEAT.description |
+| I2734 | Ammo_M6A3_Incendiary.label |
+| I2735 | Ammo_M6A3_Incendiary.description |
+| I2736 | Bullet_M6A3_HEAT.label |
+| I2737 | Bullet_M6A3_Incendiary.label |
 
 ### Verse.ThingDef / M74.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2731 | Ammo_M74_Incendiary.label |
-| I2732 | Ammo_M74_Incendiary.description |
-| I2733 | Bullet_M74_Incendiary.label |
+| I2738 | Ammo_M74_Incendiary.label |
+| I2739 | Ammo_M74_Incendiary.description |
+| I2740 | Bullet_M74_Incendiary.label |
 
 ### Verse.ThingDef / Missiles.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3366 | SCUDIncoming.label |
-| I3367 | CHEMSCUDIncoming.label |
+| I3373 | SCUDIncoming.label |
+| I3374 | CHEMSCUDIncoming.label |
 
 ### Verse.ThingDef / MusketBall.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2734 | Ammo_MusketBall.label |
-| I2735 | Ammo_MusketBall.description |
-| I2736 | Bullet_FastMusketBall.label |
-| I2737 | Bullet_SlowMusketBall.label |
+| I2741 | Ammo_MusketBall.label |
+| I2742 | Ammo_MusketBall.description |
+| I2743 | Bullet_FastMusketBall.label |
+| I2744 | Bullet_SlowMusketBall.label |
 
 ### Verse.ThingDef / PlasmaCellHeavy.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2738 | Ammo_PlasmaCellHeavy.label |
-| I2739 | Ammo_PlasmaCellHeavy.description |
-| I2740 | Bullet_PlasmaCellHeavy.label |
+| I2745 | Ammo_PlasmaCellHeavy.label |
+| I2746 | Ammo_PlasmaCellHeavy.description |
+| I2747 | Bullet_PlasmaCellHeavy.label |
 
 ### Verse.ThingDef / PlasmaCellPistol.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2741 | Ammo_PlasmaCellPistol.label |
-| I2742 | Ammo_PlasmaCellPistol.description |
-| I2743 | Bullet_PlasmaCellPistol.label |
+| I2748 | Ammo_PlasmaCellPistol.label |
+| I2749 | Ammo_PlasmaCellPistol.description |
+| I2750 | Bullet_PlasmaCellPistol.label |
 
 ### Verse.ThingDef / PlasmaCellRifle.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2744 | Ammo_PlasmaCellRifle.label |
-| I2745 | Ammo_PlasmaCellRifle.description |
-| I2746 | Bullet_PlasmaCellRifle.label |
+| I2751 | Ammo_PlasmaCellRifle.label |
+| I2752 | Ammo_PlasmaCellRifle.description |
+| I2753 | Bullet_PlasmaCellRifle.label |
 
 ### Verse.ThingDef / RPG28.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2747 | Bullet_RPG28Klyukva.label |
+| I2754 | Bullet_RPG28Klyukva.label |
 
 ### Verse.ThingDef / RPG32.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2748 | Ammo_RPG32Rocket_HEAT.label |
-| I2749 | Ammo_RPG32Rocket_HEAT.description |
-| I2750 | Ammo_RPG32Rocket_Thermobaric.label |
-| I2751 | Ammo_RPG32Rocket_Thermobaric.description |
-| I2752 | Bullet_RPG32Rocket_HEAT.label |
-| I2753 | Bullet_RPG32Rocket_Thermobaric.label |
+| I2755 | Ammo_RPG32Rocket_HEAT.label |
+| I2756 | Ammo_RPG32Rocket_HEAT.description |
+| I2757 | Ammo_RPG32Rocket_Thermobaric.label |
+| I2758 | Ammo_RPG32Rocket_Thermobaric.description |
+| I2759 | Bullet_RPG32Rocket_HEAT.label |
+| I2760 | Bullet_RPG32Rocket_Thermobaric.label |
 
 ### Verse.ThingDef / RPO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2754 | Bullet_RPO_A_Grenade.label |
-| I2755 | Bullet_RPO_Z_Grenade.label |
-| I2756 | Bullet_RPO_D_Grenade.label |
+| I2761 | Bullet_RPO_A_Grenade.label |
+| I2762 | Bullet_RPO_Z_Grenade.label |
+| I2763 | Bullet_RPO_D_Grenade.label |
 
 ### Verse.ThingDef / Race_Animal_Dryads.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3083 | DryadBase.tools.head.label |
-| I3084 | DryadBase.tools.left_claw.label |
-| I3085 | DryadBase.tools.right_claw.label |
+| I3090 | DryadBase.tools.head.label |
+| I3091 | DryadBase.tools.left_claw.label |
+| I3092 | DryadBase.tools.right_claw.label |
 
 ### Verse.ThingDef / Races_Drones.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3080 | BaseDrone.tools.shell_spike.label |
+| I3087 | BaseDrone.tools.shell_spike.label |
 
 ### Verse.ThingDef / RangedIndustrial.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1547 | Bullet_EMPLauncher.label |
-| I1548 | Bullet_SmokeLauncher.label |
-| I1549 | Gun_EmpLauncher.label |
-| I1550 | Gun_EmpLauncher.description |
-| I1551 | Gun_EmpLauncher.tools.stock.label |
-| I1552 | Gun_EmpLauncher.tools.barrel.label |
-| I1553 | Gun_EmpLauncher.verbs.Verb_Shoot.label |
-| I1554 | Gun_SmokeLauncher.label |
-| I1555 | Gun_SmokeLauncher.description |
-| I1556 | Gun_SmokeLauncher.tools.stock.label |
-| I1557 | Gun_SmokeLauncher.tools.barrel.label |
-| I1558 | Gun_SmokeLauncher.verbs.Verb_Shoot.label |
-| I1561 | Flamebow.label |
-| I1562 | Flamebow.description |
-| I1563 | Flamebow.tools.limb.label |
-| I1564 | Flamebow.verbs.Verb_Shoot.label |
-| I1565 | Gun_ToxbombLauncher.label |
-| I1566 | Gun_ToxbombLauncher.description |
-| I1567 | Gun_ToxbombLauncher.tools.stock.label |
-| I1568 | Gun_ToxbombLauncher.tools.barrel.label |
-| I1569 | Gun_ToxbombLauncher.verbs.Verb_Shoot.label |
+| I1554 | Bullet_EMPLauncher.label |
+| I1555 | Bullet_SmokeLauncher.label |
+| I1556 | Gun_EmpLauncher.label |
+| I1557 | Gun_EmpLauncher.description |
+| I1558 | Gun_EmpLauncher.tools.stock.label |
+| I1559 | Gun_EmpLauncher.tools.barrel.label |
+| I1560 | Gun_EmpLauncher.verbs.Verb_Shoot.label |
+| I1561 | Gun_SmokeLauncher.label |
+| I1562 | Gun_SmokeLauncher.description |
+| I1563 | Gun_SmokeLauncher.tools.stock.label |
+| I1564 | Gun_SmokeLauncher.tools.barrel.label |
+| I1565 | Gun_SmokeLauncher.verbs.Verb_Shoot.label |
+| I1568 | Flamebow.label |
+| I1569 | Flamebow.description |
+| I1570 | Flamebow.tools.limb.label |
+| I1571 | Flamebow.verbs.Verb_Shoot.label |
+| I1572 | Gun_ToxbombLauncher.label |
+| I1573 | Gun_ToxbombLauncher.description |
+| I1574 | Gun_ToxbombLauncher.tools.stock.label |
+| I1575 | Gun_ToxbombLauncher.tools.barrel.label |
+| I1576 | Gun_ToxbombLauncher.verbs.Verb_Shoot.label |
 
 ### Verse.ThingDef / RangedMechanoid_Light.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3081 | LightMechanoidGun.tools.barrel.label |
-| I3082 | Gun_Needlegun.tools.barrel.label |
+| I3088 | LightMechanoidGun.tools.barrel.label |
+| I3089 | Gun_Needlegun.tools.barrel.label |
 
 ### Verse.ThingDef / RangedMechanoid_Medium.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1570 | Gun_NeedleLauncher.label |
-| I1571 | Gun_NeedleLauncher.description |
-| I1572 | Gun_NeedleLauncher.tools.barrel.label |
-| I1573 | Gun_NeedleLauncher.verbs.Verb_Shoot.label |
+| I1577 | Gun_NeedleLauncher.label |
+| I1578 | Gun_NeedleLauncher.description |
+| I1579 | Gun_NeedleLauncher.tools.barrel.label |
+| I1580 | Gun_NeedleLauncher.verbs.Verb_Shoot.label |
 
 ### Verse.ThingDef / SPG9.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2763 | Ammo_SPG9Grenade_HEAT.label |
-| I2764 | Ammo_SPG9Grenade_HEAT.description |
-| I2765 | Ammo_SPG9Grenade_Frag.label |
-| I2766 | Ammo_SPG9Grenade_Frag.description |
-| I2767 | Bullet_SPG9Grenade_HEAT.label |
-| I2768 | Bullet_SPG9Grenade_Frag.label |
+| I2770 | Ammo_SPG9Grenade_HEAT.label |
+| I2771 | Ammo_SPG9Grenade_HEAT.description |
+| I2772 | Ammo_SPG9Grenade_Frag.label |
+| I2773 | Ammo_SPG9Grenade_Frag.description |
+| I2774 | Bullet_SPG9Grenade_HEAT.label |
+| I2775 | Bullet_SPG9Grenade_Frag.label |
 
 ### Verse.ThingDef / SlingBullet.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2757 | Ammo_SlingBullet_Stone.label |
-| I2758 | Ammo_SlingBullet_Stone.description |
-| I2759 | Ammo_SlingBullet_Steel.label |
-| I2760 | Ammo_SlingBullet_Steel.description |
-| I2761 | Projectile_SlingBullet_Stone.label |
-| I2762 | Projectile_SlingBullet_Steel.label |
+| I2764 | Ammo_SlingBullet_Stone.label |
+| I2765 | Ammo_SlingBullet_Stone.description |
+| I2766 | Ammo_SlingBullet_Steel.label |
+| I2767 | Ammo_SlingBullet_Steel.description |
+| I2768 | Projectile_SlingBullet_Stone.label |
+| I2769 | Projectile_SlingBullet_Steel.label |
 
 ### Verse.ThingDef / Special_AJO.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3055 | UnfinishedPainting.label |
-| I3056 | UnfinishedPainting.description |
+| I3062 | UnfinishedPainting.label |
+| I3063 | UnfinishedPainting.description |
 
 ### Verse.ThingDef / StaticMinerals.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3379 | CitrineCrystal.label |
-| I3380 | CitrineCrystal.description |
-| I3381 | PrasioliteCrystal.label |
-| I3382 | PrasioliteCrystal.description |
+| I3386 | CitrineCrystal.label |
+| I3387 | CitrineCrystal.description |
+| I3388 | PrasioliteCrystal.label |
+| I3389 | PrasioliteCrystal.description |
 
 ### Verse.ThingDef / Stratum_RoofAttachments.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3643 | SolarWeb-Stratum-SunLamp_Hanging.label |
-| I3644 | SolarWeb-Stratum-SunLamp_Hanging.description |
-| I3645 | SolarWeb-Stratum-LEDLight_Hanging.label |
-| I3646 | SolarWeb-Stratum-LEDLight_Hanging.description |
-| I3647 | SolarWeb-Stratum-CeilingFan.label |
-| I3648 | SolarWeb-Stratum-CeilingFan.description |
-| I3649 | SolarWeb-Stratum-SurgicalSpotlight.label |
-| I3650 | SolarWeb-Stratum-SurgicalSpotlight.description |
-| I3651 | SolarWeb-Stratum-AeroponicsMister_Hanging.label |
-| I3652 | SolarWeb-Stratum-AeroponicsMister_Hanging.description |
+| I3650 | SolarWeb-Stratum-SunLamp_Hanging.label |
+| I3651 | SolarWeb-Stratum-SunLamp_Hanging.description |
+| I3652 | SolarWeb-Stratum-LEDLight_Hanging.label |
+| I3653 | SolarWeb-Stratum-LEDLight_Hanging.description |
+| I3654 | SolarWeb-Stratum-CeilingFan.label |
+| I3655 | SolarWeb-Stratum-CeilingFan.description |
+| I3656 | SolarWeb-Stratum-SurgicalSpotlight.label |
+| I3657 | SolarWeb-Stratum-SurgicalSpotlight.description |
+| I3658 | SolarWeb-Stratum-AeroponicsMister_Hanging.label |
+| I3659 | SolarWeb-Stratum-AeroponicsMister_Hanging.description |
 
 ### Verse.ThingDef / Tactical_Computer.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3057 | TacticalComputer.label |
-| I3058 | TacticalComputer.description |
-| I3059 | TacticalComputerExtension.label |
-| I3060 | TacticalComputerExtension.description |
-| I3061 | MinifiedTacticalComputer.label |
+| I3064 | TacticalComputer.label |
+| I3065 | TacticalComputer.description |
+| I3066 | TacticalComputerExtension.label |
+| I3067 | TacticalComputerExtension.description |
+| I3068 | MinifiedTacticalComputer.label |
 
 ### Verse.ThingDef / ThingDefs_Nicotine.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3062 | DryingRack_Blueprint.label |
-| I3063 | DryingRack_Blueprint_Install.label |
-| I3064 | DryingRack_Frame.label |
-| I3065 | DryingRack_Frame.description |
+| I3069 | DryingRack_Blueprint.label |
+| I3070 | DryingRack_Blueprint_Install.label |
+| I3071 | DryingRack_Frame.label |
+| I3072 | DryingRack_Frame.description |
 
 ### Verse.ThingDef / TomahawkLAM.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2769 | Ammo_TomahawkLAM.label |
-| I2770 | Ammo_TomahawkLAM.description |
-| I2771 | Bullet_TomahawkLAM.label |
+| I2776 | Ammo_TomahawkLAM.label |
+| I2777 | Ammo_TomahawkLAM.description |
+| I2778 | Bullet_TomahawkLAM.label |
 
 ### Verse.ThingDef / WallFridge_Building.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3066 | RimFridge_WallRefrigerator.label |
-| I3067 | RimFridge_WallRefrigerator.description |
-| I3068 | RimFridge_WallRefrigerator_Blueprint.label |
-| I3069 | RimFridge_WallRefrigerator_Blueprint_Install.label |
-| I3070 | RimFridge_WallRefrigerator_Frame.label |
-| I3071 | RimFridge_WallRefrigerator_Frame.description |
-| I3072 | RimFridge_SingleWallRefrigerator.label |
-| I3073 | RimFridge_SingleWallRefrigerator.description |
-| I3074 | RimFridge_SingleWallRefrigerator_Blueprint.label |
-| I3075 | RimFridge_SingleWallRefrigerator_Blueprint_Install.label |
-| I3076 | RimFridge_SingleWallRefrigerator_Frame.label |
-| I3077 | RimFridge_SingleWallRefrigerator_Frame.description |
+| I3073 | RimFridge_WallRefrigerator.label |
+| I3074 | RimFridge_WallRefrigerator.description |
+| I3075 | RimFridge_WallRefrigerator_Blueprint.label |
+| I3076 | RimFridge_WallRefrigerator_Blueprint_Install.label |
+| I3077 | RimFridge_WallRefrigerator_Frame.label |
+| I3078 | RimFridge_WallRefrigerator_Frame.description |
+| I3079 | RimFridge_SingleWallRefrigerator.label |
+| I3080 | RimFridge_SingleWallRefrigerator.description |
+| I3081 | RimFridge_SingleWallRefrigerator_Blueprint.label |
+| I3082 | RimFridge_SingleWallRefrigerator_Blueprint_Install.label |
+| I3083 | RimFridge_SingleWallRefrigerator_Frame.label |
+| I3084 | RimFridge_SingleWallRefrigerator_Frame.description |
 
 ### Verse.ThingDef / Weapons_Guns_HMC.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3635 | SharknadoGenerator.label |
-| I3636 | SharknadoGenerator.description |
+| I3642 | SharknadoGenerator.label |
+| I3643 | SharknadoGenerator.description |
 
 ### Verse.ThingDef / Weapons_Ranged.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I2772 | CE_GrenadeLauncher.label |
-| I2773 | CE_GrenadeLauncher.description |
-| I2774 | CE_GrenadeLauncher.tools.0.label |
-| I2775 | CE_GrenadeLauncher.tools.1.label |
-| I2776 | CE_GrenadeLauncher.tools.2.label |
-| I2777 | CE_GrenadeLauncher.tools.0.capacities |
-| I2778 | CE_GrenadeLauncher.tools.1.capacities |
-| I2779 | CE_GrenadeLauncher.tools.2.capacities |
-| I2780 | CE_ExplosiveBoltProjector.label |
-| I2781 | CE_ExplosiveBoltProjector.description |
-| I2782 | CE_ExplosiveBoltProjector.tools.0.label |
-| I2783 | CE_ExplosiveBoltProjector.tools.0.capacities |
+| I2779 | CE_GrenadeLauncher.label |
+| I2780 | CE_GrenadeLauncher.description |
+| I2781 | CE_GrenadeLauncher.tools.0.label |
+| I2782 | CE_GrenadeLauncher.tools.1.label |
+| I2783 | CE_GrenadeLauncher.tools.2.label |
+| I2784 | CE_GrenadeLauncher.tools.0.capacities |
+| I2785 | CE_GrenadeLauncher.tools.1.capacities |
+| I2786 | CE_GrenadeLauncher.tools.2.capacities |
+| I2787 | CE_ExplosiveBoltProjector.label |
+| I2788 | CE_ExplosiveBoltProjector.description |
+| I2789 | CE_ExplosiveBoltProjector.tools.0.label |
+| I2790 | CE_ExplosiveBoltProjector.tools.0.capacities |
 
 ### Verse.ThingDef / Weapons_Turrets_SK.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I1497 | Gun_AutocannonTurret.label |
-| I1498 | Gun_AutocannonTurret.description |
-| I3078 | Gun_AGS30GrenadeLauncher.label |
-| I3079 | Gun_AGS30GrenadeLauncher.description |
+| I1504 | Gun_AutocannonTurret.label |
+| I1505 | Gun_AutocannonTurret.description |
+| I3085 | Gun_AGS30GrenadeLauncher.label |
+| I3086 | Gun_AGS30GrenadeLauncher.description |
 
 ### Verse.ThingDef / _Terrain_Extra.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3619 | FertilizedSoil_Blueprint.label |
-| I3620 | FertilizedSoil_Frame.label |
-| I3621 | FertilizedSoil_Frame.description |
-| I3640 | ConcreteBridge_Blueprint.label |
-| I3641 | ConcreteBridge_Frame.label |
-| I3642 | ConcreteBridge_Frame.description |
+| I3626 | FertilizedSoil_Blueprint.label |
+| I3627 | FertilizedSoil_Frame.label |
+| I3628 | FertilizedSoil_Frame.description |
+| I3647 | ConcreteBridge_Blueprint.label |
+| I3648 | ConcreteBridge_Frame.label |
+| I3649 | ConcreteBridge_Frame.description |
 
 ### Verse.ThingDef / _Things_Mote.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3949 | Fleck_EmptyCasing.label |
-| I3950 | Fleck_ShotgunShell.label |
-| I3951 | Fleck_BigShell.label |
-| I3952 | Fleck_GrenadePin.label |
-| I3955 | Mote_CoolingTowerSteamA.label |
-| I3956 | Mote_CoolingTowerSteamB.label |
-| I3957 | Mote_CoolingTowerSteamC.label |
-| I3958 | Mote_Sewage.label |
-| I3959 | Mote_Irrigation.label |
-| I3960 | Mote_WashSteam.label |
+| I3956 | Fleck_EmptyCasing.label |
+| I3957 | Fleck_ShotgunShell.label |
+| I3958 | Fleck_BigShell.label |
+| I3959 | Fleck_GrenadePin.label |
+| I3962 | Mote_CoolingTowerSteamA.label |
+| I3963 | Mote_CoolingTowerSteamB.label |
+| I3964 | Mote_CoolingTowerSteamC.label |
+| I3965 | Mote_Sewage.label |
+| I3966 | Mote_Irrigation.label |
+| I3967 | Mote_WashSteam.label |
 
 ### Verse.ToolCapacityDef / ToolCapacity.xml
 
 | № | Путь перевода |
 | --- | --- |
-| I3663 | Ammo127x55mm.label |
+| I3670 | Ammo127x55mm.label |
 
 <a id="obsolete"></a>
 ## 255 устаревших полей
@@ -7855,7 +7889,7 @@
 <a id="inherited-types"></a>
 ## 136 исправлений привязок наследуемых типов
 
-Проверка основного профиля выявила 128 полей семян и 8 полей рас, которые заменялись старыми переводами дочерних типов. Записи перенесены из `ThingDef` в точные типы определений. Формулировки сохранены. Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 271 правило JSON выше.
+Проверка основного профиля выявила 128 полей семян и 8 полей рас, которые заменялись старыми переводами дочерних типов. Записи перенесены из `ThingDef` в точные типы определений. Формулировки сохранены. Это исправление загрузки уже перечисленных переводов; оно не увеличивает число переведённых строк и не входит в 4 278 правил JSON выше.
 
 | Ключ | Было: тип | Стало: тип |
 | --- | --- | --- |
@@ -8012,7 +8046,7 @@
 <a id="cards"></a>
 ## Карточки для поста
 
-Пять самостоятельных PNG **3200 × 2400**. Каждая картинка читается отдельно; общий обзор служит только навигацией.
+Карточки отражают предыдущий выпуск. Актуальные цифры приведены в каталоге выше. Пять самостоятельных PNG **3200 × 2400**. Каждая картинка читается отдельно; общий обзор служит только навигацией.
 
 [Скачать все PNG одним ZIP](HSK-Russian-Localization-extended-post-cards.zip) · [Текст поста](POST.ru.md)
 
