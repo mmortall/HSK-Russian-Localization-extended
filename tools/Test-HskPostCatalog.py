@@ -63,6 +63,14 @@ for name,field,prefix,cat in [('KeyedCorrections.json','Key','K','correctedKeyed
     for i,(entry,saved) in enumerate(zip(entries,catalog[cat]),1):
         assert all(saved[k]==v for k,v in entry.items())
         assert mainrows[row((f'{prefix}{i:03}',entry[field],entry['Previous'],entry['Russian'],saved['Reason']))]==1
+corrections=catalog['correctedDefinitions']
+assert len({(e['Type'],e['Path']) for e in corrections})==len(corrections)
+labels={e['Path']:e for e in corrections if e['Type']=='Verse.ThingDef' and e['Path'].endswith('.label')}
+assert len(labels)==12
+for e in labels.values():
+    assert e['RequiredMod'] and re.search('[a-zA-Z]',e['Previous']) and re.search('[А-Яа-яЁё]',e['Russian']),e['Path']
+bio=next(e for e in corrections if e['Path']=='BioMicrochips.description')
+assert 'DNA microarrays' in bio['Previous'] and 'ДНК-микрочип' in bio['Russian'] and 'DNA' not in bio['Russian']
 repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
 assert {k:len(v) for k,v in repairs.items()}=={'Inactive':3996,'ObsoleteFields':255,'Duplicates':27}
 for kind,entries in repairs.items():
@@ -101,6 +109,6 @@ assert (OUT/'TRANSLATIONS.md').stat().st_size<2_000_000
 for name in ['Build-HskLocalizationCatalog.py','Render-HskPostCards.py','Test-HskPostCatalog.py']:ast.parse(read(ROOT/'tools'/name))
 pdf=ROOT/'docs/localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf'
 assert sha(pdf)=='5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f'
-result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9657,'englishToRussianRecords':9483,'xmlTranslationRecords':9461,'russianCorrectionRecords':116,'compatibilityRecords':4278,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':False,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','english-supplement.json','examples.json','layout-check.json']}}
+result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9657,'englishToRussianRecords':9483,'xmlTranslationRecords':9461,'russianCorrectionRecords':129,'compatibilityRecords':4278,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':False,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','english-supplement.json','examples.json','layout-check.json']}}
 (OUT/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
-print('PASS: 9657 XML entries; 116 corrections; 4278 compatibility rules; 9483 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')
+print('PASS: 9657 XML entries; 129 corrections; 4278 compatibility rules; 9483 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')

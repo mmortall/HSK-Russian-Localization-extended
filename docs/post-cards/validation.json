@@ -5,7 +5,7 @@
   "translationLeafEntries": 9657,
   "englishToRussianRecords": 9483,
   "xmlTranslationRecords": 9461,
-  "russianCorrectionRecords": 116,
+  "russianCorrectionRecords": 129,
   "compatibilityRecords": 4278,
   "uniqueCardExamples": 28,
   "allFiveCardsReviewedAtFullSize": false,
@@ -46,16 +46,16 @@
   ],
   "catalogFiles": {
     "README.md": {
-      "bytes": 344570,
-      "sha256": "12bda13d102a0c15affdb63de0bdaab0915c0bc8425b49056a51f9ae6c27e4a9"
+      "bytes": 349271,
+      "sha256": "29b6e14549d2af3d54ed85502253b9b0e949368d981992cc2e92fedd6709e74a"
     },
     "TRANSLATIONS.md": {
       "bytes": 1848745,
       "sha256": "c2ae3bd9d9fe82e9fc5462e8dd1b3fd6dd144e838737f716f342445470e70d6a"
     },
     "catalog.json": {
-      "bytes": 3463759,
-      "sha256": "80e328fa8843584ed0e02b5c302ed5addae3c19aedeee689d737f47bc4423f9a"
+      "bytes": 3469089,
+      "sha256": "a9ffef7d5f2ae42b57718a7882ef26e4761e07962e5fb7f2eeb5d3b086873abe"
     },
     "english-sources.json": {
       "bytes": 2040381,

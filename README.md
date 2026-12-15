@@ -19,7 +19,7 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 | Изменение | Количество |
 | --- | ---: |
 | Переводы с английского на русский | 9 483 записи |
-| Исправления существующего русского текста | 116 |
+| Исправления русской локализации, включая пропущенные переводы | 129 |
 | Восстановленные подстановки в 34 шаблонах | 38 |
 | Правила совместимости | 4 278 |
 
@@ -63,7 +63,7 @@ Based on the December 15, 2026 addon catalog
 | Change | Count |
 | --- | ---: |
 | English-to-Russian translations | 9,483 entries |
-| Corrections to existing Russian text | 116 |
+| Russian localization corrections, including untranslated text | 129 |
 | Restored placeholders across 34 templates | 38 |
 | Compatibility rules | 4,278 |
 

@@ -37,7 +37,7 @@ defs=load(ROOT/'Compatibility/DefCorrections.json')
 late=load(ROOT/'Compatibility/LateStrings.json')
 rules=load(ROOT/'Compatibility/ExistingRuleCorrections.json')
 repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
-assert len(keyed)+len(defs)==116
+assert len(keyed)+len(defs)==129
 
 reasons={}
 for line in (ROOT/'docs/localization/1.7-ru/RATIONALE.ru.md').read_text(encoding='utf-8-sig').splitlines():
@@ -71,6 +71,10 @@ manual={
 }
 def reason(record):
     key=record.get('Key',record.get('Path'))
+    if key == 'BioMicrochips.description':
+        return 'Переведён термин DNA microarrays и исправлены грамматические ошибки.'
+    if record.get('RequiredMod') and key.endswith('.label'):
+        return 'В русской локализации оставалась английская подпись.'
     if record.get('RequiredMod') == 'ceteam.combatextended':
         return 'При активном Combat Extended убрано упоминание ударов и меньшего веса.' if key == 'AlphaThrumboHorn.description' else 'При активном Combat Extended описание трофея больше не обещает боевое применение.'
     if key in reasons:return reasons[key]
@@ -81,7 +85,7 @@ def reason(record):
 
 header='''# Все исправления локализации HSK Russian Localization Extended
 
-Эта страница содержит **все 116 корректирующих замен русского текста**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
+Эта страница содержит **все 129 исправлений русской локализации**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
 
 **Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 483 перевода и отдельно 196 остальных XML-записей, не включённых в эту цифру.
 
@@ -90,7 +94,7 @@ header='''# Все исправления локализации HSK Russian Loc
 ## Содержание
 
 - [84 исправления строк интерфейса](#keyed)
-- [32 исправления полей Rimatomics и Combat Extended](#defs)
+- [45 исправлений названий и описаний](#defs)
 - [Смешанная подсказка и динамические подписи](#additional)
 - [Правила для отсутствующих определений — 3 996](#inactive)
 - [Устаревшие поля — 255](#obsolete)
@@ -106,12 +110,19 @@ for suffix in sorted({e['ArchiveSuffix'] for e in keyed}):
     group=[(i,e) for i,e in enumerate(keyed,1) if e['ArchiveSuffix']==suffix]
     parts.append('### '+suffix.replace('\\','/')+'\n\n')
     parts.append(table(['№','Ключ','Было','Стало','Почему'],[(f'K{i:03}',e['Key'],e['Previous'],e['Russian'],reason(e)) for i,e in group]))
-parts.append('<a id="defs"></a>\n## 32 исправления полей Rimatomics и Combat Extended\n\n')
-for filename in sorted({e['File'] for e in defs}):
-    mod = 'Combat Extended' if filename == 'Items_Exotic.xml' else 'Rimatomics'
+parts.append('<a id="defs"></a>\n## 45 исправлений названий и описаний\n\n')
+mod_names = {
+    None: 'Rimatomics', 'ceteam.combatextended': 'Combat Extended',
+    'unlimitedhugs.allowtool': 'Allow Tool', 'skyarkhangel.hsk': 'Core SK',
+    'dubwise.dubsbadhygiene': "Dubs Bad Hygiene",
+}
+groups=defaultdict(list)
+for i,e in enumerate(defs,1):
+    groups[mod_names[e.get('RequiredMod')],e['File']].append((f'D{i:03}',e['Path'],e['Previous'],e['Russian'],reason(e)))
+for (mod,filename),rows in sorted(groups.items()):
     parts.append('### '+mod+' / '+filename+'\n\n')
-    parts.append(table(['№','Поле','Было','Стало','Почему'],[(f'D{i:03}',e['Path'],e['Previous'],e['Russian'],reason(e)) for i,e in enumerate(defs,1) if e['File']==filename]))
-parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 116 заменам выше.\n\n')
+    parts.append(table(['№','Поле','Было','Стало','Почему'],rows))
+parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 129 заменам выше.\n\n')
 mixed=[e for e in late if ru_re.search(e['English'])];assert len(mixed)==1
 parts.append(table(['Где','Ключ / поле','Было','Стало','Почему'],[(e['Type'],e['Name']+'.'+e['Path'],e['English'],e['Russian'],'Завершён перевод смешанной англо-русской подсказки.') for e in mixed]))
 ammo=next(e['after'] for e in xml if e['key']=='LocalHsk.GeneratedAmmoLabel')
@@ -233,4 +244,4 @@ for name in ['README.md','TRANSLATIONS.md']:
     p=OUT/name
     assert p.stat().st_size<2_000_000,(name,p.stat().st_size)
     print(name,p.stat().st_size,'bytes')
-print('Complete: 116 Russian corrections, 4278 compatibility cases, 9483 translations, 196 other XML entries')
+print('Complete: 129 Russian corrections, 4278 compatibility cases, 9483 translations, 196 other XML entries')

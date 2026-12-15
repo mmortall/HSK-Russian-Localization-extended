@@ -226,5 +226,109 @@
     "Previous": "Бивень мастодонта. Торговцы хорошо платят за такие экземпляры. Хотя как оружие ближнего боя он не очень удобен, его удары всё же весьма сильны.",
     "Russian": "Бивень мастодонта. Торговцы хорошо платят за такие экземпляры.",
     "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Projectile_Arrow_Venom.label",
+    "File": "Arrows.xml",
+    "Previous": "arrow (venom)",
+    "Russian": "стрела (яд)",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Projectile_Arrow_Flame.label",
+    "File": "Arrows.xml",
+    "Previous": "arrow (flame)",
+    "Russian": "стрела (огонь)",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Projectile_StreamlinedArrow_Venom.label",
+    "File": "Arrows.xml",
+    "Previous": "streamlined arrow (venom)",
+    "Russian": "обтекаемая стрела (яд)",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Projectile_StreamlinedArrow_Flame.label",
+    "File": "Arrows.xml",
+    "Previous": "streamlined arrow (flame)",
+    "Russian": "обтекаемая стрела (огонь)",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "MinifiedThing.label",
+    "File": "Items_Unfinished.xml",
+    "Previous": "minified thing",
+    "Russian": "упакованный предмет",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "MoteWeaponGlint.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "Weapon glint mote",
+    "Russian": "блик на оружии",
+    "RequiredMod": "unlimitedhugs.allowtool"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Mote_SuppressIcon.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "Mote",
+    "Russian": "значок подавления",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Mote_HunkerIcon.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "Mote",
+    "Russian": "значок укрытия",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Mote_BigExplode.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "Mote",
+    "Russian": "вспышка взрыва",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Mote_Firetrail.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "Mote",
+    "Russian": "огненный след",
+    "RequiredMod": "ceteam.combatextended"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "Mote_FecalBit.label",
+    "File": "_Things_Mote.xml",
+    "Previous": "mote",
+    "Russian": "частица нечистот",
+    "RequiredMod": "dubwise.dubsbadhygiene"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "MinifiedTurret_FFautocannon.label",
+    "File": "Items_MinifiedTurrets.xml",
+    "Previous": "M240B machine gun",
+    "Russian": "пулемёт M240B",
+    "RequiredMod": "skyarkhangel.hsk"
+  },
+  {
+    "Type": "Verse.ThingDef",
+    "Path": "BioMicrochips.description",
+    "File": "Items_Resource_Parts_SK.xml",
+    "Previous": "Биологические микрочипы или, как их чаще называют DNA microarrays, это один из новейших инструментов. Это организованное размещение молекул ДНК на специальном носителе. Чипы биологические близки к чипам электронным, которые и базируются на кремниевых пластинах. Микроскопический размер биочипа позволяет размещать на небольшой площади огромное количество разных молекул ДНК и считывать с этой площади информация с помощью флуоресцентного микроскопа или специального лазерного устройства для чтения.",
+    "Russian": "Биологический микрочип, или ДНК-микрочип, представляет собой небольшую пластинку с упорядоченными рядами молекул ДНК. На одной пластинке помещается множество разных образцов. Результаты анализа считывают с помощью флуоресцентного микроскопа или лазерного сканера.",
+    "RequiredMod": "skyarkhangel.hsk"
   }
 ]
