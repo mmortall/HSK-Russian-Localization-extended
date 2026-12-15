@@ -75,7 +75,7 @@ try {
             throw "Incorrect CE trophy description or guard for $trophy"
         }
     }
-     = 0
+    $translations = 0
     foreach ($name in $entries.Keys) {
         if ($name -like '*.xml') {
             $xml = [xml](Read-EntryText $entries[$name])
