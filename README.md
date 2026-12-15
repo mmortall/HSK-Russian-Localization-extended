@@ -10,6 +10,8 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 
 Аддон дополняет недостающий русский перевод и исправляет ошибки существующей локализации: неверный смысл, пропущенные параметры и некорректные поля перевода. Файлы других модов не заменяются. Корректирующие замены проверяют исходный текст перед применением.
 
+При активном Combat Extended аддон также исправляет описания рогов трумбо и альфа-трумбо, бивней слона и мастодонта. Эти четыре правки не входят в приведённые ниже результаты прежнего сравнения.
+
 ### Объём изменений
 
 Сравнение с исходной HSK Alpha `d3e6faa251`:
@@ -51,6 +53,8 @@ CI компилирует DLL и проверяет архив: ревизию �
 ## English
 
 This standalone addon fills missing Russian translations and fixes translation errors, missing string parameters and invalid translation fields for HSK Alpha / RimWorld 1.7. It applies corrections at load time without replacing other mods' files. Corrective replacements check the original text before applying.
+
+With Combat Extended active, the addon also corrects the descriptions of both thrumbo horns and the elephant and mastodon tusks. These four corrections are separate from the historical counts below.
 
 ### Change summary
 

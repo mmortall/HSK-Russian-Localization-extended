@@ -64,7 +64,18 @@ try {
     if (@($parent.DocumentElement.ChildNodes | Where-Object { $_.Name -in $seedKeys -or $_.Name -in $raceKeys }).Count -ne 0) {
         throw 'Subtype translations must not also be injected through parent ThingDef'
     }
-    $translations = 0
+    $corrections = (Read-EntryText $entries['Compatibility/DefCorrections.json']) | ConvertFrom-Json
+    foreach ($trophy in 'ThrumboHorn','AlphaThrumboHorn','ElephantTusk','MastodonTusk') {
+        $matchesForTrophy = @($corrections | Where-Object Path -CEQ "$trophy.description")
+        if ($matchesForTrophy.Count -ne 1) { throw "Expected one description correction for $trophy" }
+        $entry = $matchesForTrophy[0]
+        if ($entry.RequiredMod -cne 'ceteam.combatextended' -or $entry.Type -cne 'Verse.ThingDef' -or
+            $entry.File -cne 'Items_Exotic.xml' -or $entry.Previous -notmatch 'оружи' -or
+            $entry.Russian -notmatch '[а-я]' -or $entry.Russian -match 'оружи|легче|быстрее|удар') {
+            throw "Incorrect CE trophy description or guard for $trophy"
+        }
+    }
+     = 0
     foreach ($name in $entries.Keys) {
         if ($name -like '*.xml') {
             $xml = [xml](Read-EntryText $entries[$name])

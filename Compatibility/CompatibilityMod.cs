@@ -112,6 +112,9 @@ public sealed class CompatibilityMod : Mod
         int correctedDefinitions = 0;
         foreach (DefCorrection correction in defCorrections)
         {
+            if (correction.RequiredMod != null && !ModsConfig.IsActive(correction.RequiredMod))
+                continue;
+
             var package = __instance.defInjections.FirstOrDefault(item => item.defType.FullName == correction.Type);
             if (package != null &&
                 package.injections.TryGetValue(correction.Path, out var entry) &&
@@ -146,7 +149,7 @@ public sealed class CompatibilityMod : Mod
     private static string NormalizeTranslation(string value) =>
         value?.Replace("\\n", "\n");
 
-    private sealed record DefCorrection(string Type, string Path, string File, string Previous, string Russian);
+    private sealed record DefCorrection(string Type, string Path, string File, string Previous, string Russian, string RequiredMod = null);
 
     private sealed record ExistingRuleCorrection(string Type, string Path, string File, string Previous, string Russian);
 
