@@ -81,15 +81,15 @@
   <CONN_InstallOuterBlade.description>Установить наружное лезвие.</CONN_InstallOuterBlade.description>
   <CONN_InstallOuterBlade.jobString>Установка наружного лезвия.</CONN_InstallOuterBlade.jobString>
   <CONN_InstallOuterBlade.label>установить наружное лезвие</CONN_InstallOuterBlade.label>
-  <CONN_InstallPowerArms.description>Установить силовые руки.</CONN_InstallPowerArms.description>
-  <CONN_InstallPowerArms.jobString>Установка силовых рук.</CONN_InstallPowerArms.jobString>
-  <CONN_InstallPowerArms.label>установить силовые руки</CONN_InstallPowerArms.label>
+  <CONN_InstallPowerArms.description>Установить силовую руку.</CONN_InstallPowerArms.description>
+  <CONN_InstallPowerArms.jobString>Установка силовой руки.</CONN_InstallPowerArms.jobString>
+  <CONN_InstallPowerArms.label>установить силовую руку</CONN_InstallPowerArms.label>
   <CONN_InstallSensoricEarside.description>Установить сенсорную ушную раковину.</CONN_InstallSensoricEarside.description>
   <CONN_InstallSensoricEarside.jobString>Установка сенсорной ушной раковины.</CONN_InstallSensoricEarside.jobString>
   <CONN_InstallSensoricEarside.label>установить сенсорную ушную раковину</CONN_InstallSensoricEarside.label>
-  <CONN_InstallShadowrunner.description>Установить теневой бегун.</CONN_InstallShadowrunner.description>
-  <CONN_InstallShadowrunner.jobString>Установка теневого бегуна.</CONN_InstallShadowrunner.jobString>
-  <CONN_InstallShadowrunner.label>установить теневой бегун</CONN_InstallShadowrunner.label>
+  <CONN_InstallShadowrunner.description>Установить модуль «Теневой бегун».</CONN_InstallShadowrunner.description>
+  <CONN_InstallShadowrunner.jobString>Установка модуля «Теневой бегун».</CONN_InstallShadowrunner.jobString>
+  <CONN_InstallShadowrunner.label>установить модуль «Теневой бегун»</CONN_InstallShadowrunner.label>
   <CONN_InstallZoom.description>Установить оптический зум.</CONN_InstallZoom.description>
   <CONN_InstallZoom.jobString>Установка оптического зума.</CONN_InstallZoom.jobString>
   <CONN_InstallZoom.label>установить оптический зум</CONN_InstallZoom.label>

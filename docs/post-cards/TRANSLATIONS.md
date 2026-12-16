@@ -4,7 +4,7 @@
 
 **9 483 перевода**: 9 461 запись XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 208; одинаковые фразы в разных ключах не объединяются.
 
-В конце отдельно приведены все остальные 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
+Помимо 36 полей рецептов CONN в конце приведены ещё 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
 
 Английские строки из аудита HSK дополнены 137 записями из XML модов и шаблонов заданий. Сопоставление учитывает файл, ключ и индекс. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
 
@@ -2505,15 +2505,15 @@
 | CONN_InstallOuterBlade.description | Cybernetic Organism and Neural Network | Install outer blade. | Установить наружное лезвие. |
 | CONN_InstallOuterBlade.jobString | Cybernetic Organism and Neural Network | Installing outer blade. | Установка наружного лезвия. |
 | CONN_InstallOuterBlade.label | Cybernetic Organism and Neural Network | install outer blade | установить наружное лезвие |
-| CONN_InstallPowerArms.description | Cybernetic Organism and Neural Network | Install power arms. | Установить силовые руки. |
-| CONN_InstallPowerArms.jobString | Cybernetic Organism and Neural Network | Installing power arms. | Установка силовых рук. |
-| CONN_InstallPowerArms.label | Cybernetic Organism and Neural Network | install power arms | установить силовые руки |
+| CONN_InstallPowerArms.description | Cybernetic Organism and Neural Network | Install power arms. | Установить силовую руку. |
+| CONN_InstallPowerArms.jobString | Cybernetic Organism and Neural Network | Installing power arms. | Установка силовой руки. |
+| CONN_InstallPowerArms.label | Cybernetic Organism and Neural Network | install power arms | установить силовую руку |
 | CONN_InstallSensoricEarside.description | Cybernetic Organism and Neural Network | Install sensoric earside. | Установить сенсорную ушную раковину. |
 | CONN_InstallSensoricEarside.jobString | Cybernetic Organism and Neural Network | Installing sensoric earside. | Установка сенсорной ушной раковины. |
 | CONN_InstallSensoricEarside.label | Cybernetic Organism and Neural Network | install sensoric earside | установить сенсорную ушную раковину |
-| CONN_InstallShadowrunner.description | Cybernetic Organism and Neural Network | Install shadowrunner. | Установить теневой бегун. |
-| CONN_InstallShadowrunner.jobString | Cybernetic Organism and Neural Network | Installing shadowrunner. | Установка теневого бегуна. |
-| CONN_InstallShadowrunner.label | Cybernetic Organism and Neural Network | install shadowrunner | установить теневой бегун |
+| CONN_InstallShadowrunner.description | Cybernetic Organism and Neural Network | Install shadowrunner. | Установить модуль «Теневой бегун». |
+| CONN_InstallShadowrunner.jobString | Cybernetic Organism and Neural Network | Installing shadowrunner. | Установка модуля «Теневой бегун». |
+| CONN_InstallShadowrunner.label | Cybernetic Organism and Neural Network | install shadowrunner | установить модуль «Теневой бегун» |
 | CONN_InstallZoom.description | Cybernetic Organism and Neural Network | Install zoom. | Установить оптический зум. |
 | CONN_InstallZoom.jobString | Cybernetic Organism and Neural Network | Installing zoom. | Установка оптического зума. |
 | CONN_InstallZoom.label | Cybernetic Organism and Neural Network | install zoom | установить оптический зум |
@@ -4254,7 +4254,7 @@
 | CONN_Greenthumb.description | Cybernetic Organism and Neural Network | A dedicated bionic module created for farmers in an effort of quick colonization. It replaces the thumb as a full configurable and functional finger device. Everything inside the palm of the hand is scanned with a learning nanocomputer, containing information about various types of flora and fauna. The nail glows green during data scans and loading times. (Replacement) | Бионический модуль для фермеров, созданный для ускорения колонизации. Полностью заменяет большой палец руки и поддаётся тонкой настройке. Обучаемый нанокомпьютер с данными о флоре и фауне сканирует всё, что лежит на ладони. При сканировании и загрузке данных ноготь светится зелёным. (Протез) |
 | CONN_Greenthumb.label | Cybernetic Organism and Neural Network | greenthumb | зелёный палец |
 | CONN_HoverFeet.description | Cybernetic Organism and Neural Network | A self-sustaining hover board mounted on a rail adapter transplantation directly linked to the bones inside the foot. Young street gangs used this once upon a time to escape after committing crimes on Urbworlds. It enhances movement speed by gliding. (Replacement) | Автономная парящая платформа на направляющей, вживлённой прямо в кости стопы. Когда-то молодёжные банды миров-городов пользовались такими устройствами, чтобы ускользнуть с места преступления. Скольжение повышает скорость передвижения. (Протез) |
-| CONN_HoverFeet.label | Cybernetic Organism and Neural Network | hover feet | парящие стопы |
+| CONN_HoverFeet.label | Cybernetic Organism and Neural Network | hover feet | парящая стопа |
 | CONN_IndependentEye.description | Cybernetic Organism and Neural Network | An independent and fully-automated robotic eye for 270° full side vision. It feeds the user's brain with information by connecting to the central nerveous system with a special gateway processor. It can be taken out easily during maintenance for upkeep. Android versions of these can float out the eye socket and rotate around the carrier to secure and monitor the area, granting a view an eagle could dream of. (Replacement) | Полностью автономный роботизированный глаз с углом обзора 270°. Специальный процессор связывает его с центральной нервной системой и передаёт изображение в мозг. Глаз легко извлечь для обслуживания. У андроидов он может вылетать из глазницы и кружить вокруг владельца, наблюдая за окрестностями. Такому обзору позавидовал бы и орёл. (Протез) |
 | CONN_IndependentEye.label | Cybernetic Organism and Neural Network | robotic eye | роботизированный глаз |
 | CONN_LaserDetection.description | Cybernetic Organism and Neural Network | A laser detection device, mounted on the ear side. The laser scans the environment and displays all important data on an extendable eye patch display. Improves sight substantially, while increasing target acquisition alongside it, with its elegant auto marker. (Implant) | Лазерный сканер у уха обследует окрестности и выводит важные сведения на выдвижной экран перед глазом. Значительно улучшает зрение, а автоматические метки помогают быстрее замечать цели. (Имплантат) |
@@ -10445,6 +10445,51 @@
 | ThingDef: каркасы покрытий / LocalHsk.GeneratedTerrainFrame | Terrain building in progress. | Идёт строительство покрытия. |
 | KeyBindingCategoryDef: Architect_* / LocalHsk.GeneratedArchitectKeyBindings | Key bindings for the "{раздел}" section of the Architect menu | Клавиши раздела «{0}» в меню «Проекты» |
 | CombatExtended.LoadoutGenericDef: GenericAmmo-* / LocalHsk.GeneratedAmmoDescription | Generic Loadout ammo for {оружие}. Intended for generic collection of ammo for given gun. | Универсальный набор боеприпасов ({0}). |
+
+## 36 полей рецептов CONN
+
+Слева приведены автоматически созданные строки из теста HSK с русскими названиями предметов. В описаниях показан текст до списка продуктов.
+
+### Languages/Russian/DefInjected/RecipeDef/LocalHskConnMake.xml
+
+| Ключ / элемент списка | Пакет | Было | Стало |
+| --- | --- | --- | --- |
+| Make_CONN_EnergyLink.label | Cybernetic Organism and Neural Network | изготовить энергетическая связь | изготовить энергетическую связь |
+| Make_CONN_EnergyLink.jobString | Cybernetic Organism and Neural Network | Изготавливает энергетическая связь | Изготавливает энергетическую связь |
+| Make_CONN_EnergyLink.description | Cybernetic Organism and Neural Network | Изготовить энергетическая связь | Изготовить энергетическую связь. |
+| Make_CONN_PowerArms.label | Cybernetic Organism and Neural Network | изготовить силовая рука | изготовить силовую руку |
+| Make_CONN_PowerArms.jobString | Cybernetic Organism and Neural Network | Изготавливает силовая рука | Изготавливает силовую руку |
+| Make_CONN_PowerArms.description | Cybernetic Organism and Neural Network | Изготовить силовая рука | Изготовить силовую руку. |
+| Make_CONN_Shadowrunner.label | Cybernetic Organism and Neural Network | изготовить теневой бегун | изготовить модуль «Теневой бегун» |
+| Make_CONN_Shadowrunner.jobString | Cybernetic Organism and Neural Network | Изготавливает теневой бегун | Изготавливает модуль «Теневой бегун» |
+| Make_CONN_Shadowrunner.description | Cybernetic Organism and Neural Network | Изготовить теневой бегун | Изготовить модуль «Теневой бегун». |
+| Make_CONN_Exoskeleton.label | Cybernetic Organism and Neural Network | изготовить экзоскелетная броня | изготовить экзоскелетную броню |
+| Make_CONN_Exoskeleton.jobString | Cybernetic Organism and Neural Network | Изготавливает экзоскелетная броня | Изготавливает экзоскелетную броню |
+| Make_CONN_Exoskeleton.description | Cybernetic Organism and Neural Network | Изготовить экзоскелетная броня | Изготовить экзоскелетную броню. |
+| Make_CONN_Dermalplating.label | Cybernetic Organism and Neural Network | изготовить подкожная броня | изготовить подкожную броню |
+| Make_CONN_Dermalplating.jobString | Cybernetic Organism and Neural Network | Изготавливает подкожная броня | Изготавливает подкожную броню |
+| Make_CONN_Dermalplating.description | Cybernetic Organism and Neural Network | Изготовить подкожная броня | Изготовить подкожную броню. |
+| Make_CONN_SensoricEarside.label | Cybernetic Organism and Neural Network | изготовить сенсорная ушная раковина | изготовить сенсорную ушную раковину |
+| Make_CONN_SensoricEarside.jobString | Cybernetic Organism and Neural Network | Изготавливает сенсорная ушная раковина | Изготавливает сенсорную ушную раковину |
+| Make_CONN_SensoricEarside.description | Cybernetic Organism and Neural Network | Изготовить сенсорная ушная раковина | Изготовить сенсорную ушную раковину. |
+| Make_CONN_CombatAI.label | Cybernetic Organism and Neural Network | изготовить боевой ии | изготовить боевой ИИ |
+| Make_CONN_CombatAI.jobString | Cybernetic Organism and Neural Network | Изготавливает боевой ии | Изготавливает боевой ИИ |
+| Make_CONN_CombatAI.description | Cybernetic Organism and Neural Network | Изготовить боевой ии | Изготовить боевой ИИ. |
+| Make_CONN_EnergeticKidney.label | Cybernetic Organism and Neural Network | изготовить энергетическая почка | изготовить энергетическую почку |
+| Make_CONN_EnergeticKidney.jobString | Cybernetic Organism and Neural Network | Изготавливает энергетическая почка | Изготавливает энергетическую почку |
+| Make_CONN_EnergeticKidney.description | Cybernetic Organism and Neural Network | Изготовить энергетическая почка | Изготовить энергетическую почку. |
+| Make_CONN_Aurum.label | Cybernetic Organism and Neural Network | изготовить аурум | изготовить Аурум |
+| Make_CONN_Aurum.jobString | Cybernetic Organism and Neural Network | Изготавливает аурум | Изготавливает Аурум |
+| Make_CONN_Aurum.description | Cybernetic Organism and Neural Network | Изготовить аурум | Изготовить Аурум. |
+| Make_CONN_BlackPearl.label | Cybernetic Organism and Neural Network | изготовить чёрная жемчужина | изготовить чёрную жемчужину |
+| Make_CONN_BlackPearl.jobString | Cybernetic Organism and Neural Network | Изготавливает чёрная жемчужина | Изготавливает чёрную жемчужину |
+| Make_CONN_BlackPearl.description | Cybernetic Organism and Neural Network | Изготовить чёрная жемчужина | Изготовить чёрную жемчужину. |
+| Make_CONN_HoverFeet.label | Cybernetic Organism and Neural Network | изготовить парящие стопы | изготовить парящую стопу |
+| Make_CONN_HoverFeet.jobString | Cybernetic Organism and Neural Network | Изготавливает парящие стопы | Изготавливает парящую стопу |
+| Make_CONN_HoverFeet.description | Cybernetic Organism and Neural Network | Изготовить парящие стопы | Изготовить парящую стопу. |
+| Make_CONN_CompressionJaw.label | Cybernetic Organism and Neural Network | изготовить компрессионная челюсть | изготовить компрессионную челюсть |
+| Make_CONN_CompressionJaw.jobString | Cybernetic Organism and Neural Network | Изготавливает компрессионная челюсть | Изготавливает компрессионную челюсть |
+| Make_CONN_CompressionJaw.description | Cybernetic Organism and Neural Network | Изготовить компрессионная челюсть | Изготовить компрессионную челюсть. |
 
 <a id="symbols"></a>
 ## Остальные XML-записи: 105 без кириллицы

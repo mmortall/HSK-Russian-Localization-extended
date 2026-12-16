@@ -502,5 +502,35 @@
     "Previous": "Нефти в нефтепроводе: {0} л",
     "Russian": "Нефти в нефтепроводе: {0} л ({1})",
     "ArchiveSuffix": "Rimefeller_SK\\Languages\\Russian\\Keyed\\Rimefeller.xml"
+  },
+  {
+    "Key": "CONN.CantGetOtherPassion",
+    "Previous": "{0} может дальше развивать увлечение.",
+    "Russian": "У персонажа {0} больше нельзя повысить интерес к навыкам.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.GettingMajorPassion",
+    "Previous": "{0} получает серьезное увлечение к {1}",
+    "Russian": "У персонажа {0} появился сильный интерес к навыку «{1}».",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.GettingMinorPassion",
+    "Previous": "{0} получает увлечение к {1}",
+    "Russian": "У персонажа {0} появился интерес к навыку «{1}».",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.NoPossibleTraitToRemove",
+    "Previous": "{0} нет ни одной черты, которую можно удалить",
+    "Russian": "У персонажа {0} нет черт, которые можно удалить.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.SkillsLearned",
+    "Previous": "{0} получил 2 уровня для каждого навыка.",
+    "Russian": "Все навыки персонажа {0} выросли на 2 уровня.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
   }
 ]

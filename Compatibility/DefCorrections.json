@@ -330,5 +330,717 @@
     "Previous": "Биологические микрочипы или, как их чаще называют DNA microarrays, это один из новейших инструментов. Это организованное размещение молекул ДНК на специальном носителе. Чипы биологические близки к чипам электронным, которые и базируются на кремниевых пластинах. Микроскопический размер биочипа позволяет размещать на небольшой площади огромное количество разных молекул ДНК и считывать с этой площади информация с помощью флуоресцентного микроскопа или специального лазерного устройства для чтения.",
     "Russian": "Биологический микрочип, или ДНК-микрочип, представляет собой небольшую пластинку с упорядоченными рядами молекул ДНК. На одной пластинке помещается множество разных образцов. Результаты анализа считывают с помощью флуоресцентного микроскопа или лазерного сканера.",
     "RequiredMod": "skyarkhangel.hsk"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveBerserkerChip.description",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удалить чип берсерка.",
+    "Russian": "Снять чип берсерка.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveBerserkerChip.jobString",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удаление чипа берсерка",
+    "Russian": "Снятие чипа берсерка.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveBerserkerChip.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "удалить чип берсерка",
+    "Russian": "снять чип берсерка",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveCombatAI.description",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удалить чип боевой ии.",
+    "Russian": "Снять боевой ИИ.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveCombatAI.jobString",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удаление чипа боевого ии",
+    "Russian": "Снятие боевого ИИ.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveCombatAI.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "удалить чип боевой ии",
+    "Russian": "снять боевой ИИ",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveDermaplating.description",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Удаление бронекожи.",
+    "Russian": "Снять подкожную броню.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveDermaplating.jobString",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Удаляет бронекожу",
+    "Russian": "Снятие подкожной брони.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveDermaplating.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "удалить бронекожу",
+    "Russian": "снять подкожную броню",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveExoskeletonArmor.description",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Снять армированный экзоскелет.",
+    "Russian": "Снять экзоскелетную броню.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveExoskeletonArmor.jobString",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Снимает армированный экзоскелет",
+    "Russian": "Снятие экзоскелетной брони.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveExoskeletonArmor.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "снять армированный экзоскелет",
+    "Russian": "снять экзоскелетную броню",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveFlashlight.jobString",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Снимает фонарик",
+    "Russian": "Снятие фонарика.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveLaserDetection.description",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Снять лазерный детекто.",
+    "Russian": "Снять лазерный детектор.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveLaserDetection.jobString",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Снимает лазерный детектор",
+    "Russian": "Снятие лазерного детектора.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMindTwist.description",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удалить чип контроля разума.",
+    "Russian": "Снять модулятор сознания.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMindTwist.jobString",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удаление чипа контроля разума",
+    "Russian": "Снятие модулятора сознания.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMindTwist.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "удалить чип контроля разума",
+    "Russian": "снять модулятор сознания",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuscleWire.description",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Удалить усиленное мышечное волокно.",
+    "Russian": "Снять мышечное волокно.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuscleWire.jobString",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Удалялет усиленное мышечное волокно",
+    "Russian": "Снятие мышечного волокна.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuscleWire.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "удалить усиленное мышечное волокно",
+    "Russian": "снять мышечное волокно",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuseChip.description",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удалить чип процветания разума.",
+    "Russian": "Снять чип музы.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuseChip.jobString",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удаление чипа процветания разума",
+    "Russian": "Снятие чипа музы.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveMuseChip.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "удалить чип процветания разума",
+    "Russian": "снять чип музы",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveNeuroEnchancer.description",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удалить нейро-усилитель.",
+    "Russian": "Снять нейроусилитель.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveNeuroEnchancer.jobString",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Удаление нейро-усилителя",
+    "Russian": "Снятие нейроусилителя.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.RecipeDef",
+    "Path": "CONN_RemoveNeuroEnchancer.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "удалить нейро-усилитель",
+    "Russian": "снять нейроусилитель",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "RimWorld.StatDef",
+    "Path": "CONN_ShieldRechargeRateMultiplier.label",
+    "File": "CONN_StatsPawns.xml",
+    "Previous": "множитель скорости заряда щита",
+    "Russian": "множитель скорости перезарядки щита",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Aurum.label",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "Золотой глаз",
+    "Russian": "Аурум",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Aurum.labelNoun",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "блестящий глаз",
+    "Russian": "Аурум",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Autonomicviruskiller.label",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "Автономный Противовирусный Нанит",
+    "Russian": "автономный антивирус",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Autonomicviruskiller.labelNoun",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "автономный противовирус",
+    "Russian": "автономный антивирус",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_BerserkerChip.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Чип: Берсерк",
+    "Russian": "чип берсерка",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_BerserkerChip.labelNoun",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "чип яростного берсерка",
+    "Russian": "чип берсерка",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_BlackPearl.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Черная Жемчужина",
+    "Russian": "чёрная жемчужина",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_BlackPearl.labelNoun",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "черный глаз",
+    "Russian": "чёрная жемчужина",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CombatAI.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Чип: Боевой ИИ",
+    "Russian": "боевой ИИ",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CombatAI.labelNoun",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "чип: боевой ии",
+    "Russian": "боевой ИИ",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CompressionJaw.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Гидравлическая Челюсть",
+    "Russian": "компрессионная челюсть",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CompressionJaw.labelNoun",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "гидравлическая челюсть",
+    "Russian": "компрессионная челюсть",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CompressionStomach.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Гидравлический желудок",
+    "Russian": "компрессионный желудок",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CompressionStomach.labelNoun",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "бионический желудок",
+    "Russian": "компрессионный желудок",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CyclopsVisor.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Глаз Visor Cyclop",
+    "Russian": "визор циклопа",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_CyclopsVisor.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "визор циклоп",
+    "Russian": "визор циклопа",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Dermalplating.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Бронекожа",
+    "Russian": "подкожная броня",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Dermalplating.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "подкожная защита",
+    "Russian": "подкожная броня",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_ElasticAchilles.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Синтетические сухожилия",
+    "Russian": "эластичное ахиллово сухожилие",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_ElasticAchilles.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "синтетические сухожилия",
+    "Russian": "эластичное ахиллово сухожилие",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergeticKidney.label",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "Энергетическая почка",
+    "Russian": "энергетическая почка",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergeticKidney.labelNoun",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "бионическая почка",
+    "Russian": "энергетическая почка",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergeticLung.label",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "Энергетическое лёгкое",
+    "Russian": "энергетическое лёгкое",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergyCore.label",
+    "File": "CONN_ProductiveAdvancedBionics.xml",
+    "Previous": "Энергетическое ядро",
+    "Russian": "энергетическое ядро",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergyFist.comps.0.tools.0.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "рука",
+    "Russian": "энергетический кулак",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergyFist.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Энергетическая кисть",
+    "Russian": "энергетический кулак",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergyFist.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "энергетическая кисть",
+    "Russian": "энергетический кулак",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_EnergyLink.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Энергетическая связь",
+    "Russian": "энергетическая связь",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_ExoskeletonArmor.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Армированный экзоскелет",
+    "Russian": "экзоскелетная броня",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_ExoskeletonArmor.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "армированный экзоскелетный протез",
+    "Russian": "экзоскелетная броня",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_FlashLight.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Фонарик",
+    "Russian": "фонарик",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Greenthumb.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Ручной Модуль Растениеводства",
+    "Russian": "зелёный палец",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Greenthumb.labelNoun",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "бионический модуль растениеводства",
+    "Russian": "зелёный палец",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_HoverFeet.description",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Самоподдерживающийся ховерборд, установленный на пересадке адаптера рельса, напрямую связанного с костями внутри стопы. Увеличивает скорость передвижения за счет скольжения.",
+    "Russian": "Автономная парящая платформа на направляющей, вживлённой в кости стопы. Позволяет скользить над поверхностью и повышает скорость передвижения.",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_HoverFeet.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Парящая Ступня",
+    "Russian": "парящая стопа",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_HoverFeet.labelNoun",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "парящая ступня",
+    "Russian": "парящая стопа",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_IndependentEye.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Глаз анти-логики",
+    "Russian": "роботизированный глаз",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_IndependentEye.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "ультрафиолетовый глаз",
+    "Russian": "роботизированный глаз",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_LaserDetection.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Лазерный сканнер",
+    "Russian": "лазерный детектор",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_LaserDetection.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "устройство сканирования",
+    "Russian": "лазерный детектор",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_LaserDetection.stages.0.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Сканнер",
+    "Russian": "Лазерный детектор",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Lionheart.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Модуль \"LionHeart\"",
+    "Russian": "львиное сердце",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Lionheart.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "модуль заменяющий сердце",
+    "Russian": "львиное сердце",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Mindtwist.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Чип: контроль разума",
+    "Russian": "модулятор сознания",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Mindtwist.labelNoun",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "чип контроля разума",
+    "Russian": "модулятор сознания",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Musclewire.label",
+    "File": "CONN_ProductiveBionics.xml",
+    "Previous": "Усиленное мышечное волокно",
+    "Russian": "мышечное волокно",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_MuseChip.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Чип: Процветание разума",
+    "Russian": "чип музы",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_MuseChip.labelNoun",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "чип процветания разума",
+    "Russian": "чип музы",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_NeuroEnhancer.label",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "Чип: нейро-усилитель",
+    "Russian": "нейроусилитель",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_NeuroEnhancer.labelNoun",
+    "File": "CONN_MindAlteringBionics.xml",
+    "Previous": "нейро усилитель",
+    "Russian": "нейроусилитель",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_OuterBlade.comps.0.tools.0.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "рука",
+    "Russian": "наружное лезвие",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_OuterBlade.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Встроенное лезвие",
+    "Russian": "наружное лезвие",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_OuterBlade.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "контролируемое лезвие",
+    "Russian": "наружное лезвие",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_PowerArms.comps.0.tools.0.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "рука",
+    "Russian": "силовая рука",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_PowerArms.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Силовая рука",
+    "Russian": "силовая рука",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_SensoricEarside.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Сенсорная оболочка уха",
+    "Russian": "сенсорная ушная раковина",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_SensoricEarside.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "сенсорная оболочка уха",
+    "Russian": "сенсорная ушная раковина",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Shadowrunner.label",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "Модуль \"Shadowrunner\"",
+    "Russian": "теневой бегун",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Shadowrunner.labelNoun",
+    "File": "CONN_CombatAdvancedBionics.xml",
+    "Previous": "модуль замены легкого-shadowrunner",
+    "Russian": "теневой бегун",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Zoom.label",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "Трансфокатор",
+    "Russian": "оптический зум",
+    "RequiredMod": "doug.conn"
+  },
+  {
+    "Type": "Verse.HediffDef",
+    "Path": "CONN_hediff_Zoom.labelNoun",
+    "File": "CONN_CombatBionics.xml",
+    "Previous": "бионический глаз",
+    "Russian": "оптический зум",
+    "RequiredMod": "doug.conn"
   }
 ]
