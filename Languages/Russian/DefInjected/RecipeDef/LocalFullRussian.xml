@@ -15,9 +15,9 @@
   <CONN_InstallCombatAI.description>Установить чип ИИ: Бой.</CONN_InstallCombatAI.description>
   <CONN_InstallCombatAI.jobString>Установка чипа ИИ: Бой.</CONN_InstallCombatAI.jobString>
   <CONN_InstallCombatAI.label>установить чип ИИ: Бой</CONN_InstallCombatAI.label>
-  <CONN_InstallCompressionJaw.description>Установить компрессионная челюсть.</CONN_InstallCompressionJaw.description>
+  <CONN_InstallCompressionJaw.description>Установить компрессионную челюсть.</CONN_InstallCompressionJaw.description>
   <CONN_InstallCompressionJaw.jobString>Установка компрессионной челюсти.</CONN_InstallCompressionJaw.jobString>
-  <CONN_InstallCompressionJaw.label>установить компрессионная челюсть</CONN_InstallCompressionJaw.label>
+  <CONN_InstallCompressionJaw.label>установить компрессионную челюсть</CONN_InstallCompressionJaw.label>
   <CONN_InstallCompressionStomach.description>Установить компрессионный желудок.</CONN_InstallCompressionStomach.description>
   <CONN_InstallCompressionStomach.jobString>Установка компрессионного желудка.</CONN_InstallCompressionStomach.jobString>
   <CONN_InstallCompressionStomach.label>установить компрессионный желудок</CONN_InstallCompressionStomach.label>

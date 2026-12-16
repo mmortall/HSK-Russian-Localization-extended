@@ -512,13 +512,13 @@
   {
     "Key": "CONN.GettingMajorPassion",
     "Previous": "{0} получает серьезное увлечение к {1}",
-    "Russian": "У персонажа {0} появился сильный интерес к навыку «{1}».",
+    "Russian": "У персонажа {0} появился горячий интерес к навыку «{1}».",
     "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
   },
   {
     "Key": "CONN.GettingMinorPassion",
     "Previous": "{0} получает увлечение к {1}",
-    "Russian": "У персонажа {0} появился интерес к навыку «{1}».",
+    "Russian": "У персонажа {0} появился средний интерес к навыку «{1}».",
     "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
   },
   {

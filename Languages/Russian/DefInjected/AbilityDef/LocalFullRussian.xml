@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
   <CONN_SmokepopShadowRunner.description>Выпустить сжатый дым из лёгкого. Дым снижает точность стрельбы сквозь него.</CONN_SmokepopShadowRunner.description>
-  <CONN_SmokepopShadowRunner.label>Дымовая завеса</CONN_SmokepopShadowRunner.label>
+  <CONN_SmokepopShadowRunner.label>дымовая завеса</CONN_SmokepopShadowRunner.label>
   <VEF_ControlledBlinking.description>Научить существо телепортироваться в выбранную точку в пределах досягаемости вместо случайных перемещений.</VEF_ControlledBlinking.description>
   <VEF_ControlledBlinking.label>управляемая телепортация</VEF_ControlledBlinking.label>
   <VEF_ControlledDetonation.description>Животное по команде жертвует собой. Все накопленные летучие вещества высвобождаются разом, вызывая мощный взрыв.</VEF_ControlledDetonation.description>

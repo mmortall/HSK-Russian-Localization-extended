@@ -1,5 +1,5 @@
 {
-  "provenance": "2026-12-15: English mod XML, definitions and job report templates from HSK 1.7 and Caravan Item Selection Enhanced.",
+  "provenance": "2026-12-15: English mod XML, definitions and job report templates from HSK 1.7 and Caravan Item Selection Enhanced. 2026-12-16: VI from CONN ThoughtDef. The two Berserk keys occur in CONN.dll without English XML values.",
   "entries": [
     {
       "file": "Languages/Russian/Keyed/LocalHskMapTools.xml",
@@ -959,6 +959,27 @@
       "index": null,
       "english": "recharge and shutdown",
       "owner": "wvc.sergkart.biotech.MoreMechanoidsWorkModes"
+    },
+    {
+      "file": "Languages/Russian/DefInjected/ThoughtDef/LocalFullRussian.xml",
+      "key": "CONN_VirtualIdentity.stages.VI.label",
+      "index": null,
+      "english": "VI",
+      "owner": "doug.conn"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskConn.xml",
+      "key": "CONN.BerserkLabel",
+      "index": null,
+      "english": null,
+      "owner": "doug.conn"
+    },
+    {
+      "file": "Languages/Russian/Keyed/LocalHskConn.xml",
+      "key": "CONN.BerserkDesc",
+      "index": null,
+      "english": null,
+      "owner": "doug.conn"
     }
   ]
 }

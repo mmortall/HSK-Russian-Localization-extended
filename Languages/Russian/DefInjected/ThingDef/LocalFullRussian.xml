@@ -298,11 +298,11 @@
   <CONN_Aurum.label>кибернетический глаз «Аурум»</CONN_Aurum.label>
   <CONN_Autonomicviruskiller.description>Искусственная печень с автономной системой очистки крови. Ускоряет выработку иммунитета и улучшает кровообращение.</CONN_Autonomicviruskiller.description>
   <CONN_Autonomicviruskiller.label>протез печени с иммунным фильтром</CONN_Autonomicviruskiller.label>
-  <CONN_BerserkerChip.description>Мозговой имплант вдвое снижает ощущение боли и повышает порог болевого шока. Помогает сохранять сознание и уклоняться от ударов.</CONN_BerserkerChip.description>
+  <CONN_BerserkerChip.description>Мозговой имплант вдвое снижает ощущение боли и повышает порог болевого шока. Повышает точность в ближнем бою и помогает уклоняться от ударов. По команде вводит владельца в ярость или выводит из неё.</CONN_BerserkerChip.description>
   <CONN_BerserkerChip.label>чип берсерка</CONN_BerserkerChip.label>
   <CONN_BlackPearl.description>Искусственный глаз на основе оптического модуля механоида. Назван за глубокий чёрный цвет линзы. Эффективность глаза составляет 135% от нормы.</CONN_BlackPearl.description>
   <CONN_BlackPearl.label>кибернетический глаз «Чёрная жемчужина»</CONN_BlackPearl.label>
-  <CONN_BodyPartsArtificialtwist.description>Снижает пси-чувствительность и подавляет некоторые тяжёлые воспоминания, в том числе о продаже пленников и изгнании поселенцев.</CONN_BodyPartsArtificialtwist.description>
+  <CONN_BodyPartsArtificialtwist.description>Снижает пси-чувствительность на 100 процентных пунктов и подавляет некоторые тяжёлые воспоминания, в том числе о продаже пленников и изгнании поселенцев.</CONN_BodyPartsArtificialtwist.description>
   <CONN_BodyPartsArtificialtwist.label>чип подавления совести</CONN_BodyPartsArtificialtwist.label>
   <CONN_Brainwash.description>Удаляет черты характера, кроме тех, которые заданы предысторией персонажа.</CONN_Brainwash.description>
   <CONN_Brainwash.label>стиратель черт характера</CONN_Brainwash.label>
@@ -316,13 +316,13 @@
   <CONN_CyclopsVisor.label>кибернетический глаз «Циклоп»</CONN_CyclopsVisor.label>
   <CONN_Dermalplating.description>Пластины под кожей укрепляют туловище и защищают от повреждений. Имплант вдвое снижает ощущение боли.</CONN_Dermalplating.description>
   <CONN_Dermalplating.label>подкожная броня</CONN_Dermalplating.label>
-  <CONN_ElasticAchilles.description>Протез стопы с эластичным ахилловым сухожилием. Снижает вероятность срабатывания ловушек при ходьбе.</CONN_ElasticAchilles.description>
+  <CONN_ElasticAchilles.description>Протез стопы с эластичным ахилловым сухожилием. Снижает вероятность срабатывания ловушек при ходьбе и повышает точность в ближнем бою.</CONN_ElasticAchilles.description>
   <CONN_ElasticAchilles.label>упругий протез стопы</CONN_ElasticAchilles.label>
   <CONN_EnergeticKidney.description>Бионическая почка эффективнее очищает кровь и немного ускоряет выработку иммунитета.</CONN_EnergeticKidney.description>
   <CONN_EnergeticKidney.label>энергетическая почка</CONN_EnergeticKidney.label>
   <CONN_EnergeticLung.description>Бионическое лёгкое с дозатором жидкого кислорода. Его разработали для долгих космических перелётов. По эффективности превосходит здоровое лёгкое.</CONN_EnergeticLung.description>
   <CONN_EnergeticLung.label>энергетическое лёгкое</CONN_EnergeticLung.label>
-  <CONN_EnergyCore.description>Искусственное сердце с усиленными мышечными волокнами. Позволяет быстрее передвигаться и восстанавливать силы во время отдыха.</CONN_EnergyCore.description>
+  <CONN_EnergyCore.description>Искусственное сердце с усиленными мышечными волокнами. С ним владелец быстрее передвигается и лучше высыпается.</CONN_EnergyCore.description>
   <CONN_EnergyCore.label>сердце с энергетическим ядром</CONN_EnergyCore.label>
   <CONN_EnergyFist.description>Усиленный протез кисти с силовым приводом. По эффективности превосходит здоровую кисть.</CONN_EnergyFist.description>
   <CONN_EnergyFist.label>энергетический кулак</CONN_EnergyFist.label>
@@ -336,19 +336,19 @@
   <CONN_Greenthumb.label>бионический палец садовода</CONN_Greenthumb.label>
   <CONN_HoverFeet.description>Протез стопы с опорной платформой на направляющей. По эффективности превосходит здоровую стопу.</CONN_HoverFeet.description>
   <CONN_HoverFeet.label>протез стопы «Парение»</CONN_HoverFeet.label>
-  <CONN_IndependentEye.description>Искусственный глаз с собственным процессором. Обрабатывает зрительные сигналы до того, как они поступят в мозг, и повышает уровень сознания.</CONN_IndependentEye.description>
+  <CONN_IndependentEye.description>Искусственный глаз с собственным процессором. Повышает уровень сознания. Эффективность глаза составляет 150% от нормы.</CONN_IndependentEye.description>
   <CONN_IndependentEye.label>роботизированный глаз</CONN_IndependentEye.label>
-  <CONN_LaserDetection.description>Лазерный модуль вживляется в ухо. Улучшает зрение и помогает быстрее прицеливаться.</CONN_LaserDetection.description>
+  <CONN_LaserDetection.description>Лазерный модуль вживляется в ухо. Улучшает зрение, ускоряет прицеливание и повышает точность стрельбы.</CONN_LaserDetection.description>
   <CONN_LaserDetection.label>ушной лазерный модуль</CONN_LaserDetection.label>
-  <CONN_Lionheart.description>Искусственное сердце для интенсивных нагрузок. Повышает подвижность и помогает уклоняться от ударов в ближнем бою.</CONN_Lionheart.description>
+  <CONN_Lionheart.description>Искусственное сердце для интенсивных нагрузок. Повышает подвижность, усиливает удары в ближнем бою и помогает уклоняться от атак.</CONN_Lionheart.description>
   <CONN_Lionheart.label>кибернетическое сердце «Лев»</CONN_Lionheart.label>
-  <CONN_Mote_MoteFlashLight.label>Частица</CONN_Mote_MoteFlashLight.label>
-  <CONN_Mote_MoteFlashLightRed.label>Частица</CONN_Mote_MoteFlashLightRed.label>
+  <CONN_Mote_MoteFlashLight.label>частица</CONN_Mote_MoteFlashLight.label>
+  <CONN_Mote_MoteFlashLightRed.label>частица</CONN_Mote_MoteFlashLightRed.label>
   <CONN_Musclewire.description>Сеть искусственных волокон укрепляет мышцы ноги и повышает подвижность.</CONN_Musclewire.description>
   <CONN_Musclewire.label>усилитель мышц ноги</CONN_Musclewire.label>
   <CONN_MuseChip.description>Виртуальная помощница EVE помогает осваивать любые навыки и справляться со стрессом. Носитель чипа быстрее учится и реже переживает нервные срывы.</CONN_MuseChip.description>
   <CONN_MuseChip.label>чип ИИ «EVE»</CONN_MuseChip.label>
-  <CONN_NeuroEnhancer.description>Мозговой имплант ускоряет обучение и работу. Время от времени он подбирает для владельца развлекательные материалы.</CONN_NeuroEnhancer.description>
+  <CONN_NeuroEnhancer.description>Мозговой имплант ускоряет обучение и работу. Время от времени повышает удовлетворённость владельца.</CONN_NeuroEnhancer.description>
   <CONN_NeuroEnhancer.label>чип ускоренного обучения</CONN_NeuroEnhancer.label>
   <CONN_NeuromodBooster.description>Повышает на два уровня каждый навык, который ещё не достиг предела в 20 уровней.</CONN_NeuromodBooster.description>
   <CONN_NeuromodBooster.label>нейростимулятор навыков</CONN_NeuromodBooster.label>
@@ -360,7 +360,7 @@
   <CONN_PowerArms.label>силовая рука</CONN_PowerArms.label>
   <CONN_Reconditioner.description>Нанороботы заменяют воспоминания о детстве и взрослой жизни. У персонажа появляется новая предыстория.</CONN_Reconditioner.description>
   <CONN_Reconditioner.label>модификатор предыстории</CONN_Reconditioner.label>
-  <CONN_SensoricEarside.description>Искусственное ухо обостряет слух. Помогает быстрее реагировать на угрозы и повышает качество лечения.</CONN_SensoricEarside.description>
+  <CONN_SensoricEarside.description>Искусственное ухо обостряет слух. Ускоряет прицеливание, помогает уклоняться от ударов и повышает качество лечения.</CONN_SensoricEarside.description>
   <CONN_SensoricEarside.label>сенсорное ухо</CONN_SensoricEarside.label>
   <CONN_Shadowrunner.description>Лёгкое со встроенным фильтром повышает устойчивость к токсинам. С ним охотнику проще оставаться незамеченным. При необходимости владелец может выпустить дымовую завесу.</CONN_Shadowrunner.description>
   <CONN_Shadowrunner.label>кибернетическое лёгкое «Тень»</CONN_Shadowrunner.label>
