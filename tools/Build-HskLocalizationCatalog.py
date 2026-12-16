@@ -37,13 +37,13 @@ for p in sorted((ROOT/'Languages').rglob('*.xml')):
             elif not ru_re.search(rus):record['category']='nonCyrillic'
             else:record['category']='other'
             xml.append(record)
-assert Counter(e['category'] for e in xml)=={'translation':9461,'missing':91,'generated':36,'nonCyrillic':105}
+assert Counter(e['category'] for e in xml)=={'translation':9461,'missing':91,'generated':45,'nonCyrillic':105}
 keyed=load(ROOT/'Compatibility/KeyedCorrections.json')
 defs=load(ROOT/'Compatibility/DefCorrections.json')
 late=load(ROOT/'Compatibility/LateStrings.json')
 rules=load(ROOT/'Compatibility/ExistingRuleCorrections.json')
 repairs=load(ROOT/'Compatibility/DefInjectionRepairs.json')
-assert len(keyed)+len(defs)==223
+assert len(keyed)+len(defs)==270
 
 reasons={}
 for line in (ROOT/'docs/localization/1.7-ru/RATIONALE.ru.md').read_text(encoding='utf-8-sig').splitlines():
@@ -80,6 +80,7 @@ def reason(record):
     if record.get('RequiredMod')=='doug.conn' or key.startswith('CONN.'):
         if key=='CONN.CantGetOtherPassion':return 'Игра выводит сообщение, когда повысить интерес к навыкам уже нельзя.'
         if key.startswith('CONN.'):return 'Исправлена формулировка сообщения с сохранением подстановок.'
+        if key.startswith('NeurotrainersClearer'):return 'Уточнено действие стирателя воспоминаний.'
         if key.startswith('CONN_Remove'):return 'Название в операции снятия согласовано с имплантом.'
         if key.startswith('CONN_hediff_'):return 'Уточнён русский текст в карточке здоровья.'
         return 'Уточнено название характеристики щита.'
@@ -97,16 +98,16 @@ def reason(record):
 
 header='''# Все исправления локализации HSK Russian Localization Extended
 
-Эта страница содержит **все 223 исправления русской локализации**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
+Эта страница содержит **все 270 исправлений русской локализации**, дополнительную смешанную подсказку, динамическое исправление подписи боеприпасов и **все 4 278 правил совместимости**. Каждая запись приведена здесь, без необходимости искать её в исходниках.
 
-**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 483 перевода и отдельно 36 полей рецептов CONN и 196 остальных XML-записей, не включённых в эту цифру.
+**Новые переводы английского → русского находятся отдельно: [полный список переводов](TRANSLATIONS.md).** Там перечислены все 9 483 перевода и отдельно 45 полей рецептов CONN и 196 остальных XML-записей, не включённых в эту цифру.
 
-Каталог от 15 декабря 2026 года включает дополнения к исходному аудиту HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
+Каталог от 16 декабря 2026 года включает дополнения к исходному аудиту HSK Alpha `d3e6faa251`. Исходные моды не переписываются: аддон применяет замены в памяти при совпадении ожидаемого текста, файла и доступности поля. Переносы строк показаны как разрывы внутри ячейки; фигурные скобки и параметры сохранены.
 
 ## Содержание
 
-- [89 исправлений строк интерфейса](#keyed)
-- [134 исправления полей](#defs)
+- [94 исправления строк интерфейса](#keyed)
+- [176 исправлений полей](#defs)
 - [Смешанная подсказка и динамические подписи](#additional)
 - [Правила для отсутствующих определений — 3 996](#inactive)
 - [Устаревшие поля — 255](#obsolete)
@@ -116,13 +117,13 @@ header='''# Все исправления локализации HSK Russian Loc
 - [Карточки высокого разрешения](#cards)
 
 '''
-parts=[header,'<a id="keyed"></a>\n## 89 исправлений строк интерфейса\n\n']
+parts=[header,'<a id="keyed"></a>\n## 94 исправления строк интерфейса\n\n']
 # Group by actual original file. Each replacement occurs exactly once.
 for suffix in sorted({e['ArchiveSuffix'] for e in keyed}):
     group=[(i,e) for i,e in enumerate(keyed,1) if e['ArchiveSuffix']==suffix]
     parts.append('### '+suffix.replace('\\','/')+'\n\n')
     parts.append(table(['№','Ключ','Было','Стало','Почему'],[(f'K{i:03}',e['Key'],e['Previous'],e['Russian'],reason(e)) for i,e in group]))
-parts.append('<a id="defs"></a>\n## 134 исправления полей\n\n')
+parts.append('<a id="defs"></a>\n## 176 исправлений полей\n\n')
 mod_names = {
     'doug.conn': 'Cybernetic Organism and Neural Network', None: 'Rimatomics', 'ceteam.combatextended': 'Combat Extended',
     'unlimitedhugs.allowtool': 'Allow Tool', 'skyarkhangel.hsk': 'Core SK',
@@ -134,7 +135,7 @@ for i,e in enumerate(defs,1):
 for (mod,filename),rows in sorted(groups.items()):
     parts.append('### '+mod+' / '+filename+'\n\n')
     parts.append(table(['№','Поле','Было','Стало','Почему'],rows))
-parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 223 заменам выше.\n\n')
+parts.append('<a id="additional"></a>\n## Дополнительные исправления\n\nСледующие случаи не прибавляются повторно к 270 заменам выше.\n\n')
 mixed=[e for e in late if ru_re.search(e['English'])];assert len(mixed)==1
 parts.append(table(['Где','Ключ / поле','Было','Стало','Почему'],[(e['Type'],e['Name']+'.'+e['Path'],e['English'],e['Russian'],'Завершён перевод смешанной англо-русской подсказки.') for e in mixed]))
 ammo=next(e['after'] for e in xml if e['key']=='LocalHsk.GeneratedAmmoLabel')
@@ -198,7 +199,7 @@ parts=['''# Полный список переводов английский �
 
 **9 483 перевода**: 9 461 запись XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 208; одинаковые фразы в разных ключах не объединяются.
 
-Помимо 36 полей рецептов CONN в конце приведены ещё 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
+Помимо 45 полей рецептов CONN в конце приведены ещё 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
 
 Английские строки из аудита HSK дополнены 137 записями из XML модов и шаблонов заданий. Сопоставление учитывает файл, ключ и индекс. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
 
@@ -220,7 +221,7 @@ for line in (ROOT/'docs/localization/1.7-ru/REVIEW.md').read_text(encoding='utf-
     cols=[x.strip() for x in line.split('|')[1:-1]]
     if len(cols)==3 and cols[1].startswith('`'):package_names[cols[1].strip('`')]=cols[0]
 for category in ['translation','generated','nonCyrillic','missing']:
-    if category=='generated':parts.append('## 36 полей рецептов CONN\n\nСлева приведены автоматически созданные строки из теста HSK с русскими названиями предметов. В описаниях показан текст до списка продуктов.\n\n')
+    if category=='generated':parts.append('## 45 полей рецептов CONN\n\nСлева приведены автоматически созданные строки из теста HSK с русскими названиями предметов. В описаниях показан текст до списка продуктов.\n\n')
     if category=='nonCyrillic':parts.append('<a id="symbols"></a>\n## Остальные XML-записи: 105 без кириллицы\n\nИмена, символы, единицы и другие записи без кириллицы. Не посчитаны новыми русскими переводами.\n\n')
     if category=='missing':parts.append('<a id="unresolved"></a>\n## Остальные XML-записи: 91 без английского исходника\n\nПрежний английский текст не был найден в сохранённом реестре. Он не выдумывается. Итоговый русский и путь доступны для проверки.\n\n')
     groups=defaultdict(list)
@@ -257,4 +258,4 @@ for name in ['README.md','TRANSLATIONS.md']:
     p=OUT/name
     assert p.stat().st_size<2_000_000,(name,p.stat().st_size)
     print(name,p.stat().st_size,'bytes')
-print('Complete: 223 Russian corrections, 4278 compatibility cases, 9483 translations, 36 generated recipe fields, 196 other XML entries')
+print('Complete: 270 Russian corrections, 4278 compatibility cases, 9483 translations, 45 generated recipe fields, 196 other XML entries')

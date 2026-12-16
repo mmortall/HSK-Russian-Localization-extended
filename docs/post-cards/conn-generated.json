@@ -34,5 +34,14 @@
   "Make_CONN_HoverFeet.description": "Изготовить парящие стопы",
   "Make_CONN_CompressionJaw.label": "изготовить компрессионная челюсть",
   "Make_CONN_CompressionJaw.jobString": "Изготавливает компрессионная челюсть",
-  "Make_CONN_CompressionJaw.description": "Изготовить компрессионная челюсть"
+  "Make_CONN_CompressionJaw.description": "Изготовить компрессионная челюсть",
+  "Make_CONN_Lionheart.label": "изготовить кибернетическое сердце «лев»",
+  "Make_CONN_Lionheart.jobString": "Изготавливает кибернетическое сердце «лев»",
+  "Make_CONN_Lionheart.description": "Изготовить кибернетическое сердце «лев»",
+  "Make_CONN_CyclopsVisor.label": "изготовить кибернетический глаз «циклоп»",
+  "Make_CONN_CyclopsVisor.jobString": "Изготавливает кибернетический глаз «циклоп»",
+  "Make_CONN_CyclopsVisor.description": "Изготовить кибернетический глаз «циклоп»",
+  "Make_CONN_MuseChip.label": "изготовить чип ии «eve»",
+  "Make_CONN_MuseChip.jobString": "Изготавливает чип ии «eve»",
+  "Make_CONN_MuseChip.description": "Изготовить чип ии «eve»"
 }

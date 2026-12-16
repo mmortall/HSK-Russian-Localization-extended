@@ -23,11 +23,11 @@
   <DeployableTent.comps.1.useLabel>Установить палатку…</DeployableTent.comps.1.useLabel>
   <DeployableTentMedium.comps.1.useLabel>Установить палатку…</DeployableTentMedium.comps.1.useLabel>
   <DeployableTentBig.comps.1.useLabel>Установить палатку…</DeployableTentBig.comps.1.useLabel>
-  <CONN_NeuromodBooster.comps.1.useLabel>Применить усилитель нейромодификаций</CONN_NeuromodBooster.comps.1.useLabel>
-  <CONN_Brainwash.comps.1.useLabel>Использовать устройство промывки мозгов</CONN_Brainwash.comps.1.useLabel>
+  <CONN_NeuromodBooster.comps.1.useLabel>Использовать нейростимулятор навыков</CONN_NeuromodBooster.comps.1.useLabel>
+  <CONN_Brainwash.comps.1.useLabel>Использовать стиратель черт характера</CONN_Brainwash.comps.1.useLabel>
   <CONN_PassionGiver.comps.1.useLabel>Использовать стимулятор интереса</CONN_PassionGiver.comps.1.useLabel>
-  <CONN_TraitGiver.comps.1.useLabel>Использовать модификатор черт характера</CONN_TraitGiver.comps.1.useLabel>
-  <CONN_Reconditioner.comps.1.useLabel>Использовать устройство перевоспитания</CONN_Reconditioner.comps.1.useLabel>
+  <CONN_TraitGiver.comps.1.useLabel>Использовать генератор черт характера</CONN_TraitGiver.comps.1.useLabel>
+  <CONN_Reconditioner.comps.1.useLabel>Использовать модификатор предыстории</CONN_Reconditioner.comps.1.useLabel>
   <ChjAndroidDroidAssemblyKit.comps.1.useLabel>Собрать дроида</ChjAndroidDroidAssemblyKit.comps.1.useLabel>
   <ChjAndroidBattleDroidAssemblyKit.comps.1.useLabel>Собрать боевого дроида</ChjAndroidBattleDroidAssemblyKit.comps.1.useLabel>
   <FireSprinkler.comps.2.useLabel>Включить пожарный разбрызгиватель</FireSprinkler.comps.2.useLabel>

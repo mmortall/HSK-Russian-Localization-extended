@@ -14,14 +14,14 @@ Standalone Russian translation addon for **HSK Alpha / RimWorld 1.7**. Русс�
 
 ### Объём изменений
 
-По каталогу аддона от 15 декабря 2026 года
+По каталогу аддона от 16 декабря 2026 года
 
 | Изменение | Количество |
 | --- | ---: |
 | Переводы с английского на русский | 9 483 записи |
-| Исправления русской локализации, включая пропущенные переводы | 223 |
+| Исправления русской локализации, включая пропущенные переводы | 270 |
 | Восстановленные подстановки в 34 шаблонах | 38 |
-| Поля рецептов CONN с исправленным склонением и регистром | 36 |
+| Поля рецептов CONN с исправленным склонением и регистром | 45 |
 | Правила совместимости | 4 278 |
 
 Переводы включают отдельные элементы списков и повторяющиеся фразы; уникальных английских исходных строк — 7 208. Правила совместимости — настроенные случаи, а не число ошибок за один запуск. Все пары «было → стало» и обоснования доступны по ссылкам выше.
@@ -59,14 +59,14 @@ With Combat Extended active, the addon also corrects the descriptions of both th
 
 ### Change summary
 
-Based on the December 15, 2026 addon catalog
+Based on the December 16, 2026 addon catalog
 
 | Change | Count |
 | --- | ---: |
 | English-to-Russian translations | 9,483 entries |
-| Russian localization corrections, including untranslated text | 223 |
+| Russian localization corrections, including untranslated text | 270 |
 | Restored placeholders across 34 templates | 38 |
-| CONN recipe fields with corrected grammar and capitalization | 36 |
+| CONN recipe fields with corrected grammar and capitalization | 45 |
 | Compatibility rules | 4,278 |
 
 Translation counts include list elements and repeated text, representing 7,208 unique English source strings. Compatibility counts describe configured cases, not errors observed in one run. Full before/after catalogs are linked above.

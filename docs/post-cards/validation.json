@@ -2,11 +2,11 @@
   "schemaVersion": 2,
   "pdfSha256": "5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f",
   "pdfUnchanged": true,
-  "translationLeafEntries": 9693,
+  "translationLeafEntries": 9702,
   "englishToRussianRecords": 9483,
   "xmlTranslationRecords": 9461,
-  "russianCorrectionRecords": 223,
-  "generatedRecipeFields": 36,
+  "russianCorrectionRecords": 270,
+  "generatedRecipeFields": 45,
   "compatibilityRecords": 4278,
   "uniqueCardExamples": 28,
   "allFiveCardsReviewedAtFullSize": false,
@@ -47,16 +47,16 @@
   ],
   "catalogFiles": {
     "README.md": {
-      "bytes": 371162,
-      "sha256": "f68f2b835d61f647a8db1c0e30a8fcbd2e9821735d03d7a1f5bc34fd419f916e"
+      "bytes": 401733,
+      "sha256": "e007f25e54b68d7898eea7cdafa1bcbde00aada51e9afcae508d4376628a5ce0"
     },
     "TRANSLATIONS.md": {
-      "bytes": 1856141,
-      "sha256": "9ee4b8cc61aa82af9ffad744d4d270d72d1ea8cef1bca0eb4550aaeee8b1c45b"
+      "bytes": 1852497,
+      "sha256": "b127d7ecd41c9284c299499446a7749481822dfa694bf698e02561512e9bdd3b"
     },
     "catalog.json": {
-      "bytes": 3512417,
-      "sha256": "9c950de8cfe6ceafd114f5eb417e0999e8ae495792e2a68b67f599432238e535"
+      "bytes": 3545822,
+      "sha256": "8e606130a160d4a4b2ca0733f40620800fad85f679e272605867b1976ba835ea"
     },
     "english-sources.json": {
       "bytes": 2040381,
@@ -67,8 +67,8 @@
       "sha256": "6137e6c08e746074ecff3ab8f39b41c591a60f23cd3c8d5d6cbf143c57a275ec"
     },
     "conn-generated.json": {
-      "bytes": 3372,
-      "sha256": "5c45472ac276ec6c99130269ef5af928e79bd6b3de140b560912033e65fd927c"
+      "bytes": 4317,
+      "sha256": "2e9f58514db9b535cbcdd50d1b9d22e600da50e9961493964c2fcba6d3a17c70"
     },
     "examples.json": {
       "bytes": 11339,

@@ -28,7 +28,7 @@ for p in (ROOT/'Languages').rglob('*.xml'):
             identity=(p.relative_to(ROOT).as_posix(),node.tag,index)
             assert identity not in actual,identity
             actual[identity]=value
-assert len(actual)==9693 and top==9179
+assert len(actual)==9702 and top==9188
 assert {(e['file'],e['key'],e['index']):e['after'] for e in catalog['xml']}==actual
 assert len(catalog['xml'])==len(actual)
 assert all(e['type']==Path(e['file']).parent.name for e in catalog['xml'])
@@ -43,13 +43,13 @@ for e in typed:
 section=main.split('<a id="inherited-types"></a>',1)[1].split('<a id="loading"></a>',1)[0]
 actual_binding_rows=[line for line in section.splitlines() if line.startswith('| ')][2:]
 assert Counter(actual_binding_rows)==Counter(row((e['key'],'ThingDef',e['type'])) for e in typed)
-assert Counter(e['category'] for e in catalog['xml'])=={'translation':9461,'nonCyrillic':105,'missing':91,'generated':36}
+assert Counter(e['category'] for e in catalog['xml'])=={'translation':9461,'nonCyrillic':105,'missing':91,'generated':45}
 sources=load(OUT/'english-sources.json')['entries'] + load(OUT/'english-supplement.json')['entries']
 generated=load(OUT/'conn-generated.json')
 assert len(sources)+len(generated)==len(actual)
 assert generated=={e['key']:e['before'] for e in catalog['xml'] if e['category']=='generated'}
-assert Counter(k.rsplit('.',1)[1] for k in generated)=={'label':12,'description':12,'jobString':12}
-assert len({k.split('.')[0] for k in generated})==12
+assert Counter(k.rsplit('.',1)[1] for k in generated)=={'label':15,'description':15,'jobString':15}
+assert len({k.split('.')[0] for k in generated})==15
 assert all(e['english'] for e in load(OUT/'english-supplement.json')['entries'])
 translated_sources={e['before'] for e in catalog['xml'] if e['category']=='translation'}
 translated_sources.update(e['English'] for e in load(ROOT/'Compatibility/LateStrings.json') if not re.search('[А-Яа-яЁё]',e['English']))
@@ -70,9 +70,52 @@ for name,field,prefix,cat in [('KeyedCorrections.json','Key','K','correctedKeyed
 corrections=catalog['correctedDefinitions']
 assert len({(e['Type'],e['Path']) for e in corrections})==len(corrections)
 conn=[e for e in corrections if e.get('RequiredMod')=='doug.conn']
-assert Counter(e['Type'] for e in conn)=={'Verse.HediffDef':61,'Verse.RecipeDef':27,'RimWorld.StatDef':1}
-assert len([e for e in catalog['correctedKeyed'] if e['Key'].startswith('CONN.')])==5
-labels={e['Path']:e for e in corrections if e['Type']=='Verse.ThingDef' and e['Path'].endswith('.label')}
+assert Counter(e['Type'] for e in conn)=={'Verse.HediffDef':97,'Verse.RecipeDef':30,'Verse.ThingDef':3,'RimWorld.StatDef':1}
+assert len([e for e in catalog['correctedKeyed'] if e['Key'].startswith('CONN.')])==10
+# Match labels across item, health and operations, including irregular CONN IDs.
+conn_text={e['key']:e['after'] for e in catalog['xml'] if 'CONN_' in e['key']}
+# These two nouns already match in CyberneticOrganism_SK and need no overlay.
+conn_text.update({'CONN_hediff_PowerArms.labelNoun':'силовая рука',
+                  'CONN_hediff_EnergeticLung.labelNoun':'энергетическое лёгкое'})
+conn_text.update({e['Path']:e['Russian'] for e in conn})
+conn_ids=[k.split('.')[0] for k in conn_text if k.startswith('CONN_Install') and k.endswith('.label')]
+assert len(conn_ids)==31
+for install in conn_ids:
+    suffix=install[len('CONN_Install'):]
+    part={'ExoskeletonArmor':'Exoskeleton','Mindtwist':'BodyPartsArtificialtwist','AutonomicViruskiller':'Autonomicviruskiller'}.get(suffix,suffix)
+    hediff='CONN_hediff_'+('Autonomicviruskiller' if suffix=='AutonomicViruskiller' else suffix)
+    item='CONN_'+part
+    label=conn_text[item+'.label']
+    for field in ['label','labelNoun','description']:
+        assert conn_text[hediff+'.'+field]==conn_text[item+('.description' if field=='description' else '.label')],hediff
+    acc=conn_text.get('Make_'+item+'.label','изготовить '+label).removeprefix('изготовить ')
+    assert conn_text[install+'.label']=='установить '+acc,install
+    removal='CONN_Remove'+{'Dermalplating':'Dermaplating','Mindtwist':'MindTwist','NeuroEnhancer':'NeuroEnchancer','FlashLight':'Flashlight','Musclewire':'MuscleWire'}.get(suffix,suffix)
+    if removal+'.label' in conn_text:
+        assert conn_text[removal+'.label']=='снять '+acc,removal
+        assert conn_text[removal+'.jobString']==conn_text[install+'.jobString'].replace('Установка ','Снятие '),removal
+# RimWorld lowercases generated recipe text, including abbreviations and model names.
+products={e['key'].split('.')[0]:e['after'] for e in catalog['xml']
+          if e['type']=='ThingDef' and e['key'].startswith('CONN_') and e['key'].endswith('.label')}
+assert {k for k in products if k.startswith('CONN_Mote_')}=={'CONN_Mote_MoteFlashLight','CONN_Mote_MoteFlashLightRed'}
+products={k:v for k,v in products.items() if not k.startswith('CONN_Mote_')}
+products['NeurotrainersClearer']=conn_text['NeurotrainersClearer.label']
+assert len(products)==37
+for item,label in products.items():
+    use=item+'.comps.1.useLabel'
+    if use in conn_text:
+        assert conn_text[use]=='Использовать '+label,item
+    make='Make_'+item
+    if label!=label.lower():
+        assert make+'.label' in conn_text,item
+    if make+'.label' in conn_text:
+        name=conn_text[make+'.label'].removeprefix('изготовить ')
+        assert conn_text[make+'.jobString']=='Изготавливает '+name,item
+        assert conn_text[make+'.description']=='Изготовить '+name+'.',item
+        assert [c for c in label if c.isupper()]==[c for c in name if c.isupper()],item
+assert sum(k.endswith('.useLabel') for k in conn_text)==6
+assert sum(k.startswith('CONN_Remove') and k.endswith('.label') for k in conn_text)==10
+labels={e['Path']:e for e in corrections if e['Type']=='Verse.ThingDef' and e.get('RequiredMod')!='doug.conn' and e['Path'].endswith('.label')}
 assert len(labels)==12
 for e in labels.values():
     assert e['RequiredMod'] and re.search('[a-zA-Z]',e['Previous']) and re.search('[А-Яа-яЁё]',e['Russian']),e['Path']
@@ -116,6 +159,6 @@ assert (OUT/'TRANSLATIONS.md').stat().st_size<2_000_000
 for name in ['Build-HskLocalizationCatalog.py','Render-HskPostCards.py','Test-HskPostCatalog.py']:ast.parse(read(ROOT/'tools'/name))
 pdf=ROOT/'docs/localization/1.7-ru/hsk-russian-localization-1.7-dark.pdf'
 assert sha(pdf)=='5ad5cd6f78500d58df9b20c37e3764604a74fbfa3ebe2ef63502f843f0284c7f'
-result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9693,'englishToRussianRecords':9483,'xmlTranslationRecords':9461,'russianCorrectionRecords':223,'generatedRecipeFields':36,'compatibilityRecords':4278,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':False,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','english-supplement.json','conn-generated.json','examples.json','layout-check.json']}}
+result={'schemaVersion':2,'pdfSha256':sha(pdf),'pdfUnchanged':True,'translationLeafEntries':9702,'englishToRussianRecords':9483,'xmlTranslationRecords':9461,'russianCorrectionRecords':270,'generatedRecipeFields':45,'compatibilityRecords':4278,'uniqueCardExamples':28,'allFiveCardsReviewedAtFullSize':False,'freshGameplayTest':False,'checks':'All current XML values, correction pairs, compatibility rows, translation rows, example uniqueness, PNG dimensions, ZIP bytes and unchanged PDF verified.','archiveSha256':sha(OUT/'HSK-Russian-Localization-extended-post-cards.zip'),'cards':cards,'catalogFiles':{n:{'bytes':(OUT/n).stat().st_size,'sha256':sha(OUT/n)} for n in ['README.md','TRANSLATIONS.md','catalog.json','english-sources.json','english-supplement.json','conn-generated.json','examples.json','layout-check.json']}}
 (OUT/'validation.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
-print('PASS: 9693 XML entries; 223 corrections; 4278 compatibility rules; 9483 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')
+print('PASS: 9702 XML entries; 270 corrections; 4278 compatibility rules; 9483 translations; 28 unique examples; 5 native 3200x2400 PNGs; ZIP bytes; PDF unchanged.')

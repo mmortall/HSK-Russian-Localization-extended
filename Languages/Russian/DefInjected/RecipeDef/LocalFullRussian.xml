@@ -1,98 +1,98 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <LanguageData>
-  <CONN_InstallAurum.description>Установить аурум.</CONN_InstallAurum.description>
-  <CONN_InstallAurum.jobString>Установка аурума.</CONN_InstallAurum.jobString>
-  <CONN_InstallAurum.label>установить аурум</CONN_InstallAurum.label>
-  <CONN_InstallAutonomicViruskiller.description>Установить автономный антивирус.</CONN_InstallAutonomicViruskiller.description>
-  <CONN_InstallAutonomicViruskiller.jobString>Установка автономного антивируса.</CONN_InstallAutonomicViruskiller.jobString>
-  <CONN_InstallAutonomicViruskiller.label>установить автономный антивирус</CONN_InstallAutonomicViruskiller.label>
+  <CONN_InstallAurum.description>Установить кибернетический глаз «Аурум».</CONN_InstallAurum.description>
+  <CONN_InstallAurum.jobString>Установка кибернетического глаза «Аурум».</CONN_InstallAurum.jobString>
+  <CONN_InstallAurum.label>установить кибернетический глаз «Аурум»</CONN_InstallAurum.label>
+  <CONN_InstallAutonomicViruskiller.description>Установить протез печени с иммунным фильтром.</CONN_InstallAutonomicViruskiller.description>
+  <CONN_InstallAutonomicViruskiller.jobString>Установка протеза печени с иммунным фильтром.</CONN_InstallAutonomicViruskiller.jobString>
+  <CONN_InstallAutonomicViruskiller.label>установить протез печени с иммунным фильтром</CONN_InstallAutonomicViruskiller.label>
   <CONN_InstallBerserkerChip.description>Установить чип берсерка.</CONN_InstallBerserkerChip.description>
   <CONN_InstallBerserkerChip.jobString>Установка чипа берсерка.</CONN_InstallBerserkerChip.jobString>
   <CONN_InstallBerserkerChip.label>установить чип берсерка</CONN_InstallBerserkerChip.label>
-  <CONN_InstallBlackPearl.description>Установить чёрную жемчужину.</CONN_InstallBlackPearl.description>
-  <CONN_InstallBlackPearl.jobString>Установка чёрной жемчужины.</CONN_InstallBlackPearl.jobString>
-  <CONN_InstallBlackPearl.label>установить чёрную жемчужину</CONN_InstallBlackPearl.label>
-  <CONN_InstallCombatAI.description>Установить боевой ИИ.</CONN_InstallCombatAI.description>
-  <CONN_InstallCombatAI.jobString>Установка боевого ИИ.</CONN_InstallCombatAI.jobString>
-  <CONN_InstallCombatAI.label>установить боевой ИИ</CONN_InstallCombatAI.label>
-  <CONN_InstallCompressionJaw.description>Установите компрессионную челюсть.</CONN_InstallCompressionJaw.description>
+  <CONN_InstallBlackPearl.description>Установить кибернетический глаз «Чёрная жемчужина».</CONN_InstallBlackPearl.description>
+  <CONN_InstallBlackPearl.jobString>Установка кибернетического глаза «Чёрная жемчужина».</CONN_InstallBlackPearl.jobString>
+  <CONN_InstallBlackPearl.label>установить кибернетический глаз «Чёрная жемчужина»</CONN_InstallBlackPearl.label>
+  <CONN_InstallCombatAI.description>Установить чип ИИ: Бой.</CONN_InstallCombatAI.description>
+  <CONN_InstallCombatAI.jobString>Установка чипа ИИ: Бой.</CONN_InstallCombatAI.jobString>
+  <CONN_InstallCombatAI.label>установить чип ИИ: Бой</CONN_InstallCombatAI.label>
+  <CONN_InstallCompressionJaw.description>Установить компрессионная челюсть.</CONN_InstallCompressionJaw.description>
   <CONN_InstallCompressionJaw.jobString>Установка компрессионной челюсти.</CONN_InstallCompressionJaw.jobString>
-  <CONN_InstallCompressionJaw.label>установить компрессионную челюсть</CONN_InstallCompressionJaw.label>
+  <CONN_InstallCompressionJaw.label>установить компрессионная челюсть</CONN_InstallCompressionJaw.label>
   <CONN_InstallCompressionStomach.description>Установить компрессионный желудок.</CONN_InstallCompressionStomach.description>
   <CONN_InstallCompressionStomach.jobString>Установка компрессионного желудка.</CONN_InstallCompressionStomach.jobString>
   <CONN_InstallCompressionStomach.label>установить компрессионный желудок</CONN_InstallCompressionStomach.label>
-  <CONN_InstallCyclopsVisor.description>Установить визор циклопа.</CONN_InstallCyclopsVisor.description>
-  <CONN_InstallCyclopsVisor.jobString>Установка визора циклопа.</CONN_InstallCyclopsVisor.jobString>
-  <CONN_InstallCyclopsVisor.label>установить визор циклопа</CONN_InstallCyclopsVisor.label>
+  <CONN_InstallCyclopsVisor.description>Установить кибернетический глаз «Циклоп».</CONN_InstallCyclopsVisor.description>
+  <CONN_InstallCyclopsVisor.jobString>Установка кибернетического глаза «Циклоп».</CONN_InstallCyclopsVisor.jobString>
+  <CONN_InstallCyclopsVisor.label>установить кибернетический глаз «Циклоп»</CONN_InstallCyclopsVisor.label>
   <CONN_InstallDermalplating.description>Установить подкожную броню.</CONN_InstallDermalplating.description>
   <CONN_InstallDermalplating.jobString>Установка подкожной брони.</CONN_InstallDermalplating.jobString>
   <CONN_InstallDermalplating.label>установить подкожную броню</CONN_InstallDermalplating.label>
-  <CONN_InstallElasticAchilles.description>Установить эластичное ахиллово сухожилие.</CONN_InstallElasticAchilles.description>
-  <CONN_InstallElasticAchilles.jobString>Установка эластичного ахиллова сухожилия.</CONN_InstallElasticAchilles.jobString>
-  <CONN_InstallElasticAchilles.label>установить эластичное ахиллово сухожилие</CONN_InstallElasticAchilles.label>
+  <CONN_InstallElasticAchilles.description>Установить упругий протез стопы.</CONN_InstallElasticAchilles.description>
+  <CONN_InstallElasticAchilles.jobString>Установка упругого протеза стопы.</CONN_InstallElasticAchilles.jobString>
+  <CONN_InstallElasticAchilles.label>установить упругий протез стопы</CONN_InstallElasticAchilles.label>
   <CONN_InstallEnergeticKidney.description>Установить энергетическую почку.</CONN_InstallEnergeticKidney.description>
   <CONN_InstallEnergeticKidney.jobString>Установка энергетической почки.</CONN_InstallEnergeticKidney.jobString>
   <CONN_InstallEnergeticKidney.label>установить энергетическую почку</CONN_InstallEnergeticKidney.label>
   <CONN_InstallEnergeticLung.description>Установить энергетическое лёгкое.</CONN_InstallEnergeticLung.description>
   <CONN_InstallEnergeticLung.jobString>Установка энергетического лёгкого.</CONN_InstallEnergeticLung.jobString>
   <CONN_InstallEnergeticLung.label>установить энергетическое лёгкое</CONN_InstallEnergeticLung.label>
-  <CONN_InstallEnergyCore.description>Установить энергетическое ядро.</CONN_InstallEnergyCore.description>
-  <CONN_InstallEnergyCore.jobString>Установка энергетического ядра.</CONN_InstallEnergyCore.jobString>
-  <CONN_InstallEnergyCore.label>установить энергетическое ядро</CONN_InstallEnergyCore.label>
-  <CONN_InstallEnergyFist.description>Установите энергетический кулак.</CONN_InstallEnergyFist.description>
+  <CONN_InstallEnergyCore.description>Установить сердце с энергетическим ядром.</CONN_InstallEnergyCore.description>
+  <CONN_InstallEnergyCore.jobString>Установка сердца с энергетическим ядром.</CONN_InstallEnergyCore.jobString>
+  <CONN_InstallEnergyCore.label>установить сердце с энергетическим ядром</CONN_InstallEnergyCore.label>
+  <CONN_InstallEnergyFist.description>Установить энергетический кулак.</CONN_InstallEnergyFist.description>
   <CONN_InstallEnergyFist.jobString>Установка энергетического кулака.</CONN_InstallEnergyFist.jobString>
   <CONN_InstallEnergyFist.label>установить энергетический кулак</CONN_InstallEnergyFist.label>
-  <CONN_InstallEnergyLink.description>Установить энергетическую связь.</CONN_InstallEnergyLink.description>
-  <CONN_InstallEnergyLink.jobString>Установка энергетической связи.</CONN_InstallEnergyLink.jobString>
-  <CONN_InstallEnergyLink.label>установить энергетическую связь</CONN_InstallEnergyLink.label>
-  <CONN_InstallExoskeletonArmor.description>Установить экзоскелетную броню.</CONN_InstallExoskeletonArmor.description>
-  <CONN_InstallExoskeletonArmor.jobString>Установка экзоскелетной брони.</CONN_InstallExoskeletonArmor.jobString>
-  <CONN_InstallExoskeletonArmor.label>установить экзоскелетную броню</CONN_InstallExoskeletonArmor.label>
-  <CONN_InstallFlashLight.description>Установите фонарик.</CONN_InstallFlashLight.description>
-  <CONN_InstallFlashLight.jobString>Установка фонарика.</CONN_InstallFlashLight.jobString>
-  <CONN_InstallFlashLight.label>установить фонарик</CONN_InstallFlashLight.label>
-  <CONN_InstallGreenthumb.description>Установить зелёный палец.</CONN_InstallGreenthumb.description>
-  <CONN_InstallGreenthumb.jobString>Установка зелёного пальца.</CONN_InstallGreenthumb.jobString>
-  <CONN_InstallGreenthumb.label>установить зелёный палец</CONN_InstallGreenthumb.label>
-  <CONN_InstallHoverFeet.description>Установить парящую стопу.</CONN_InstallHoverFeet.description>
-  <CONN_InstallHoverFeet.jobString>Установка парящей стопы.</CONN_InstallHoverFeet.jobString>
-  <CONN_InstallHoverFeet.label>установить парящую стопу</CONN_InstallHoverFeet.label>
-  <CONN_InstallIndependentEye.description>Установите роботизированный глаз.</CONN_InstallIndependentEye.description>
+  <CONN_InstallEnergyLink.description>Установить кибернетический позвоночник «Энергосвязь».</CONN_InstallEnergyLink.description>
+  <CONN_InstallEnergyLink.jobString>Установка кибернетического позвоночника «Энергосвязь».</CONN_InstallEnergyLink.jobString>
+  <CONN_InstallEnergyLink.label>установить кибернетический позвоночник «Энергосвязь»</CONN_InstallEnergyLink.label>
+  <CONN_InstallExoskeletonArmor.description>Установить вживляемый экзоскелет.</CONN_InstallExoskeletonArmor.description>
+  <CONN_InstallExoskeletonArmor.jobString>Установка вживляемого экзоскелета.</CONN_InstallExoskeletonArmor.jobString>
+  <CONN_InstallExoskeletonArmor.label>установить вживляемый экзоскелет</CONN_InstallExoskeletonArmor.label>
+  <CONN_InstallFlashLight.description>Установить ушной фонарь.</CONN_InstallFlashLight.description>
+  <CONN_InstallFlashLight.jobString>Установка ушного фонаря.</CONN_InstallFlashLight.jobString>
+  <CONN_InstallFlashLight.label>установить ушной фонарь</CONN_InstallFlashLight.label>
+  <CONN_InstallGreenthumb.description>Установить бионический палец садовода.</CONN_InstallGreenthumb.description>
+  <CONN_InstallGreenthumb.jobString>Установка бионического пальца садовода.</CONN_InstallGreenthumb.jobString>
+  <CONN_InstallGreenthumb.label>установить бионический палец садовода</CONN_InstallGreenthumb.label>
+  <CONN_InstallHoverFeet.description>Установить протез стопы «Парение».</CONN_InstallHoverFeet.description>
+  <CONN_InstallHoverFeet.jobString>Установка протеза стопы «Парение».</CONN_InstallHoverFeet.jobString>
+  <CONN_InstallHoverFeet.label>установить протез стопы «Парение»</CONN_InstallHoverFeet.label>
+  <CONN_InstallIndependentEye.description>Установить роботизированный глаз.</CONN_InstallIndependentEye.description>
   <CONN_InstallIndependentEye.jobString>Установка роботизированного глаза.</CONN_InstallIndependentEye.jobString>
   <CONN_InstallIndependentEye.label>установить роботизированный глаз</CONN_InstallIndependentEye.label>
-  <CONN_InstallLaserDetection.description>Установить лазерный детектор.</CONN_InstallLaserDetection.description>
-  <CONN_InstallLaserDetection.jobString>Установка лазерного детектора.</CONN_InstallLaserDetection.jobString>
-  <CONN_InstallLaserDetection.label>установить лазерный детектор</CONN_InstallLaserDetection.label>
-  <CONN_InstallLionheart.description>Установить львиное сердце.</CONN_InstallLionheart.description>
-  <CONN_InstallLionheart.jobString>Установка львиного сердца.</CONN_InstallLionheart.jobString>
-  <CONN_InstallLionheart.label>установить львиное сердце</CONN_InstallLionheart.label>
-  <CONN_InstallMindtwist.description>Установить модулятор сознания.</CONN_InstallMindtwist.description>
-  <CONN_InstallMindtwist.jobString>Установка модулятора сознания.</CONN_InstallMindtwist.jobString>
-  <CONN_InstallMindtwist.label>установить модулятор сознания</CONN_InstallMindtwist.label>
-  <CONN_InstallMusclewire.description>Установить мышечное волокно.</CONN_InstallMusclewire.description>
-  <CONN_InstallMusclewire.jobString>Установка мышечного волокна.</CONN_InstallMusclewire.jobString>
-  <CONN_InstallMusclewire.label>установить мышечное волокно</CONN_InstallMusclewire.label>
-  <CONN_InstallMuseChip.description>Установить чип музы.</CONN_InstallMuseChip.description>
-  <CONN_InstallMuseChip.jobString>Установка чипа музы.</CONN_InstallMuseChip.jobString>
-  <CONN_InstallMuseChip.label>установить чип музы</CONN_InstallMuseChip.label>
-  <CONN_InstallNeuroEnhancer.description>Установить нейроусилитель.</CONN_InstallNeuroEnhancer.description>
-  <CONN_InstallNeuroEnhancer.jobString>Установка нейроусилителя.</CONN_InstallNeuroEnhancer.jobString>
-  <CONN_InstallNeuroEnhancer.label>установить нейроусилитель</CONN_InstallNeuroEnhancer.label>
-  <CONN_InstallOuterBlade.description>Установить наружное лезвие.</CONN_InstallOuterBlade.description>
-  <CONN_InstallOuterBlade.jobString>Установка наружного лезвия.</CONN_InstallOuterBlade.jobString>
-  <CONN_InstallOuterBlade.label>установить наружное лезвие</CONN_InstallOuterBlade.label>
+  <CONN_InstallLaserDetection.description>Установить ушной лазерный модуль.</CONN_InstallLaserDetection.description>
+  <CONN_InstallLaserDetection.jobString>Установка ушного лазерного модуля.</CONN_InstallLaserDetection.jobString>
+  <CONN_InstallLaserDetection.label>установить ушной лазерный модуль</CONN_InstallLaserDetection.label>
+  <CONN_InstallLionheart.description>Установить кибернетическое сердце «Лев».</CONN_InstallLionheart.description>
+  <CONN_InstallLionheart.jobString>Установка кибернетического сердца «Лев».</CONN_InstallLionheart.jobString>
+  <CONN_InstallLionheart.label>установить кибернетическое сердце «Лев»</CONN_InstallLionheart.label>
+  <CONN_InstallMindtwist.description>Установить чип подавления совести.</CONN_InstallMindtwist.description>
+  <CONN_InstallMindtwist.jobString>Установка чипа подавления совести.</CONN_InstallMindtwist.jobString>
+  <CONN_InstallMindtwist.label>установить чип подавления совести</CONN_InstallMindtwist.label>
+  <CONN_InstallMusclewire.description>Установить усилитель мышц ноги.</CONN_InstallMusclewire.description>
+  <CONN_InstallMusclewire.jobString>Установка усилителя мышц ноги.</CONN_InstallMusclewire.jobString>
+  <CONN_InstallMusclewire.label>установить усилитель мышц ноги</CONN_InstallMusclewire.label>
+  <CONN_InstallMuseChip.description>Установить чип ИИ «EVE».</CONN_InstallMuseChip.description>
+  <CONN_InstallMuseChip.jobString>Установка чипа ИИ «EVE».</CONN_InstallMuseChip.jobString>
+  <CONN_InstallMuseChip.label>установить чип ИИ «EVE»</CONN_InstallMuseChip.label>
+  <CONN_InstallNeuroEnhancer.description>Установить чип ускоренного обучения.</CONN_InstallNeuroEnhancer.description>
+  <CONN_InstallNeuroEnhancer.jobString>Установка чипа ускоренного обучения.</CONN_InstallNeuroEnhancer.jobString>
+  <CONN_InstallNeuroEnhancer.label>установить чип ускоренного обучения</CONN_InstallNeuroEnhancer.label>
+  <CONN_InstallOuterBlade.description>Установить протез руки с лезвием.</CONN_InstallOuterBlade.description>
+  <CONN_InstallOuterBlade.jobString>Установка протеза руки с лезвием.</CONN_InstallOuterBlade.jobString>
+  <CONN_InstallOuterBlade.label>установить протез руки с лезвием</CONN_InstallOuterBlade.label>
   <CONN_InstallPowerArms.description>Установить силовую руку.</CONN_InstallPowerArms.description>
   <CONN_InstallPowerArms.jobString>Установка силовой руки.</CONN_InstallPowerArms.jobString>
   <CONN_InstallPowerArms.label>установить силовую руку</CONN_InstallPowerArms.label>
-  <CONN_InstallSensoricEarside.description>Установить сенсорную ушную раковину.</CONN_InstallSensoricEarside.description>
-  <CONN_InstallSensoricEarside.jobString>Установка сенсорной ушной раковины.</CONN_InstallSensoricEarside.jobString>
-  <CONN_InstallSensoricEarside.label>установить сенсорную ушную раковину</CONN_InstallSensoricEarside.label>
-  <CONN_InstallShadowrunner.description>Установить модуль «Теневой бегун».</CONN_InstallShadowrunner.description>
-  <CONN_InstallShadowrunner.jobString>Установка модуля «Теневой бегун».</CONN_InstallShadowrunner.jobString>
-  <CONN_InstallShadowrunner.label>установить модуль «Теневой бегун»</CONN_InstallShadowrunner.label>
-  <CONN_InstallZoom.description>Установить оптический зум.</CONN_InstallZoom.description>
-  <CONN_InstallZoom.jobString>Установка оптического зума.</CONN_InstallZoom.jobString>
-  <CONN_InstallZoom.label>установить оптический зум</CONN_InstallZoom.label>
+  <CONN_InstallSensoricEarside.description>Установить сенсорное ухо.</CONN_InstallSensoricEarside.description>
+  <CONN_InstallSensoricEarside.jobString>Установка сенсорного уха.</CONN_InstallSensoricEarside.jobString>
+  <CONN_InstallSensoricEarside.label>установить сенсорное ухо</CONN_InstallSensoricEarside.label>
+  <CONN_InstallShadowrunner.description>Установить кибернетическое лёгкое «Тень».</CONN_InstallShadowrunner.description>
+  <CONN_InstallShadowrunner.jobString>Установка кибернетического лёгкого «Тень».</CONN_InstallShadowrunner.jobString>
+  <CONN_InstallShadowrunner.label>установить кибернетическое лёгкое «Тень»</CONN_InstallShadowrunner.label>
+  <CONN_InstallZoom.description>Установить глаз с оптическим увеличением.</CONN_InstallZoom.description>
+  <CONN_InstallZoom.jobString>Установка глаза с оптическим увеличением.</CONN_InstallZoom.jobString>
+  <CONN_InstallZoom.label>установить глаз с оптическим увеличением</CONN_InstallZoom.label>
   <CR_HealerSerum.description>Изготовить исцеляющую механитную сыворотку. Это под силу только мастеру с очень высокими навыками ремесла и медицины.</CR_HealerSerum.description>
   <CR_HealerSerum.jobString>Изготовление механитной сыворотки.</CR_HealerSerum.jobString>
   <CR_HealerSerum.label>Изготовить исцеляющую сыворотку</CR_HealerSerum.label>

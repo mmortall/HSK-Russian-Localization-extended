@@ -530,7 +530,37 @@
   {
     "Key": "CONN.SkillsLearned",
     "Previous": "{0} получил 2 уровня для каждого навыка.",
-    "Russian": "Все навыки персонажа {0} выросли на 2 уровня.",
+    "Russian": "У персонажа {0} повысились все навыки, которые ещё можно было улучшить.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.ToMuchTraits",
+    "Previous": "{0} уже имеет 3 черты",
+    "Russian": "У персонажа {0} уже достигнут предел числа черт характера.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.CantGetMoreTraits",
+    "Previous": "{0} не может получить больше черт",
+    "Russian": "Персонаж {0} больше не может получить новые черты характера.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.NoSkillCanBeLearned",
+    "Previous": "{0} больше не нужно изучать навыки.",
+    "Russian": "У персонажа {0} все навыки уже достигли максимального уровня.",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.EnableMote",
+    "Previous": "Включить фонарик и лазерный маячок",
+    "Russian": "Показывать свет ушного фонаря и луч лазерного модуля",
+    "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
+  },
+  {
+    "Key": "CONN.MaxTraits",
+    "Previous": "Максимальное количество черт, которое можно получить",
+    "Russian": "Предельное число черт характера",
     "ArchiveSuffix": "CyberneticOrganism_SK\\Languages\\Russian\\Keyed\\Keys.xml"
   }
 ]

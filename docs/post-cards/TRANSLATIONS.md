@@ -4,7 +4,7 @@
 
 **9 483 перевода**: 9 461 запись XML, 17 поздних полей и 5 правил генерации фраз. Каждая пара ниже содержит исходный английский текст, итоговый русский и точный ключ. Уникальных английских исходных строк — 7 208; одинаковые фразы в разных ключах не объединяются.
 
-Помимо 36 полей рецептов CONN в конце приведены ещё 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
+Помимо 45 полей рецептов CONN в конце приведены ещё 196 XML-записей: 105 без кириллицы в результате и 91 без английского исходника в сохранённом реестре. Они не объявляются новыми переводами и не входят в 9 483. Вложенные элементы списков имеют индекс, начиная с нуля.
 
 Английские строки из аудита HSK дополнены 137 записями из XML модов и шаблонов заданий. Сопоставление учитывает файл, ключ и индекс. Путь в заголовке — место русского текста в аддоне; пакет указан для записи, если атрибуция известна. «Пакет не определён» означает отсутствие подтверждённой атрибуции в реестре, а не отсутствие перевода.
 
@@ -2424,99 +2424,99 @@
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| CONN_InstallAurum.description | Cybernetic Organism and Neural Network | Install aurum. | Установить аурум. |
-| CONN_InstallAurum.jobString | Cybernetic Organism and Neural Network | Installing aurum. | Установка аурума. |
-| CONN_InstallAurum.label | Cybernetic Organism and Neural Network | install aurum | установить аурум |
-| CONN_InstallAutonomicViruskiller.description | Cybernetic Organism and Neural Network | Install autonomic viruskiller. | Установить автономный антивирус. |
-| CONN_InstallAutonomicViruskiller.jobString | Cybernetic Organism and Neural Network | Installing autonomic viruskiller. | Установка автономного антивируса. |
-| CONN_InstallAutonomicViruskiller.label | Cybernetic Organism and Neural Network | install autonomic viruskiller | установить автономный антивирус |
+| CONN_InstallAurum.description | Cybernetic Organism and Neural Network | Install aurum. | Установить кибернетический глаз «Аурум». |
+| CONN_InstallAurum.jobString | Cybernetic Organism and Neural Network | Installing aurum. | Установка кибернетического глаза «Аурум». |
+| CONN_InstallAurum.label | Cybernetic Organism and Neural Network | install aurum | установить кибернетический глаз «Аурум» |
+| CONN_InstallAutonomicViruskiller.description | Cybernetic Organism and Neural Network | Install autonomic viruskiller. | Установить протез печени с иммунным фильтром. |
+| CONN_InstallAutonomicViruskiller.jobString | Cybernetic Organism and Neural Network | Installing autonomic viruskiller. | Установка протеза печени с иммунным фильтром. |
+| CONN_InstallAutonomicViruskiller.label | Cybernetic Organism and Neural Network | install autonomic viruskiller | установить протез печени с иммунным фильтром |
 | CONN_InstallBerserkerChip.description | Cybernetic Organism and Neural Network | Install a berserker chip. | Установить чип берсерка. |
 | CONN_InstallBerserkerChip.jobString | Cybernetic Organism and Neural Network | Installing berserker chip. | Установка чипа берсерка. |
 | CONN_InstallBerserkerChip.label | Cybernetic Organism and Neural Network | install berserker chip | установить чип берсерка |
-| CONN_InstallBlackPearl.description | Cybernetic Organism and Neural Network | Install black pearl. | Установить чёрную жемчужину. |
-| CONN_InstallBlackPearl.jobString | Cybernetic Organism and Neural Network | Installing black pearl. | Установка чёрной жемчужины. |
-| CONN_InstallBlackPearl.label | Cybernetic Organism and Neural Network | install black pearl | установить чёрную жемчужину |
-| CONN_InstallCombatAI.description | Cybernetic Organism and Neural Network | Install a combat ai. | Установить боевой ИИ. |
-| CONN_InstallCombatAI.jobString | Cybernetic Organism and Neural Network | Installing combat ai. | Установка боевого ИИ. |
-| CONN_InstallCombatAI.label | Cybernetic Organism and Neural Network | install combat ai | установить боевой ИИ |
-| CONN_InstallCompressionJaw.description | Cybernetic Organism and Neural Network | Install compression jaw. | Установите компрессионную челюсть. |
+| CONN_InstallBlackPearl.description | Cybernetic Organism and Neural Network | Install black pearl. | Установить кибернетический глаз «Чёрная жемчужина». |
+| CONN_InstallBlackPearl.jobString | Cybernetic Organism and Neural Network | Installing black pearl. | Установка кибернетического глаза «Чёрная жемчужина». |
+| CONN_InstallBlackPearl.label | Cybernetic Organism and Neural Network | install black pearl | установить кибернетический глаз «Чёрная жемчужина» |
+| CONN_InstallCombatAI.description | Cybernetic Organism and Neural Network | Install a combat ai. | Установить чип ИИ: Бой. |
+| CONN_InstallCombatAI.jobString | Cybernetic Organism and Neural Network | Installing combat ai. | Установка чипа ИИ: Бой. |
+| CONN_InstallCombatAI.label | Cybernetic Organism and Neural Network | install combat ai | установить чип ИИ: Бой |
+| CONN_InstallCompressionJaw.description | Cybernetic Organism and Neural Network | Install compression jaw. | Установить компрессионная челюсть. |
 | CONN_InstallCompressionJaw.jobString | Cybernetic Organism and Neural Network | Installing compression jaw. | Установка компрессионной челюсти. |
-| CONN_InstallCompressionJaw.label | Cybernetic Organism and Neural Network | install compression jaw | установить компрессионную челюсть |
+| CONN_InstallCompressionJaw.label | Cybernetic Organism and Neural Network | install compression jaw | установить компрессионная челюсть |
 | CONN_InstallCompressionStomach.description | Cybernetic Organism and Neural Network | Install compression stomach. | Установить компрессионный желудок. |
 | CONN_InstallCompressionStomach.jobString | Cybernetic Organism and Neural Network | Installing compression stomach. | Установка компрессионного желудка. |
 | CONN_InstallCompressionStomach.label | Cybernetic Organism and Neural Network | install compression stomach | установить компрессионный желудок |
-| CONN_InstallCyclopsVisor.description | Cybernetic Organism and Neural Network | Install cyclops visor. | Установить визор циклопа. |
-| CONN_InstallCyclopsVisor.jobString | Cybernetic Organism and Neural Network | Installing cyclops visor. | Установка визора циклопа. |
-| CONN_InstallCyclopsVisor.label | Cybernetic Organism and Neural Network | install cyclops visor | установить визор циклопа |
+| CONN_InstallCyclopsVisor.description | Cybernetic Organism and Neural Network | Install cyclops visor. | Установить кибернетический глаз «Циклоп». |
+| CONN_InstallCyclopsVisor.jobString | Cybernetic Organism and Neural Network | Installing cyclops visor. | Установка кибернетического глаза «Циклоп». |
+| CONN_InstallCyclopsVisor.label | Cybernetic Organism and Neural Network | install cyclops visor | установить кибернетический глаз «Циклоп» |
 | CONN_InstallDermalplating.description | Cybernetic Organism and Neural Network | Install a dermalplating. | Установить подкожную броню. |
 | CONN_InstallDermalplating.jobString | Cybernetic Organism and Neural Network | Installing dermalplating. | Установка подкожной брони. |
 | CONN_InstallDermalplating.label | Cybernetic Organism and Neural Network | install dermalplating | установить подкожную броню |
-| CONN_InstallElasticAchilles.description | Cybernetic Organism and Neural Network | Install elastic achilles. | Установить эластичное ахиллово сухожилие. |
-| CONN_InstallElasticAchilles.jobString | Cybernetic Organism and Neural Network | Installing elastic achilles. | Установка эластичного ахиллова сухожилия. |
-| CONN_InstallElasticAchilles.label | Cybernetic Organism and Neural Network | install elastic achilles | установить эластичное ахиллово сухожилие |
+| CONN_InstallElasticAchilles.description | Cybernetic Organism and Neural Network | Install elastic achilles. | Установить упругий протез стопы. |
+| CONN_InstallElasticAchilles.jobString | Cybernetic Organism and Neural Network | Installing elastic achilles. | Установка упругого протеза стопы. |
+| CONN_InstallElasticAchilles.label | Cybernetic Organism and Neural Network | install elastic achilles | установить упругий протез стопы |
 | CONN_InstallEnergeticKidney.description | Cybernetic Organism and Neural Network | Install energetic kidney. | Установить энергетическую почку. |
 | CONN_InstallEnergeticKidney.jobString | Cybernetic Organism and Neural Network | Installing energetic kidney. | Установка энергетической почки. |
 | CONN_InstallEnergeticKidney.label | Cybernetic Organism and Neural Network | install energetic kidney | установить энергетическую почку |
 | CONN_InstallEnergeticLung.description | Cybernetic Organism and Neural Network | Install energetic lung. | Установить энергетическое лёгкое. |
 | CONN_InstallEnergeticLung.jobString | Cybernetic Organism and Neural Network | Installing energetic lung. | Установка энергетического лёгкого. |
 | CONN_InstallEnergeticLung.label | Cybernetic Organism and Neural Network | install energetic lung | установить энергетическое лёгкое |
-| CONN_InstallEnergyCore.description | Cybernetic Organism and Neural Network | Install energy core. | Установить энергетическое ядро. |
-| CONN_InstallEnergyCore.jobString | Cybernetic Organism and Neural Network | Installing energy core. | Установка энергетического ядра. |
-| CONN_InstallEnergyCore.label | Cybernetic Organism and Neural Network | install energy core | установить энергетическое ядро |
-| CONN_InstallEnergyFist.description | Cybernetic Organism and Neural Network | Install energy fist. | Установите энергетический кулак. |
+| CONN_InstallEnergyCore.description | Cybernetic Organism and Neural Network | Install energy core. | Установить сердце с энергетическим ядром. |
+| CONN_InstallEnergyCore.jobString | Cybernetic Organism and Neural Network | Installing energy core. | Установка сердца с энергетическим ядром. |
+| CONN_InstallEnergyCore.label | Cybernetic Organism and Neural Network | install energy core | установить сердце с энергетическим ядром |
+| CONN_InstallEnergyFist.description | Cybernetic Organism and Neural Network | Install energy fist. | Установить энергетический кулак. |
 | CONN_InstallEnergyFist.jobString | Cybernetic Organism and Neural Network | Installing energy fist. | Установка энергетического кулака. |
 | CONN_InstallEnergyFist.label | Cybernetic Organism and Neural Network | install energy fist | установить энергетический кулак |
-| CONN_InstallEnergyLink.description | Cybernetic Organism and Neural Network | Install energy link. | Установить энергетическую связь. |
-| CONN_InstallEnergyLink.jobString | Cybernetic Organism and Neural Network | Installing energy link. | Установка энергетической связи. |
-| CONN_InstallEnergyLink.label | Cybernetic Organism and Neural Network | install energy link | установить энергетическую связь |
-| CONN_InstallExoskeletonArmor.description | Cybernetic Organism and Neural Network | Install an exoskeleton armor. | Установить экзоскелетную броню. |
-| CONN_InstallExoskeletonArmor.jobString | Cybernetic Organism and Neural Network | Installing exoskeleton armor. | Установка экзоскелетной брони. |
-| CONN_InstallExoskeletonArmor.label | Cybernetic Organism and Neural Network | install exoskeleton armor | установить экзоскелетную броню |
-| CONN_InstallFlashLight.description | Cybernetic Organism and Neural Network | Install a flashlight. | Установите фонарик. |
-| CONN_InstallFlashLight.jobString | Cybernetic Organism and Neural Network | Installing flashlight. | Установка фонарика. |
-| CONN_InstallFlashLight.label | Cybernetic Organism and Neural Network | install flashlight | установить фонарик |
-| CONN_InstallGreenthumb.description | Cybernetic Organism and Neural Network | Install a greenthumb. | Установить зелёный палец. |
-| CONN_InstallGreenthumb.jobString | Cybernetic Organism and Neural Network | Installing greenthumb. | Установка зелёного пальца. |
-| CONN_InstallGreenthumb.label | Cybernetic Organism and Neural Network | install greenthumb | установить зелёный палец |
-| CONN_InstallHoverFeet.description | Cybernetic Organism and Neural Network | Install hover foot. | Установить парящую стопу. |
-| CONN_InstallHoverFeet.jobString | Cybernetic Organism and Neural Network | Installing hover foot. | Установка парящей стопы. |
-| CONN_InstallHoverFeet.label | Cybernetic Organism and Neural Network | install hover foot | установить парящую стопу |
-| CONN_InstallIndependentEye.description | Cybernetic Organism and Neural Network | Install robotic eye. | Установите роботизированный глаз. |
+| CONN_InstallEnergyLink.description | Cybernetic Organism and Neural Network | Install energy link. | Установить кибернетический позвоночник «Энергосвязь». |
+| CONN_InstallEnergyLink.jobString | Cybernetic Organism and Neural Network | Installing energy link. | Установка кибернетического позвоночника «Энергосвязь». |
+| CONN_InstallEnergyLink.label | Cybernetic Organism and Neural Network | install energy link | установить кибернетический позвоночник «Энергосвязь» |
+| CONN_InstallExoskeletonArmor.description | Cybernetic Organism and Neural Network | Install an exoskeleton armor. | Установить вживляемый экзоскелет. |
+| CONN_InstallExoskeletonArmor.jobString | Cybernetic Organism and Neural Network | Installing exoskeleton armor. | Установка вживляемого экзоскелета. |
+| CONN_InstallExoskeletonArmor.label | Cybernetic Organism and Neural Network | install exoskeleton armor | установить вживляемый экзоскелет |
+| CONN_InstallFlashLight.description | Cybernetic Organism and Neural Network | Install a flashlight. | Установить ушной фонарь. |
+| CONN_InstallFlashLight.jobString | Cybernetic Organism and Neural Network | Installing flashlight. | Установка ушного фонаря. |
+| CONN_InstallFlashLight.label | Cybernetic Organism and Neural Network | install flashlight | установить ушной фонарь |
+| CONN_InstallGreenthumb.description | Cybernetic Organism and Neural Network | Install a greenthumb. | Установить бионический палец садовода. |
+| CONN_InstallGreenthumb.jobString | Cybernetic Organism and Neural Network | Installing greenthumb. | Установка бионического пальца садовода. |
+| CONN_InstallGreenthumb.label | Cybernetic Organism and Neural Network | install greenthumb | установить бионический палец садовода |
+| CONN_InstallHoverFeet.description | Cybernetic Organism and Neural Network | Install hover foot. | Установить протез стопы «Парение». |
+| CONN_InstallHoverFeet.jobString | Cybernetic Organism and Neural Network | Installing hover foot. | Установка протеза стопы «Парение». |
+| CONN_InstallHoverFeet.label | Cybernetic Organism and Neural Network | install hover foot | установить протез стопы «Парение» |
+| CONN_InstallIndependentEye.description | Cybernetic Organism and Neural Network | Install robotic eye. | Установить роботизированный глаз. |
 | CONN_InstallIndependentEye.jobString | Cybernetic Organism and Neural Network | Installing robotic eye. | Установка роботизированного глаза. |
 | CONN_InstallIndependentEye.label | Cybernetic Organism and Neural Network | install robotic eye | установить роботизированный глаз |
-| CONN_InstallLaserDetection.description | Cybernetic Organism and Neural Network | Install a laser detection. | Установить лазерный детектор. |
-| CONN_InstallLaserDetection.jobString | Cybernetic Organism and Neural Network | Installing laser detection. | Установка лазерного детектора. |
-| CONN_InstallLaserDetection.label | Cybernetic Organism and Neural Network | install laser detection | установить лазерный детектор |
-| CONN_InstallLionheart.description | Cybernetic Organism and Neural Network | Install lionheart. | Установить львиное сердце. |
-| CONN_InstallLionheart.jobString | Cybernetic Organism and Neural Network | Installing lionheart. | Установка львиного сердца. |
-| CONN_InstallLionheart.label | Cybernetic Organism and Neural Network | install lionheart | установить львиное сердце |
-| CONN_InstallMindtwist.description | Cybernetic Organism and Neural Network | Install a mindtwist. | Установить модулятор сознания. |
-| CONN_InstallMindtwist.jobString | Cybernetic Organism and Neural Network | Installing mindtwist. | Установка модулятора сознания. |
-| CONN_InstallMindtwist.label | Cybernetic Organism and Neural Network | install mindtwist | установить модулятор сознания |
-| CONN_InstallMusclewire.description | Cybernetic Organism and Neural Network | Install a musclewire. | Установить мышечное волокно. |
-| CONN_InstallMusclewire.jobString | Cybernetic Organism and Neural Network | Installing musclewire. | Установка мышечного волокна. |
-| CONN_InstallMusclewire.label | Cybernetic Organism and Neural Network | install musclewire | установить мышечное волокно |
-| CONN_InstallMuseChip.description | Cybernetic Organism and Neural Network | Install a muse chip. | Установить чип музы. |
-| CONN_InstallMuseChip.jobString | Cybernetic Organism and Neural Network | Installing muse chip. | Установка чипа музы. |
-| CONN_InstallMuseChip.label | Cybernetic Organism and Neural Network | install muse chip | установить чип музы |
-| CONN_InstallNeuroEnhancer.description | Cybernetic Organism and Neural Network | Install a neuro enhancer. | Установить нейроусилитель. |
-| CONN_InstallNeuroEnhancer.jobString | Cybernetic Organism and Neural Network | Installing neuro enhancer. | Установка нейроусилителя. |
-| CONN_InstallNeuroEnhancer.label | Cybernetic Organism and Neural Network | install neuro enhancer | установить нейроусилитель |
-| CONN_InstallOuterBlade.description | Cybernetic Organism and Neural Network | Install outer blade. | Установить наружное лезвие. |
-| CONN_InstallOuterBlade.jobString | Cybernetic Organism and Neural Network | Installing outer blade. | Установка наружного лезвия. |
-| CONN_InstallOuterBlade.label | Cybernetic Organism and Neural Network | install outer blade | установить наружное лезвие |
+| CONN_InstallLaserDetection.description | Cybernetic Organism and Neural Network | Install a laser detection. | Установить ушной лазерный модуль. |
+| CONN_InstallLaserDetection.jobString | Cybernetic Organism and Neural Network | Installing laser detection. | Установка ушного лазерного модуля. |
+| CONN_InstallLaserDetection.label | Cybernetic Organism and Neural Network | install laser detection | установить ушной лазерный модуль |
+| CONN_InstallLionheart.description | Cybernetic Organism and Neural Network | Install lionheart. | Установить кибернетическое сердце «Лев». |
+| CONN_InstallLionheart.jobString | Cybernetic Organism and Neural Network | Installing lionheart. | Установка кибернетического сердца «Лев». |
+| CONN_InstallLionheart.label | Cybernetic Organism and Neural Network | install lionheart | установить кибернетическое сердце «Лев» |
+| CONN_InstallMindtwist.description | Cybernetic Organism and Neural Network | Install a mindtwist. | Установить чип подавления совести. |
+| CONN_InstallMindtwist.jobString | Cybernetic Organism and Neural Network | Installing mindtwist. | Установка чипа подавления совести. |
+| CONN_InstallMindtwist.label | Cybernetic Organism and Neural Network | install mindtwist | установить чип подавления совести |
+| CONN_InstallMusclewire.description | Cybernetic Organism and Neural Network | Install a musclewire. | Установить усилитель мышц ноги. |
+| CONN_InstallMusclewire.jobString | Cybernetic Organism and Neural Network | Installing musclewire. | Установка усилителя мышц ноги. |
+| CONN_InstallMusclewire.label | Cybernetic Organism and Neural Network | install musclewire | установить усилитель мышц ноги |
+| CONN_InstallMuseChip.description | Cybernetic Organism and Neural Network | Install a muse chip. | Установить чип ИИ «EVE». |
+| CONN_InstallMuseChip.jobString | Cybernetic Organism and Neural Network | Installing muse chip. | Установка чипа ИИ «EVE». |
+| CONN_InstallMuseChip.label | Cybernetic Organism and Neural Network | install muse chip | установить чип ИИ «EVE» |
+| CONN_InstallNeuroEnhancer.description | Cybernetic Organism and Neural Network | Install a neuro enhancer. | Установить чип ускоренного обучения. |
+| CONN_InstallNeuroEnhancer.jobString | Cybernetic Organism and Neural Network | Installing neuro enhancer. | Установка чипа ускоренного обучения. |
+| CONN_InstallNeuroEnhancer.label | Cybernetic Organism and Neural Network | install neuro enhancer | установить чип ускоренного обучения |
+| CONN_InstallOuterBlade.description | Cybernetic Organism and Neural Network | Install outer blade. | Установить протез руки с лезвием. |
+| CONN_InstallOuterBlade.jobString | Cybernetic Organism and Neural Network | Installing outer blade. | Установка протеза руки с лезвием. |
+| CONN_InstallOuterBlade.label | Cybernetic Organism and Neural Network | install outer blade | установить протез руки с лезвием |
 | CONN_InstallPowerArms.description | Cybernetic Organism and Neural Network | Install power arms. | Установить силовую руку. |
 | CONN_InstallPowerArms.jobString | Cybernetic Organism and Neural Network | Installing power arms. | Установка силовой руки. |
 | CONN_InstallPowerArms.label | Cybernetic Organism and Neural Network | install power arms | установить силовую руку |
-| CONN_InstallSensoricEarside.description | Cybernetic Organism and Neural Network | Install sensoric earside. | Установить сенсорную ушную раковину. |
-| CONN_InstallSensoricEarside.jobString | Cybernetic Organism and Neural Network | Installing sensoric earside. | Установка сенсорной ушной раковины. |
-| CONN_InstallSensoricEarside.label | Cybernetic Organism and Neural Network | install sensoric earside | установить сенсорную ушную раковину |
-| CONN_InstallShadowrunner.description | Cybernetic Organism and Neural Network | Install shadowrunner. | Установить модуль «Теневой бегун». |
-| CONN_InstallShadowrunner.jobString | Cybernetic Organism and Neural Network | Installing shadowrunner. | Установка модуля «Теневой бегун». |
-| CONN_InstallShadowrunner.label | Cybernetic Organism and Neural Network | install shadowrunner | установить модуль «Теневой бегун» |
-| CONN_InstallZoom.description | Cybernetic Organism and Neural Network | Install zoom. | Установить оптический зум. |
-| CONN_InstallZoom.jobString | Cybernetic Organism and Neural Network | Installing zoom. | Установка оптического зума. |
-| CONN_InstallZoom.label | Cybernetic Organism and Neural Network | install zoom | установить оптический зум |
+| CONN_InstallSensoricEarside.description | Cybernetic Organism and Neural Network | Install sensoric earside. | Установить сенсорное ухо. |
+| CONN_InstallSensoricEarside.jobString | Cybernetic Organism and Neural Network | Installing sensoric earside. | Установка сенсорного уха. |
+| CONN_InstallSensoricEarside.label | Cybernetic Organism and Neural Network | install sensoric earside | установить сенсорное ухо |
+| CONN_InstallShadowrunner.description | Cybernetic Organism and Neural Network | Install shadowrunner. | Установить кибернетическое лёгкое «Тень». |
+| CONN_InstallShadowrunner.jobString | Cybernetic Organism and Neural Network | Installing shadowrunner. | Установка кибернетического лёгкого «Тень». |
+| CONN_InstallShadowrunner.label | Cybernetic Organism and Neural Network | install shadowrunner | установить кибернетическое лёгкое «Тень» |
+| CONN_InstallZoom.description | Cybernetic Organism and Neural Network | Install zoom. | Установить глаз с оптическим увеличением. |
+| CONN_InstallZoom.jobString | Cybernetic Organism and Neural Network | Installing zoom. | Установка глаза с оптическим увеличением. |
+| CONN_InstallZoom.label | Cybernetic Organism and Neural Network | install zoom | установить глаз с оптическим увеличением |
 | CR_HealerSerum.description | Craftable Serum HSK | Make healer mech serum. Only extremely skilled crafters with knowledge both in crafting and medicine are able to create it. | Изготовить исцеляющую механитную сыворотку. Это под силу только мастеру с очень высокими навыками ремесла и медицины. |
 | CR_HealerSerum.jobString | Craftable Serum HSK | Crafting mech serum. | Изготовление механитной сыворотки. |
 | CR_HealerSerum.label | Craftable Serum HSK | Craft Healer Serum | Изготовить исцеляющую сыворотку |
@@ -3832,7 +3832,7 @@
 | AmmoSlingBalls.label | HSK more content | sling balls | снаряды для пращи |
 | AmmoTOW2A.label | Combat Extended | 152mm ATGM | 152-мм ПТУР |
 | BuildingsNeatStorage.label | [sbz] Fridge | Storage | Хранение |
-| CONN_BodyPartsArtificial.label | Cybernetic Organism and Neural Network | cybernetic | кибернетический |
+| CONN_BodyPartsArtificial.label | Cybernetic Organism and Neural Network | cybernetic | кибернетические импланты |
 | Coins.label | Пакет не определён | coins | монеты |
 | CoresAndChips.label | Пакет не определён | cores and chips | ядра и чипы |
 | GeneticItems.label | Пакет не определён | Genetics | Генетика |
@@ -3867,11 +3867,11 @@
 | DeployableTent.comps.1.useLabel | Core SK | Deploy tent at... | Установить палатку… |
 | DeployableTentMedium.comps.1.useLabel | Core SK | Deploy tent at... | Установить палатку… |
 | DeployableTentBig.comps.1.useLabel | Core SK | Deploy tent at... | Установить палатку… |
-| CONN_NeuromodBooster.comps.1.useLabel | Cybernetic Organism and Neural Network | Use neuromod booster | Применить усилитель нейромодификаций |
-| CONN_Brainwash.comps.1.useLabel | Cybernetic Organism and Neural Network | Use brainwasher | Использовать устройство промывки мозгов |
+| CONN_NeuromodBooster.comps.1.useLabel | Cybernetic Organism and Neural Network | Use neuromod booster | Использовать нейростимулятор навыков |
+| CONN_Brainwash.comps.1.useLabel | Cybernetic Organism and Neural Network | Use brainwasher | Использовать стиратель черт характера |
 | CONN_PassionGiver.comps.1.useLabel | Cybernetic Organism and Neural Network | Use passion giver | Использовать стимулятор интереса |
-| CONN_TraitGiver.comps.1.useLabel | Cybernetic Organism and Neural Network | Use trait giver | Использовать модификатор черт характера |
-| CONN_Reconditioner.comps.1.useLabel | Cybernetic Organism and Neural Network | Use reconditionner | Использовать устройство перевоспитания |
+| CONN_TraitGiver.comps.1.useLabel | Cybernetic Organism and Neural Network | Use trait giver | Использовать генератор черт характера |
+| CONN_Reconditioner.comps.1.useLabel | Cybernetic Organism and Neural Network | Use reconditionner | Использовать модификатор предыстории |
 | ChjAndroidDroidAssemblyKit.comps.1.useLabel | Androids | Assemble Droid | Собрать дроида |
 | ChjAndroidBattleDroidAssemblyKit.comps.1.useLabel | Androids | Assemble Battle droid | Собрать боевого дроида |
 | FireSprinkler.comps.2.useLabel | Dubs Bad Hygiene | Trigger fire sprinkler | Включить пожарный разбрызгиватель |
@@ -4213,80 +4213,80 @@
 | CE_Weapon_GrenadeFlashbang.tools.Body.label | Combat Extended | Body | Корпус |
 | CE_Weapon_GrenadeSmoke.tools.Body.label | Combat Extended | Body | Корпус |
 | CE_Weapon_GrenadeStickBomb.tools.Body.label | Combat Extended | Body | Корпус |
-| CONN_Aurum.description | Cybernetic Organism and Neural Network | A modified eye unit, that reflects a screen on the iris. The spy agent analyzes current trading partners, tracks dialogues, enlists stocks, compares market prices and manages credits analog. This model served as a way to transfer money discreetly between merchant guilds. Owners can bypass the black-market firewall with unlimited restrictions. Counts as forbidden commodity. (Replacement) | Модифицированный глаз с проекцией экрана на радужную оболочку. Встроенный агент анализирует торговых партнёров, следит за переговорами, ведёт учёт запасов, сравнивает рыночные цены и управляет кредитами. Эту модель применяли для тайных переводов между торговыми гильдиями. Владельцам доступен обход ограничений чёрного рынка. Считается контрабандой. (Протез) |
-| CONN_Aurum.label | Cybernetic Organism and Neural Network | Aurum | Аурум |
-| CONN_Autonomicviruskiller.description | Cybernetic Organism and Neural Network | Enhances the immune system with mechanite antibodies that search and destroy any danger in the blood circulation. Used by combat medics in dangerous environments. (Replacement) | Усиливает иммунную систему антителами из механитов, которые находят и устраняют угрозы в кровотоке. Применяется военными медиками в опасных условиях. (Протез) |
-| CONN_Autonomicviruskiller.label | Cybernetic Organism and Neural Network | autonomic viruskiller | автономный антивирус |
-| CONN_BerserkerChip.description | Cybernetic Organism and Neural Network | A brain implant that can gives the user an adrenaline rush. Dramatically improves the user's close combat abilities and effectively suppresses pain. While it does allow the user to accomplish more, it turns out pain has a purpose. When you don't feel it, you can get hurt really bad really easily. (Implant) | Мозговой имплантат, вызывающий прилив адреналина. Значительно улучшает способности к ближнему бою и эффективно подавляет боль. Это позволяет сделать больше, но боль существует не зря. Без неё легко не заметить тяжёлую травму. (Имплантат) |
+| CONN_Aurum.description | Cybernetic Organism and Neural Network | A modified eye unit, that reflects a screen on the iris. The spy agent analyzes current trading partners, tracks dialogues, enlists stocks, compares market prices and manages credits analog. This model served as a way to transfer money discreetly between merchant guilds. Owners can bypass the black-market firewall with unlimited restrictions. Counts as forbidden commodity. (Replacement) | Встроенный анализатор следит за реакцией собеседника и выводит подсказки в поле зрения. Помогает вести переговоры и заключать более выгодные сделки. |
+| CONN_Aurum.label | Cybernetic Organism and Neural Network | Aurum | кибернетический глаз «Аурум» |
+| CONN_Autonomicviruskiller.description | Cybernetic Organism and Neural Network | Enhances the immune system with mechanite antibodies that search and destroy any danger in the blood circulation. Used by combat medics in dangerous environments. (Replacement) | Искусственная печень с автономной системой очистки крови. Ускоряет выработку иммунитета и улучшает кровообращение. |
+| CONN_Autonomicviruskiller.label | Cybernetic Organism and Neural Network | autonomic viruskiller | протез печени с иммунным фильтром |
+| CONN_BerserkerChip.description | Cybernetic Organism and Neural Network | A brain implant that can gives the user an adrenaline rush. Dramatically improves the user's close combat abilities and effectively suppresses pain. While it does allow the user to accomplish more, it turns out pain has a purpose. When you don't feel it, you can get hurt really bad really easily. (Implant) | Мозговой имплант вдвое снижает ощущение боли и повышает порог болевого шока. Помогает сохранять сознание и уклоняться от ударов. |
 | CONN_BerserkerChip.label | Cybernetic Organism and Neural Network | berserker chip | чип берсерка |
-| CONN_BlackPearl.description | Cybernetic Organism and Neural Network | An improved artificial eye with unique elements and full side trigger. It brings a wide set of features, but the most outstanding is the night vision. The black pearl was once an important symbol between soldiers. The core is basically an android eye-ball module, taken out of a mechanoid body by alpha marines. They were treated as spoils of war during a dark era of mankind. The name relates to its deep black color, which makes the mind unreadable for analytic sequences. It's now also used by workers, because of its great sight impact. (Replacement) | Усовершенствованный искусственный глаз с боковым управлением и множеством функций. Главная из них — ночное зрение. «Чёрная жемчужина» когда-то была важным символом среди солдат. В основе устройства лежит глаз андроида, извлечённый альфа-десантниками из корпуса механоида. В тёмную эпоху человечества такие глаза ценились как военные трофеи. Глубокий чёрный цвет дал глазу название и мешает аналитическим системам читать мысли владельца. Сейчас за отличное зрение его ценят и рабочие. (Протез) |
-| CONN_BlackPearl.label | Cybernetic Organism and Neural Network | black pearl | чёрная жемчужина |
-| CONN_BodyPartsArtificialtwist.description | Cybernetic Organism and Neural Network | A mind twist device takes away any remorses away of the patient. It interacts directly with the user's brain and closes bridges between unnecessary brain areas. It doesn't instantly remove thoughts, due to the time needed for it to establish synaptic connection. (Implant) | Устройство избавляет от угрызений совести, разрывая связи между ненужными для этой цели участками мозга. Мысли исчезают не сразу, поскольку на формирование синаптических связей требуется время. (Имплантат) |
-| CONN_BodyPartsArtificialtwist.label | Cybernetic Organism and Neural Network | mindtwist | модулятор сознания |
-| CONN_Brainwash.description | Cybernetic Organism and Neural Network | Brainwash device to erase the memory. Remove any personnality traits not related to your story. | Устройство для стирания памяти. Убирает все черты характера, не связанные с предысторией. |
-| CONN_Brainwash.label | Cybernetic Organism and Neural Network | brainwash | промывание мозгов |
-| CONN_CombatAI.description | Cybernetic Organism and Neural Network | A brain implant which takes slight control over the user's precision during combat. This original design was made during a galactic war project by a certain humanoid faction to create the ultimate super soldier. They were defeated and eradicated, but some of their inventions are kept until now. (Implant) | Мозговой имплантат, слегка корректирующий точность движений в бою. Одна из гуманоидных фракций разработала его во время галактической войны в рамках проекта по созданию идеального солдата. Фракция проиграла войну и была уничтожена, но некоторые её изобретения сохранились. (Имплантат) |
-| CONN_CombatAI.label | Cybernetic Organism and Neural Network | combat AI | боевой ИИ |
-| CONN_CompressionJaw.description | Cybernetic Organism and Neural Network | An artificial jaw replacement with a hydraulic servo-motor. The plasteel case plus gold teeth combination crushes through steel with ease and allows the carrier to compress food in seconds. Its great speed also allows the carrier to speak with ease. (Replacement) | Искусственная челюсть с гидравлическим сервоприводом. Корпус из пластали и золотые зубы позволяют с лёгкостью перекусить сталь и за считаные секунды пережевать пищу. Быстрая работа привода облегчает речь. (Протез) |
+| CONN_BlackPearl.description | Cybernetic Organism and Neural Network | An improved artificial eye with unique elements and full side trigger. It brings a wide set of features, but the most outstanding is the night vision. The black pearl was once an important symbol between soldiers. The core is basically an android eye-ball module, taken out of a mechanoid body by alpha marines. They were treated as spoils of war during a dark era of mankind. The name relates to its deep black color, which makes the mind unreadable for analytic sequences. It's now also used by workers, because of its great sight impact. (Replacement) | Искусственный глаз на основе оптического модуля механоида. Назван за глубокий чёрный цвет линзы. Эффективность глаза составляет 135% от нормы. |
+| CONN_BlackPearl.label | Cybernetic Organism and Neural Network | black pearl | кибернетический глаз «Чёрная жемчужина» |
+| CONN_BodyPartsArtificialtwist.description | Cybernetic Organism and Neural Network | A mind twist device takes away any remorses away of the patient. It interacts directly with the user's brain and closes bridges between unnecessary brain areas. It doesn't instantly remove thoughts, due to the time needed for it to establish synaptic connection. (Implant) | Снижает пси-чувствительность и подавляет некоторые тяжёлые воспоминания, в том числе о продаже пленников и изгнании поселенцев. |
+| CONN_BodyPartsArtificialtwist.label | Cybernetic Organism and Neural Network | mindtwist | чип подавления совести |
+| CONN_Brainwash.description | Cybernetic Organism and Neural Network | Brainwash device to erase the memory. Remove any personnality traits not related to your story. | Удаляет черты характера, кроме тех, которые заданы предысторией персонажа. |
+| CONN_Brainwash.label | Cybernetic Organism and Neural Network | brainwash | стиратель черт характера |
+| CONN_CombatAI.description | Cybernetic Organism and Neural Network | A brain implant which takes slight control over the user's precision during combat. This original design was made during a galactic war project by a certain humanoid faction to create the ultimate super soldier. They were defeated and eradicated, but some of their inventions are kept until now. (Implant) | Боевой искусственный интеллект помогает быстрее прицеливаться и сохранять ясность мысли. Укрепляет мозг и снижает риск нервного срыва. |
+| CONN_CombatAI.label | Cybernetic Organism and Neural Network | combat AI | чип ИИ: Бой |
+| CONN_CompressionJaw.description | Cybernetic Organism and Neural Network | An artificial jaw replacement with a hydraulic servo-motor. The plasteel case plus gold teeth combination crushes through steel with ease and allows the carrier to compress food in seconds. Its great speed also allows the carrier to speak with ease. (Replacement) | Искусственная челюсть с гидравлическим приводом. Быстро измельчает пищу и сокращает время приёма еды. |
 | CONN_CompressionJaw.label | Cybernetic Organism and Neural Network | compression jaw | компрессионная челюсть |
-| CONN_CompressionStomach.description | Cybernetic Organism and Neural Network | A strong bionic stomach that digests food at an unimaginable rate due to its internal hydraulic servo-motors. It is possible to ingest stones and make them dissipate soon after, thanks to the integrated muriatic acid mixer. (Replacement) | Мощный бионический желудок с гидравлическими сервоприводами переваривает пищу с невероятной скоростью. Благодаря встроенному смесителю соляной кислоты в нём быстро растворяются даже камни. (Протез) |
+| CONN_CompressionStomach.description | Cybernetic Organism and Neural Network | A strong bionic stomach that digests food at an unimaginable rate due to its internal hydraulic servo-motors. It is possible to ingest stones and make them dissipate soon after, thanks to the integrated muriatic acid mixer. (Replacement) | Бионический желудок с гидравлическими приводами. Эффективнее переваривает пищу и немного ускоряет выработку иммунитета. |
 | CONN_CompressionStomach.label | Cybernetic Organism and Neural Network | compression stomach | компрессионный желудок |
-| CONN_CyclopsVisor.description | Cybernetic Organism and Neural Network | A hybrid bionic eye and target acquisition system with full adjustment filters and data scaning. It can be linked to the memory by connecting to the central nerve system. Enhance the sight and sharpness. (Replacement) | Бионический глаз со встроенной системой захвата целей, настраиваемыми фильтрами и сканером данных. Через центральную нервную систему может обращаться к памяти владельца. Повышает остроту зрения и чёткость изображения. (Протез) |
-| CONN_CyclopsVisor.label | Cybernetic Organism and Neural Network | cyclops visor | визор циклопа |
-| CONN_Dermalplating.description | Cybernetic Organism and Neural Network | A full body skin transplantation. Very dangerous for the patient. The results are worth it though, overall protection and resilience are improved drastically. Dermalplating becomes one with the body and skin. (Implant) | Пересадка кожи на всём теле. Операция очень опасна для пациента, но результат того стоит. Защитные пластины срастаются с кожей и подлежащими тканями, значительно повышая защиту и стойкость организма. (Имплантат) |
+| CONN_CyclopsVisor.description | Cybernetic Organism and Neural Network | A hybrid bionic eye and target acquisition system with full adjustment filters and data scaning. It can be linked to the memory by connecting to the central nerve system. Enhance the sight and sharpness. (Replacement) | Глаз со встроенным визором. Сокращает время прицеливания и паузу между выстрелами. |
+| CONN_CyclopsVisor.label | Cybernetic Organism and Neural Network | cyclops visor | кибернетический глаз «Циклоп» |
+| CONN_Dermalplating.description | Cybernetic Organism and Neural Network | A full body skin transplantation. Very dangerous for the patient. The results are worth it though, overall protection and resilience are improved drastically. Dermalplating becomes one with the body and skin. (Implant) | Пластины под кожей укрепляют туловище и защищают от повреждений. Имплант вдвое снижает ощущение боли. |
 | CONN_Dermalplating.label | Cybernetic Organism and Neural Network | dermalplating | подкожная броня |
-| CONN_ElasticAchilles.description | Cybernetic Organism and Neural Network | This bionic leg module can hold a man on his feet, even without any flesh on his bones. It's designed to annul the last human weakness in close combat, the Achilles' heel, by replacing it with a more elastic and less sensitive version. Favored by heavy ground units. It comes with all parts for a complete reconstruction. (Replacement) | Бионическая нога, способная удержать человека на ногах, даже если на костях уже нет ни клочка плоти. Устраняет последнюю слабость человека в ближнем бою, заменяя ахиллово сухожилие более эластичным и менее чувствительным аналогом. Популярна в тяжёлой пехоте. В комплект входят все детали для полной реконструкции. (Протез) |
-| CONN_ElasticAchilles.label | Cybernetic Organism and Neural Network | elastic achilles | эластичное ахиллово сухожилие |
-| CONN_EnergeticKidney.description | Cybernetic Organism and Neural Network | A bionic kidney for more endurance and strength. The nephrons are replaced by a reactive filter in this hybrid design. It releases immunotoxins into the system, protecting the user from even the deadliest of diseases. (Replacement) | Бионическая почка, повышающая силу и выносливость. В этой гибридной конструкции нефроны заменены реактивным фильтром. Он выделяет иммунотоксины, защищая организм даже от самых смертоносных болезней. (Протез) |
+| CONN_ElasticAchilles.description | Cybernetic Organism and Neural Network | This bionic leg module can hold a man on his feet, even without any flesh on his bones. It's designed to annul the last human weakness in close combat, the Achilles' heel, by replacing it with a more elastic and less sensitive version. Favored by heavy ground units. It comes with all parts for a complete reconstruction. (Replacement) | Протез стопы с эластичным ахилловым сухожилием. Снижает вероятность срабатывания ловушек при ходьбе. |
+| CONN_ElasticAchilles.label | Cybernetic Organism and Neural Network | elastic achilles | упругий протез стопы |
+| CONN_EnergeticKidney.description | Cybernetic Organism and Neural Network | A bionic kidney for more endurance and strength. The nephrons are replaced by a reactive filter in this hybrid design. It releases immunotoxins into the system, protecting the user from even the deadliest of diseases. (Replacement) | Бионическая почка эффективнее очищает кровь и немного ускоряет выработку иммунитета. |
 | CONN_EnergeticKidney.label | Cybernetic Organism and Neural Network | energetic kidney | энергетическая почка |
-| CONN_EnergeticLung.description | Cybernetic Organism and Neural Network | A bionic lung with liquid oxygen dispenser, made for human space travel in times where no oxygen extractor existed. It has an extra liquid oxygen tank, effectively allowing for long period without breathing. A pair of these can form the base of a human respiratory system. This unique module replaces years of practice and self-control in a snap. (Replacement) | Бионическое лёгкое с дозатором жидкого кислорода. Создано для космических перелётов ещё до изобретения экстракторов кислорода. Дополнительный резервуар позволяет подолгу обходиться без вдоха. Два таких лёгких могут составить основу дыхательной системы человека. Модуль мгновенно даёт то, что обычно требует многолетних тренировок и самоконтроля. (Протез) |
+| CONN_EnergeticLung.description | Cybernetic Organism and Neural Network | A bionic lung with liquid oxygen dispenser, made for human space travel in times where no oxygen extractor existed. It has an extra liquid oxygen tank, effectively allowing for long period without breathing. A pair of these can form the base of a human respiratory system. This unique module replaces years of practice and self-control in a snap. (Replacement) | Бионическое лёгкое с дозатором жидкого кислорода. Его разработали для долгих космических перелётов. По эффективности превосходит здоровое лёгкое. |
 | CONN_EnergeticLung.label | Cybernetic Organism and Neural Network | energetic lung | энергетическое лёгкое |
-| CONN_EnergyCore.description | Cybernetic Organism and Neural Network | An advanced artificial heart. It has synthetic muscle fibers for a realistic heartbeat, plus a high-flow pump for rapid circulation during high stress. It is better than a biological heart in almost every way with its advanced super core, which is build off a mechanoid power cell. (Replacement) | Усовершенствованное искусственное сердце. Синтетические мышечные волокна имитируют естественное сердцебиение, а мощный насос ускоряет кровообращение при больших нагрузках. Благодаря усовершенствованному ядру на основе энергоячейки механоида это сердце почти во всём превосходит естественное. (Протез) |
-| CONN_EnergyCore.label | Cybernetic Organism and Neural Network | energy core | энергетическое ядро |
-| CONN_EnergyFist.description | Cybernetic Organism and Neural Network | A combat-oriented hand replacement consisting of a technological hand and an implemented pumping system inside the wrist. The pump allows for quick, controlled punches. The mechanical trigger lets you have control about its sheer power with its powerful speed boosts bounded on neural connectors and energized by an ultratech micro-battery. (Replacement) | Высокотехнологичная боевая кисть. Насос в запястье позволяет наносить быстрые и точные удары. Механический спуск регулирует их силу, а связанные с нервной системой ускорители питаются от сверхтехнологичной микробатареи. (Протез) |
+| CONN_EnergyCore.description | Cybernetic Organism and Neural Network | An advanced artificial heart. It has synthetic muscle fibers for a realistic heartbeat, plus a high-flow pump for rapid circulation during high stress. It is better than a biological heart in almost every way with its advanced super core, which is build off a mechanoid power cell. (Replacement) | Искусственное сердце с усиленными мышечными волокнами. Позволяет быстрее передвигаться и восстанавливать силы во время отдыха. |
+| CONN_EnergyCore.label | Cybernetic Organism and Neural Network | energy core | сердце с энергетическим ядром |
+| CONN_EnergyFist.description | Cybernetic Organism and Neural Network | A combat-oriented hand replacement consisting of a technological hand and an implemented pumping system inside the wrist. The pump allows for quick, controlled punches. The mechanical trigger lets you have control about its sheer power with its powerful speed boosts bounded on neural connectors and energized by an ultratech micro-battery. (Replacement) | Усиленный протез кисти с силовым приводом. По эффективности превосходит здоровую кисть. |
 | CONN_EnergyFist.label | Cybernetic Organism and Neural Network | energy fist | энергетический кулак |
-| CONN_EnergyLink.description | Cybernetic Organism and Neural Network | An advanced artificial spine made of plasteel. A biogel nerve bundle runs down an articulated gold core, surrounded by a healing system. It matches the performance of a biological spine and serves a high technological shield connector to duplicate its protective powers. (Replacement) | Усовершенствованный искусственный позвоночник из пластали. Вдоль подвижного золотого стержня проходит биогелевый нервный пучок, окружённый системой самовосстановления. По своим возможностям не уступает естественному позвоночнику. Интерфейс для подключения высокотехнологичного щита позволяет удвоить его защитный эффект. (Протез) |
-| CONN_EnergyLink.label | Cybernetic Organism and Neural Network | energy link | энергетическая связь |
-| CONN_Exoskeleton.description | Cybernetic Organism and Neural Network | A full body exoskeleton armor transplantation. Very, very dangerous for the patient. The results are worth it though, overall protection and resilience are improved immensely. Exoskeleton armors fuses directly with body and bones. (Implant) | Бронированный экзоскелет для всего тела. Вживление крайне опасно для пациента, но результат того стоит. Броня срастается с тканями и костями, многократно повышая защиту и стойкость организма. (Имплантат) |
-| CONN_Exoskeleton.label | Cybernetic Organism and Neural Network | exoskeleton armor | экзоскелетная броня |
-| CONN_FlashLight.description | Cybernetic Organism and Neural Network | A flashlight to enlighten the dark, mounted on the ear side. (Implant) | Фонарик у уха, освещающий путь в темноте. (Имплант) |
-| CONN_FlashLight.label | Cybernetic Organism and Neural Network | flashlight | фонарик |
-| CONN_Greenthumb.description | Cybernetic Organism and Neural Network | A dedicated bionic module created for farmers in an effort of quick colonization. It replaces the thumb as a full configurable and functional finger device. Everything inside the palm of the hand is scanned with a learning nanocomputer, containing information about various types of flora and fauna. The nail glows green during data scans and loading times. (Replacement) | Бионический модуль для фермеров, созданный для ускорения колонизации. Полностью заменяет большой палец руки и поддаётся тонкой настройке. Обучаемый нанокомпьютер с данными о флоре и фауне сканирует всё, что лежит на ладони. При сканировании и загрузке данных ноготь светится зелёным. (Протез) |
-| CONN_Greenthumb.label | Cybernetic Organism and Neural Network | greenthumb | зелёный палец |
-| CONN_HoverFeet.description | Cybernetic Organism and Neural Network | A self-sustaining hover board mounted on a rail adapter transplantation directly linked to the bones inside the foot. Young street gangs used this once upon a time to escape after committing crimes on Urbworlds. It enhances movement speed by gliding. (Replacement) | Автономная парящая платформа на направляющей, вживлённой прямо в кости стопы. Когда-то молодёжные банды миров-городов пользовались такими устройствами, чтобы ускользнуть с места преступления. Скольжение повышает скорость передвижения. (Протез) |
-| CONN_HoverFeet.label | Cybernetic Organism and Neural Network | hover feet | парящая стопа |
-| CONN_IndependentEye.description | Cybernetic Organism and Neural Network | An independent and fully-automated robotic eye for 270° full side vision. It feeds the user's brain with information by connecting to the central nerveous system with a special gateway processor. It can be taken out easily during maintenance for upkeep. Android versions of these can float out the eye socket and rotate around the carrier to secure and monitor the area, granting a view an eagle could dream of. (Replacement) | Полностью автономный роботизированный глаз с углом обзора 270°. Специальный процессор связывает его с центральной нервной системой и передаёт изображение в мозг. Глаз легко извлечь для обслуживания. У андроидов он может вылетать из глазницы и кружить вокруг владельца, наблюдая за окрестностями. Такому обзору позавидовал бы и орёл. (Протез) |
+| CONN_EnergyLink.description | Cybernetic Organism and Neural Network | An advanced artificial spine made of plasteel. A biogel nerve bundle runs down an articulated gold core, surrounded by a healing system. It matches the performance of a biological spine and serves a high technological shield connector to duplicate its protective powers. (Replacement) | Усиленный позвоночник со встроенным интерфейсом для персонального щита. Увеличивает запас энергии щита и ускоряет его перезарядку. |
+| CONN_EnergyLink.label | Cybernetic Organism and Neural Network | energy link | кибернетический позвоночник «Энергосвязь» |
+| CONN_Exoskeleton.description | Cybernetic Organism and Neural Network | A full body exoskeleton armor transplantation. Very, very dangerous for the patient. The results are worth it though, overall protection and resilience are improved immensely. Exoskeleton armors fuses directly with body and bones. (Implant) | Защитный каркас вживляется в туловище. Укрепляет его и защищает от ударов, порезов и жара. |
+| CONN_Exoskeleton.label | Cybernetic Organism and Neural Network | exoskeleton armor | вживляемый экзоскелет |
+| CONN_FlashLight.description | Cybernetic Organism and Neural Network | A flashlight to enlighten the dark, mounted on the ear side. (Implant) | Миниатюрный фонарь вживляется в ухо. Улучшает зрение, ускоряет строительство и добычу полезных ископаемых. |
+| CONN_FlashLight.label | Cybernetic Organism and Neural Network | flashlight | ушной фонарь |
+| CONN_Greenthumb.description | Cybernetic Organism and Neural Network | A dedicated bionic module created for farmers in an effort of quick colonization. It replaces the thumb as a full configurable and functional finger device. Everything inside the palm of the hand is scanned with a learning nanocomputer, containing information about various types of flora and fauna. The nail glows green during data scans and loading times. (Replacement) | Бионический палец со встроенным сканером растений. Ускоряет работу с растениями и увеличивает урожай. |
+| CONN_Greenthumb.label | Cybernetic Organism and Neural Network | greenthumb | бионический палец садовода |
+| CONN_HoverFeet.description | Cybernetic Organism and Neural Network | A self-sustaining hover board mounted on a rail adapter transplantation directly linked to the bones inside the foot. Young street gangs used this once upon a time to escape after committing crimes on Urbworlds. It enhances movement speed by gliding. (Replacement) | Протез стопы с опорной платформой на направляющей. По эффективности превосходит здоровую стопу. |
+| CONN_HoverFeet.label | Cybernetic Organism and Neural Network | hover feet | протез стопы «Парение» |
+| CONN_IndependentEye.description | Cybernetic Organism and Neural Network | An independent and fully-automated robotic eye for 270° full side vision. It feeds the user's brain with information by connecting to the central nerveous system with a special gateway processor. It can be taken out easily during maintenance for upkeep. Android versions of these can float out the eye socket and rotate around the carrier to secure and monitor the area, granting a view an eagle could dream of. (Replacement) | Искусственный глаз с собственным процессором. Обрабатывает зрительные сигналы до того, как они поступят в мозг, и повышает уровень сознания. |
 | CONN_IndependentEye.label | Cybernetic Organism and Neural Network | robotic eye | роботизированный глаз |
-| CONN_LaserDetection.description | Cybernetic Organism and Neural Network | A laser detection device, mounted on the ear side. The laser scans the environment and displays all important data on an extendable eye patch display. Improves sight substantially, while increasing target acquisition alongside it, with its elegant auto marker. (Implant) | Лазерный сканер у уха обследует окрестности и выводит важные сведения на выдвижной экран перед глазом. Значительно улучшает зрение, а автоматические метки помогают быстрее замечать цели. (Имплантат) |
-| CONN_LaserDetection.label | Cybernetic Organism and Neural Network | laser detection | лазерный детектор |
-| CONN_Lionheart.description | Cybernetic Organism and Neural Network | An advanced artificial heart with adrenaline injectors and an adaptive combat system. (Replacement) | Усовершенствованное искусственное сердце с инъекторами адреналина и адаптивной боевой системой. (Замена) |
-| CONN_Lionheart.label | Cybernetic Organism and Neural Network | lionheart | львиное сердце |
+| CONN_LaserDetection.description | Cybernetic Organism and Neural Network | A laser detection device, mounted on the ear side. The laser scans the environment and displays all important data on an extendable eye patch display. Improves sight substantially, while increasing target acquisition alongside it, with its elegant auto marker. (Implant) | Лазерный модуль вживляется в ухо. Улучшает зрение и помогает быстрее прицеливаться. |
+| CONN_LaserDetection.label | Cybernetic Organism and Neural Network | laser detection | ушной лазерный модуль |
+| CONN_Lionheart.description | Cybernetic Organism and Neural Network | An advanced artificial heart with adrenaline injectors and an adaptive combat system. (Replacement) | Искусственное сердце для интенсивных нагрузок. Повышает подвижность и помогает уклоняться от ударов в ближнем бою. |
+| CONN_Lionheart.label | Cybernetic Organism and Neural Network | lionheart | кибернетическое сердце «Лев» |
 | CONN_Mote_MoteFlashLight.label | Пакет не определён | Mote | Частица |
 | CONN_Mote_MoteFlashLightRed.label | Пакет не определён | Mote | Частица |
-| CONN_Musclewire.description | Cybernetic Organism and Neural Network | A complete fusion of all muscles in the body with wiring channels, enhancing movement speed and agility drastically. (Implant) | Проводящие каналы срастаются со всеми мышцами тела, резко повышая скорость передвижения и ловкость. (Имплантат) |
-| CONN_Musclewire.label | Cybernetic Organism and Neural Network | musclewire | мышечное волокно |
-| CONN_MuseChip.description | Cybernetic Organism and Neural Network | A brain implant that carries a virtual identity 'EVE', which guides the lifeform on their path. It has control over a huge database, which filters all relevant information, ensuring the best possible choice. (Implant) | Мозговой имплантат с виртуальной личностью EVE, которая направляет владельца на жизненном пути. EVE отбирает нужные сведения из огромной базы данных, помогая принять наилучшее решение. (Имплантат) |
-| CONN_MuseChip.label | Cybernetic Organism and Neural Network | muse chip | чип музы |
-| CONN_NeuroEnhancer.description | Cybernetic Organism and Neural Network | A brain Implant that acts as a direct access platform to the interstellar framework. It's always connected. When a network is found, it provides the user with information for any given situation. You can watch TV in your brain and play through any possibility with enough time. Create art in your mind or work on blueprints, constructed just by your imagination. (Implant) | Мозговой имплантат для прямого доступа к межзвёздной сети. Всегда на связи. Обнаружив сеть, подбирает сведения для любой ситуации. Можно смотреть телепередачи прямо в голове, а если хватит времени — проиграть все возможные варианты событий. Создавайте произведения искусства и чертежи силой воображения. (Имплантат) |
-| CONN_NeuroEnhancer.label | Cybernetic Organism and Neural Network | neuro enhancer | нейроусилитель |
-| CONN_NeuromodBooster.description | Cybernetic Organism and Neural Network | A neuronal modifier is a small device penetrating your eye in order to remap your existing brain structure effectivly. Usually leading to small improvement of each skills. | Нейронный модификатор — небольшое устройство, которое через глаз проникает в мозг и перестраивает нейронные связи. Обычно немного повышает каждый навык. |
-| CONN_NeuromodBooster.label | Cybernetic Organism and Neural Network | neuromod booster | бустер нейромода |
-| CONN_OuterBlade.description | Cybernetic Organism and Neural Network | A combat-oriented forearm transformation consisting of a mechanical implementation with a telescopic blade behind the ulna. It is deadly in combat, and its plasteel breakout weapon can pierce through nearly anything due to the hydraulic forces applied. The blade can be retracted and is easy to hide. (Replacement) | Механическое предплечье для ближнего боя. За локтевой костью спрятан телескопический клинок из пластали. Гидравлический привод придаёт ему такую силу, что он пробивает почти всё. В сложенном виде клинок почти незаметен. (Протез) |
-| CONN_OuterBlade.label | Cybernetic Organism and Neural Network | outer blade | наружное лезвие |
-| CONN_PassionGiver.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to inculcate you a random passion. | Наноботы изменяют клетки мозга, прививая интерес к случайному навыку. |
+| CONN_Musclewire.description | Cybernetic Organism and Neural Network | A complete fusion of all muscles in the body with wiring channels, enhancing movement speed and agility drastically. (Implant) | Сеть искусственных волокон укрепляет мышцы ноги и повышает подвижность. |
+| CONN_Musclewire.label | Cybernetic Organism and Neural Network | musclewire | усилитель мышц ноги |
+| CONN_MuseChip.description | Cybernetic Organism and Neural Network | A brain implant that carries a virtual identity 'EVE', which guides the lifeform on their path. It has control over a huge database, which filters all relevant information, ensuring the best possible choice. (Implant) | Виртуальная помощница EVE помогает осваивать любые навыки и справляться со стрессом. Носитель чипа быстрее учится и реже переживает нервные срывы. |
+| CONN_MuseChip.label | Cybernetic Organism and Neural Network | muse chip | чип ИИ «EVE» |
+| CONN_NeuroEnhancer.description | Cybernetic Organism and Neural Network | A brain Implant that acts as a direct access platform to the interstellar framework. It's always connected. When a network is found, it provides the user with information for any given situation. You can watch TV in your brain and play through any possibility with enough time. Create art in your mind or work on blueprints, constructed just by your imagination. (Implant) | Мозговой имплант ускоряет обучение и работу. Время от времени он подбирает для владельца развлекательные материалы. |
+| CONN_NeuroEnhancer.label | Cybernetic Organism and Neural Network | neuro enhancer | чип ускоренного обучения |
+| CONN_NeuromodBooster.description | Cybernetic Organism and Neural Network | A neuronal modifier is a small device penetrating your eye in order to remap your existing brain structure effectivly. Usually leading to small improvement of each skills. | Повышает на два уровня каждый навык, который ещё не достиг предела в 20 уровней. |
+| CONN_NeuromodBooster.label | Cybernetic Organism and Neural Network | neuromod booster | нейростимулятор навыков |
+| CONN_OuterBlade.description | Cybernetic Organism and Neural Network | A combat-oriented forearm transformation consisting of a mechanical implementation with a telescopic blade behind the ulna. It is deadly in combat, and its plasteel breakout weapon can pierce through nearly anything due to the hydraulic forces applied. The blade can be retracted and is easy to hide. (Replacement) | Протез руки со встроенным лезвием. По подвижности немного уступает здоровой руке. |
+| CONN_OuterBlade.label | Cybernetic Organism and Neural Network | outer blade | протез руки с лезвием |
+| CONN_PassionGiver.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to inculcate you a random passion. | Пробуждает интерес к одному из доступных навыков или усиливает уже существующий интерес. |
 | CONN_PassionGiver.label | Cybernetic Organism and Neural Network | passion giver | стимулятор интереса |
-| CONN_PowerArms.description | Cybernetic Organism and Neural Network | A combat-oriented shoulder replacement consisting of a mechanical hand and a servo-motoric weapons platform. This body enhancement increases the strength of its owner tremendously. (Replacement) | Боевой протез плеча с механической кистью и оружейной платформой на сервоприводах. Многократно увеличивает силу владельца. (Протез) |
+| CONN_PowerArms.description | Cybernetic Organism and Neural Network | A combat-oriented shoulder replacement consisting of a mechanical hand and a servo-motoric weapons platform. This body enhancement increases the strength of its owner tremendously. (Replacement) | Мощный протез руки с усиленным плечевым суставом. Позволяет переносить более тяжёлые грузы. |
 | CONN_PowerArms.label | Cybernetic Organism and Neural Network | power arm | силовая рука |
-| CONN_Reconditioner.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to erase your long term memory. Essentialy create a new life for user to beleive in. | Нанороботы изменят клетки мозга и сотрут долговременную память. По сути, они создадут для человека новую жизнь, которую он будет считать настоящей. |
-| CONN_Reconditioner.label | Cybernetic Organism and Neural Network | reconditioner | ремонтник |
-| CONN_SensoricEarside.description | Cybernetic Organism and Neural Network | A sensoric hearing device and target acquisition system, replacing the ear. This allows you to hear a needle dropping from a far distance. (Replacement) | Заменяет ухо чувствительным слуховым датчиком с системой захвата целей. Позволяет издалека услышать даже падение иголки. (Протез) |
-| CONN_SensoricEarside.label | Cybernetic Organism and Neural Network | sensoric earside | сенсорная ушная раковина |
-| CONN_Shadowrunner.description | Cybernetic Organism and Neural Network | A mechanical lung replacement and enhancer which filters any toxicity and pollutants out of the air. This particular type of lung was originally made for dangerous tasks and missions in environmental biohazards. It was later upgraded with a smoke pop releaser, controlled by the user itself. Effectively allowing him to get out of sight of potential enemies. (Replacement) | Механическое лёгкое очищает вдыхаемый воздух от токсинов и загрязнений. Изначально его создали для работы в зонах биологической опасности. Позднее добавили управляемую систему выпуска дыма, позволяющую владельцу скрыться из виду. (Протез) |
-| CONN_Shadowrunner.label | Cybernetic Organism and Neural Network | shadowrunner | теневой бегун |
-| CONN_TraitGiver.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to inculcate you a random personnality trait. | Наноботы изменяют клетки мозга, наделяя персонажа случайной чертой характера. |
+| CONN_Reconditioner.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to erase your long term memory. Essentialy create a new life for user to beleive in. | Нанороботы заменяют воспоминания о детстве и взрослой жизни. У персонажа появляется новая предыстория. |
+| CONN_Reconditioner.label | Cybernetic Organism and Neural Network | reconditioner | модификатор предыстории |
+| CONN_SensoricEarside.description | Cybernetic Organism and Neural Network | A sensoric hearing device and target acquisition system, replacing the ear. This allows you to hear a needle dropping from a far distance. (Replacement) | Искусственное ухо обостряет слух. Помогает быстрее реагировать на угрозы и повышает качество лечения. |
+| CONN_SensoricEarside.label | Cybernetic Organism and Neural Network | sensoric earside | сенсорное ухо |
+| CONN_Shadowrunner.description | Cybernetic Organism and Neural Network | A mechanical lung replacement and enhancer which filters any toxicity and pollutants out of the air. This particular type of lung was originally made for dangerous tasks and missions in environmental biohazards. It was later upgraded with a smoke pop releaser, controlled by the user itself. Effectively allowing him to get out of sight of potential enemies. (Replacement) | Лёгкое со встроенным фильтром повышает устойчивость к токсинам. С ним охотнику проще оставаться незамеченным. При необходимости владелец может выпустить дымовую завесу. |
+| CONN_Shadowrunner.label | Cybernetic Organism and Neural Network | shadowrunner | кибернетическое лёгкое «Тень» |
+| CONN_TraitGiver.description | Cybernetic Organism and Neural Network | Inject nanobots which are going to alter your brain cells to inculcate you a random personnality trait. | Добавляет одну случайную черту характера. Новая черта может оказаться как полезной, так и нежелательной. |
 | CONN_TraitGiver.label | Cybernetic Organism and Neural Network | trait giver | генератор черт характера |
-| CONN_Zoom.description | Cybernetic Organism and Neural Network | An enhanced artificial eye. With its biogel nerve-link, internal signal pre-processor, self-repair module, wide-spectrum sensors, and synaptic impulse transmitter, it is better than a biological eye in almost every way. The prototype neuro connector allows the user to zoom in and out on thought. (Replacement) | Усовершенствованный искусственный глаз. Биогелевая нервная связь, процессор предварительной обработки сигналов, модуль самовосстановления, широкоспектральные датчики и передатчик синаптических импульсов позволяют ему почти во всём превосходить естественный глаз. Экспериментальный нейроинтерфейс позволяет мысленно приближать и отдалять изображение. (Протез) |
-| CONN_Zoom.label | Cybernetic Organism and Neural Network | zoom | оптический зум |
+| CONN_Zoom.description | Cybernetic Organism and Neural Network | An enhanced artificial eye. With its biogel nerve-link, internal signal pre-processor, self-repair module, wide-spectrum sensors, and synaptic impulse transmitter, it is better than a biological eye in almost every way. The prototype neuro connector allows the user to zoom in and out on thought. (Replacement) | Искусственный глаз с переменным увеличением. Помогает точнее прицеливаться, а при лечении позволяет быстрее и качественнее обрабатывать раны. |
+| CONN_Zoom.label | Cybernetic Organism and Neural Network | zoom | глаз с оптическим увеличением |
 | Cannon_HMC.description | HSK more content | A manned cannon which can throw shells over enemy's head. | Пилотируемая пушка, которая может бросать снаряды над головой противника. |
 | Cannon_HMC.label | HSK more content | Cannon | Пушка |
 | Caribou.tools.antlers.label | Core | antlers | ветвистые рога |
@@ -5897,8 +5897,8 @@
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
 | CONN_SeeEverything.stages.Zoom.description | Пакет не определён | Never saw things so clear in my life. | Никогда ещё всё вокруг не было таким чётким. |
-| CONN_SeeEverything.stages.Zoom.label | Пакет не определён | Zoom | Оптический зум |
-| CONN_VirtualIdentity.stages.VI.description | Пакет не определён | Feels amazing to always have a friend by my side. | Как же здорово, когда рядом всегда есть друг. |
+| CONN_SeeEverything.stages.Zoom.label | Пакет не определён | Zoom | Чёткое зрение |
+| CONN_VirtualIdentity.stages.VI.description | Пакет не определён | Feels amazing to always have a friend by my side. | С EVE я никогда не чувствую себя одиноко. |
 | DimonSever000_BipolarDisorder.stages.hypomania.description | Пакет не определён | Mood swings common in bipolar disorder. | Перепады настроения распространены при биполярном расстройстве. |
 | DimonSever000_BipolarDisorder.stages.hypotimia.description | Пакет не определён | Mood swings common in bipolar disorder. | Перепады настроения распространены при биполярном расстройстве. |
 | EnvironmentCold.stages.freezing.description | Пакет не определён | My teeth are chattering so hard I can barely speak. My toes are numb. I need to get warm. | Зубы стучат так сильно, что я едва могу говорить. Пальцы на ногах онемели. Надо согреться. |
@@ -10446,7 +10446,7 @@
 | KeyBindingCategoryDef: Architect_* / LocalHsk.GeneratedArchitectKeyBindings | Key bindings for the "{раздел}" section of the Architect menu | Клавиши раздела «{0}» в меню «Проекты» |
 | CombatExtended.LoadoutGenericDef: GenericAmmo-* / LocalHsk.GeneratedAmmoDescription | Generic Loadout ammo for {оружие}. Intended for generic collection of ammo for given gun. | Универсальный набор боеприпасов ({0}). |
 
-## 36 полей рецептов CONN
+## 45 полей рецептов CONN
 
 Слева приведены автоматически созданные строки из теста HSK с русскими названиями предметов. В описаниях показан текст до списка продуктов.
 
@@ -10454,42 +10454,51 @@
 
 | Ключ / элемент списка | Пакет | Было | Стало |
 | --- | --- | --- | --- |
-| Make_CONN_EnergyLink.label | Cybernetic Organism and Neural Network | изготовить энергетическая связь | изготовить энергетическую связь |
-| Make_CONN_EnergyLink.jobString | Cybernetic Organism and Neural Network | Изготавливает энергетическая связь | Изготавливает энергетическую связь |
-| Make_CONN_EnergyLink.description | Cybernetic Organism and Neural Network | Изготовить энергетическая связь | Изготовить энергетическую связь. |
+| Make_CONN_EnergyLink.label | Cybernetic Organism and Neural Network | изготовить энергетическая связь | изготовить кибернетический позвоночник «Энергосвязь» |
+| Make_CONN_EnergyLink.jobString | Cybernetic Organism and Neural Network | Изготавливает энергетическая связь | Изготавливает кибернетический позвоночник «Энергосвязь» |
+| Make_CONN_EnergyLink.description | Cybernetic Organism and Neural Network | Изготовить энергетическая связь | Изготовить кибернетический позвоночник «Энергосвязь». |
 | Make_CONN_PowerArms.label | Cybernetic Organism and Neural Network | изготовить силовая рука | изготовить силовую руку |
 | Make_CONN_PowerArms.jobString | Cybernetic Organism and Neural Network | Изготавливает силовая рука | Изготавливает силовую руку |
 | Make_CONN_PowerArms.description | Cybernetic Organism and Neural Network | Изготовить силовая рука | Изготовить силовую руку. |
-| Make_CONN_Shadowrunner.label | Cybernetic Organism and Neural Network | изготовить теневой бегун | изготовить модуль «Теневой бегун» |
-| Make_CONN_Shadowrunner.jobString | Cybernetic Organism and Neural Network | Изготавливает теневой бегун | Изготавливает модуль «Теневой бегун» |
-| Make_CONN_Shadowrunner.description | Cybernetic Organism and Neural Network | Изготовить теневой бегун | Изготовить модуль «Теневой бегун». |
-| Make_CONN_Exoskeleton.label | Cybernetic Organism and Neural Network | изготовить экзоскелетная броня | изготовить экзоскелетную броню |
-| Make_CONN_Exoskeleton.jobString | Cybernetic Organism and Neural Network | Изготавливает экзоскелетная броня | Изготавливает экзоскелетную броню |
-| Make_CONN_Exoskeleton.description | Cybernetic Organism and Neural Network | Изготовить экзоскелетная броня | Изготовить экзоскелетную броню. |
+| Make_CONN_Shadowrunner.label | Cybernetic Organism and Neural Network | изготовить теневой бегун | изготовить кибернетическое лёгкое «Тень» |
+| Make_CONN_Shadowrunner.jobString | Cybernetic Organism and Neural Network | Изготавливает теневой бегун | Изготавливает кибернетическое лёгкое «Тень» |
+| Make_CONN_Shadowrunner.description | Cybernetic Organism and Neural Network | Изготовить теневой бегун | Изготовить кибернетическое лёгкое «Тень». |
+| Make_CONN_Exoskeleton.label | Cybernetic Organism and Neural Network | изготовить экзоскелетная броня | изготовить вживляемый экзоскелет |
+| Make_CONN_Exoskeleton.jobString | Cybernetic Organism and Neural Network | Изготавливает экзоскелетная броня | Изготавливает вживляемый экзоскелет |
+| Make_CONN_Exoskeleton.description | Cybernetic Organism and Neural Network | Изготовить экзоскелетная броня | Изготовить вживляемый экзоскелет. |
 | Make_CONN_Dermalplating.label | Cybernetic Organism and Neural Network | изготовить подкожная броня | изготовить подкожную броню |
 | Make_CONN_Dermalplating.jobString | Cybernetic Organism and Neural Network | Изготавливает подкожная броня | Изготавливает подкожную броню |
 | Make_CONN_Dermalplating.description | Cybernetic Organism and Neural Network | Изготовить подкожная броня | Изготовить подкожную броню. |
-| Make_CONN_SensoricEarside.label | Cybernetic Organism and Neural Network | изготовить сенсорная ушная раковина | изготовить сенсорную ушную раковину |
-| Make_CONN_SensoricEarside.jobString | Cybernetic Organism and Neural Network | Изготавливает сенсорная ушная раковина | Изготавливает сенсорную ушную раковину |
-| Make_CONN_SensoricEarside.description | Cybernetic Organism and Neural Network | Изготовить сенсорная ушная раковина | Изготовить сенсорную ушную раковину. |
-| Make_CONN_CombatAI.label | Cybernetic Organism and Neural Network | изготовить боевой ии | изготовить боевой ИИ |
-| Make_CONN_CombatAI.jobString | Cybernetic Organism and Neural Network | Изготавливает боевой ии | Изготавливает боевой ИИ |
-| Make_CONN_CombatAI.description | Cybernetic Organism and Neural Network | Изготовить боевой ии | Изготовить боевой ИИ. |
+| Make_CONN_SensoricEarside.label | Cybernetic Organism and Neural Network | изготовить сенсорная ушная раковина | изготовить сенсорное ухо |
+| Make_CONN_SensoricEarside.jobString | Cybernetic Organism and Neural Network | Изготавливает сенсорная ушная раковина | Изготавливает сенсорное ухо |
+| Make_CONN_SensoricEarside.description | Cybernetic Organism and Neural Network | Изготовить сенсорная ушная раковина | Изготовить сенсорное ухо. |
+| Make_CONN_CombatAI.label | Cybernetic Organism and Neural Network | изготовить боевой ии | изготовить чип ИИ: Бой |
+| Make_CONN_CombatAI.jobString | Cybernetic Organism and Neural Network | Изготавливает боевой ии | Изготавливает чип ИИ: Бой |
+| Make_CONN_CombatAI.description | Cybernetic Organism and Neural Network | Изготовить боевой ии | Изготовить чип ИИ: Бой. |
 | Make_CONN_EnergeticKidney.label | Cybernetic Organism and Neural Network | изготовить энергетическая почка | изготовить энергетическую почку |
 | Make_CONN_EnergeticKidney.jobString | Cybernetic Organism and Neural Network | Изготавливает энергетическая почка | Изготавливает энергетическую почку |
 | Make_CONN_EnergeticKidney.description | Cybernetic Organism and Neural Network | Изготовить энергетическая почка | Изготовить энергетическую почку. |
-| Make_CONN_Aurum.label | Cybernetic Organism and Neural Network | изготовить аурум | изготовить Аурум |
-| Make_CONN_Aurum.jobString | Cybernetic Organism and Neural Network | Изготавливает аурум | Изготавливает Аурум |
-| Make_CONN_Aurum.description | Cybernetic Organism and Neural Network | Изготовить аурум | Изготовить Аурум. |
-| Make_CONN_BlackPearl.label | Cybernetic Organism and Neural Network | изготовить чёрная жемчужина | изготовить чёрную жемчужину |
-| Make_CONN_BlackPearl.jobString | Cybernetic Organism and Neural Network | Изготавливает чёрная жемчужина | Изготавливает чёрную жемчужину |
-| Make_CONN_BlackPearl.description | Cybernetic Organism and Neural Network | Изготовить чёрная жемчужина | Изготовить чёрную жемчужину. |
-| Make_CONN_HoverFeet.label | Cybernetic Organism and Neural Network | изготовить парящие стопы | изготовить парящую стопу |
-| Make_CONN_HoverFeet.jobString | Cybernetic Organism and Neural Network | Изготавливает парящие стопы | Изготавливает парящую стопу |
-| Make_CONN_HoverFeet.description | Cybernetic Organism and Neural Network | Изготовить парящие стопы | Изготовить парящую стопу. |
-| Make_CONN_CompressionJaw.label | Cybernetic Organism and Neural Network | изготовить компрессионная челюсть | изготовить компрессионную челюсть |
-| Make_CONN_CompressionJaw.jobString | Cybernetic Organism and Neural Network | Изготавливает компрессионная челюсть | Изготавливает компрессионную челюсть |
-| Make_CONN_CompressionJaw.description | Cybernetic Organism and Neural Network | Изготовить компрессионная челюсть | Изготовить компрессионную челюсть. |
+| Make_CONN_Aurum.label | Cybernetic Organism and Neural Network | изготовить аурум | изготовить кибернетический глаз «Аурум» |
+| Make_CONN_Aurum.jobString | Cybernetic Organism and Neural Network | Изготавливает аурум | Изготавливает кибернетический глаз «Аурум» |
+| Make_CONN_Aurum.description | Cybernetic Organism and Neural Network | Изготовить аурум | Изготовить кибернетический глаз «Аурум». |
+| Make_CONN_BlackPearl.label | Cybernetic Organism and Neural Network | изготовить чёрная жемчужина | изготовить кибернетический глаз «Чёрная жемчужина» |
+| Make_CONN_BlackPearl.jobString | Cybernetic Organism and Neural Network | Изготавливает чёрная жемчужина | Изготавливает кибернетический глаз «Чёрная жемчужина» |
+| Make_CONN_BlackPearl.description | Cybernetic Organism and Neural Network | Изготовить чёрная жемчужина | Изготовить кибернетический глаз «Чёрная жемчужина». |
+| Make_CONN_HoverFeet.label | Cybernetic Organism and Neural Network | изготовить парящие стопы | изготовить протез стопы «Парение» |
+| Make_CONN_HoverFeet.jobString | Cybernetic Organism and Neural Network | Изготавливает парящие стопы | Изготавливает протез стопы «Парение» |
+| Make_CONN_HoverFeet.description | Cybernetic Organism and Neural Network | Изготовить парящие стопы | Изготовить протез стопы «Парение». |
+| Make_CONN_CompressionJaw.label | Cybernetic Organism and Neural Network | изготовить компрессионная челюсть | изготовить компрессионная челюсть |
+| Make_CONN_CompressionJaw.jobString | Cybernetic Organism and Neural Network | Изготавливает компрессионная челюсть | Изготавливает компрессионная челюсть |
+| Make_CONN_CompressionJaw.description | Cybernetic Organism and Neural Network | Изготовить компрессионная челюсть | Изготовить компрессионная челюсть. |
+| Make_CONN_Lionheart.label | Cybernetic Organism and Neural Network | изготовить кибернетическое сердце «лев» | изготовить кибернетическое сердце «Лев» |
+| Make_CONN_Lionheart.jobString | Cybernetic Organism and Neural Network | Изготавливает кибернетическое сердце «лев» | Изготавливает кибернетическое сердце «Лев» |
+| Make_CONN_Lionheart.description | Cybernetic Organism and Neural Network | Изготовить кибернетическое сердце «лев» | Изготовить кибернетическое сердце «Лев». |
+| Make_CONN_CyclopsVisor.label | Cybernetic Organism and Neural Network | изготовить кибернетический глаз «циклоп» | изготовить кибернетический глаз «Циклоп» |
+| Make_CONN_CyclopsVisor.jobString | Cybernetic Organism and Neural Network | Изготавливает кибернетический глаз «циклоп» | Изготавливает кибернетический глаз «Циклоп» |
+| Make_CONN_CyclopsVisor.description | Cybernetic Organism and Neural Network | Изготовить кибернетический глаз «циклоп» | Изготовить кибернетический глаз «Циклоп». |
+| Make_CONN_MuseChip.label | Cybernetic Organism and Neural Network | изготовить чип ии «eve» | изготовить чип ИИ «EVE» |
+| Make_CONN_MuseChip.jobString | Cybernetic Organism and Neural Network | Изготавливает чип ии «eve» | Изготавливает чип ИИ «EVE» |
+| Make_CONN_MuseChip.description | Cybernetic Organism and Neural Network | Изготовить чип ии «eve» | Изготовить чип ИИ «EVE». |
 
 <a id="symbols"></a>
 ## Остальные XML-записи: 105 без кириллицы
